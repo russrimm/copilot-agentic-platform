@@ -6,6 +6,9 @@
   "scripts": {
     "build": "node build.js",
     "build:site": "node build.js --site",
+    "build:pages": "node build.js --pages",
+    "check:public": "node tools/check-public.js",
+    "check:pages": "npm run build:pages && npm run check:public && html-validate pages/index.html",
     "lint": "eslint . && html-validate copilot-agentic-platform-interactive.html",
     "qa": "node tools/qa.js",
     "verify:links": "node tools/validate-enrichment.js data/enrichment.json --items build/research/items.json",

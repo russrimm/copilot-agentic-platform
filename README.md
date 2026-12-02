@@ -2,7 +2,7 @@
 
 > **Private repository.** It holds the full 295-item data set, including 7 pre-release items that no public Microsoft or GitHub page names
 > (`site.omit.json`), and it was derived from a sensitivity-label protected deck. The deck is not in it and must never be committed
-> (`*.pptx` is git-ignored). For anything public, build with `npm run build:site`.
+> (`*.pptx` is git-ignored). For anything public, use `npm run build:site` (the blog) or `npm run build:pages` (GitHub Pages).
 
 A single-file, interactive version of the "Microsoft Copilot and Agentic Platform" chart (295 solutions, status as of
 1 December 2026). Select any product, family or layer to read what it is and open its Microsoft Learn documentation.
@@ -50,6 +50,23 @@ QA_URL=https://www.russrimmerman.com/copilot-agentic-platform/ QA_PRODUCTS=288 n
 ```
 
 `QA_PRODUCTS` and `QA_FAMILIES` set the expected counts (defaults 295 and 38, which match the standalone build).
+
+## Public page (GitHub Pages)
+
+The repo stays private. `.github/workflows/pages.yml` publishes only the built page, on every push to `main`, at
+https://russrimm.github.io/copilot-agentic-platform/.
+
+```
+npm run check:pages   # builds pages/index.html, runs the guard below, and html-validates the result
+```
+
+`node build.js --pages` writes the same 288-item page as the blog build, but self-contained: an inline icon, absolute links and no
+blog-only head metadata. Its canonical URL is the blog page, so search engines treat the GitHub Pages copy as a mirror.
+`tools/check-public.js` fails the build if any item in `site.omit.json` (by name or id) appears in the page or the product total is wrong,
+and the workflow runs it before it uploads anything. Only `pages/index.html` is published; the source, data and research stay private.
+
+To publish an omitted item after it is announced, delete its entry from `site.omit.json` and push to `main`; the guard follows that file.
+To take the page down: `gh api -X DELETE repos/russrimm/copilot-agentic-platform/pages`.
 
 ## Where things come from
 

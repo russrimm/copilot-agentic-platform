@@ -1,7 +1,8 @@
 node_modules/
 
-# Generated: rebuild with `npm run build:site` and `node tools/qa.js --shots`
+# Generated: rebuild with `npm run build:site`, `npm run build:pages` and `node tools/qa.js --shots`
 site/
+pages/
 build/qa/
 *.log
 
