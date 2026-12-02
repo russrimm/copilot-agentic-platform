@@ -6,8 +6,13 @@
       "name": "Microsoft Copilot harness",
       "from": "preview",
       "to": "ga",
-      "date": "2 December 2026",
-      "evidence": "Reported by the page owner as generally available. Learn's overview, About agents powered by the Microsoft Copilot harness, carries no preview label, although some of its sub-articles (upgrade, memory, triggers) still do."
+      "date": "December 2, 2026",
+      "evidence": "Generally available for production use since August 3, 2026 (announced under its former name, the GitHub Copilot harness), and renamed the Microsoft Copilot harness on October 28, 2026. Confirmed by the page owner on December 2, 2026. Some features (natural-language authoring, memory, upgrade, triggers) keep their own preview labels on Learn; those do not make the whole harness Preview.",
+      "sources": [
+        "https://techcommunity.microsoft.com/blog/copilot-studio-blog/more-powerful-agents-and-workflows-for-autonomous-business-processes-introducing/4542969",
+        "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/the-github-copilot-harness-in-copilot-studio-is-now-the-microsoft-copilot-harness/",
+        "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/overview"
+      ]
     }
   ]
 }
