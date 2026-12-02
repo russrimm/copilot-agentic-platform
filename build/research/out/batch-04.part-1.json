@@ -1,0 +1,152 @@
+{
+  "items": {
+    "l2": {
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/copilot/",
+        "title": "Microsoft Copilot hub",
+        "match": "hub"
+      },
+      "also": [
+        { "label": "What is Microsoft Copilot?", "url": "https://learn.microsoft.com/en-us/copilot/plan/copilot-overview" }
+      ],
+      "note": "",
+      "flag": "No single overview page covers the whole layer; the Copilot docs hub lists Chat, Cowork, Code and Autopilot as capabilities, so the hub is used.",
+      "confidence": "medium"
+    },
+    "f-cowork-code-autopilot-and-agentic-modes": {
+      "summary": "Copilot experiences that take action for you instead of only answering questions. Cowork carries out multi-step tasks, Code builds software, Autopilot keeps ongoing work moving, Managed Runtime hosts apps built in Cowork or Code, and Agent Mode works inside Office apps.",
+      "highlights": [
+        "Cowork, Code, and Autopilot run on usage-based billing and need a spending policy.",
+        "Users reach Cowork, Code, and Autopilot from the Microsoft Copilot app on the web or desktop.",
+        "Approval prompts let people review sensitive or out-of-scope actions before they run."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/copilot/",
+        "title": "Microsoft Copilot hub",
+        "match": "hub"
+      },
+      "also": [
+        { "label": "Usage-based billing and cost management for Copilot Credits", "url": "https://learn.microsoft.com/en-us/copilot/plan/usage-based-billing-overview-copilot-credits" }
+      ],
+      "note": "",
+      "flag": "No page covers all six members together; the Copilot docs hub (Cowork, Code, Autopilot tiles) is the closest family-level page. Projects and Agent Mode are not on the hub.",
+      "confidence": "medium"
+    },
+    "p-microsoft-copilot-cowork": {
+      "summary": "Delegates multi-step work to Copilot: describe the outcome, and Cowork sends emails, schedules meetings, builds Word, Excel, and PowerPoint files, posts in Teams, and manages OneDrive and SharePoint files. It shows each step and asks for your approval before important actions.",
+      "highlights": [
+        "Built-in skills include documents, email, scheduling, deep research, and an App skill that builds apps.",
+        "Runs prompts on a schedule or when an event occurs, such as a new email.",
+        "Extends with Microsoft 365 App Store plugins and up to 50 custom skills."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/copilot/cowork/",
+        "title": "Copilot Cowork overview",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Manage Copilot Cowork for your organization", "url": "https://learn.microsoft.com/en-us/copilot/cowork/cowork-admin-governance" },
+        { "label": "Get started with Copilot Cowork", "url": "https://learn.microsoft.com/en-us/copilot/cowork/get-started" }
+      ],
+      "note": "Access requires a usage-based billing spending policy that selects Cowork. The older Cowork agent entry in the admin center no longer controls access.",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-microsoft-copilot-code": {
+      "summary": "The Code tab in Microsoft Copilot turns a plain-language description into working software, such as dashboards, internal tools, static websites, data transforms, and scripts. It shows a live preview and refines the result as you give feedback.",
+      "highlights": [
+        "Runs locally in a project folder or in a secure, isolated cloud environment.",
+        "Connects to GitHub to clone repositories and create branches, commits, and draft pull requests.",
+        "Admins can restrict execution location and GitHub connections, and audit actions."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/copilot/code/overview",
+        "title": "Copilot Code overview (Frontier)",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Manage Copilot Code for your organization (Frontier)", "url": "https://learn.microsoft.com/en-us/copilot/code/code-admin" },
+        { "label": "Get started with Copilot Code (Frontier)", "url": "https://learn.microsoft.com/en-us/copilot/code/get-started" }
+      ],
+      "note": "Requires a Microsoft Copilot license and a usage-based billing spending policy.",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-autopilot": {
+      "summary": "A constant, cloud-based agent in Microsoft Copilot that works toward an outcome you describe, within the sources and limits you set. It prepares documents, follows up on commitments, and runs recurring tasks, with its own identity, memory, mailbox, and calendar.",
+      "highlights": [
+        "Each person can have one Autopilot, with its own Microsoft Entra identity.",
+        "Runs scheduled routines while your device is off, subject to access and approvals.",
+        "An automated review compares actions with your request and holds non-matching ones for approval."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/copilot/autopilot/overview",
+        "title": "Autopilot (Frontier) overview",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Autopilot (Frontier) requirements", "url": "https://learn.microsoft.com/en-us/copilot/autopilot/requirements" },
+        { "label": "Get started with Autopilot (Frontier)", "url": "https://learn.microsoft.com/en-us/copilot/autopilot/get-started" }
+      ],
+      "note": "Off by default: an admin must license it, set a spending policy that includes Autopilot, and activate it.",
+      "flag": "Learn says availability is initially limited to eligible customers in the United States; not stated in the panel text.",
+      "confidence": "high"
+    },
+    "p-copilot-managed-runtime": {
+      "summary": "An IT-governed platform for running line-of-business apps inside a Microsoft 365 tenant. Apps built with Cowork, Copilot Studio, Copilot Code, or the SDK run in a Microsoft-hosted environment and sign users in with Microsoft Entra.",
+      "highlights": [
+        "A default environment group controls approved connectors and MCP servers, sharing, and external content.",
+        "Every app appears in the Microsoft 365 admin center with its owner, usage, and health.",
+        "Running an app needs a Power Apps Premium license or Copilot Credits through a spending policy."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot-managed-runtime/overview?view=o365-worldwide",
+        "title": "What is Microsoft Copilot Managed Runtime",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Copilot Managed Runtime overview for admins", "url": "https://learn.microsoft.com/en-us/microsoft-365/admin/manage/apps/?view=o365-worldwide" },
+        { "label": "Microsoft Copilot Managed Runtime documentation", "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot-managed-runtime/?view=o365-worldwide" }
+      ],
+      "note": "",
+      "flag": "The Copilot docs hub labels Managed Runtime as preview while the chart says generally available; the Managed Runtime pages themselves carry no preview label (only the Copilot Studio app path is labeled preview).",
+      "confidence": "high"
+    },
+    "p-projects": {
+      "summary": "A project keeps related Cowork tasks, instructions, and context together, so people can start tasks from one place, return to related chats, and review the files those tasks produce. Projects are private to the person who creates them.",
+      "highlights": [
+        "Project instructions take precedence over global Cowork or chat instructions.",
+        "Each project page shows recent chats and tasks, outputs, and project context.",
+        "Existing chats can be added to a project, and projects can be archived and restored."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/copilot/cowork/cowork-projects",
+        "title": "Use projects in Copilot Cowork",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Copilot Cowork overview", "url": "https://learn.microsoft.com/en-us/copilot/cowork/" }
+      ],
+      "note": "Described for Copilot Cowork. Copilot Code also organizes work in projects with multiple sessions.",
+      "flag": "The chart does not say which Copilot experience Projects belongs to; the only dedicated Learn page found is for projects in Cowork.",
+      "confidence": "medium"
+    },
+    "p-agent-mode-in-word-excel-and-powerpoint": {
+      "summary": "Agent Mode lets Copilot make changes inside Office apps from a chat request. In Excel it builds and changes workbooks with tables, charts, PivotTables, and formulas; in PowerPoint it can create presentations based on Work IQ, including referenced Teams meetings or chats.",
+      "highlights": [
+        "Excel supports Python for advanced analysis, with results written to the workbook.",
+        "Admins manage the federated connectors available in Excel from the Microsoft admin center.",
+        "In PowerPoint, Copilot can use images from multiple SharePoint organizational asset libraries."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes",
+        "title": "Release Notes for Microsoft 365 Copilot",
+        "match": "related"
+      },
+      "also": [],
+      "note": "Release notes call the Excel feature Edit with Copilot (formerly Agent Mode); the in-app PowerPoint entry point is also Edit with Copilot.",
+      "flag": "No dedicated Learn page for Agent Mode. Release notes cover Excel and PowerPoint only; Word is not mentioned anywhere on Learn that I found, so the summary omits Word specifics.",
+      "confidence": "low"
+    }
+  }
+}

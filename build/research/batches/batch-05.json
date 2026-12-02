@@ -1,0 +1,256 @@
+{
+  "batch": "batch-05",
+  "items": [
+    {
+      "id": "f-plugins-connectors-and-the-agent-store",
+      "kind": "family",
+      "name": "Plugins, connectors and the Agent Store",
+      "layer": "Agents and plugins",
+      "members": [
+        "Workforce Intelligence and HR Documents & Policies plugins",
+        "Plugin Catalog and unified plugin registry",
+        "Agent Store in Microsoft Copilot"
+      ]
+    },
+    {
+      "id": "p-workforce-intelligence-and-hr-documents-and-policies-plugins",
+      "kind": "product",
+      "name": "Workforce Intelligence and HR Documents & Policies plugins",
+      "status": "Frontier program",
+      "layer": "Agents and plugins",
+      "family": "Plugins, connectors and the Agent Store"
+    },
+    {
+      "id": "p-plugin-catalog-and-unified-plugin-registry",
+      "kind": "product",
+      "name": "Plugin Catalog and unified plugin registry",
+      "status": "Generally available",
+      "layer": "Agents and plugins",
+      "family": "Plugins, connectors and the Agent Store"
+    },
+    {
+      "id": "p-agent-store-in-microsoft-copilot",
+      "kind": "product",
+      "name": "Agent Store in Microsoft Copilot",
+      "status": "Preview",
+      "layer": "Agents and plugins",
+      "family": "Plugins, connectors and the Agent Store"
+    },
+    {
+      "id": "l5",
+      "kind": "layer",
+      "name": "Microsoft IQ – intelligence",
+      "kicker": "Layer 5",
+      "description": "The shared context layer: how employees work, the live state of the business, institutional knowledge and the web.",
+      "families": [
+        "Microsoft IQ",
+        "Work IQ",
+        "Fabric IQ",
+        "Foundry IQ",
+        "Web IQ"
+      ]
+    },
+    {
+      "id": "f-microsoft-iq",
+      "kind": "family",
+      "name": "Microsoft IQ",
+      "subtitle": "The enterprise context layer shared by Copilot and every agent",
+      "layer": "Microsoft IQ – intelligence",
+      "members": [
+        "Microsoft IQ"
+      ]
+    },
+    {
+      "id": "p-microsoft-iq",
+      "kind": "product",
+      "name": "Microsoft IQ",
+      "status": "Generally available",
+      "layer": "Microsoft IQ – intelligence",
+      "family": "Microsoft IQ"
+    },
+    {
+      "id": "f-measurement-and-adoption-programs",
+      "kind": "family",
+      "name": "Measurement and adoption programs",
+      "layer": "Observe and govern",
+      "members": [
+        "Copilot Analytics",
+        "Frontier program",
+        "Microsoft Agent Factory"
+      ]
+    },
+    {
+      "id": "p-copilot-analytics",
+      "kind": "product",
+      "name": "Copilot Analytics",
+      "status": "Generally available",
+      "layer": "Observe and govern",
+      "family": "Measurement and adoption programs"
+    },
+    {
+      "id": "p-frontier-program",
+      "kind": "product",
+      "name": "Frontier program",
+      "status": "Available",
+      "layer": "Observe and govern",
+      "family": "Measurement and adoption programs"
+    },
+    {
+      "id": "p-microsoft-agent-factory",
+      "kind": "product",
+      "name": "Microsoft Agent Factory",
+      "status": "Available",
+      "layer": "Observe and govern",
+      "family": "Measurement and adoption programs"
+    },
+    {
+      "id": "f-microsoft-fabric-and-onelake-governance",
+      "kind": "family",
+      "name": "Microsoft Fabric and OneLake governance",
+      "layer": "Protect data",
+      "members": [
+        "Information Protection in Fabric – sensitivity label inheritance",
+        "Microsoft Purview protection policies for Fabric",
+        "OneLake catalog governance with Microsoft Purview integration",
+        "OneLake security"
+      ]
+    },
+    {
+      "id": "p-information-protection-in-fabric-sensitivity-label-inheritance",
+      "kind": "product",
+      "name": "Information Protection in Fabric – sensitivity label inheritance",
+      "status": "Generally available",
+      "layer": "Protect data",
+      "family": "Microsoft Fabric and OneLake governance"
+    },
+    {
+      "id": "p-microsoft-purview-protection-policies-for-fabric",
+      "kind": "product",
+      "name": "Microsoft Purview protection policies for Fabric",
+      "status": "Preview",
+      "layer": "Protect data",
+      "family": "Microsoft Fabric and OneLake governance"
+    },
+    {
+      "id": "p-onelake-catalog-governance-with-microsoft-purview-integration",
+      "kind": "product",
+      "name": "OneLake catalog governance with Microsoft Purview integration",
+      "status": "Generally available",
+      "layer": "Protect data",
+      "family": "Microsoft Fabric and OneLake governance"
+    },
+    {
+      "id": "p-onelake-security",
+      "kind": "product",
+      "name": "OneLake security",
+      "status": "Generally available",
+      "layer": "Protect data",
+      "family": "Microsoft Fabric and OneLake governance"
+    },
+    {
+      "id": "f-power-platform-and-copilot-studio-data-controls",
+      "kind": "family",
+      "name": "Power Platform and Copilot Studio data controls",
+      "layer": "Protect data",
+      "members": [
+        "Copilot Studio agent memory controls",
+        "Copilot Studio maker restrictions and zoned governance",
+        "Customer-managed keys for Copilot Studio",
+        "Power Platform data policies for Copilot Studio agents"
+      ]
+    },
+    {
+      "id": "p-copilot-studio-agent-memory-controls",
+      "kind": "product",
+      "name": "Copilot Studio agent memory controls",
+      "status": "Rolling out",
+      "layer": "Protect data",
+      "family": "Power Platform and Copilot Studio data controls"
+    },
+    {
+      "id": "p-copilot-studio-maker-restrictions-and-zoned-governance",
+      "kind": "product",
+      "name": "Copilot Studio maker restrictions and zoned governance",
+      "status": "Generally available",
+      "layer": "Protect data",
+      "family": "Power Platform and Copilot Studio data controls"
+    },
+    {
+      "id": "p-customer-managed-keys-for-copilot-studio",
+      "kind": "product",
+      "name": "Customer-managed keys for Copilot Studio",
+      "status": "Generally available",
+      "layer": "Protect data",
+      "family": "Power Platform and Copilot Studio data controls"
+    },
+    {
+      "id": "p-power-platform-data-policies-for-copilot-studio-agents",
+      "kind": "product",
+      "name": "Power Platform data policies for Copilot Studio agents",
+      "status": "Generally available",
+      "layer": "Protect data",
+      "family": "Power Platform and Copilot Studio data controls"
+    },
+    {
+      "id": "f-security-operations",
+      "kind": "family",
+      "name": "Security operations",
+      "layer": "Defend",
+      "members": [
+        "Sentinel for agentic security"
+      ]
+    },
+    {
+      "id": "p-sentinel-for-agentic-security",
+      "kind": "product",
+      "name": "Sentinel for agentic security",
+      "status": "Preview",
+      "layer": "Defend",
+      "family": "Security operations"
+    },
+    {
+      "id": "f-identity-endpoint-and-browser",
+      "kind": "family",
+      "name": "Identity, endpoint and browser",
+      "layer": "Defend",
+      "members": [
+        "Conditional Access, ID Protection and governance for agents",
+        "Edge for Business agent controls",
+        "Global Secure Access for AI",
+        "Intune controls for local AI agents"
+      ]
+    },
+    {
+      "id": "p-conditional-access-id-protection-and-governance-for-agents",
+      "kind": "product",
+      "name": "Conditional Access, ID Protection and governance for agents",
+      "status": "Generally available",
+      "layer": "Defend",
+      "family": "Identity, endpoint and browser"
+    },
+    {
+      "id": "p-edge-for-business-agent-controls",
+      "kind": "product",
+      "name": "Edge for Business agent controls",
+      "status": "Preview",
+      "layer": "Defend",
+      "family": "Identity, endpoint and browser"
+    },
+    {
+      "id": "p-global-secure-access-for-ai",
+      "kind": "product",
+      "name": "Global Secure Access for AI",
+      "status": "Preview",
+      "layer": "Defend",
+      "family": "Identity, endpoint and browser"
+    },
+    {
+      "id": "p-intune-controls-for-local-ai-agents",
+      "kind": "product",
+      "name": "Intune controls for local AI agents",
+      "status": "Preview",
+      "layer": "Defend",
+      "family": "Identity, endpoint and browser"
+    }
+  ]
+}

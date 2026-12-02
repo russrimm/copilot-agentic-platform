@@ -1,0 +1,64 @@
+{
+  "items": {
+    "f-web-iq": {
+      "verdict": "ok",
+      "reason": "Web IQ hub and overview confirm the AI-native APIs, ranked citation-ready context and the content types; the Microsoft IQ hub confirms it sits with Work IQ, Fabric IQ and Foundry IQ; the hub lists the documentation topics named in the second highlight. Hub label is honest."
+    },
+    "f-extend-microsoft-365-copilot": {
+      "verdict": "ok",
+      "reason": "Ways to extend Microsoft 365 Copilot, the plugin overview and the Copilot-powered apps page confirm all three highlights (plugin bundles, central admin control with discovery where people work, apps using APIs without becoming plugins). Dedicated label is fair."
+    },
+    "f-github-copilot": {
+      "verdict": "fix",
+      "reason": "Summary and highlights match About GitHub Copilot. The surfaces list (IDEs, command line, desktop app, GitHub.com, GitHub Mobile) is on the Copilot surfaces page, which was not linked, so it was added. The Learn module covers only part of that list.",
+      "fixes": {
+        "also": [
+          {
+            "label": "About GitHub Copilot (GitHub Docs)",
+            "url": "https://docs.github.com/en/copilot/get-started/about-github-copilot"
+          },
+          {
+            "label": "GitHub Copilot surfaces (GitHub Docs)",
+            "url": "https://docs.github.com/en/copilot/concepts/copilot-surfaces"
+          },
+          {
+            "label": "Get started with GitHub Copilot in Visual Studio",
+            "url": "https://learn.microsoft.com/en-us/visualstudio/ide/visual-studio-github-copilot-get-started?view=visualstudio"
+          }
+        ]
+      }
+    },
+    "p-github-copilot-cli": {
+      "verdict": "ok",
+      "reason": "GitHub Docs confirms every claim (modes, plan mode, operating systems, organization policy). The Work IQ quickstart is the only Learn page centered on Copilot CLI, and the note says it is an integration page."
+    },
+    "p-github-copilot-governance": {
+      "verdict": "ok",
+      "reason": "GitHub Docs governance controls page confirms seats, network settings, policies per client, model settings, managed-settings.json, rulesets and audit logs against configuration drift. The Visual Studio admin article is honestly labeled related."
+    },
+    "f-security-copilot-and-microsoft-perception": {
+      "verdict": "ok",
+      "reason": "Security Copilot hub, Perception documentation and get-started page, and the Defender agents article confirm both product descriptions, red, blue and green team agents, agents surfaced in the Defender portal, and Perception using the Security Copilot workspace geography where supported. Hub label is honest."
+    },
+    "p-dynamic-agent-risk": {
+      "verdict": "fix",
+      "reason": "Summary and first two highlights match the Agent 365 risky agents article; the license prerequisite is on the Agent Registry page, so it was added in place of the Defender posture link (two also links max). No Learn page uses the label Dynamic Agent Risk, so low confidence stays.",
+      "fixes": {
+        "also": [
+          {
+            "label": "Agent Registry in Microsoft 365 admin center",
+            "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/agent-registry-overview"
+          },
+          {
+            "label": "ID Protection for agents (Microsoft Entra)",
+            "url": "https://learn.microsoft.com/en-us/entra/id-protection/concept-risky-agents"
+          }
+        ]
+      }
+    },
+    "p-defender-for-cloud-ai-threat-protection": {
+      "verdict": "ok",
+      "reason": "Overview confirms real-time detection, Prompt Shields, threat intelligence alerts, Defender XDR integration, supported models and text tokens only; the onboarding page confirms redacted prompt evidence and the Defender for AI services naming."
+    }
+  }
+}

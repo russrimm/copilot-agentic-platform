@@ -1,0 +1,190 @@
+{
+  "items": {
+    "l1": {
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/copilot/plan/copilot-overview",
+        "title": "What is Microsoft Copilot?",
+        "match": "related"
+      },
+      "also": [
+        { "label": "Microsoft Copilot hub", "url": "https://learn.microsoft.com/en-us/copilot/" },
+        { "label": "Microsoft Viva documentation", "url": "https://learn.microsoft.com/en-us/viva/" }
+      ],
+      "note": "Covers the Copilot experiences and Microsoft 365 apps in this layer; Viva and Windows are documented separately.",
+      "flag": "No single Learn page spans Copilot, the Microsoft 365 apps, Viva and Windows. Used the Copilot overview, with the Copilot hub and Viva hub as extras.",
+      "confidence": "medium"
+    },
+    "f-microsoft-copilot-app-and-core-experiences": {
+      "summary": "Everyday entry points to Microsoft Copilot: the Copilot app on web, desktop and mobile, with Home for Chat and Cowork. License level sets how much work data Copilot can use, from web-grounded Chat (Basic) to the Premium experience.",
+      "highlights": [
+        "Chat (Basic), Microsoft 365 Copilot (Basic) and Premium share Enterprise Data Protection for Entra accounts.",
+        "Admins manage these experiences through Copilot controls in the admin center.",
+        "Search and Pages are modules in the app; memory is managed in Personalization settings."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/copilot/plan/copilot-overview",
+        "title": "What is Microsoft Copilot?",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Microsoft Copilot app", "url": "https://learn.microsoft.com/en-us/copilot/plan/copilot-app-overview" },
+        { "label": "License Options for Microsoft Copilot", "url": "https://learn.microsoft.com/en-us/copilot/plan/copilot-license-options" }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-microsoft-365-copilot-premium": {
+      "summary": "The full add-on Copilot experience. It grounds answers automatically in a person's emails, files, meetings and calendars through Microsoft Graph and Work IQ, adds deep integration with Microsoft 365 apps, and gives access to Cowork through usage-based billing.",
+      "highlights": [
+        "Responses draw on web and work data automatically; users don't upload files.",
+        "Full Copilot in Word, Excel, PowerPoint and OneNote, subject to fair use limits.",
+        "Adds advanced management controls and analytics for admins."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/copilot/plan/copilot-overview",
+        "title": "What is Microsoft Copilot?",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "License Options for Microsoft Copilot", "url": "https://learn.microsoft.com/en-us/copilot/plan/copilot-license-options" }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-microsoft-365-copilot-basic": {
+      "summary": "The Copilot experience for people without the add-on license. Copilot features appear inside apps such as Word, Excel, PowerPoint, Outlook, OneNote, Teams and Forms, but responses draw on web data and content users provide, not on Microsoft Graph.",
+      "highlights": [
+        "Word drafts and summarizes, Excel analyzes data, PowerPoint builds decks from prompts.",
+        "Teams summarizes meetings up to 30 days back and captures action items.",
+        "Pay-as-you-go agents can use work data; some features have fair use limits."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/copilot/plan/copilot-overview",
+        "title": "What is Microsoft Copilot?",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "License Options for Microsoft Copilot", "url": "https://learn.microsoft.com/en-us/copilot/plan/copilot-license-options" }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-microsoft-copilot-chat-basic": {
+      "summary": "The baseline, enterprise-ready AI chat included with eligible Microsoft 365 licenses. It answers primarily from web data, and it can use work content only when users paste or upload it, have it open in Outlook or Teams, or use a pay-as-you-go agent.",
+      "highlights": [
+        "Available in the Copilot app, copilot.cloud.microsoft, Edge, Outlook and Teams.",
+        "Enterprise Data Protection applies when users sign in with Microsoft Entra accounts.",
+        "Admins control web search, image generation and agent creation in Copilot controls."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/copilot/plan/copilot-overview",
+        "title": "What is Microsoft Copilot?",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Manage Copilot Chat", "url": "https://learn.microsoft.com/en-us/copilot/manage/manage-copilot-chat" }
+      ],
+      "note": "Formerly Microsoft 365 Copilot Chat; older articles and tools might still use that name.",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-microsoft-copilot-app-home": {
+      "summary": "The unified starting point in the Microsoft Copilot app, where people switch between Chat, for quick answers, summaries and drafts, and Cowork, for delegating tasks, from the left navigation or the prompt box.",
+      "highlights": [
+        "The app runs on web, Windows, macOS, Android and iOS.",
+        "Work and personal accounts stay separate; an account switcher moves between them.",
+        "Cowork access depends on licensing and the assigned usage-based billing policy."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/copilot/plan/copilot-app-overview",
+        "title": "Microsoft Copilot app",
+        "match": "related"
+      },
+      "also": [
+        { "label": "What is Microsoft Copilot?", "url": "https://learn.microsoft.com/en-us/copilot/plan/copilot-overview" }
+      ],
+      "note": "Learn describes Home within the Microsoft Copilot app and What is Microsoft Copilot? articles.",
+      "flag": "No standalone Home article. The Home tab is described in What is Microsoft Copilot? and the Copilot hub; the app article covers platforms and accounts.",
+      "confidence": "medium"
+    },
+    "p-auto": {
+      "summary": "Auto is the default option in the model selector. Copilot decides which model to use for each prompt, so people don't have to choose one. Other options include Quick response for speed and Think deeper for complex questions.",
+      "highlights": [
+        "A real-time router adjusts the underlying model to each prompt by default.",
+        "Model options update as new models become available.",
+        "In Cowork, Auto chooses only from models your organization leaves enabled."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/copilot/plan/copilot-overview",
+        "title": "What is Microsoft Copilot?",
+        "match": "related"
+      },
+      "also": [
+        { "label": "Choose a model for Copilot Cowork", "url": "https://learn.microsoft.com/en-us/copilot/cowork/cowork-models" }
+      ],
+      "note": "Auto is documented in the Model selection section of the Copilot overview.",
+      "flag": "No standalone Auto page. Covered by the Model selection section of What is Microsoft Copilot? and by the Cowork models article.",
+      "confidence": "medium"
+    },
+    "p-office-in-copilot": {
+      "summary": "Brings the full power of Word, Excel and PowerPoint into the Copilot experience, so people and agents can create and refine documents, workbooks and presentations together.",
+      "highlights": [
+        "Word, Excel and PowerPoint Agents create files within Microsoft Copilot.",
+        "Agents use Work IQ to retrieve files, emails and meetings users can already access.",
+        "Needs a paid Microsoft 365 Copilot license; Copilot Chat users can't use these agents."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/copilot/manage/wordexcelppt-agents",
+        "title": "Create files with Word, Excel, and PowerPoint Agents in Microsoft Copilot",
+        "match": "related"
+      },
+      "also": [
+        { "label": "November 2026 announcements (Ignite recap)", "url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-november" }
+      ],
+      "note": "Learn covers this through the related Word, Excel, and PowerPoint Agents in Microsoft Copilot.",
+      "flag": "No dedicated Learn page for Office in Copilot. Only the Partner Center Ignite recap names it; the agents article is dated March 2026, so verify it still matches current behavior.",
+      "confidence": "low"
+    },
+    "p-today": {
+      "summary": "An experience inside the Microsoft Copilot app that helps people stay on top of their work and act on what matters by surfacing their key priorities.",
+      "highlights": [
+        "Proactively prepares next steps for the priorities it surfaces.",
+        "Admins enroll users in Frontier from the Microsoft 365 admin center."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-november",
+        "title": "November 2026 announcements - Partner Center announcements",
+        "match": "related"
+      },
+      "also": [
+        { "label": "Get started with the Microsoft Frontier Program", "url": "https://learn.microsoft.com/en-us/microsoft-365/admin/manage/get-started-frontier" }
+      ],
+      "note": "Learn describes Today in the Ignite recap of the Partner Center November announcements.",
+      "flag": "No product documentation found. The only Learn mention is the Ignite recap in Partner Center announcements. Re-check for a dedicated page.",
+      "confidence": "low"
+    },
+    "p-microsoft-copilot-pages": {
+      "summary": "Shareable pages created in Copilot Chat, saved as .page files and edited together in real time. Users find them in the Pages module of the Microsoft Copilot app.",
+      "highlights": [
+        "Creating Pages requires a OneDrive license and an active OneDrive site.",
+        "Admins turn creation on or off with a Cloud Policy setting shared with Notebooks.",
+        "Sharing Pages as interactive components in Teams or Outlook requires Loop components."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-365/loop/cpcn-admin-configuration",
+        "title": "Manage Copilot Pages and Copilot Notebooks in your organization",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Requirements for Copilot Pages and Copilot Notebooks", "url": "https://learn.microsoft.com/en-us/microsoft-365/loop/cpcn-requirements" },
+        { "label": "Manage images and pages with Copilot Library", "url": "https://learn.microsoft.com/en-us/copilot/manage/copilot-library" }
+      ],
+      "note": "",
+      "flag": "Admin-focused article shared with Copilot Notebooks; no end-user overview of Copilot Pages found on Learn.",
+      "confidence": "medium"
+    }
+  }
+}

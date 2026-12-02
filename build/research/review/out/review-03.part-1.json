@@ -1,0 +1,74 @@
+{
+  "items": {
+    "p-microsoft-copilot-chat-basic": {
+      "verdict": "fix",
+      "reason": "Summary and highlights match the Copilot overview (Copilot Chat (Basic) section) and Copilot controls text. That page covers three license experiences, so match is related, not dedicated; note now names the connection and confidence is medium.",
+      "fixes": {
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/copilot/plan/copilot-overview",
+          "title": "What is Microsoft Copilot?",
+          "match": "related"
+        },
+        "note": "Formerly Microsoft 365 Copilot Chat; older articles might still use that name. The linked overview covers it in its Copilot Chat (Basic) section.",
+        "confidence": "medium"
+      }
+    },
+    "f-copilot-in-the-microsoft-365-apps": {
+      "verdict": "fix",
+      "reason": "Summary, link and note verified against the overview, application card and usage report. Highlights used bare Basic and Premium, which could be read as Copilot Chat (Basic) that has no in-app Copilot; named the Microsoft 365 Copilot licenses and kept the grounding claim to the overview wording.",
+      "fixes": {
+        "highlights": [
+          "Microsoft 365 Copilot (Basic) includes in-app Copilot in Word, Excel, PowerPoint, Outlook, OneNote, Teams and Forms.",
+          "Microsoft 365 Copilot (Premium) grounds responses in work data through Microsoft Graph and Work IQ.",
+          "The Microsoft Copilot usage report shows adoption across apps such as Teams, Outlook and Word."
+        ]
+      }
+    },
+    "p-copilot-in-outlook": {
+      "verdict": "ok",
+      "reason": "Summary matches the Outlook entry in the application card; highlights match the Copilot overview (coaching, open content) and the usage report. Related match is honest; no Outlook-specific Learn page found in three searches."
+    },
+    "p-microsoft-copilot-in-viva-insights": {
+      "verdict": "fix",
+      "reason": "Summary, link (dedicated, matches Copilot for analysts in the Viva intro) and the other highlights verified. Reworded the highlight that began with Currently limited so it states the scope without implying a rollout stage.",
+      "fixes": {
+        "highlights": [
+          "Works only for selecting a Power BI template or query and within person queries.",
+          "On by default; admins can disable it in the Microsoft 365 admin center.",
+          "Uses existing Viva Insights data and prompts; it logs call metadata, not the prompts."
+        ]
+      }
+    },
+    "p-abuse-monitoring-and-modified-abuse-monitoring": {
+      "verdict": "ok",
+      "reason": "Summary, highlights and the November 1, 2026 modified-monitoring note all match the abuse monitoring page (What's changing section). Dedicated link is correct."
+    },
+    "p-ai-actions-in-file-explorer": {
+      "verdict": "fix",
+      "reason": "Summary, highlights and link match the File Explorer improvements text in the 25H2 what's new article (related is honest, no dedicated page found). Removed the non-essential Windows version number from the note.",
+      "fixes": {
+        "note": "Described under File Explorer improvements in the linked Windows 11 what's new article."
+      }
+    },
+    "p-windows-process-container-controls-for-agents": {
+      "verdict": "fix",
+      "reason": "Highlights verified on the MXC overview and platform support pages. Summary said the workload gets only what it needs, which overstates the page (MXC helps limit access); softened. Note stated the chart-name mapping as fact; reworded to what Learn says. The mapping stays in the maintainer flag.",
+      "fixes": {
+        "summary": "Policy-driven containment for code that agents run, such as AI-generated commands and third-party tools. On Windows, a process sandbox called ProcessContainer enforces the policy, helping limit a workload to the file, network, and UI access its task needs.",
+        "note": "Learn describes it under Microsoft Execution Containers (MXC), which includes the ProcessContainer backend for Windows."
+      }
+    },
+    "f-microsoft-prebuilt-agents": {
+      "verdict": "fix",
+      "reason": "Highlight about adding agents from a Plugins page is not on any page read (Learn names the Agent Store; the Researcher page says Agents in Chat), so it was removed. Replaced with install facts from the agent installation page and used its preinstalled or pre-pinned wording. Summary and related link verified (HR and IT scope confirmed on the Employee Self-Service page).",
+      "fixes": {
+        "highlights": [
+          "Researcher and Analyst come preinstalled or pre-pinned for licensed Copilot users.",
+          "Admins can install, block, or remove agents in the Microsoft 365 admin center.",
+          "Users can install available agents based on policies their tenant admins set."
+        ],
+        "flag": "No page covers all 18 members. The training module introduces five of them (Analyst, Researcher, Prompt Coach, Idea Coach, Writing Coach); the rest are documented in Teams, Planner, Viva and Copilot admin docs. Review: removed an unsupported Plugins page claim (Learn names the Agent Store). Learn pages differ on whether Researcher and Analyst fall under agent admin settings."
+      }
+    }
+  }
+}

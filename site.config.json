@@ -1,0 +1,14 @@
+{
+  "origin": "https://www.russrimmerman.com",
+  "path": "/copilot-agentic-platform/",
+  "siteTitle": "Russ Rimmerman",
+  "siteDescription": "The personal blog and portfolio of Russ Rimmerman, a Microsoft Cloud Solution Architect sharing the latest learnings on Azure, AI, and cloud engineering.",
+  "author": {
+    "name": "Russ Rimmerman",
+    "role": "Microsoft Cloud Solution Architect",
+    "aboutPath": "/about/",
+    "sameAs": ["https://www.linkedin.com/in/russrimm", "https://github.com/russrimm"]
+  },
+  "ogImage": "/og-default.png",
+  "ogImageSize": { "width": 1200, "height": 630 }
+}

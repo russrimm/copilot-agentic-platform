@@ -1,0 +1,255 @@
+{
+  "batch": "batch-11",
+  "items": [
+    {
+      "id": "f-github-copilot",
+      "kind": "family",
+      "name": "GitHub Copilot",
+      "layer": "Build – every maker",
+      "members": [
+        "GitHub Copilot",
+        "GitHub Copilot cloud agent",
+        "GitHub Copilot app (desktop)",
+        "Copilot projects",
+        "GitHub Copilot Fusion",
+        "Third-party coding agents on GitHub (Agent HQ)",
+        "Agent mode in IDEs",
+        "GitHub Copilot CLI",
+        "Code completions and next edit suggestions",
+        "Copilot Chat / Copilot in the cloud",
+        "Copilot code review",
+        "Copilot for issues and pull requests",
+        "Copilot Spaces",
+        "MCP, connectors and plugins in GitHub Copilot",
+        "GitHub Copilot modernization",
+        "GitHub Advanced Security with Copilot Autofix and secret scanning",
+        "Model choice in GitHub Copilot",
+        "GitHub Copilot governance"
+      ]
+    },
+    {
+      "id": "p-github-copilot",
+      "kind": "product",
+      "name": "GitHub Copilot",
+      "status": "Generally available",
+      "layer": "Build – every maker",
+      "family": "GitHub Copilot"
+    },
+    {
+      "id": "p-github-copilot-cloud-agent",
+      "kind": "product",
+      "name": "GitHub Copilot cloud agent",
+      "status": "Generally available",
+      "layer": "Build – every maker",
+      "family": "GitHub Copilot"
+    },
+    {
+      "id": "p-github-copilot-app-desktop",
+      "kind": "product",
+      "name": "GitHub Copilot app (desktop)",
+      "status": "Preview",
+      "layer": "Build – every maker",
+      "family": "GitHub Copilot"
+    },
+    {
+      "id": "p-copilot-projects",
+      "kind": "product",
+      "name": "Copilot projects",
+      "status": "Preview",
+      "layer": "Build – every maker",
+      "family": "GitHub Copilot"
+    },
+    {
+      "id": "p-github-copilot-fusion",
+      "kind": "product",
+      "name": "GitHub Copilot Fusion",
+      "status": "Generally available",
+      "layer": "Build – every maker",
+      "family": "GitHub Copilot"
+    },
+    {
+      "id": "p-third-party-coding-agents-on-github-agent-hq",
+      "kind": "product",
+      "name": "Third-party coding agents on GitHub (Agent HQ)",
+      "status": "Preview",
+      "layer": "Build – every maker",
+      "family": "GitHub Copilot"
+    },
+    {
+      "id": "p-agent-mode-in-ides",
+      "kind": "product",
+      "name": "Agent mode in IDEs",
+      "status": "Generally available",
+      "layer": "Build – every maker",
+      "family": "GitHub Copilot"
+    },
+    {
+      "id": "p-github-copilot-cli",
+      "kind": "product",
+      "name": "GitHub Copilot CLI",
+      "status": "Status not stated",
+      "layer": "Build – every maker",
+      "family": "GitHub Copilot"
+    },
+    {
+      "id": "p-code-completions-and-next-edit-suggestions",
+      "kind": "product",
+      "name": "Code completions and next edit suggestions",
+      "status": "Generally available",
+      "layer": "Build – every maker",
+      "family": "GitHub Copilot"
+    },
+    {
+      "id": "p-copilot-chat-copilot-in-the-cloud",
+      "kind": "product",
+      "name": "Copilot Chat / Copilot in the cloud",
+      "status": "Generally available",
+      "layer": "Build – every maker",
+      "family": "GitHub Copilot"
+    },
+    {
+      "id": "p-copilot-code-review",
+      "kind": "product",
+      "name": "Copilot code review",
+      "status": "Generally available",
+      "layer": "Build – every maker",
+      "family": "GitHub Copilot"
+    },
+    {
+      "id": "p-copilot-for-issues-and-pull-requests",
+      "kind": "product",
+      "name": "Copilot for issues and pull requests",
+      "status": "Available",
+      "layer": "Build – every maker",
+      "family": "GitHub Copilot"
+    },
+    {
+      "id": "p-copilot-spaces",
+      "kind": "product",
+      "name": "Copilot Spaces",
+      "status": "Status not stated",
+      "layer": "Build – every maker",
+      "family": "GitHub Copilot"
+    },
+    {
+      "id": "p-mcp-connectors-and-plugins-in-github-copilot",
+      "kind": "product",
+      "name": "MCP, connectors and plugins in GitHub Copilot",
+      "status": "Available",
+      "layer": "Build – every maker",
+      "family": "GitHub Copilot"
+    },
+    {
+      "id": "p-github-copilot-modernization",
+      "kind": "product",
+      "name": "GitHub Copilot modernization",
+      "status": "Preview",
+      "layer": "Build – every maker",
+      "family": "GitHub Copilot"
+    },
+    {
+      "id": "p-github-advanced-security-with-copilot-autofix-and-secret-scanning",
+      "kind": "product",
+      "name": "GitHub Advanced Security with Copilot Autofix and secret scanning",
+      "status": "Preview",
+      "layer": "Build – every maker",
+      "family": "GitHub Copilot"
+    },
+    {
+      "id": "p-model-choice-in-github-copilot",
+      "kind": "product",
+      "name": "Model choice in GitHub Copilot",
+      "status": "Generally available",
+      "layer": "Build – every maker",
+      "family": "GitHub Copilot"
+    },
+    {
+      "id": "p-github-copilot-governance",
+      "kind": "product",
+      "name": "GitHub Copilot governance",
+      "status": "Generally available",
+      "layer": "Build – every maker",
+      "family": "GitHub Copilot"
+    },
+    {
+      "id": "f-azure-ai-data-and-compute",
+      "kind": "family",
+      "name": "Azure AI, data and compute",
+      "layer": "Platform – models, data and compute",
+      "members": [
+        "Azure Copilot agents",
+        "Azure SRE Agent",
+        "Azure Catalyst",
+        "Azure Container Apps dynamic sessions and sandboxes",
+        "Azure Machine Learning",
+        "Microsoft Discovery",
+        "Azure HorizonDB",
+        "Azure Cosmos DB"
+      ]
+    },
+    {
+      "id": "p-azure-copilot-agents",
+      "kind": "product",
+      "name": "Azure Copilot agents",
+      "status": "Generally available",
+      "layer": "Platform – models, data and compute",
+      "family": "Azure AI, data and compute"
+    },
+    {
+      "id": "p-azure-sre-agent",
+      "kind": "product",
+      "name": "Azure SRE Agent",
+      "status": "Preview",
+      "layer": "Platform – models, data and compute",
+      "family": "Azure AI, data and compute"
+    },
+    {
+      "id": "p-azure-catalyst",
+      "kind": "product",
+      "name": "Azure Catalyst",
+      "status": "Generally available",
+      "layer": "Platform – models, data and compute",
+      "family": "Azure AI, data and compute"
+    },
+    {
+      "id": "p-azure-container-apps-dynamic-sessions-and-sandboxes",
+      "kind": "product",
+      "name": "Azure Container Apps dynamic sessions and sandboxes",
+      "status": "Preview",
+      "layer": "Platform – models, data and compute",
+      "family": "Azure AI, data and compute"
+    },
+    {
+      "id": "p-azure-machine-learning",
+      "kind": "product",
+      "name": "Azure Machine Learning",
+      "status": "Generally available",
+      "layer": "Platform – models, data and compute",
+      "family": "Azure AI, data and compute"
+    },
+    {
+      "id": "p-microsoft-discovery",
+      "kind": "product",
+      "name": "Microsoft Discovery",
+      "status": "Generally available",
+      "layer": "Platform – models, data and compute",
+      "family": "Azure AI, data and compute"
+    },
+    {
+      "id": "p-azure-horizondb",
+      "kind": "product",
+      "name": "Azure HorizonDB",
+      "status": "Generally available",
+      "layer": "Platform – models, data and compute",
+      "family": "Azure AI, data and compute"
+    },
+    {
+      "id": "p-azure-cosmos-db",
+      "kind": "product",
+      "name": "Azure Cosmos DB",
+      "status": "Preview",
+      "layer": "Platform – models, data and compute",
+      "family": "Azure AI, data and compute"
+    }
+  ]
+}

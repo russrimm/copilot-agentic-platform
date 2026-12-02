@@ -1,0 +1,49 @@
+{
+  "items": {
+    "p-teams-phone-agent": {
+      "verdict": "ok",
+      "reason": "Summary matches the Teams Phone Agent section of the planning overview. Admin center plus PowerShell, spam detection, Microsoft Bookings, automatic recording and the Copilot Credit Estimator are in the setup article and the what's-new list; usage-based billing is listed for Teams Phone Agent on the Copilot Credits billing page. The related match is honest."
+    },
+    "p-microsoft-agent-factory": {
+      "verdict": "fix",
+      "reason": "Confirmed Microsoft Agent Factory appears on Learn only as a link under Resources on the Microsoft IQ documentation home (pointing to a microsoft.com page). Changed match to hub because that page is a documentation landing page, and reworded the summary to Learn's own description of Microsoft IQ (enterprise intelligence layer, shared understanding) and 'related to' instead of 'tied to'. Confidence stays low.",
+      "fixes": {
+        "summary": "A Microsoft resource related to Microsoft IQ, the enterprise intelligence layer that gives agents and Microsoft 365 Copilot a shared understanding of an organization. Microsoft Learn lists it under Resources on the Microsoft IQ documentation home.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/microsoft-iq/",
+          "title": "Microsoft IQ documentation",
+          "match": "hub"
+        }
+      }
+    },
+    "f-identity-endpoint-and-browser": {
+      "verdict": "fix",
+      "reason": "Summary verified: Entra Conditional Access, ID Protection and governance and Global Secure Access are on the Agent 365 security and Entra security for AI pages, Intune policies for local agents are in the Agent 365 service description, and the Edge browser policy page covers agent browsing. The licensing highlight overgeneralized: Entra Agent ID is a core capability, while Conditional Access and identity protection for agents are listed as Agent 365 capabilities, and Agent 365 is included in Microsoft 365 E7 (service description; the Conditional Access for agents article says the same).",
+      "fixes": {
+        "highlights": [
+          "Conditional Access and ID Protection for agents are Agent 365 capabilities, included in Microsoft 365 E7."
+        ]
+      }
+    },
+    "p-dynamics-365-contact-center-ai-agents-and-copilot": {
+      "verdict": "ok",
+      "reason": "Summary matches the Contact Center overview; the Copilot, rollout manager and experience profile highlights match the two also articles. The overview is the product page, so dedicated is acceptable."
+    },
+    "p-sharepoint-agents-move-to-agent-builder": {
+      "verdict": "ok",
+      "reason": "Summary, highlights and the retirement note (only the .agent file format retires; Agent Builder, a skill or Copilot in SharePoint replace it; .agent files stop responding after March 2027) match the upgrade article and are consistent with the Retiring chart status."
+    },
+    "p-information-barriers-with-copilot-and-agents": {
+      "verdict": "ok",
+      "reason": "Summary and highlights match the Information Barriers overview, the Tenant wide search and Copilot experience section of the SharePoint article, and the Channel Agent statement in the Purview considerations article; the related match and the note are honest."
+    },
+    "p-autonomous-agents-and-agent-accounts": {
+      "verdict": "ok",
+      "reason": "Summary and highlights match the triggers article (autonomous agents) and the agent account article (Entra ID, mailbox, Teams presence, both admin centers); the Frontier license note is in the account prerequisites. Bundled item: primary covers autonomous agents, also covers accounts."
+    },
+    "p-fabric-data-agents": {
+      "verdict": "ok",
+      "reason": "Summary and highlights match the Fabric data agent concepts article (prerequisites, read-only, user credentials, Purview, instructions and examples) and the Consume from Microsoft Copilot article (publish to Agent Store)."
+    }
+  }
+}

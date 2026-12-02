@@ -1,0 +1,60 @@
+{
+  "items": {
+    "p-plugin-catalog-and-unified-plugin-registry": {
+      "verdict": "fix",
+      "reason": "Summary, highlights and note are supported (plugin overview Key terms define the Copilot Plugin Catalog and plugin registry and the approval caveat). The publish-once registry sentence appears only on the Cowork plugins page, and the 'users or groups' and publisher category detail on the manage plugins page, neither of which was linked. Swapped the Tools overview link (its content is already in the plugin overview key terms) and the govern link for those two pages.",
+      "fixes": {
+        "also": [
+          {
+            "label": "Use plugins with Copilot Cowork",
+            "url": "https://learn.microsoft.com/en-us/copilot/cowork/cowork-plugins"
+          },
+          {
+            "label": "Manage plugins, skills, and MCP servers",
+            "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/manage-plugins-skills-mcp-servers"
+          }
+        ]
+      }
+    },
+    "f-power-platform-and-copilot-studio-data-controls": {
+      "verdict": "fix",
+      "reason": "Security and governance page supports data policies, customer-managed keys and the Agent 365 highlight; the zoned governance page supports zones, maker access controls and the environments highlight; the memory page confirms maker and user memory controls. Zoned governance and memory claims were not reachable from the linked page, so both pages were added as also links.",
+      "fixes": {
+        "also": [
+          {
+            "label": "Implement a zoned governance strategy",
+            "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/sec-gov-phase2"
+          },
+          {
+            "label": "Memory management and privacy (Microsoft Copilot)",
+            "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/memory-manage-privacy"
+          }
+        ]
+      }
+    },
+    "p-global-secure-access-for-ai": {
+      "verdict": "ok",
+      "reason": "Prompt injection, Shadow AI discovery and Generative AI Insights pages support all three highlights; the Secure Web and AI Gateway for Copilot Studio agents pages support the web filtering clause and the Agent 365 license note; the Internet Access license is in the prompt injection prerequisites. The Global Secure Access TOC has no AI overview page, so the related match is honest."
+    },
+    "p-dynamics-365-erp-apps-plugin-for-copilot-cowork": {
+      "verdict": "ok",
+      "reason": "Enable page supports the summary, both license requirements, the Cowork and Dataverse admin settings, the security role scoping, and the Tier 2 or Unified Developer Environment note. The ERP in Work IQ page links back to this plugin for Cowork."
+    },
+    "t2": {
+      "verdict": "ok",
+      "reason": "Purview AI overview is a reasonable related hub for the layer and the note says it covers Purview; no single Learn page spans Purview, Copilot controls, SharePoint Advanced Management, Fabric and Power Platform data controls. Both also links resolve and are relevant."
+    },
+    "p-microsoft-purview-unified-catalog": {
+      "verdict": "ok",
+      "reason": "Page supports the summary, governance domains (Marketing or Finance), data products (tables, files, Power BI reports), data quality and health controls. Its retirement banner supports the note: consolidation in Microsoft Fabric and maintenance mode through November 12, 2027, with Purview as a whole not retiring."
+    },
+    "p-prompt-builder-and-prompt-assistant": {
+      "verdict": "ok",
+      "reason": "Prompts overview supports prompt builder, tools and workflow nodes, and prerequisites; the Prompt assistant page supports drafting from intent, the new-drafts-only limit and the rename note."
+    },
+    "p-fabric-iq-mcp-and-fabric-iq-in-microsoft-copilot": {
+      "verdict": "ok",
+      "reason": "Integrations overview, MCP server page and Copilot Chat page support every claim (read-only tools, DAX, RLS and OLS, files and emails and chats alongside, Streamable HTTP and OAuth 2.0 with Microsoft Entra ID). Dedicated match is fair for a bundled item."
+    }
+  }
+}

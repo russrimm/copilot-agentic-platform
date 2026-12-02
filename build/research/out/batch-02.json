@@ -1,0 +1,649 @@
+{
+  "batch": "batch-02",
+  "items": {
+    "f-microsoft-viva": {
+      "summary": "An employee experience platform built within Microsoft 365 and Teams, Microsoft Viva supports connection, insight, purpose, and growth. The members shown here are Copilot-related experiences inside individual Viva apps, from analytics and feedback to learning and communities.",
+      "highlights": [
+        "Apps include Viva Engage, Connections, Amplify, Insights, Pulse, Glint, and Learning.",
+        "Admins use the Microsoft 365 admin center for guided Viva setup and Copilot access controls.",
+        "Open and extensible: partners and developers can use toolkits and APIs for supported Viva apps."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/viva/microsoft-viva-overview",
+        "title": "Microsoft Viva Overview",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Introduction to Microsoft Copilot in Microsoft Viva",
+          "url": "https://learn.microsoft.com/en-us/viva/copilot/viva-copilot-overview"
+        },
+        {
+          "label": "Manage access to Microsoft Copilot in Viva",
+          "url": "https://learn.microsoft.com/en-us/viva/copilot/copilot-access-management"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-microsoft-copilot-in-viva-insights": {
+      "summary": "Copilot in the Viva Insights analyst experience turns a plain-language question into a suggested Power BI report or custom person query, and proposes metrics, filters, and attributes for the analysis.",
+      "highlights": [
+        "Limited to choosing a Power BI template or query and building person queries.",
+        "On by default; admins can disable it in the Microsoft 365 admin center.",
+        "Uses existing Viva Insights data and prompts; it logs call metadata, not the prompts."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/viva/insights/advanced/analyst/copilot-query",
+        "title": "Set up your queries using Microsoft Copilot in Viva Insights",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Data, privacy, and security for Copilot in Viva Insights",
+          "url": "https://learn.microsoft.com/en-us/viva/insights/copilot-data-privacy-security"
+        },
+        {
+          "label": "Introduction to Microsoft Copilot in Microsoft Viva",
+          "url": "https://learn.microsoft.com/en-us/viva/copilot/viva-copilot-overview"
+        }
+      ],
+      "note": "",
+      "flag": "Chart status is Preview, but the Learn pages read (copilot-query and the Copilot in Viva introduction) do not label this feature as preview. Confirm the status.",
+      "confidence": "high"
+    },
+    "p-microsoft-copilot-academy": {
+      "summary": "Structured learning content inside Viva Learning helps people build skills for using Microsoft Copilot. Organizations can also duplicate and customize the academy to fit their industry, culture, and strategic needs.",
+      "highlights": [
+        "Enabled by default and discoverable on the Academies menu for all Microsoft 365 users.",
+        "Knowledge administrators manage it in Viva Learning and can limit access to Microsoft Copilot licensed users.",
+        "Duplicating the academy requires a Viva Suite or Viva Learning license."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/viva/learning/academy-copilot",
+        "title": "Microsoft Copilot Academy",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Introduction to Microsoft Viva Learning",
+          "url": "https://learn.microsoft.com/en-us/viva/learning/"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-microsoft-copilot-in-viva-glint": {
+      "summary": "HR teams, leaders, and managers use Copilot in Viva Glint to understand and act on employee survey feedback. Copilot Highlights summarizes survey scores in reports, and comment summarization finds themes in open-ended comments through chat.",
+      "highlights": [
+        "Comment summarization covers completed survey cycles and handles up to 8,000 comments per summary.",
+        "Licensed through Viva Glint, Viva Suite, or Workplace Analytics and Employee Feedback, not Microsoft Copilot.",
+        "Admins control access through Viva Feature Access Management in the Microsoft 365 admin center."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/viva/glint/copilot/copilot-admin-intro",
+        "title": "Introduction to Microsoft Copilot in Viva Glint",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Manage Viva Glint Copilot access in the Microsoft 365 admin center",
+          "url": "https://learn.microsoft.com/en-us/viva/glint/copilot/mac-copilot-access"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-microsoft-copilot-in-viva-pulse": {
+      "summary": "Pulse authors get an AI-generated summary of their survey report, shown in the app and included in report notifications. Copilot in Viva Pulse uses large language model technology with Microsoft Responsible AI protections.",
+      "highlights": [
+        "Enabled by default for users with a premium Viva Pulse license or a Microsoft Copilot license.",
+        "Access is managed through Viva feature access management in the Microsoft 365 admin center or PowerShell.",
+        "Turning Copilot off hides report summaries in Pulse reports and in author notifications."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/viva/pulse/copilot-in-pulse/configure-copilot-in-pulse",
+        "title": "Set up Microsoft Copilot in Viva Pulse",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Measure Copilot impact with Viva Pulse",
+          "url": "https://learn.microsoft.com/en-us/viva/pulse/viva-integrations/measure-copilot-impact-in-your-organization"
+        },
+        {
+          "label": "Introduction to Microsoft Viva Pulse",
+          "url": "https://learn.microsoft.com/en-us/viva/pulse/introduction-to-viva-pulse"
+        }
+      ],
+      "note": "Report summarization is the capability listed; Copilot help authoring Pulse questions and requests is described as a future addition.",
+      "flag": "The setup page intro says Copilot helps create Pulse questions and requests, but its feature table lists only Report Summarization and says authoring support is coming later. Verify current capabilities.",
+      "confidence": "high"
+    },
+    "p-microsoft-copilot-in-viva-engage": {
+      "summary": "The Microsoft Copilot experience inside Viva Engage opens beside the user's work and uses the current page as context. It helps people explore conversations, communities, and storylines, synthesize discussions, and turn insights into content.",
+      "highlights": [
+        "Users can also open Microsoft 365 agents and Copilot Cowork from the Copilot pane in Engage.",
+        "Needs a Microsoft Copilot license; access follows license assignment, with no separate Engage setting.",
+        "Uses only data the user can already access, based on existing Microsoft 365 role-based access controls."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/viva/engage/configure-microsoft-365-copilot-in-viva-engage",
+        "title": "Set up enhanced Microsoft Copilot in Viva Engage",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Viva Engage content in Microsoft Copilot",
+          "url": "https://learn.microsoft.com/en-us/viva/engage/viva-engage-content-copilot"
+        },
+        {
+          "label": "Use Viva Engage in Microsoft 365 Copilot Cowork",
+          "url": "https://learn.microsoft.com/en-us/viva/engage/integrate-viva-engage-with-other-apps/use-viva-engage-microsoft-365-copilot-cowork"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "f-foundry-tools": {
+      "summary": "A family of cloud-based AI services, Foundry Tools covers speech, language, translation, vision, document intelligence, and content understanding. Members share prebuilt and customizable APIs and models that developers call through REST APIs and SDKs.",
+      "highlights": [
+        "Most services are available through REST APIs and client library SDKs in popular languages.",
+        "Many services can run in containers for on-premises access.",
+        "Billing is based on transactions, and many services have a free F0 tier."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/ai-services/what-are-ai-services",
+        "title": "What are Foundry Tools? - Foundry Tools",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Microsoft Foundry documentation",
+          "url": "https://learn.microsoft.com/en-us/azure/foundry/"
+        }
+      ],
+      "note": "Formerly Azure AI services.",
+      "flag": "No separate Learn page for the family; the What are Foundry Tools? overview is also used for the Foundry Tools product item.",
+      "confidence": "high"
+    },
+    "p-foundry-tools": {
+      "summary": "Foundry Tools let developers add speech, language, translation, vision, and document capabilities to applications through prebuilt and customizable APIs and models, without direct AI or data science skills.",
+      "highlights": [
+        "Designer-driven tools are quickest to set up; REST APIs and client libraries offer more control.",
+        "Try services such as Speech, Vision, and Content Safety in the Foundry portal.",
+        "Pairs with Logic Apps, Power Automate, Azure Functions, App Service, Azure Databricks, and Synapse Analytics."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/ai-services/what-are-ai-services",
+        "title": "What are Foundry Tools? - Foundry Tools",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Foundry Tools SDKs and endpoints",
+          "url": "https://learn.microsoft.com/en-us/azure/foundry/how-to/develop/sdk-overview"
+        }
+      ],
+      "note": "Formerly Azure AI services. Anomaly Detector, Content Moderator, Language understanding, Metrics Advisor, Personalizer, and QnA Maker are retiring; avoid them for new applications.",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-azure-speech": {
+      "summary": "Transcribe audio, synthesize natural-sounding voices, translate speech, and hold live AI voice conversations with Azure Speech, delivered through a Microsoft Foundry resource. It runs in the cloud or at the edge in containers.",
+      "highlights": [
+        "Speech to text options include real-time, fast, and batch transcription, plus custom speech models.",
+        "Voice Live supports natural, humanlike conversational interfaces between a person and an agent.",
+        "Integrate through the Speech CLI, Speech SDK, or REST APIs."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/overview",
+        "title": "What Is Azure Speech? - Foundry Tools",
+        "match": "dedicated"
+      },
+      "also": [],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-azure-language": {
+      "summary": "Natural language processing for understanding and analyzing text is available in Azure Language through the Foundry portal, REST APIs, and client libraries. The Azure Language MCP server also exposes the capabilities as tools for AI agents, remote or self-hosted.",
+      "highlights": [
+        "Core capabilities are PII detection, language detection, NER, custom NER, and text analytics for health.",
+        "Prebuilt Azure Language agents handle intent routing and exact question answering.",
+        "Most features can be used in Microsoft Foundry without writing code."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/ai-services/language-service/overview",
+        "title": "What is Azure Language in Foundry Tools - Foundry Tools",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Foundry SDKs and endpoints (lists retiring Language features)",
+          "url": "https://learn.microsoft.com/en-us/azure/foundry/how-to/develop/sdk-overview"
+        }
+      ],
+      "note": "Several legacy features, including sentiment analysis and key phrase extraction, are listed as retiring March 31, 2029. Core capabilities are recommended for new development.",
+      "flag": "The Language overview labels sentiment analysis, key phrase extraction, summarization, CLU, question answering and others legacy (supported for existing implementations). The Foundry SDKs and endpoints page says sentiment analysis, key phrase extraction, summarization, entity linking, CLU and CQA retire March 31, 2029. Re-check the date before publishing.",
+      "confidence": "high"
+    },
+    "p-azure-translator": {
+      "summary": "A cloud-based neural machine translation service, Azure Translator translates text and documents across many languages and dialects. Features include real-time text translation, batch and single-file document translation, adaptive custom translation, and Custom Translator.",
+      "highlights": [
+        "Batch document translation needs Blob storage; single-file translation returns the result directly.",
+        "Adaptive custom translation adapts supported LLMs using 5 to 10,000 aligned segment pairs.",
+        "Foundry offers a no-code interface for text and synchronous document translation."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/ai-services/translator/overview",
+        "title": "What is Azure Translator in Foundry Tools? - Foundry Tools",
+        "match": "dedicated"
+      },
+      "also": [],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-azure-vision": {
+      "summary": "Algorithms in Azure Vision process images and return information about the visual features you request. Service categories include Face (detect, recognize, and analyze faces), Image Analysis (objects, captions), and OCR (printed and handwritten text).",
+      "highlights": [
+        "Face access is limited to Microsoft managed customers and partners; apply through an intake form.",
+        "The Document Intelligence Read model is the OCR option for text-heavy scanned and digital documents.",
+        "Face scenarios include identification, touchless access control and face blurring for privacy."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/overview",
+        "title": "What is Azure Vision in Foundry Tools? - Foundry Tools",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Migrate from Azure Vision Image Analysis",
+          "url": "https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/migration-options"
+        },
+        {
+          "label": "What is the Azure Face service?",
+          "url": "https://learn.microsoft.com/en-us/azure/ai-services/face/overview-identity"
+        }
+      ],
+      "note": "Image Analysis API retires September 25, 2028; the migration guide lists replacements such as Document Intelligence and Face.",
+      "flag": "Overview labels Image Analysis and OCR legacy and says the Image Analysis 4.0 service retires September 25, 2028; Face has limited access. Chart says generally available, so verify the scope of that status. The overview's 4 MB image limit is the v3.2 limit (4.0 allows 20 MB), so it was dropped.",
+      "confidence": "high"
+    },
+    "p-azure-document-intelligence": {
+      "summary": "A machine-learning based OCR and intelligent document processing service, Azure Document Intelligence extracts text, tables, structure, and key data from forms and documents. It offers prebuilt models for common document types and custom models for your own.",
+      "highlights": [
+        "Document analysis models include Read for printed and handwritten text and Layout for tables and structure.",
+        "Prebuilt models cover invoices, receipts, contracts, bank statements, US tax forms, and US mortgage forms.",
+        "Best for structured documents with common templates; Content Understanding covers complex, unstructured, multimodal content."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/overview?view=doc-intel-4.0.0",
+        "title": "What Is Azure Document Intelligence in Foundry Tools? - Foundry Tools",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Choose the right Foundry Tool for document processing",
+          "url": "https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/choosing-right-ai-tool"
+        }
+      ],
+      "note": "Versions 2.1 and 3.0 of the API retire on September 15, 2027 and March 30, 2029, respectively; migrate to v4.0.",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-azure-content-understanding": {
+      "summary": "Generative AI in Azure Content Understanding turns documents, images, audio, and video into structured output in a schema you define. Analyzers extract, classify, or generate field values with confidence scores and grounding, ready for automation, search, and agent workflows.",
+      "highlights": [
+        "Prebuilt analyzers cover scenarios such as tax preparation, procurement, contract analysis, and call center analytics.",
+        "Custom analyzers define the extraction schema; you bring your own Foundry model deployments.",
+        "Part of the Microsoft Foundry resource in the Azure portal."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/overview",
+        "title": "What is Azure Content Understanding in Foundry Tools? - Foundry Tools",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Choose the right Foundry Tool for document processing",
+          "url": "https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/choosing-right-ai-tool"
+        }
+      ],
+      "flag": "The overview lists API version 2025-11-01 as GA and 2026-06-01-preview as public preview. Chart status is generally available.",
+      "confidence": "high"
+    },
+    "f-azure-ai-security": {
+      "summary": "Protections for AI apps and agents on Azure and Microsoft Foundry include identity and access controls, network isolation, encryption and confidential computing, data residency, policy governance, and content safety with red teaming.",
+      "highlights": [
+        "Guidance spans securing AI resources, models, access, and data on Azure platform services, including Foundry.",
+        "Foundry's capability reference lists many of these under Trust and safety and Manage, secure, and govern.",
+        "Foundry governance combines built-in controls with optional AI Gateway, Purview, and Defender integrations."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai/platform/security",
+        "title": "Secure Azure platform services (PaaS) for AI - Cloud Adoption Framework",
+        "match": "related"
+      },
+      "also": [
+        {
+          "label": "Microsoft Foundry capability reference",
+          "url": "https://learn.microsoft.com/en-us/azure/foundry/concepts/capability-reference"
+        },
+        {
+          "label": "Microsoft Foundry governance",
+          "url": "https://learn.microsoft.com/en-us/azure/foundry/control-plane/overview"
+        },
+        {
+          "label": "Confidential AI (Azure confidential computing)",
+          "url": "https://learn.microsoft.com/en-us/azure/confidential-computing/confidential-ai"
+        }
+      ],
+      "note": "No single Learn page is named Azure AI security; this guidance covers securing AI workloads on Azure platform services.",
+      "flag": "No page named Azure AI security exists on Learn, so Cloud Adoption Framework guidance is used as the related page. Content Safety and the API Management AI gateway are documented outside the Foundry docs and are not linked.",
+      "confidence": "medium"
+    },
+    "p-abuse-monitoring-and-modified-abuse-monitoring": {
+      "summary": "Abuse monitoring in Foundry Models sold by Azure detects and mitigates recurring content or behavior that might violate the Code of Conduct. It combines content classification, usage-pattern analysis, and review; eligible customers can apply for modified abuse monitoring.",
+      "highlights": [
+        "Components: content classification, abuse pattern capture, automated or human review, and notification and action.",
+        "Customers meeting Limited Access criteria can apply for modified monitoring, which skips human review.",
+        "Confirmed abuse triggers an email notification; unaddressed or severe abuse can lead to suspended access."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/abuse-monitoring",
+        "title": "Foundry Models sold by Azure abuse monitoring - Microsoft Foundry",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Data, privacy, and security for Foundry Models sold by Azure",
+          "url": "https://learn.microsoft.com/en-us/azure/foundry/responsible-ai/openai/data-privacy"
+        }
+      ],
+      "note": "Existing approvals continue for models released before November 1, 2026. Models released from then on lose modified monitoring from a date to be announced.",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-ai-red-teaming-agent": {
+      "summary": "Automated adversarial probing helps teams find safety risks in generative AI models and applications before and after deployment. The AI Red Teaming Agent scans a target, scores each attack-response pair, and produces a scorecard by attack technique and risk category.",
+      "highlights": [
+        "Builds on the open-source PyRIT framework and Foundry risk and safety evaluations.",
+        "Runs locally during development or in the cloud, including scheduled post-deployment scans.",
+        "Cloud runs add agent risk scenarios such as prohibited actions, sensitive data leakage, and task adherence."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/concepts/ai-red-teaming-agent",
+        "title": "AI Red Teaming Agent - Microsoft Foundry",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Run AI Red Teaming Agent in the cloud (Microsoft Foundry SDK)",
+          "url": "https://learn.microsoft.com/en-us/azure/foundry/how-to/develop/run-ai-red-teaming-cloud"
+        }
+      ],
+      "note": "",
+      "flag": "The Foundry documentation home labels the AI Red Teaming Agent as preview, but the overview page read has no preview label. Chart says generally available; verify.",
+      "confidence": "high"
+    },
+    "p-azure-ai-content-safety": {
+      "summary": "Harmful user-generated and AI-generated content in models, agents, and services is detected by Azure AI Content Safety, which powers Foundry guardrails and is also available as a standalone offering through Content Safety Studio and APIs.",
+      "highlights": [
+        "APIs scan text and images for sexual content, violence, hate, and self-harm with multiple severity levels.",
+        "AI safety features include Prompt Shields, protected material detection, and task adherence detection for agents.",
+        "Standalone use needs a Content Safety resource in a supported region."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/ai-services/content-safety/overview",
+        "title": "What is Azure AI Content Safety? - Azure AI services",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Prompt Shields in Azure AI Content Safety",
+          "url": "https://learn.microsoft.com/en-us/azure/ai-services/content-safety/concepts/jailbreak-detection"
+        },
+        {
+          "label": "Guardrails and controls overview in Microsoft Foundry",
+          "url": "https://learn.microsoft.com/en-us/azure/foundry/guardrails/guardrails-overview"
+        }
+      ],
+      "note": "Several public preview capabilities, such as Analyze Multimodal, custom categories (rapid), and groundedness detection, retire April 30, 2027.",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-azure-api-management-ai-gateway": {
+      "summary": "A set of Azure API Management capabilities, the AI gateway helps secure, scale, monitor, and govern the AI models, agents, and tools behind intelligent apps. It manages language model APIs, remote MCP servers, and A2A agent APIs.",
+      "highlights": [
+        "Managed identities authenticate to AI services, so API keys aren't needed.",
+        "Policies can moderate LLM prompts by using Azure AI Content Safety.",
+        "Token limit policies enforce per-consumer tokens-per-minute limits or quotas on LLM APIs."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/api-management/genai-gateway-capabilities",
+        "title": "AI gateway capabilities in Azure API Management",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Configure Azure AI Gateway in your Foundry resources",
+          "url": "https://learn.microsoft.com/en-us/azure/foundry/configuration/enable-ai-api-management-gateway-portal"
+        }
+      ],
+      "note": "Part of Azure API Management, not a separate offering; capability availability varies by service tier.",
+      "flag": "The Foundry configuration page describes Azure AI Gateway and Azure API Management as distinct resource types, while the API Management page says the AI gateway extends API Management and is not a separate offering.",
+      "confidence": "high"
+    },
+    "p-azure-key-vault-connection-for-foundry": {
+      "summary": "Connecting your own Azure Key Vault to a Foundry resource lets you manage the secrets for connections that don't use Microsoft Entra ID. Without it, Foundry stores connection details in a Microsoft-managed Key Vault outside your subscription.",
+      "highlights": [
+        "Requires a Foundry resource with no existing connections at the resource or project level.",
+        "Needs a Key Vault Secrets Officer, Contributor, or Administrator role on the vault.",
+        "One connection per Foundry resource; deleting the underlying Key Vault breaks the Foundry resource."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/how-to/set-up-key-vault-connection",
+        "title": "Set up an Azure Key Vault Connection - Microsoft Foundry",
+        "match": "dedicated"
+      },
+      "also": [],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-azure-policy-built-in-definitions-for-foundry": {
+      "summary": "Organizations can audit or enforce governance rules on Foundry resources with Azure Policy built-in definitions, covering content filtering levels, approved tools, allowed agent kinds, hosted-agent egress, and container image sources.",
+      "highlights": [
+        "Definitions use Audit, Deny, or Disabled effects, depending on the policy.",
+        "Separate built-in policies control which models can be deployed, by approved list or eligibility.",
+        "Assigning policies requires Owner or Resource Policy Contributor at subscription or resource group scope."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/ai-services/policy-reference",
+        "title": "Built-in policy definitions for Foundry Tools - Foundry Tools",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Built-in policies for model deployment",
+          "url": "https://learn.microsoft.com/en-us/azure/foundry/how-to/model-deployment-policy"
+        }
+      ],
+      "note": "",
+      "flag": "The index is titled Built-in policy definitions for Foundry Tools and lists many definitions prefixed [Preview], which fits the chart status. The model deployment policies on the second page are labeled generally available.",
+      "confidence": "high"
+    },
+    "p-confidential-computing-for-ai": {
+      "summary": "Hardware-backed trusted execution environments on CPUs and GPUs protect data and model assets while AI workloads run, including prompts and responses during inferencing. Scenarios span confidential training, fine-tuning, multi-party training, federated learning, and inferencing.",
+      "highlights": [
+        "Remote attestation lets clients verify that inference services use requests only as declared.",
+        "Confidential VMs on SNP and TDX suit CPU-based AI workloads such as preprocessing and smaller-model inferencing.",
+        "Confidential Containers on ACI add protection from tenant admins and suit low-trust, multiparty collaboration."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/confidential-computing/confidential-ai",
+        "title": "Confidential AI - Azure Confidential Computing",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Azure Confidential GPU options",
+          "url": "https://learn.microsoft.com/en-us/azure/confidential-computing/gpu-options"
+        }
+      ],
+      "note": "",
+      "flag": "The Confidential AI page says Azure Confidential GPU VMs based on AMD SEV-SNP and A100 GPUs are in limited preview, while the GPU options page lists NCCadsH100v5 (H100) sizes. Confirm GPU status. No Foundry-specific confidential computing page was found.",
+      "confidence": "medium"
+    },
+    "p-customer-managed-keys-for-microsoft-foundry": {
+      "summary": "Customer-managed keys add an encryption layer you control to data Foundry already encrypts, using keys in Azure Key Vault or Azure Managed HSM. You manage rotation, revocation, and auditing for eligible data such as project assets, uploaded files, and conversation history.",
+      "highlights": [
+        "Key store and Foundry resource must share a region, with soft delete and purge protection enabled.",
+        "Coverage varies by capability; prompt and hosted agents need bring-your-own resources for CMK.",
+        "The managed identity needs key access before you enable CMK."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/concepts/customer-managed-keys",
+        "title": "Customer-Managed Key Encryption in Microsoft Foundry - Microsoft Foundry",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Configure Customer-Managed Keys for Microsoft Foundry",
+          "url": "https://learn.microsoft.com/en-us/azure/foundry/concepts/encryption-keys-portal"
+        }
+      ],
+      "note": "CMK encryption is currently available only in select regions because of Foundry IQ capacity constraints.",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-data-zone-deployments-and-data-residency-for-foundry-models": {
+      "summary": "Data Zone deployment types for Foundry Models process prompts and responses only within a Microsoft-specified zone (US, EU, or Asia Pacific), while data at rest stays in the designated Azure geography. Standard, provisioned, and batch variants fit different billing and throughput needs.",
+      "highlights": [
+        "Start with Global Standard, and move to Data Zone types when residency requires it.",
+        "The EU Data Zone follows the Azure EU Data Boundary.",
+        "Not all models support every deployment type, so check availability by type and region."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+        "title": "Understanding deployment types in Microsoft Foundry Models - Microsoft Foundry",
+        "match": "related"
+      },
+      "also": [
+        {
+          "label": "Data, privacy, and security for Foundry Models sold by Azure",
+          "url": "https://learn.microsoft.com/en-us/azure/foundry/responsible-ai/openai/data-privacy"
+        }
+      ],
+      "note": "Covers Data Zone alongside global and geography-based deployment types, and data residency for all of them.",
+      "flag": "No page is dedicated only to Data Zone deployments; the deployment types page covers them with a Data Zone section and data residency guidance.",
+      "confidence": "medium"
+    },
+    "p-foundry-guardrails-and-controls": {
+      "summary": "Foundry provides safety and security guardrails for core models and agents. A guardrail is a named collection of controls, each defining a risk to detect, where to scan for it, and the response action, backed by Azure AI Content Safety classification models.",
+      "highlights": [
+        "Intervention points are user input and output, plus tool calls and tool responses for agents.",
+        "Blocking levels range from Off to High; turning off harm controls for outputs needs approved access.",
+        "Applies to Foundry Models sold by Azure and to agents built in Foundry Agent Service."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/guardrails/guardrails-overview",
+        "title": "Guardrails and controls overview in Microsoft Foundry - Microsoft Foundry",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "How to configure guardrails and controls in Microsoft Foundry",
+          "url": "https://learn.microsoft.com/en-us/azure/foundry/guardrails/how-to-create-guardrails"
+        },
+        {
+          "label": "Prompt Shields in Microsoft Foundry",
+          "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/content-filter-prompt-shields"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-foundry-network-isolation-and-agent-service-private-networking": {
+      "summary": "Private endpoints secure inbound access to Foundry accounts and projects, while Agent Service can run in a bring-your-own or Microsoft-managed virtual network so outbound traffic stays within defined network boundaries.",
+      "highlights": [
+        "Public network access can be disabled with a private endpoint or limited to selected networks.",
+        "Isolation applies at the account and project level, covering hosted agents and prompt agents.",
+        "Standard setups bring your own Azure Storage, Foundry IQ (Azure AI Search), and Cosmos DB."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/how-to/configure-private-link",
+        "title": "How to configure network isolation for Microsoft Foundry - Microsoft Foundry",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Networking options for Foundry Agent Service",
+          "url": "https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/networking-options"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-foundry-rbac-entra-id-keyless-authentication-and-managed-identities": {
+      "summary": "Foundry supports Microsoft Entra ID authentication with role-based access control, managed identities, and keyless access, alongside API keys that suit prototyping. Entra ID enables conditional access and least-privilege roles, while an API key grants full access without role restrictions.",
+      "highlights": [
+        "Built-in roles include Foundry User, Foundry Project Manager, Foundry Account Owner, and Foundry Owner.",
+        "Keyless inference needs the Cognitive Services User role at the Foundry resource scope.",
+        "Managed identities, system-assigned or user-assigned, give Azure resources credential-free access to services."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/concepts/authentication-authorization-foundry",
+        "title": "Authentication and authorization in Microsoft Foundry - Microsoft Foundry",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Role-based access control for Microsoft Foundry",
+          "url": "https://learn.microsoft.com/en-us/azure/foundry/concepts/rbac-foundry"
+        },
+        {
+          "label": "Configure keyless authentication with Microsoft Entra ID",
+          "url": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/how-to/configure-entra-id"
+        }
+      ],
+      "note": "Foundry roles were renamed from the Azure AI User, Owner, Account Owner, and Project Manager names; role IDs and permissions are unchanged.",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-prompt-shields-and-foundry-guardrails": {
+      "summary": "Prompt Shields detect attempts to manipulate a model through adversarial inputs: user prompt attacks and document attacks hidden in files, emails, or web pages. In Foundry they are part of guardrails and controls, where enabled blocking stops flagged input before the model processes it.",
+      "highlights": [
+        "User prompt attack detection is on by default; document attack detection must be enabled.",
+        "Keep the system prompt out of the analyzed text to avoid false positives.",
+        "Primarily trained and evaluated on English; performance can vary for other languages."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/content-filter-prompt-shields",
+        "title": "Prompt Shields in Microsoft Foundry - Microsoft Foundry",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Prompt Shields in Azure AI Content Safety",
+          "url": "https://learn.microsoft.com/en-us/azure/ai-services/content-safety/concepts/jailbreak-detection"
+        },
+        {
+          "label": "Guardrails and controls overview in Microsoft Foundry",
+          "url": "https://learn.microsoft.com/en-us/azure/foundry/guardrails/guardrails-overview"
+        }
+      ],
+      "note": "",
+      "flag": "Parts of Prompt Shields (spotlighting and tool-response document attack scanning for agents) are labeled preview on the page. Chart status is generally available.",
+      "confidence": "high"
+    }
+  }
+}

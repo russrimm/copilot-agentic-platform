@@ -1,0 +1,246 @@
+{
+  "batch": "batch-08",
+  "items": [
+    {
+      "id": "f-microsoft-copilot-studio",
+      "kind": "family",
+      "name": "Microsoft Copilot Studio",
+      "layer": "Build – every maker",
+      "members": [
+        "Microsoft Copilot Studio",
+        "Microsoft Copilot harness",
+        "Customer Conversation harness",
+        "Standard harness",
+        "Computer use",
+        "Agent flows and workflows",
+        "Autonomous agents and agent accounts",
+        "Multi-agent orchestration",
+        "MCP",
+        "Knowledge sources",
+        "Voice agents and Teams Phone integration",
+        "Agent evaluations and analytics",
+        "Prompt builder and Prompt assistant",
+        "Copilot Studio MCP server for VS Code / GitHub Copilot CLI"
+      ]
+    },
+    {
+      "id": "p-microsoft-copilot-studio",
+      "kind": "product",
+      "name": "Microsoft Copilot Studio",
+      "status": "Generally available",
+      "layer": "Build – every maker",
+      "family": "Microsoft Copilot Studio"
+    },
+    {
+      "id": "p-microsoft-copilot-harness",
+      "kind": "product",
+      "name": "Microsoft Copilot harness",
+      "status": "Preview",
+      "layer": "Build – every maker",
+      "family": "Microsoft Copilot Studio"
+    },
+    {
+      "id": "p-customer-conversation-harness",
+      "kind": "product",
+      "name": "Customer Conversation harness",
+      "status": "Preview",
+      "layer": "Build – every maker",
+      "family": "Microsoft Copilot Studio"
+    },
+    {
+      "id": "p-standard-harness",
+      "kind": "product",
+      "name": "Standard harness",
+      "status": "Generally available",
+      "layer": "Build – every maker",
+      "family": "Microsoft Copilot Studio"
+    },
+    {
+      "id": "p-computer-use",
+      "kind": "product",
+      "name": "Computer use",
+      "status": "Available",
+      "layer": "Build – every maker",
+      "family": "Microsoft Copilot Studio"
+    },
+    {
+      "id": "p-agent-flows-and-workflows",
+      "kind": "product",
+      "name": "Agent flows and workflows",
+      "status": "Available",
+      "layer": "Build – every maker",
+      "family": "Microsoft Copilot Studio"
+    },
+    {
+      "id": "p-autonomous-agents-and-agent-accounts",
+      "kind": "product",
+      "name": "Autonomous agents and agent accounts",
+      "status": "Preview",
+      "layer": "Build – every maker",
+      "family": "Microsoft Copilot Studio"
+    },
+    {
+      "id": "p-multi-agent-orchestration",
+      "kind": "product",
+      "name": "Multi-agent orchestration",
+      "status": "Available",
+      "layer": "Build – every maker",
+      "family": "Microsoft Copilot Studio"
+    },
+    {
+      "id": "p-mcp",
+      "kind": "product",
+      "name": "MCP",
+      "status": "Available",
+      "layer": "Build – every maker",
+      "family": "Microsoft Copilot Studio"
+    },
+    {
+      "id": "p-knowledge-sources",
+      "kind": "product",
+      "name": "Knowledge sources",
+      "status": "Available",
+      "layer": "Build – every maker",
+      "family": "Microsoft Copilot Studio"
+    },
+    {
+      "id": "p-voice-agents-and-teams-phone-integration",
+      "kind": "product",
+      "name": "Voice agents and Teams Phone integration",
+      "status": "Available",
+      "layer": "Build – every maker",
+      "family": "Microsoft Copilot Studio"
+    },
+    {
+      "id": "p-agent-evaluations-and-analytics",
+      "kind": "product",
+      "name": "Agent evaluations and analytics",
+      "status": "Available",
+      "layer": "Build – every maker",
+      "family": "Microsoft Copilot Studio"
+    },
+    {
+      "id": "p-prompt-builder-and-prompt-assistant",
+      "kind": "product",
+      "name": "Prompt builder and Prompt assistant",
+      "status": "Available",
+      "layer": "Build – every maker",
+      "family": "Microsoft Copilot Studio"
+    },
+    {
+      "id": "p-copilot-studio-mcp-server-for-vs-code-github-copilot-cli",
+      "kind": "product",
+      "name": "Copilot Studio MCP server for VS Code / GitHub Copilot CLI",
+      "status": "Preview",
+      "layer": "Build – every maker",
+      "family": "Microsoft Copilot Studio"
+    },
+    {
+      "id": "f-microsoft-fabric",
+      "kind": "family",
+      "name": "Microsoft Fabric",
+      "layer": "Platform – models, data and compute",
+      "members": [
+        "Microsoft Fabric",
+        "Database Hub in Fabric and database agents",
+        "Microsoft Fabric HorizonDB",
+        "Rayfin and Fabric apps",
+        "Power BI data apps",
+        "Copilot in Power BI / Power BI semantic models in Copilot",
+        "Fabric Data Engineering – data engineering agent",
+        "Fabric Data Science",
+        "Fabric MCP servers",
+        "OneLake",
+        "Fabric Real-Time Intelligence – operations agents"
+      ]
+    },
+    {
+      "id": "p-microsoft-fabric",
+      "kind": "product",
+      "name": "Microsoft Fabric",
+      "status": "Generally available",
+      "layer": "Platform – models, data and compute",
+      "family": "Microsoft Fabric"
+    },
+    {
+      "id": "p-database-hub-in-fabric-and-database-agents",
+      "kind": "product",
+      "name": "Database Hub in Fabric and database agents",
+      "status": "Available",
+      "layer": "Platform – models, data and compute",
+      "family": "Microsoft Fabric"
+    },
+    {
+      "id": "p-microsoft-fabric-horizondb",
+      "kind": "product",
+      "name": "Microsoft Fabric HorizonDB",
+      "status": "Preview",
+      "layer": "Platform – models, data and compute",
+      "family": "Microsoft Fabric"
+    },
+    {
+      "id": "p-rayfin-and-fabric-apps",
+      "kind": "product",
+      "name": "Rayfin and Fabric apps",
+      "status": "Generally available",
+      "layer": "Platform – models, data and compute",
+      "family": "Microsoft Fabric"
+    },
+    {
+      "id": "p-power-bi-data-apps",
+      "kind": "product",
+      "name": "Power BI data apps",
+      "status": "Preview",
+      "layer": "Platform – models, data and compute",
+      "family": "Microsoft Fabric"
+    },
+    {
+      "id": "p-copilot-in-power-bi-power-bi-semantic-models-in-copilot",
+      "kind": "product",
+      "name": "Copilot in Power BI / Power BI semantic models in Copilot",
+      "status": "Available",
+      "layer": "Platform – models, data and compute",
+      "family": "Microsoft Fabric"
+    },
+    {
+      "id": "p-fabric-data-engineering-data-engineering-agent",
+      "kind": "product",
+      "name": "Fabric Data Engineering – data engineering agent",
+      "status": "Preview",
+      "layer": "Platform – models, data and compute",
+      "family": "Microsoft Fabric"
+    },
+    {
+      "id": "p-fabric-data-science",
+      "kind": "product",
+      "name": "Fabric Data Science",
+      "status": "Generally available",
+      "layer": "Platform – models, data and compute",
+      "family": "Microsoft Fabric"
+    },
+    {
+      "id": "p-fabric-mcp-servers",
+      "kind": "product",
+      "name": "Fabric MCP servers",
+      "status": "Status not stated",
+      "layer": "Platform – models, data and compute",
+      "family": "Microsoft Fabric"
+    },
+    {
+      "id": "p-onelake",
+      "kind": "product",
+      "name": "OneLake",
+      "status": "Generally available",
+      "layer": "Platform – models, data and compute",
+      "family": "Microsoft Fabric"
+    },
+    {
+      "id": "p-fabric-real-time-intelligence-operations-agents",
+      "kind": "product",
+      "name": "Fabric Real-Time Intelligence – operations agents",
+      "status": "Preview",
+      "layer": "Platform – models, data and compute",
+      "family": "Microsoft Fabric"
+    }
+  ]
+}

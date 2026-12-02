@@ -1,0 +1,182 @@
+{
+  "items": {
+    "p-frontier-program": {
+      "summary": "Opt-in program through which IT admins give selected users early access to innovative and emerging Microsoft 365 capabilities and Copilot agents, evaluate readiness for broader rollout and provide feedback to Microsoft.",
+      "highlights": [
+        "Admins turn Frontier on for all users or for specific users and groups.",
+        "Enrolling users needs an AI, Security or Office Apps Administrator role; Copilot features also need a Microsoft Copilot license.",
+        "Frontier agents appear in the Agent Store for enrolled users, subject to the admin center's agent settings."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-365/admin/manage/get-started-frontier",
+        "title": "Get started with the Microsoft Frontier Program - Microsoft 365 admin",
+        "match": "dedicated"
+      },
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-microsoft-agent-factory": {
+      "summary": "A Microsoft resource tied to Microsoft IQ, the shared context layer behind Copilot and agents. Microsoft Learn lists it under Resources on the Microsoft IQ documentation home.",
+      "highlights": [
+        "Resources next to it include the Microsoft IQ Series training and Microsoft IQ on Discord.",
+        "Skilling options listed alongside it include an agent league for Microsoft IQ."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-iq/",
+        "title": "Microsoft IQ documentation",
+        "match": "related"
+      },
+      "note": "No dedicated Learn article found. The Microsoft IQ documentation lists Microsoft Agent Factory under Resources and links to a Microsoft website.",
+      "flag": "Low confidence. Microsoft Agent Factory appears on Learn only as a link in the Resources card of the Microsoft IQ docs home (it points to microsoft.com/ai/agent-factory, outside the allowed hosts). Summary kept to what that page supports. Do not confuse with the agent factory articles in the Teams developer docs, which are a different concept. Please verify what the program is.",
+      "confidence": "low"
+    },
+    "f-microsoft-fabric-and-onelake-governance": {
+      "summary": "Controls for protecting and governing data in Fabric and OneLake. Sensitivity labels and protection policies from Microsoft Purview classify data and restrict access, the OneLake catalog centralizes governance, and OneLake security sets role-based access to the data itself.",
+      "highlights": [
+        "Governance starts in the OneLake catalog, where insights, recommended actions and admin controls come together.",
+        "Sensitivity labels, protection policies and DLP need extra Microsoft Purview licensing; other capabilities use the Fabric license."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/fabric/governance/governance-compliance-overview",
+        "title": "Governance and compliance in Microsoft Fabric - Microsoft Fabric",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Use Microsoft Purview with Microsoft Fabric", "url": "https://learn.microsoft.com/en-us/fabric/governance/microsoft-purview-fabric" },
+        { "label": "Get started with data governance in Fabric", "url": "https://learn.microsoft.com/en-us/fabric/governance/get-started-with-fabric-governance" }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-information-protection-in-fabric-sensitivity-label-inheritance": {
+      "summary": "Sensitivity labels from Microsoft Purview Information Protection travel with data in Fabric. Labels can propagate to dependent items, pass to new items created from a labeled one, come from labeled data sources and update when item relationships change.",
+      "highlights": [
+        "Downstream inheritance is on by default and never overwrites a manually applied label.",
+        "Inheritance from data sources currently covers Power BI semantic models only.",
+        "Requires Microsoft Purview Information Protection licensing and published sensitivity labels."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/fabric/governance/information-protection",
+        "title": "Information protection in Fabric - Microsoft Fabric",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Sensitivity label downstream inheritance in Power BI", "url": "https://learn.microsoft.com/en-us/fabric/governance/service-security-sensitivity-label-downstream-inheritance" },
+        { "label": "Sensitivity label inheritance from data sources", "url": "https://learn.microsoft.com/en-us/fabric/governance/service-security-sensitivity-label-inheritance-from-data-sources" }
+      ],
+      "note": "",
+      "flag": "Inheritance is described within the Information protection in Fabric page and in separate Power BI inheritance articles; no single page is titled sensitivity label inheritance for Fabric.",
+      "confidence": "high"
+    },
+    "p-microsoft-purview-protection-policies-for-fabric": {
+      "summary": "Access control for labeled Fabric items. Each Microsoft Purview protection policy is tied to a sensitivity label, lets specified users and groups keep their permissions and blocks everyone else.",
+      "highlights": [
+        "Supported for native Fabric items and Power BI semantic models; reports and dashboards aren't supported.",
+        "Requires a sensitivity label scoped to Files & other data assets with Control access protection.",
+        "Created by Purview security and compliance teams with the Information Protection Admin role or higher."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/fabric/governance/protection-policies-overview",
+        "title": "Protection policies in Microsoft Fabric - Microsoft Fabric",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Create and manage protection policies for Fabric", "url": "https://learn.microsoft.com/en-us/fabric/governance/protection-policies-create" }
+      ],
+      "note": "",
+      "flag": "The Fabric protection policies pages do not label the feature preview while the chart says Preview. Purview Data Map protection policy pages marked preview describe a different feature.",
+      "confidence": "high"
+    },
+    "p-onelake-catalog-governance-with-microsoft-purview-integration": {
+      "summary": "The OneLake catalog is the primary place to discover and govern Fabric data, with insights, recommended actions and admin controls in its Govern section. Microsoft Purview works alongside it to protect sensitive data and support audit and compliance.",
+      "highlights": [
+        "Govern has an All data estate view for admins and a My items view for data owners.",
+        "Domains, tags, endorsement, metadata scanning and policies are reached from the Govern section.",
+        "Purview integrations cover information protection, DLP, audit, insider risk and governance for Fabric Copilots and agents."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/fabric/governance/onelake-catalog-govern",
+        "title": "Govern and manage your Fabric data with the OneLake catalog - Microsoft Fabric",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Use Microsoft Purview with Microsoft Fabric", "url": "https://learn.microsoft.com/en-us/fabric/governance/microsoft-purview-fabric" }
+      ],
+      "note": "OneLake catalog and Govern roll out by region; where unavailable, use the Admin portal for existing admin capabilities.",
+      "flag": "No single Learn page is titled OneLake catalog governance with Purview integration. The Govern page covers the catalog side and Use Microsoft Purview with Microsoft Fabric covers the Purview side.",
+      "confidence": "medium"
+    },
+    "p-onelake-security": {
+      "summary": "Role-based, data-plane security for data stored in OneLake. Roles defined on an item can be scoped to folders, tables, schemas, rows and columns, and the access rules are enforced consistently across all compute engines in Fabric.",
+      "highlights": [
+        "Uses a deny-by-default model; roles only grant access and Deny roles aren't supported.",
+        "Roles hold Microsoft Entra users, groups or nonuser identities with Read or ReadWrite permissions.",
+        "Complements workspace roles: the control plane governs item actions, OneLake security governs data access."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/fabric/onelake/security/get-started-security",
+        "title": "Data security overview - Microsoft Fabric",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "OneLake security roles, permissions, and scopes", "url": "https://learn.microsoft.com/en-us/fabric/onelake/security/data-access-control-model" }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "f-power-platform-and-copilot-studio-data-controls": {
+      "summary": "Admin and maker controls that protect data in Copilot Studio agents: Power Platform data policies limit connectors and capabilities, customer-managed keys encrypt data at rest, zoned governance and maker restrictions shape who builds, and memory controls manage what agents remember.",
+      "highlights": [
+        "Admins configure data policies in the Power Platform admin center for the environments in scope.",
+        "Agents are always created and managed inside Power Platform environments, which define data boundaries and roles.",
+        "Microsoft Agent 365 adds central observability and policy enforcement alongside Power Platform governance."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/security-and-governance",
+        "title": "Security and governance - Microsoft Copilot Studio",
+        "match": "dedicated"
+      },
+      "note": "",
+      "flag": "The Security and governance page covers data policies and customer-managed keys directly; memory controls and zoned governance are documented on separate Copilot Studio pages.",
+      "confidence": "high"
+    },
+    "p-copilot-studio-agent-memory-controls": {
+      "summary": "Controls over what a Copilot Studio agent remembers. Makers turn Memory on or off for an agent, and both makers and users can review, search and delete stored memories in a memory portal.",
+      "highlights": [
+        "Personal memories are visible only to the user, in Microsoft-managed storage separated by tenant, environment, agent and user.",
+        "Turning Memory off stops saving and using memories but doesn't delete stored ones right away.",
+        "Memories are deleted after 28 days of inactivity, and the retention period can't be extended."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/memory-manage-privacy",
+        "title": "Memory management and privacy (Microsoft Copilot) - Microsoft Copilot Studio",
+        "match": "dedicated"
+      },
+      "note": "",
+      "flag": "Page covers agents powered by the Microsoft Copilot harness; Customer Conversation agents have a separate Memory article. Learn says Memory might still be in preview in some regions.",
+      "confidence": "high"
+    },
+    "p-copilot-studio-maker-restrictions-and-zoned-governance": {
+      "summary": "Governance approach that segments environments into three zones by agent purpose and risk, with maker access controls that limit who can build agents at the tenant and environment levels.",
+      "highlights": [
+        "Zone 1 is citizen development, Zone 2 partnered development, Zone 3 professional development.",
+        "Tenant maker controls cover licensing, Copilot Author settings, self-service trials and the Copilot Studio Teams app.",
+        "Environment controls allow or block security groups and security roles that create, read, update or delete agents."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/sec-gov-phase2",
+        "title": "Implement a zoned governance strategy - Microsoft Copilot Studio",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Restrict who can author agents in Copilot Studio", "url": "https://learn.microsoft.com/en-us/troubleshoot/power-platform/copilot-studio/licensing/authors-access" }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    }
+  }
+}

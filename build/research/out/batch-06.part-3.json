@@ -1,0 +1,172 @@
+{
+  "items": {
+    "p-expense-agent-time-and-expense-agent": {
+      "summary": "AI agents for Dynamics 365 Project Operations that reduce manual expense work. Expense Agent turns receipts into itemized expense lines and reports, while the Time and Expense Agent pre-reviews time, expense and material entries against policy documents.",
+      "highlights": [
+        "Receipts arrive by shared mailbox, the Expense mobile app or uploads in finance and operations apps.",
+        "Generated expense reports are grouped by trip or project and reviewed in Microsoft Teams.",
+        "The approvals feature marks entries Ready for approval or Needs review using uploaded policies."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/dynamics365/project-operations/expense/expense-agent-overview",
+        "title": "Expense Agent overview (Preview)",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Approvals Agent overview", "url": "https://learn.microsoft.com/en-us/dynamics365/project-operations/approvals/approvals-agent-intro" }
+      ],
+      "note": "Learn uses the name Time and Expense Agent for the approvals feature that reviews time, expense and material entries.",
+      "flag": "Chart item combines Expense Agent and Time and Expense Agent. Learn has separate Expense Agent, Time Entry Agent and Approvals Agent pages.",
+      "confidence": "medium"
+    },
+    "p-procurement-agent-supplier-communications": {
+      "summary": "The supplier communications capability of the Procurement Agent in Dynamics 365 Supply Chain Management automates routine vendor communication. It reads supplier emails to identify purchase order confirmations and change requests, and generates follow-up emails so purchasers focus on exceptions.",
+      "highlights": [
+        "Follow-up emails can be sent automatically or saved as drafts for human review.",
+        "Purchasers confirm and apply changes found in vendor emails without opening each purchase order.",
+        "Admins set it up with the agent deployment wizard in Copilot Hub (Power Platform admin center)."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/procurement-agent-supplier-com-overview",
+        "title": "Supplier communications features of the Procurement Agent (production-ready preview) - Supply Chain Management | Dynamics 365",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Procurement Agent overview", "url": "https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/procurement-agent-overview" }
+      ],
+      "note": "Supplier communications is one of two Procurement Agent capabilities; the other is impact analysis.",
+      "flag": "The Dynamics 365 AI overview still calls it Supplier Communications Agent; Learn now groups it under the Procurement Agent.",
+      "confidence": "high"
+    },
+    "p-dynamics-365-erp-apps-plugin-for-copilot-cowork": {
+      "summary": "Dynamics 365 finance and operations apps connect to Copilot Cowork through this plugin and the Dynamics 365 ERP MCP server. Users can retrieve ERP data, perform operations and run workflows that span ERP, email, documents and other Microsoft 365 services.",
+      "highlights": [
+        "Each user needs a Microsoft 365 Copilot license and a qualifying finance and operations apps license.",
+        "Admins enable Cowork and the Dataverse data available in Microsoft Copilot setting.",
+        "The plugin exposes only data and actions that the user's finance and operations security roles allow."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/copilot/enable-copilot-cowork-erp",
+        "title": "Enable the Dynamics 365 ERP apps plugin for Copilot Cowork - Finance & Operations | Dynamics 365",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Dynamics 365 ERP in Work IQ", "url": "https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/copilot/erp-in-work-iq" },
+        { "label": "Available plugins for Copilot Cowork", "url": "https://learn.microsoft.com/en-us/copilot/cowork/cowork-available-plugins" }
+      ],
+      "note": "Environments must be Tier 2 or above or Unified Developer Environments; cloud-hosted and on-premises environments aren't supported.",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-sales-order-agent": {
+      "summary": "A Business Central agent that automates capturing sales orders from customer emails. It locates the customer, checks inventory, clarifies missing details through multiturn email conversations, and replies with a PDF sales quote or order based on configuration.",
+      "highlights": [
+        "Admins activate it by choosing the monitored inbox and the users authorized to process orders.",
+        "It runs within the permissions and profile that the administrator assigns.",
+        "A relevance check filters out offers to sell, discount requests and non-sales attachments."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/sales-order-agent",
+        "title": "Sales Order Agent overview - Business Central",
+        "match": "dedicated"
+      },
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-payables-agent": {
+      "summary": "In Business Central, the Payables Agent processes vendor invoices and credit notes end to end. It monitors mailboxes for incoming documents, uses AI to analyze PDF content, and shows purchase document drafts to agent supervisors for review.",
+      "highlights": [
+        "Finalizing a draft creates an unposted purchase invoice or credit memo; the agent never posts.",
+        "Supervisors can help identify vendors, or have the agent create a vendor from extracted details.",
+        "It processes only emails that carry PDF attachments, and skips emails with more than 10 attachments."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/payables-agent",
+        "title": "Payables Agent Overview in Business Central - Business Central",
+        "match": "dedicated"
+      },
+      "note": "Validated and supported in English only; other languages might not work as intended.",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-customer-insights-journeys-agents-and-copilot": {
+      "summary": "AI features in Dynamics 365 Customer Insights – Journeys that let marketers work in natural language. They build journeys, define audience segments, draft and rewrite emails and recommend images, and include agents for journey creation and send-time optimization.",
+      "highlights": [
+        "Journey Creation Agent builds journey structures from a described goal, and users review them before activating.",
+        "Outreach Optimization Agent picks high-engagement send times and honors quiet times and consent.",
+        "Admins manage agents, prerequisites and limits in AI Hub under Settings."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/dynamics365/customer-insights/journeys/copilot-overview",
+        "title": "Copilot features in Customer Insights - Journeys - Dynamics 365 Customer Insights",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Introduction to AI Hub in Customer Insights – Journeys", "url": "https://learn.microsoft.com/en-us/dynamics365/customer-insights/journeys/ai-hub" },
+        { "label": "Journey Creation Agent in Customer Insights – Journeys", "url": "https://learn.microsoft.com/en-us/dynamics365/customer-insights/journeys/journey-creation-agent" }
+      ],
+      "note": "",
+      "flag": "The agents are documented on separate pages under Copilot and AI agents in Customer Insights; the overview page lists the Copilot features and links onward.",
+      "confidence": "high"
+    },
+    "p-copilot-in-customer-insights-data": {
+      "summary": "Natural-language features in Dynamics 365 Customer Insights – Data that let people explore customer data. Users ask questions about their data, get answers about product capabilities and create segments without detailed knowledge of the data schema.",
+      "highlights": [
+        "Dialog with data generates customer insights from natural-language questions.",
+        "Answers to capability questions appear right in the app.",
+        "Admin consent is required at three levels: feature access, cross-geography data flow and data sharing."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/dynamics365/customer-insights/data/copilot-overview",
+        "title": "Copilot features in Customer Insights - Data - Dynamics 365 Customer Insights",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Give consent to use Copilot in Customer Insights – Data", "url": "https://learn.microsoft.com/en-us/dynamics365/customer-insights/data/copilot-global-consent" }
+      ],
+      "note": "",
+      "flag": "The consent page says Copilot in Customer Insights - Data is limited to US and Switzerland environments and labels itself prerelease; confirm current regions.",
+      "confidence": "high"
+    },
+    "p-copilot-in-dynamics-365-commerce": {
+      "summary": "Copilot experiences in Dynamics 365 Commerce for store associates, merchandisers and e-commerce teams. They summarize customer, product and store report insights in the Store Commerce app, summarize statement posting, and generate product page content in site builder.",
+      "highlights": [
+        "Customer insights show profiles, activity timelines, icebreaker questions and recommendations to store associates.",
+        "Copilot in site builder drafts product page content for a chosen brand tone and audience.",
+        "Features such as Customer insights by Copilot are enabled in Feature management in Commerce headquarters."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/dynamics365/copilot/ai-get-started",
+        "title": "Agents, Copilot, and AI capabilities in Dynamics 365 apps - Dynamics 365",
+        "match": "related"
+      },
+      "also": [
+        { "label": "Customer insights by Copilot", "url": "https://learn.microsoft.com/en-us/dynamics365/commerce/copilot-pos-customer-insights" },
+        { "label": "Use Copilot in site builder to enrich product detail pages", "url": "https://learn.microsoft.com/en-us/dynamics365/commerce/copilot-site-builder" }
+      ],
+      "note": "Commerce Copilot features are listed in the Dynamics 365 Commerce section of the linked overview.",
+      "flag": "No single Commerce Copilot overview exists on Learn. The Dynamics 365 AI overview's Commerce section is the closest hub, and the Commerce table of contents groups Copilot pages without a landing page.",
+      "confidence": "medium"
+    },
+    "p-dynamics-365-activate": {
+      "summary": "A unified, AI-assisted implementation and migration experience for Dynamics 365. It helps customers, partners and systems integrators assess an existing business application environment, plan what to move, and run the migration, and it currently supports migration from Salesforce.",
+      "highlights": [
+        "Assessment covers data structures, configurations, customizations, processes, integrations and dependencies.",
+        "Salesforce migration runs from discovery and object mapping through schema deployment, data migration and reconciliation.",
+        "Salesforce flows, Apex code and similar automation are analyzed but not automatically converted."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/dynamics365/dynamics-365-activate/dynamics-365-activate-overview",
+        "title": "Dynamics 365 Activate overview",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Salesforce to Dynamics 365 migration overview", "url": "https://learn.microsoft.com/en-us/dynamics365/dynamics-365-activate/migrate-salesforce-to-dynamics-365-overview" }
+      ],
+      "note": "English is the only supported language.",
+      "flag": "A Partner Center announcement mentions an ERP variant of Activate, but the Learn overview documents only the Salesforce (CRM) migration experience.",
+      "confidence": "high"
+    }
+  }
+}

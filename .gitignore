@@ -1,0 +1,15 @@
+node_modules/
+
+# Generated: rebuild with `npm run build:site` and `node tools/qa.js --shots`
+site/
+build/qa/
+*.log
+
+# The source deck is sensitivity-label protected and must never be committed
+*.pptx
+*.ppt
+*.pptm
+
+# Raw extracts from the source deck
+build/deck-dump*.json
+build/icons-raw/

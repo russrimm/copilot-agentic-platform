@@ -1,0 +1,68 @@
+{
+  "items": {
+    "p-frontline-agent": {
+      "verdict": "fix",
+      "reason": "The note named the wrong section: the agent is described under Simplify frontline work with an AI Agent, while the AI-powered productivity table only links back to the same page. Chart status disagreement added to the flag.",
+      "fixes": {
+        "note": "The linked article covers Microsoft 365 for frontline workers; Frontline Agent appears in its Simplify frontline work with an AI Agent section.",
+        "flag": "Learn says Frontline Agent is rolling out in Microsoft Copilot while the chart says Available. The Set up and Prerequisites links in the AI-powered productivity table point back to the same page, so setup details could not be verified. No dedicated page found."
+      }
+    },
+    "p-microsoft-iq": {
+      "verdict": "ok",
+      "reason": "Summary matches the Microsoft IQ docs home; highlights match its Resources and Related links sections; hub match is honest because no standalone overview page exists (searched)."
+    },
+    "f-security-operations": {
+      "verdict": "fix",
+      "reason": "Summary called Sentinel the SIEM and said it is available in the Defender portal; Learn calls it a cloud-native SIEM and security platform and describes the ISOC bringing XDR, SIEM, threat intelligence, automation and AI together in the portal. Wording aligned and availability phrasing removed.",
+      "fixes": {
+        "summary": "Security operations capabilities for detecting, investigating and responding to threats. Microsoft Sentinel is a cloud-native SIEM and security platform for agentic defense, brought together with XDR, threat intelligence, automation and AI in the Microsoft Defender portal."
+      }
+    },
+    "p-customer-knowledge-management-agent": {
+      "verdict": "ok",
+      "reason": "Summary and all three highlights (including the 15-minute first-time indexing and the prerequisites) match the setup page; the classic page is a valid also link; no separate overview page exists."
+    },
+    "l4": {
+      "verdict": "ok",
+      "reason": "The Agents hub lays out no-code, low-code and pro-code build paths for the layer; both also links verified; hub match is honest."
+    },
+    "p-customer-key-and-double-key-encryption-dke-with-copilot": {
+      "verdict": "fix",
+      "reason": "The claim that Copilot can return Customer Key or BYOK content comes from the Purview Copilot article, which was not linked; added it and dropped the DKE overview (the primary page already covers DKE with Copilot). Note updated to match.",
+      "fixes": {
+        "also": [
+          {
+            "label": "Microsoft Purview for Microsoft 365 Copilot",
+            "url": "https://learn.microsoft.com/en-us/purview/ai-m365-copilot"
+          },
+          {
+            "label": "Overview of Customer Key",
+            "url": "https://learn.microsoft.com/en-us/purview/customer-key-overview"
+          }
+        ],
+        "note": "The considerations article covers DKE behavior with Copilot; Customer Key behavior is covered in the Purview for Microsoft 365 Copilot article."
+      }
+    },
+    "p-customer-conversation-harness": {
+      "verdict": "ok",
+      "reason": "Summary, highlights and the Omnichannel Admin note match the overview and Create a new agent pages; dedicated match is honest."
+    },
+    "f-power-platform": {
+      "verdict": "fix",
+      "reason": "The Dataverse MCP server claim in the summary is supported only by a page that was not linked, so it was added; other claims match the Power Platform docs hub and the licensing overview.",
+      "fixes": {
+        "also": [
+          {
+            "label": "Licensing overview for Microsoft Power Platform",
+            "url": "https://learn.microsoft.com/en-us/power-platform/admin/pricing-billing-skus"
+          },
+          {
+            "label": "Connect to Dataverse with Model Context Protocol",
+            "url": "https://learn.microsoft.com/en-us/power-apps/maker/data-platform/data-platform-mcp"
+          }
+        ]
+      }
+    }
+  }
+}

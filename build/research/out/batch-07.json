@@ -1,0 +1,654 @@
+{
+  "batch": "batch-07",
+  "items": {
+    "l4": {
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/agents/",
+        "title": "Agents hub - Start here for agentic computing at Microsoft",
+        "match": "hub"
+      },
+      "also": [
+        {
+          "label": "Copilot Studio overview",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio"
+        },
+        {
+          "label": "Choose between Agent Builder and Copilot Studio",
+          "url": "https://learn.microsoft.com/en-us/plugins/copilot-studio-experience"
+        }
+      ],
+      "note": "",
+      "flag": "Landing page chosen because it maps the no-code, low-code and pro-code build options across the layer; no dedicated overview covers every family.",
+      "confidence": "medium"
+    },
+    "f-no-code-agent-builders": {
+      "summary": "Guided, no-code ways to create and customize agents for Microsoft 365 Copilot. Members cover building agents from natural language or templates, moving SharePoint and OneDrive agents onto the same builder, and tuning template-based agents with organizational data.",
+      "highlights": [
+        "Agents that outgrow Agent Builder can be copied to Copilot Studio.",
+        "Copilot Tuning refines agents created from tunable templates in Agent Builder.",
+        "Agents built in Agent Builder don't consume the tenant's Dataverse storage entitlement."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/plugins/agent-builder",
+        "title": "Agent Builder overview",
+        "match": "related"
+      },
+      "also": [
+        {
+          "label": "Choose between Agent Builder and Copilot Studio",
+          "url": "https://learn.microsoft.com/en-us/plugins/copilot-studio-experience"
+        },
+        {
+          "label": "Microsoft Copilot Tuning overview",
+          "url": "https://learn.microsoft.com/en-us/copilot/manage/copilot-tuning-overview"
+        },
+        {
+          "label": "Upgrade agents in SharePoint and OneDrive",
+          "url": "https://learn.microsoft.com/en-us/sharepoint/upgrade-sharepoint-agents"
+        }
+      ],
+      "note": "",
+      "flag": "No Learn page covers all three members; the Agent Builder overview is used as the family anchor.",
+      "confidence": "medium"
+    },
+    "p-agent-builder": {
+      "summary": "A simple interface in Microsoft 365 Copilot for building declarative agents. Makers describe the agent in natural language, configure it manually or start from a template, then test it before they use, share or publish it.",
+      "highlights": [
+        "Knowledge sources include SharePoint, OneDrive, Teams, Outlook, public websites and Copilot connectors.",
+        "Can't author actions for external services; copy the agent to Copilot Studio for connectors and workflows.",
+        "Admins control agent access, org-wide sharing and catalog publishing, but can't disable creation separately."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/plugins/agent-builder",
+        "title": "Agent Builder overview",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Build agents in Agent Builder",
+          "url": "https://learn.microsoft.com/en-us/plugins/agent-builder-build-agents"
+        },
+        {
+          "label": "Choose between Agent Builder and Copilot Studio",
+          "url": "https://learn.microsoft.com/en-us/plugins/copilot-studio-experience"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-sharepoint-agents-move-to-agent-builder": {
+      "summary": "Agents saved as .agent files in SharePoint and OneDrive are being upgraded to the Microsoft Copilot plugins ecosystem. New agents for that content are built in Agent Builder, then edited, shared and monitored in the Copilot app and managed through Microsoft Agent 365.",
+      "highlights": [
+        "Creating an agent in Agent Builder no longer saves a .agent file in SharePoint or OneDrive.",
+        "Upgrade paths include Agent Builder, skills for repeatable site tasks, and Copilot in SharePoint.",
+        "Sharing is set in Agent Builder at the agent level, not through SharePoint site permissions."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/sharepoint/upgrade-sharepoint-agents",
+        "title": "Upgrade agents in SharePoint and OneDrive - SharePoint in Microsoft 365",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Agent Builder overview",
+          "url": "https://learn.microsoft.com/en-us/plugins/agent-builder"
+        }
+      ],
+      "note": "Only the .agent file format is retiring. Upgrade to Agent Builder, a skill or Copilot in SharePoint; .agent files stop responding after March 2027.",
+      "flag": "Learn says agents in SharePoint and OneDrive are not retired, only the .agent file format. The upgrade experience rolls out from mid-November 2026.",
+      "confidence": "high"
+    },
+    "p-microsoft-copilot-tuning-and-frontier-tuning": {
+      "summary": "Organizations can tune large language models with their own data to create task-specific agents, starting from templates in Agent Builder. Tuned agents reflect domain terminology, tone and quality standards, and tuning stays inside the Microsoft 365 trust boundary.",
+      "highlights": [
+        "Supports context tuning, tool tuning and model tuning; model tuning runs asynchronously.",
+        "Templates cover document writing, summarization, expert answers, validation, style editing and optimization.",
+        "AI admins set tuning access for all users, selected users or groups, or disable it."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/copilot/manage/copilot-tuning-overview",
+        "title": "Microsoft Copilot Tuning Overview (early access preview)",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Copilot Tuning admin guide",
+          "url": "https://learn.microsoft.com/en-us/copilot/manage/copilot-tuning-admin-guide"
+        },
+        {
+          "label": "Get started with the Microsoft Frontier Program",
+          "url": "https://learn.microsoft.com/en-us/microsoft-365/admin/manage/get-started-frontier?view=o365-worldwide"
+        }
+      ],
+      "note": "Learn documents this as Microsoft Copilot Tuning. The Frontier Program gives organizations opt-in preview access to emerging Microsoft 365 features.",
+      "flag": "No Learn page names 'Frontier Tuning'. The Copilot Tuning pages (updated April and June 2026) still say Frontier access is 'planned for April 2026'; confirm current availability.",
+      "confidence": "medium"
+    },
+    "t2": {
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/purview/ai-microsoft-purview",
+        "title": "Microsoft Purview data security and compliance protections for Microsoft 365 Copilot and other generative AI apps",
+        "match": "related"
+      },
+      "also": [
+        {
+          "label": "Protect sensitive data to get ready for AI",
+          "url": "https://learn.microsoft.com/en-us/purview/protect-sensitive-data-to-get-ready-for-ai"
+        },
+        {
+          "label": "Data, Privacy, and Security for Microsoft Copilot",
+          "url": "https://learn.microsoft.com/en-us/copilot/plan/microsoft-365-copilot-privacy"
+        }
+      ],
+      "note": "Focuses on Microsoft Purview protections for Copilot, agents and other AI apps.",
+      "flag": "Layer also covers SharePoint Advanced Management, Fabric and Power Platform data controls; no single Learn page spans all five families, so the Purview AI overview is used.",
+      "confidence": "medium"
+    },
+    "f-microsoft-purview": {
+      "summary": "Microsoft Purview brings data security, governance and compliance solutions together to help organizations govern, protect and manage data wherever it lives. The members here extend those controls to Copilot experiences, agents and other AI apps, from auditing and DLP to retention and regulatory assessments.",
+      "highlights": [
+        "AI apps are grouped as Copilot experiences and agents, enterprise AI apps, and other AI apps.",
+        "Data Security Posture Management is the front door for discovering and securing AI usage.",
+        "Managing interactions with non-Microsoft AI apps can require pay-as-you-go billing."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/purview/purview",
+        "title": "Learn about Microsoft Purview",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Purview protections for generative AI apps",
+          "url": "https://learn.microsoft.com/en-us/purview/ai-microsoft-purview"
+        }
+      ],
+      "note": "Microsoft Purview as a whole isn't retiring; only Unified Catalog and classic data governance capabilities are.",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-audit-for-copilot-and-agents": {
+      "summary": "Purview Audit records user interactions and admin activities with Microsoft Copilot, Cowork, agents and other AI applications. Each record shows who interacted, when and where, plus the files, sites or other resources accessed to generate a response.",
+      "highlights": [
+        "Captured automatically in Audit (Standard) once auditing is enabled.",
+        "An AgentId property identifies the agent, such as Copilot Studio declarative or custom engine agents.",
+        "Audit logs for non-Microsoft AI applications use pay-as-you-go billing and are retained for 180 days."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/purview/audit-copilot",
+        "title": "Audit logs for Copilot and AI applications",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Learn about auditing solutions in Microsoft Purview",
+          "url": "https://learn.microsoft.com/en-us/purview/audit-solutions-overview"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-communication-compliance-for-ai-interactions": {
+      "summary": "Communication Compliance policies analyze prompts and responses in generative AI apps to detect inappropriate or risky interactions and sharing of confidential information. Coverage includes Microsoft 365 Copilot, Copilot Studio agents, connected AI apps and other AI apps seen through browser and network activity.",
+      "highlights": [
+        "Policies can use sensitive information types, keywords and trainable classifiers.",
+        "Matching prompts and responses appear as separate entries on the Pending tab.",
+        "Detecting non-Microsoft 365 AI data requires pay-as-you-go billing; Microsoft 365 Copilot data doesn't."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/purview/communication-compliance-copilot",
+        "title": "Configure a Communication Compliance policy to detect generative AI interactions",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Learn about Communication Compliance",
+          "url": "https://learn.microsoft.com/en-us/purview/communication-compliance"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-compliance-manager-ai-regulation-assessments": {
+      "summary": "Compliance Manager offers premium regulatory templates for AI regulations, including the EU Artificial Intelligence Act, ISO/IEC 23894, ISO/IEC 42001 and the NIST AI Risk Management Framework. They help assess, implement and strengthen compliance across the generative AI apps that Purview supports.",
+      "highlights": [
+        "AI regulation templates sit under Premium AI templates and count toward purchased premium licenses.",
+        "Automatic assessments sync Foundry evaluation results into Compliance Manager for AI models and agents.",
+        "A baseline assessment for Microsoft 365 Copilot and Copilot Chat is provisioned automatically."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/purview/compliance-manager-assessments",
+        "title": "Build and manage assessments in Microsoft Purview Compliance Manager",
+        "match": "related"
+      },
+      "also": [
+        {
+          "label": "Compliance Manager regulations list",
+          "url": "https://learn.microsoft.com/en-us/purview/compliance-manager-regulations-list"
+        },
+        {
+          "label": "Microsoft Purview Compliance Manager",
+          "url": "https://learn.microsoft.com/en-us/purview/compliance-manager"
+        }
+      ],
+      "note": "AI regulation templates are covered in the Assessments for AI regulations section of this page.",
+      "flag": "No dedicated AI regulation page exists; the Assessments for AI regulations section sits on the general assessments page. Learn calls the Foundry product Azure AI Foundry there.",
+      "confidence": "medium"
+    },
+    "p-customer-key-and-double-key-encryption-dke-with-copilot": {
+      "summary": "Customer Key and Double Key Encryption let organizations control the keys that protect their data. Copilot can return content encrypted with Customer Key, but it can't access content protected by Double Key Encryption.",
+      "highlights": [
+        "Copilot and agents can't access content protected by Double Key Encryption.",
+        "Content encrypted with Customer Key or your own root key (BYOK) can be returned by Copilot.",
+        "A data encryption policy for multiple Microsoft 365 workloads can cover Microsoft 365 Copilot interactions."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/purview/ai-m365-copilot-considerations",
+        "title": "Considerations for Microsoft Purview to manage Microsoft 365 Copilot and Channel Agent in Teams for security and compliance",
+        "match": "related"
+      },
+      "also": [
+        {
+          "label": "Microsoft Purview for Microsoft 365 Copilot",
+          "url": "https://learn.microsoft.com/en-us/purview/ai-m365-copilot"
+        },
+        {
+          "label": "Overview of Customer Key",
+          "url": "https://learn.microsoft.com/en-us/purview/customer-key-overview"
+        }
+      ],
+      "note": "The considerations article covers DKE behavior with Copilot; Customer Key behavior is covered in the Purview for Microsoft 365 Copilot article.",
+      "flag": "No single Learn page covers both topics with Copilot. DKE facts come from the considerations article; Customer Key facts come from the Customer Key overview and the Purview AI protections overview.",
+      "confidence": "medium"
+    },
+    "p-data-loss-prevention-for-microsoft-365-copilot-copilot-chat-and-cowork": {
+      "summary": "Purview Data Loss Prevention policies can restrict how Microsoft 365 Copilot, Copilot Chat and Cowork handle sensitive content. Policies block sensitive prompts, stop sensitive data from reaching web search, and keep labeled files and emails from being processed.",
+      "highlights": [
+        "Create policies in the Purview portal using the Microsoft Copilot, Copilot Chat, and Copilot Cowork location.",
+        "One rule can't combine sensitive info type and sensitivity label conditions; use separate rules.",
+        "Roles such as Purview Data Security AI Admin can create or edit these policies."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/purview/dlp-microsoft365-copilot-location-learn-about",
+        "title": "Microsoft Purview DLP for Microsoft 365 Copilot and Cowork",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Learn about data loss prevention",
+          "url": "https://learn.microsoft.com/en-us/purview/dlp-learn-about-dlp"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-data-security-for-local-ai-agents-on-windows": {
+      "summary": "Local AI agents run on a device with user-level permissions and can access files, tools and services there. Microsoft Purview data security for local agents on Windows focuses on the sensitive data those agents can reach on the endpoint.",
+      "highlights": [
+        "Endpoint DLP monitors and protects sensitive items on onboarded Windows devices.",
+        "Defender for Endpoint can discover local AI agents and their configured MCP servers on onboarded devices."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/defender-endpoint/local-agent-discovery-overview",
+        "title": "Local AI agent discovery with Microsoft Defender for Endpoint - Microsoft Defender for Endpoint",
+        "match": "related"
+      },
+      "also": [
+        {
+          "label": "Learn about Endpoint data loss prevention",
+          "url": "https://learn.microsoft.com/en-us/purview/endpoint-dlp-learn-about"
+        },
+        {
+          "label": "Purview data security and compliance for AI agents",
+          "url": "https://learn.microsoft.com/en-us/purview/ai-agents"
+        }
+      ],
+      "note": "Closest Learn page on local AI agents is from Defender for Endpoint; Purview endpoint protection is in the Endpoint DLP article.",
+      "flag": "No Learn page found for Purview data security of local AI agents on Windows after several searches (Purview, Defender, Windows 365 for Agents, What's new). Summary uses the Defender local agent page, the Endpoint DLP article and the item name.",
+      "confidence": "low"
+    },
+    "p-data-security-investigations": {
+      "summary": "Data Security Investigations helps cybersecurity teams use generative AI to analyze and respond to data security incidents, risky insiders and data breaches. Analysts search for impacted data, examine it for risks such as compromised credentials, and collaborate with stakeholders on remediation.",
+      "highlights": [
+        "AI capabilities include vector search, categorization and examination of impacted data.",
+        "Investigations can start from Defender XDR incidents and Insider Risk Management cases.",
+        "Analysts can also proactively assess high-value data sources for risk."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/purview/data-security-investigations",
+        "title": "Learn about Data Security Investigations",
+        "match": "dedicated"
+      },
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-data-security-posture-management-dspm": {
+      "summary": "Data Security Posture Management helps organizations discover, protect and investigate sensitive data risks across their digital estate, for both traditional apps and AI apps and agents. It consolidates insights from DLP, Insider Risk Management, information protection and Data Security Investigations.",
+      "highlights": [
+        "Security objective cards, such as preventing data exposure in Copilot interactions, guide end-to-end workflows.",
+        "Coverage extends to third-party platforms such as Google Cloud Platform, Snowflake and Databricks.",
+        "AI observability tracks agent activity such as oversharing, exfiltration and unusual access patterns."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/purview/data-security-posture-management-learn-about",
+        "title": "Learn about Microsoft Purview Data Security Posture Management (DSPM)",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Data Security Posture Management for AI (classic)",
+          "url": "https://learn.microsoft.com/en-us/purview/dspm-for-ai"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-ediscovery-and-data-lifecycle-management-for-ai": {
+      "summary": "Retention policies in Data Lifecycle Management can retain or delete prompts and responses from Microsoft 365 Copilot, Copilot Studio and other AI apps, and eDiscovery can search and, when needed, delete that AI activity data.",
+      "highlights": [
+        "Retention locations include Microsoft Copilot experiences, enterprise AI apps and other AI apps.",
+        "A Litigation Hold, another retention policy or an eDiscovery hold suspends permanent deletion of AI messages.",
+        "Search-and-delete needs the Search And Purge role and removes at most 10 items per mailbox at once."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/purview/retention-policies-copilot",
+        "title": "Learn about retention for Copilot and AI apps",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Search for and delete AI application data in eDiscovery",
+          "url": "https://learn.microsoft.com/en-us/purview/edisc-search-copilot-data"
+        }
+      ],
+      "note": "Retention is covered on the main page; eDiscovery search and deletion is in the linked article.",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-endpoint-and-network-dlp-for-third-party-ai": {
+      "summary": "Purview Data Loss Prevention can warn or block users from sharing sensitive information with third-party generative AI sites such as ChatGPT, Google Gemini and DeepSeek. Endpoint DLP applies on onboarded Windows devices, while network data security detects sensitive data at the network layer.",
+      "highlights": [
+        "Most capabilities need the Purview browser extension and devices onboarded to Microsoft Purview.",
+        "Network data security integrates with Microsoft Entra Global Secure Access and non-Microsoft SASE or secure browser solutions.",
+        "Managing these AI interactions with Purview requires pay-as-you-go billing."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/purview/ai-other-apps",
+        "title": "Use Microsoft Purview to manage data security & compliance for other AI apps",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Learn about Microsoft Purview Network Data Security",
+          "url": "https://learn.microsoft.com/en-us/purview/dlp-network-data-security-learn"
+        },
+        {
+          "label": "Learn about Endpoint data loss prevention",
+          "url": "https://learn.microsoft.com/en-us/purview/endpoint-dlp-learn-about"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-information-barriers-with-copilot-and-agents": {
+      "summary": "Information Barriers policies restrict two-way communication and collaboration between groups of users in Teams, SharePoint and OneDrive to avoid conflicts of interest. SharePoint guidance describes how tenant-wide search and Copilot results behave under site segments and Information Barriers modes.",
+      "highlights": [
+        "Only two-way restrictions are supported; one-way scenarios aren't.",
+        "Content users could already access can still appear in Copilot results, but opening it can be denied.",
+        "Information Barriers aren't supported for Channel Agent in Teams, which can return content that crosses barriers."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/purview/information-barriers",
+        "title": "Learn about Information Barriers",
+        "match": "related"
+      },
+      "also": [
+        {
+          "label": "Use Information Barriers with SharePoint",
+          "url": "https://learn.microsoft.com/en-us/purview/information-barriers-sharepoint"
+        },
+        {
+          "label": "Purview considerations for Microsoft 365 Copilot and Channel Agent",
+          "url": "https://learn.microsoft.com/en-us/purview/ai-m365-copilot-considerations"
+        }
+      ],
+      "note": "Copilot behavior is described in Use Information Barriers with SharePoint; Channel Agent limits are in the Copilot considerations article.",
+      "flag": "No Learn page covers Information Barriers with Copilot and agents as a topic; assembled from the IB overview, the SharePoint IB page (Copilot experience section) and the Copilot considerations article.",
+      "confidence": "medium"
+    },
+    "p-insider-risk-management-for-ai-and-agents": {
+      "summary": "Insider Risk Management monitors AI agent activity and risky AI usage to surface behaviors that could lead to data exposure or compliance violations. The default Risky Agents policy detects risky prompts, agents generating sensitive responses, agents accessing sensitive data and accessing risky websites.",
+      "highlights": [
+        "Supported agents include Copilot Studio agents and Microsoft Foundry agents.",
+        "The Risky AI usage template needs a browser extension on user devices.",
+        "Agent risk is shared with Data Security Posture Management for AI and the Microsoft 365 admin center."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/purview/insider-risk-management-monitoring-agents",
+        "title": "Monitoring agents with Insider Risk Management",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Insider Risk Management policy templates",
+          "url": "https://learn.microsoft.com/en-us/purview/insider-risk-management-policy-templates"
+        }
+      ],
+      "note": "",
+      "flag": "The agent policy page covers the agents half; the Risky AI usage template is on the policy templates page.",
+      "confidence": "high"
+    },
+    "p-microsoft-purview-data-map": {
+      "summary": "The foundation for data discovery and data governance in Microsoft Purview, the Data Map captures metadata about data in analytics, SaaS and operational systems across hybrid, on-premises and multicloud environments. Built-in scanning and classification keep it up to date.",
+      "highlights": [
+        "Each account's Data Map starts at one capacity unit and autoscales up to 10.",
+        "A capacity unit includes 25 operations per second and 10 GB of metadata storage.",
+        "Admins can view storage and throughput metrics and set alerts in the Azure portal."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/purview/data-map",
+        "title": "Microsoft Purview Data Map overview",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Learn about data governance with Microsoft Purview",
+          "url": "https://learn.microsoft.com/en-us/purview/data-governance-overview"
+        }
+      ],
+      "note": "Purview data governance, including the Data Map, is being retired as Microsoft consolidates it in Microsoft Fabric. Maintenance mode continues through November 12, 2027.",
+      "flag": "The retirement announcement is an aka.ms link (off Learn), so it is not linked. Learn states Microsoft Purview as a whole is not being retired.",
+      "confidence": "high"
+    },
+    "p-microsoft-purview-dlp-policies-for-fabric-and-power-bi": {
+      "summary": "Purview Data Loss Prevention policies for Fabric and Power BI detect sensitive information in supported items such as semantic models, lakehouses and SQL databases. When a policy matches, it can show policy tips, raise alerts, send email or restrict access to the item.",
+      "highlights": [
+        "Policies evaluate semantic models on publish, republish and refresh, and Fabric items when their data changes.",
+        "Define policies in the Purview portal with sensitivity label and sensitive info type conditions.",
+        "DLP evaluation workloads affect capacity consumption."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/purview/dlp-powerbi-get-started",
+        "title": "Get started with DLP for Fabric and Power BI",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Use Microsoft Purview to protect Microsoft Fabric",
+          "url": "https://learn.microsoft.com/en-us/fabric/governance/microsoft-purview-fabric"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-microsoft-purview-for-copilot-studio-agents": {
+      "summary": "AI interactions with agents built in Microsoft Copilot Studio can be protected and governed with Microsoft Purview. Supported capabilities include DSPM, auditing, data classification, sensitivity labels, DLP, Insider Risk Management, Communication Compliance, eDiscovery, retention and Compliance Manager.",
+      "highlights": [
+        "Managing interactions for agents published to non-Microsoft channels requires pay-as-you-go billing.",
+        "DSPM for AI offers one-click policies to detect risky interactions and unethical behavior.",
+        "Encryption applied without sensitivity labels isn't supported for these interactions."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/purview/ai-copilot-studio",
+        "title": "Use Microsoft Purview to manage data security & compliance for Microsoft Copilot Studio",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Security and governance in Copilot Studio",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/security-and-governance"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-microsoft-purview-for-microsoft-agent-365": {
+      "summary": "Microsoft Agent 365 agent instances can be covered by Microsoft Purview data security and compliance controls. New instances are automatically enabled for audit and sensitive data classification and included in Compliance Manager assessments for AI regulations.",
+      "highlights": [
+        "Other capabilities apply when you include the agent instance in policies as you would a user.",
+        "Audit covers agent-to-human, human-to-agent, agent-to-tools and agent-to-agent interactions.",
+        "DSPM AI observability shows active agent instances and their potential risks."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/purview/ai-agent-365",
+        "title": "Use Microsoft Purview to manage data security & compliance for Microsoft Agent 365",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Microsoft Agent 365 overview",
+          "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/overview"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-microsoft-purview-for-microsoft-foundry": {
+      "summary": "Apps and agents that use Microsoft Foundry can have their AI interactions secured and governed with Microsoft Purview, from auditing and DLP to Insider Risk Management, retention and Compliance Manager assessments.",
+      "highlights": [
+        "Enable Purview Data Security in the Foundry Control Plane or in Defender for Cloud first.",
+        "Policies for Foundry interactions need pay-as-you-go billing, while Audit includes Foundry data in the Purview license.",
+        "One-click DSPM for AI policies can capture interactions for enterprise AI apps."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/purview/ai-azure-foundry",
+        "title": "Use Microsoft Purview to manage data security & compliance for Microsoft Foundry",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Develop secure and compliant Foundry or custom AI apps",
+          "url": "https://learn.microsoft.com/en-us/purview/developer/secure-ai-with-purview"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-microsoft-purview-unified-catalog": {
+      "summary": "Unified Catalog is the Microsoft Purview data governance experience for exploring data organized by governance domains and subscribing to data products. It adds glossary terms, critical data elements, data quality rules and health controls, plus self-service access requests and an AI-powered copilot for search.",
+      "highlights": [
+        "Governance domains organize data by business concepts such as Marketing or Finance.",
+        "Data products group related data assets, such as tables, files and Power BI reports.",
+        "Health controls and data quality rules track governance progress across the data estate."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/purview/unified-catalog",
+        "title": "Learn about Microsoft Purview Unified Catalog",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Learn about data governance with Microsoft Purview",
+          "url": "https://learn.microsoft.com/en-us/purview/data-governance-overview"
+        }
+      ],
+      "note": "Purview data governance, including Unified Catalog, is being retired as Microsoft consolidates it in Microsoft Fabric. Maintenance mode continues through November 12, 2027.",
+      "flag": "The retirement announcement is an aka.ms link (off Learn), so it is not linked. Learn states Microsoft Purview as a whole is not being retired.",
+      "confidence": "high"
+    },
+    "p-purview-apis-and-sdk-for-custom-agents": {
+      "summary": "Developers can integrate custom AI apps and agents with Microsoft Purview through Purview APIs in Microsoft Graph or the Purview SDK for Agent Framework. Apps can enforce DLP policies at runtime, honor sensitivity labels and send prompts and responses for audit and compliance.",
+      "highlights": [
+        "Compute protection scopes and Process content APIs check content against Purview policies at runtime.",
+        "In Agent Framework, Purview policy middleware intercepts prompts and responses to enforce DLP policies.",
+        "Foundry apps can use native Purview integration, which admins turn on per Azure subscription."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/purview/developer/secure-ai-with-purview",
+        "title": "Develop and deploy secure and compliant Microsoft Foundry or custom AI apps - purview-sdk",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Overview of Microsoft Purview APIs",
+          "url": "https://learn.microsoft.com/en-us/purview/developer/microsoft-purview-sdk-documentation-overview"
+        },
+        {
+          "label": "Purview integration with Agent Framework",
+          "url": "https://learn.microsoft.com/en-us/agent-framework/integrations/by-component/middleware/purview"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-security-copilot-agents-in-purview": {
+      "summary": "Security Copilot agents in Microsoft Purview are AI-powered processes for role-based tasks. Triage agents prioritize DLP and Insider Risk Management alerts and explain their reasoning, while posture agents help discover sensitive data and exposed credentials.",
+      "highlights": [
+        "Purview agents run on Security Compute Units, which your organization must provision.",
+        "Triage agents run as the administrator who enabled them, and authentication expires after 90 days.",
+        "The Data Security Investigations posture agent scans Microsoft 365 data locations for exposed credentials."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/purview/copilot-in-purview-agents-overview",
+        "title": "Security Copilot Agents in Microsoft Purview overview",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Security Copilot agents in Microsoft Purview",
+          "url": "https://learn.microsoft.com/en-us/purview/copilot-in-purview-agents"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-sensitivity-labels-and-information-protection-with-copilot": {
+      "summary": "Microsoft 365 Copilot, Copilot Chat and agents recognize the sensitivity labels that organizations apply with Microsoft Purview Information Protection, adding a layer of protection. For encrypted content, they return data only when the user has the EXTRACT usage right.",
+      "highlights": [
+        "Enable sensitivity labels for SharePoint and OneDrive; otherwise Copilot reaches encrypted files only in Windows Office apps.",
+        "Copilot Chat shows the highest-priority label across referenced items, and new content inherits it where supported.",
+        "Labels on containers such as Teams and SharePoint sites aren't inherited by the items inside them."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/purview/sensitivity-labels",
+        "title": "Learn about sensitivity labels",
+        "match": "related"
+      },
+      "also": [
+        {
+          "label": "Purview considerations for Microsoft 365 Copilot and Channel Agent",
+          "url": "https://learn.microsoft.com/en-us/purview/ai-m365-copilot-considerations"
+        },
+        {
+          "label": "Use Purview to manage data security and compliance for Copilot",
+          "url": "https://learn.microsoft.com/en-us/purview/ai-m365-copilot"
+        }
+      ],
+      "note": "Copilot behavior is described in the Sensitivity labels for Microsoft 365 Copilot and Copilot Chat section.",
+      "flag": "No page is dedicated to sensitivity labels with Copilot; the labels overview has a short Copilot section and the Copilot considerations article has the detail.",
+      "confidence": "medium"
+    }
+  }
+}

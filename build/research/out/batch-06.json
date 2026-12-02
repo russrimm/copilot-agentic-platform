@@ -1,0 +1,623 @@
+{
+  "batch": "batch-06",
+  "items": {
+    "f-dynamics-365-and-business-agents": {
+      "summary": "AI agents, plugins and Copilot experiences for business applications. Members cover Dynamics 365 sales, service, finance, supply chain, marketing and commerce scenarios, plus Salesforce, contact center and migration offerings.",
+      "highlights": [
+        "Dynamics 365 combines AI agents, Copilot experiences and built-in AI across ERP and CRM apps.",
+        "Sales, Customer Service and Customer Insights inherit Copilot features from model-driven apps on Dataverse.",
+        "Dynamics 365 plugins for Cowork connect to a Power Platform environment that users select."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/dynamics365/copilot/ai-get-started",
+        "title": "Agents, Copilot, and AI capabilities in Dynamics 365 apps - Dynamics 365",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Available plugins for Copilot Cowork",
+          "url": "https://learn.microsoft.com/en-us/copilot/cowork/cowork-available-plugins"
+        },
+        {
+          "label": "Business Applications in Work IQ",
+          "url": "https://learn.microsoft.com/en-us/power-apps/maker/data-platform/business-applications-work-iq"
+        }
+      ],
+      "note": "",
+      "flag": "Learn page covers the Dynamics 365 members; Salesforce, Finance and Legal plugins, Contact Center Intelligence and Activate are documented on separate pages.",
+      "confidence": "medium"
+    },
+    "p-finance-and-legal-plugins-and-skills": {
+      "summary": "Role-based plugins that add finance and legal skills to Copilot Cowork. Finance for Cowork supports close and planning cycles, audit evidence and financial models, while Legal for Cowork helps understand, summarize, draft, redline and review legal documents.",
+      "highlights": [
+        "Users add each plugin from the Plugins page in Cowork, and its skills then become available.",
+        "Admins manage plugin availability in the Microsoft 365 admin center on the Agent Tools page.",
+        "A legal plugin for Copilot in Word is managed separately through a Microsoft 365 Apps policy."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/copilot/cowork/cowork-available-plugins",
+        "title": "Available plugins for Copilot Cowork",
+        "match": "related"
+      },
+      "also": [
+        {
+          "label": "Manage Copilot for legal (Microsoft 365 admin)",
+          "url": "https://learn.microsoft.com/en-us/microsoft-365/admin/manage/manage-copilot-for-legal?view=o365-worldwide"
+        }
+      ],
+      "note": "Finance for Cowork is separate from the Dynamics 365 ERP plugin and doesn't itself connect Cowork to an ERP system.",
+      "flag": "Interpreted as the Finance for Cowork and Legal for Cowork role-based plugins. No standalone Learn page exists, so the Cowork plugin catalog is linked as related.",
+      "confidence": "medium"
+    },
+    "p-salesforce-in-copilot": {
+      "summary": "A Microsoft and Salesforce integration that brings live Salesforce CRM data and Salesforce-built skills into Microsoft 365 Copilot. Users work with accounts, deals and pipelines in natural language, and Salesforce permissions continue to govern what each person can see.",
+      "highlights": [
+        "Works in Copilot Chat and Cowork, retrieving Salesforce data at query time without indexing it.",
+        "Skills cover account planning, pipeline reviews, renewal analysis and outreach drafts.",
+        "Admins create the connector in the Microsoft 365 admin center using a Salesforce External Client App."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/salesforce-admin-published-federated-connector",
+        "title": "Salesforce connector (preview) - Copilotforce - Microsoft 365 Copilot connectors",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Federated connectors overview",
+          "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview"
+        }
+      ],
+      "note": "Learn documents this as the Salesforce connector, also known as Copilotforce.",
+      "flag": "Chart name maps to the Salesforce federated connector (Copilotforce) and its skills. The name 'Salesforce in Copilot' appears in the Partner Center November 2026 announcement, not on this Learn page.",
+      "confidence": "high"
+    },
+    "p-microsoft-contact-center-intelligence-cci": {
+      "summary": "An intelligent layer for contact centers that adds purpose-built AI agents, quality assurance, authentication and operational insights. It works with Dynamics 365 Contact Center and non-Microsoft contact center as a service platforms, complementing existing telephony, routing and queues.",
+      "highlights": [
+        "Self-service agents such as Customer Assist Agent handle interactions across voice and digital channels.",
+        "Biometric authentication combines identity evidence, voice biometrics, fraud signals and multifactor authentication.",
+        "AI-assisted quality assurance evaluates interactions, flags compliance risk and surfaces coaching opportunities."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/contact-center-intelligence/implement/overview-contact-center-intelligence",
+        "title": "Overview of Microsoft Contact Center Intelligence",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Microsoft Contact Center Intelligence documentation",
+          "url": "https://learn.microsoft.com/en-us/contact-center-intelligence/"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-sales-qualification-agent": {
+      "summary": "An AI agent in Dynamics 365 Sales that automates lead qualification. It researches inbound leads, checks fit against a target customer profile, drafts or sends outreach emails, and hands promising leads to sellers while supervisors monitor its work.",
+      "highlights": [
+        "Research-only mode drafts outreach for sellers; Research and engage mode also sends emails and follows up.",
+        "Engage mode applies BANT criteria and purchase intent to decide which leads reach sellers.",
+        "Uses tenant capacity that can be prepaid or pay-as-you-go."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/dynamics365/sales/sales-qualification-agent",
+        "title": "Sales Qualification Agent overview",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Set up and configure the Sales Qualification Agent",
+          "url": "https://learn.microsoft.com/en-us/dynamics365/sales/configure-sales-qualification-agent"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-sales-development-agent": {
+      "summary": "AI agent that automates sales outreach and prospect management within Microsoft Teams. It helps sales teams scale prospecting while keeping communication personalized, and it runs as a template agent in Microsoft Agent 365.",
+      "highlights": [
+        "Generates outreach and replies in 22 languages and can follow a prospect who switches languages.",
+        "Users share prospect lists as CSV or Excel files in a one-on-one Teams chat.",
+        "Simulation-based conversation testing validates behavior before live deployment."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/dynamics365/sales/sales-dev-agent/sales-development-agent-overview",
+        "title": "Sales Development agent overview (preview)",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Use and collaborate with agents in Agent 365",
+          "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/use"
+        }
+      ],
+      "note": "",
+      "flag": "The Agent 365 page says the agent is part of the Frontier program, while the Sales Development agent overview says Targeted release. The Sales Close Agent page directs customers to this agent.",
+      "confidence": "high"
+    },
+    "p-other-dynamics-365-sales-agents": {
+      "summary": "Additional AI agents in Dynamics 365 Sales that help sellers work opportunities and answer data questions. They include Sales Opportunity Agent, Sales Research Agent and Recommended Actions Agent, plus AI-powered data enrichment for sales records.",
+      "highlights": [
+        "Sales Opportunity Agent combines CRM, email, meeting and web research to flag deal risks.",
+        "Sales Research Agent answers questions across Sales data, Fabric Lakehouse and uploaded files.",
+        "Recommended Actions Agent ranks actions from several agents into one prioritized list for sellers."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/dynamics365/sales/ai-agent-overview",
+        "title": "AI agents in Dynamics 365 Sales",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Sales Opportunity Agent overview",
+          "url": "https://learn.microsoft.com/en-us/dynamics365/sales/sales-opportunity-agent"
+        },
+        {
+          "label": "Sales Research Agent overview",
+          "url": "https://learn.microsoft.com/en-us/dynamics365/sales/sales-research-agent"
+        }
+      ],
+      "note": "Learn says Sales Close Agent can't be created from September 30, 2026 and existing instances are removed October 30, 2026; use Sales Development agent.",
+      "flag": "Sales Close Agent was dropped from the summary because Learn says existing instances are removed October 30, 2026, although the AI agents overview still lists it. Confirm which agents the chart means by 'Other'.",
+      "confidence": "medium"
+    },
+    "p-dynamics-365-sales-plugin-for-copilot-cowork": {
+      "summary": "Plugin that connects Copilot Cowork to Dynamics 365 Sales data. Cowork plans multistep sales tasks, such as meeting preparation, deal catch-up and pipeline review, by combining CRM records with Microsoft 365 context like email, meetings and collaboration activity.",
+      "highlights": [
+        "Cowork asks for confirmation before updating records, sending emails or creating tasks.",
+        "Users need a Sales Enterprise or Sales Premium license; admins enable the Dataverse MCP server.",
+        "Skills include forecast rollup, deal desk, stage advance readiness and CRM data hygiene."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/dynamics365/sales/use-copilot-cowork-sales-skills",
+        "title": "Use sales skills in Copilot Cowork",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Available plugins for Copilot Cowork",
+          "url": "https://learn.microsoft.com/en-us/copilot/cowork/cowork-available-plugins"
+        },
+        {
+          "label": "Dynamics 365 Sales Model Context Protocol overview",
+          "url": "https://learn.microsoft.com/en-us/dynamics365/sales/model-context-protocol-sales-overview"
+        }
+      ],
+      "note": "Sales for Cowork is a separate plugin that offers CRM-agnostic sales skills.",
+      "flag": "Learn documents the plugin for Copilot Cowork; the chart's 'Copilot / Cowork' wording is not mirrored on Learn.",
+      "confidence": "high"
+    },
+    "p-case-management-agent": {
+      "summary": "Automation for the case lifecycle in Dynamics 365 Customer Service. The agent creates cases from conversations, updates case fields, drafts or sends resolution emails, and can follow up and close cases, depending on the automation level that admins configure.",
+      "highlights": [
+        "Autonomous case creation works from chat, digital messaging and incoming voice conversations.",
+        "Resolution runs semi-autonomously with human review or fully autonomously, based on configuration.",
+        "Users with permission can open audit history to review fields the agent updated."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/case-management-global-settings",
+        "title": "Configure global settings for Case Management Agent",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Use Case Management Agent to create and update cases",
+          "url": "https://learn.microsoft.com/en-us/dynamics365/customer-service/use/use-case-creation-agent"
+        },
+        {
+          "label": "Create rollout plans to manage AI agents",
+          "url": "https://learn.microsoft.com/en-us/dynamics365/contact-center/administer/create-rollout-plans"
+        }
+      ],
+      "note": "",
+      "flag": "Learn has no single overview page for this agent; the admin configuration page is used because it summarizes all capabilities.",
+      "confidence": "high"
+    },
+    "p-customer-intent-agent": {
+      "summary": "A Dynamics 365 agent that uses generative AI to discover customer intents from past service interactions and build an intent library. Representatives and self-service agents use the intents to understand needs, ask follow-up questions and suggest solutions.",
+      "highlights": [
+        "Admins turn it on and manage intents and lines of business in Copilot Service admin center.",
+        "Intents also support voice agents and intent-driven routing of conversations.",
+        "Prerequisites include a pay-as-you-go plan and the Intent Manager and CSR Manager roles."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/dynamics365/contact-center/administer/overview-customer-intent-agent",
+        "title": "Overview of Customer Intent Agent",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Manage Customer Intent Agent",
+          "url": "https://learn.microsoft.com/en-us/dynamics365/contact-center/administer/manage-customer-intent-agent"
+        },
+        {
+          "label": "Use intent-based suggestions",
+          "url": "https://learn.microsoft.com/en-us/dynamics365/contact-center/use/use-intent-suggestions"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-customer-knowledge-management-agent": {
+      "summary": "Knowledge creation and maintenance for Dynamics 365 Customer Service. The agent drafts articles from cases, conversations and other supported data sources, and admins define automation plans, scope fields and article defaults that control how drafts are generated.",
+      "highlights": [
+        "First-time enablement indexes the knowledge base, which takes about 15 minutes.",
+        "Prerequisites include configured knowledge management, pay-as-you-go billing and Dataverse and Copilot Studio flow connections.",
+        "AI-assisted authoring and a default compliance state for created articles are configurable."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/set-up-customer-knowledge-management-agent",
+        "title": "Set up Customer Knowledge Management Agent",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Manage Customer Knowledge Management Agent (classic experience)",
+          "url": "https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/admin-km-agent"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-quality-evaluation-agent": {
+      "summary": "An AI agent that scores customer service interactions against a supervisor-defined evaluation framework. It evaluates cases, conversations and emails, generates summaries and recommended actions, and gives supervisors consistent, scalable visibility into quality trends.",
+      "highlights": [
+        "The framework combines evaluation criteria, evaluation plans and the resulting evaluations.",
+        "On-demand evaluation assesses cases, conversations and emails without an evaluation plan.",
+        "Setup assigns Quality Manager, Quality Evaluator and Quality Administrator roles and configures Copilot credits."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/dynamics365/contact-center/administer/manage-quality-evaluation-agent",
+        "title": "Manage quality evaluation",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Overview of Quality Management",
+          "url": "https://learn.microsoft.com/en-us/dynamics365/contact-center/use/overview-quality-management"
+        }
+      ],
+      "note": "Learn's setup article calls the capability quality evaluation. Evaluations aren't intended for decisions that affect employment, such as compensation, rewards or seniority.",
+      "flag": "The Learn page is titled 'Manage quality evaluation'. The agent name appears on the Overview of Quality Management page and in the Dynamics 365 AI overview.",
+      "confidence": "high"
+    },
+    "p-dynamics-365-contact-center-ai-agents-and-copilot": {
+      "summary": "A Copilot-first contact center product that works with the customer relationship management (CRM) system you choose. It adds AI and autonomous service agents, intent discovery, quality evaluation and Copilot assistance across voice and digital channels.",
+      "highlights": [
+        "Copilot summarizes conversations, drafts responses and emails, and surfaces relevant knowledge for representatives.",
+        "Rollout manager helps admins adopt autonomous AI agents in phased, controlled rollout plans.",
+        "Admins enable Copilot features for representatives through experience profiles in Copilot Service admin center."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/dynamics365/contact-center/implement/overview-contact-center",
+        "title": "Dynamics 365 Contact Center overview",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Configure Copilot features",
+          "url": "https://learn.microsoft.com/en-us/dynamics365/contact-center/administer/configure-copilot-features"
+        },
+        {
+          "label": "Create rollout plans to manage AI agents",
+          "url": "https://learn.microsoft.com/en-us/dynamics365/contact-center/administer/create-rollout-plans"
+        }
+      ],
+      "note": "",
+      "flag": "The overview page covers the whole product; the AI agent and Copilot details are spread across several Contact Center articles.",
+      "confidence": "medium"
+    },
+    "p-dynamics-365-customer-service-plugin-for-copilot-cowork": {
+      "summary": "Plugin that lets users delegate end-to-end case workflows to Copilot Cowork, grounded in Dynamics 365 Customer Service data. It helps investigate issues, surface the right records, draft replies and coordinate next steps, with checkpoints before anything is committed.",
+      "highlights": [
+        "Users pick the Customer Service environment from the Service plugin settings in Cowork.",
+        "Skills are delivered through the Service app, which admins install and assign to users.",
+        "Cowork works within each user's existing Dynamics 365 and Microsoft 365 permissions."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/dynamics365/customer-service/use/use-copilot-cowork-service-skills",
+        "title": "Use Dynamics 365 Customer Service skills in Copilot Cowork",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Available plugins for Copilot Cowork",
+          "url": "https://learn.microsoft.com/en-us/copilot/cowork/cowork-available-plugins"
+        },
+        {
+          "label": "Overview of Dynamics 365 Customer Service MCP tools",
+          "url": "https://learn.microsoft.com/en-us/dynamics365/customer-service/develop/mcp-tools-overview"
+        }
+      ],
+      "note": "Service for Cowork is a separate role-based plugin, not the Dynamics 365 Customer Service plugin.",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-scheduling-operations-agent": {
+      "summary": "An agent in Dynamics 365 Field Service that optimizes schedules for one or more technicians at once. Dispatchers use it to handle cancellations, delays, backlogs and inefficient routes through interactive or batch runs, and can review suggested schedules before applying them.",
+      "highlights": [
+        "Interactive runs cover up to five resources picked from the schedule board, a list or Copilot.",
+        "Batch runs use a scope, goal and plan, on demand or on a recurring schedule.",
+        "Respects technician working hours and breaks, and never moves bookings marked Do Not Move."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/dynamics365/field-service/soa-overview",
+        "title": "Scheduling Operations Agent overview (preview) - Dynamics 365 Field Service",
+        "match": "dedicated"
+      },
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-field-service-capabilities-in-service-agent": {
+      "summary": "Service Agent helps technicians, dispatchers and service managers work with Dynamics 365 Field Service through conversation. Users review schedules, prepare for jobs, record completed work and coordinate service visits without opening each record separately.",
+      "highlights": [
+        "Technicians can plan the day, open a work order and review asset and customer history.",
+        "Described work becomes a change plan that users review and confirm before records update.",
+        "Model Context Protocol tools run with the signed-in user's Dataverse permissions."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/dynamics365/field-service/service-agent-overview",
+        "title": "Field Service capabilities in Service Agent (preview) - Dynamics 365 Field Service",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "How MCP tools support Field Service scenarios",
+          "url": "https://learn.microsoft.com/en-us/dynamics365/field-service/service-agent-mcp-tools-overview"
+        },
+        {
+          "label": "Overview of Service Agent",
+          "url": "https://learn.microsoft.com/en-us/dynamics365/customer-service/use/service-agent-overview"
+        }
+      ],
+      "note": "Field Service and Customer Service capabilities use the same Service Agent.",
+      "flag": "Learn says Field Service capabilities need public preview enrollment, separate from other Service Agent offerings.",
+      "confidence": "high"
+    },
+    "p-account-reconciliation-agent": {
+      "summary": "An agent in Dynamics 365 Finance that makes subledger-to-general-ledger reconciliation proactive instead of reactive. It evaluates exceptions in the Account reconciliation workspace, recommends actions such as creating a journal entry, and logs every exception's history.",
+      "highlights": [
+        "Admins enable the feature in Feature management, then the Account reconciliation template under Agents.",
+        "Setup defines participating modules, a start date, exception limits and optional alerts.",
+        "Agent activity appears in the Activity pane and on the Account reconciliation workspace card."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/dynamics365/finance/general-ledger/acct-rec-agent",
+        "title": "Account Reconciliation Agent (production ready preview) - Finance | Dynamics 365",
+        "match": "dedicated"
+      },
+      "note": "",
+      "flag": "Learn page is labeled prerelease documentation.",
+      "confidence": "high"
+    },
+    "p-financial-reconciliation-agent": {
+      "summary": "A Finance Agent capability in Microsoft 365 Excel that reconciles two data sets held as tables in a workbook. AI suggests matching rules, and a report categorizes matched and unmatched transactions with a generative AI summary of discrepancies.",
+      "highlights": [
+        "Runs assistively while a user reconciles, or autonomously once a template exists.",
+        "Suggests key and monetary column mappings that users can accept, regenerate or customize.",
+        "Users open it from the Finance Agent sidecar in Excel."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/copilot/finance/reconcile/reconcile-overview",
+        "title": "Reconciliation in Excel",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Welcome to Finance Agent",
+          "url": "https://learn.microsoft.com/en-us/copilot/finance/welcome"
+        },
+        {
+          "label": "Reconcile data with the Financial Reconciliation agent",
+          "url": "https://learn.microsoft.com/en-us/copilot/finance/reconcile/reconcile-data"
+        }
+      ],
+      "note": "",
+      "flag": "Finance Agent docs live under /copilot/finance, outside the Dynamics 365 docs, and the overview page is labeled prerelease.",
+      "confidence": "high"
+    },
+    "p-expense-agent-time-and-expense-agent": {
+      "summary": "AI agents for Dynamics 365 Project Operations that reduce manual expense work. Expense Agent turns receipts into itemized expense lines and reports, while the Time and Expense Agent pre-reviews time, expense and material entries against policy documents.",
+      "highlights": [
+        "Receipts arrive by shared mailbox, the Expense mobile app or uploads in finance and operations apps.",
+        "Generated expense reports are grouped by trip or project and reviewed in Microsoft Teams.",
+        "The approvals feature marks entries Ready for approval or Needs review using uploaded policies."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/dynamics365/project-operations/expense/expense-agent-overview",
+        "title": "Expense Agent overview (Preview)",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Approvals Agent overview",
+          "url": "https://learn.microsoft.com/en-us/dynamics365/project-operations/approvals/approvals-agent-intro"
+        }
+      ],
+      "note": "Learn uses the name Time and Expense Agent for the approvals feature that reviews time, expense and material entries.",
+      "flag": "Chart item combines Expense Agent and Time and Expense Agent. Learn has separate Expense Agent, Time Entry Agent and Approvals Agent pages.",
+      "confidence": "medium"
+    },
+    "p-procurement-agent-supplier-communications": {
+      "summary": "The supplier communications capability of the Procurement Agent in Dynamics 365 Supply Chain Management automates routine vendor communication. It reads supplier emails to identify purchase order confirmations and change requests, and generates follow-up emails so purchasers focus on exceptions.",
+      "highlights": [
+        "Follow-up emails can be sent automatically or saved as drafts for human review.",
+        "Purchasers confirm and apply changes found in vendor emails without opening each purchase order.",
+        "Admins set it up with the agent deployment wizard in Copilot Hub (Power Platform admin center)."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/procurement-agent-supplier-com-overview",
+        "title": "Supplier communications features of the Procurement Agent (production-ready preview) - Supply Chain Management | Dynamics 365",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Procurement Agent overview",
+          "url": "https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/procurement-agent-overview"
+        }
+      ],
+      "note": "Supplier communications is one of two Procurement Agent capabilities; the other is impact analysis.",
+      "flag": "The Dynamics 365 AI overview still calls it Supplier Communications Agent; Learn now groups it under the Procurement Agent.",
+      "confidence": "high"
+    },
+    "p-dynamics-365-erp-apps-plugin-for-copilot-cowork": {
+      "summary": "Dynamics 365 finance and operations apps connect to Copilot Cowork through this plugin and the Dynamics 365 ERP MCP server. Users can retrieve ERP data, perform operations and run workflows that span ERP, email, documents and other Microsoft 365 services.",
+      "highlights": [
+        "Each user needs a Microsoft 365 Copilot license and a qualifying finance and operations apps license.",
+        "Admins enable Cowork and the Dataverse data available in Microsoft Copilot setting.",
+        "The plugin exposes only data and actions that the user's finance and operations security roles allow."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/copilot/enable-copilot-cowork-erp",
+        "title": "Enable the Dynamics 365 ERP apps plugin for Copilot Cowork - Finance & Operations | Dynamics 365",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Dynamics 365 ERP in Work IQ",
+          "url": "https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/copilot/erp-in-work-iq"
+        },
+        {
+          "label": "Available plugins for Copilot Cowork",
+          "url": "https://learn.microsoft.com/en-us/copilot/cowork/cowork-available-plugins"
+        }
+      ],
+      "note": "Environments must be Tier 2 or above or Unified Developer Environments; cloud-hosted and on-premises environments aren't supported.",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-sales-order-agent": {
+      "summary": "A Business Central agent that automates capturing sales orders from customer emails. It locates the customer, checks inventory, clarifies missing details through multiturn email conversations, and replies with a PDF sales quote or order based on configuration.",
+      "highlights": [
+        "Admins activate it by choosing the monitored inbox and the users authorized to process orders.",
+        "It runs within the permissions and profile that the administrator assigns.",
+        "A relevance check filters out offers to sell, discount requests and non-sales attachments."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/sales-order-agent",
+        "title": "Sales Order Agent overview - Business Central",
+        "match": "dedicated"
+      },
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-payables-agent": {
+      "summary": "In Business Central, the Payables Agent processes vendor invoices and credit notes end to end. It monitors mailboxes for incoming documents, uses AI to analyze PDF content, and shows purchase document drafts to agent supervisors for review.",
+      "highlights": [
+        "Finalizing a draft creates an unposted purchase invoice or credit memo; the agent never posts.",
+        "Supervisors can help identify vendors, or have the agent create a vendor from extracted details.",
+        "It processes only emails that carry PDF attachments, and skips emails with more than 10 attachments."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/payables-agent",
+        "title": "Payables Agent Overview in Business Central - Business Central",
+        "match": "dedicated"
+      },
+      "note": "Validated and supported in English only; other languages might not work as intended.",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-customer-insights-journeys-agents-and-copilot": {
+      "summary": "AI features in Dynamics 365 Customer Insights – Journeys that let marketers work in natural language. They build journeys, define audience segments, draft and rewrite emails and recommend images, and include agents for journey creation and send-time optimization.",
+      "highlights": [
+        "Journey Creation Agent builds journey structures from a described goal, and users review them before activating.",
+        "Outreach Optimization Agent picks high-engagement send times and honors quiet times and consent.",
+        "Admins manage agents, prerequisites and limits in AI Hub under Settings."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/dynamics365/customer-insights/journeys/copilot-overview",
+        "title": "Copilot features in Customer Insights - Journeys - Dynamics 365 Customer Insights",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Introduction to AI Hub in Customer Insights – Journeys",
+          "url": "https://learn.microsoft.com/en-us/dynamics365/customer-insights/journeys/ai-hub"
+        },
+        {
+          "label": "Journey Creation Agent in Customer Insights – Journeys",
+          "url": "https://learn.microsoft.com/en-us/dynamics365/customer-insights/journeys/journey-creation-agent"
+        }
+      ],
+      "note": "",
+      "flag": "The agents are documented on separate pages under Copilot and AI agents in Customer Insights; the overview page lists the Copilot features and links onward.",
+      "confidence": "high"
+    },
+    "p-copilot-in-customer-insights-data": {
+      "summary": "Natural-language features in Dynamics 365 Customer Insights – Data that let people explore customer data. Users ask questions about their data, get answers about product capabilities and create segments without detailed knowledge of the data schema.",
+      "highlights": [
+        "Dialog with data generates customer insights from natural-language questions.",
+        "Answers to capability questions appear right in the app.",
+        "Admin consent is required at three levels: feature access, cross-geography data flow and data sharing."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/dynamics365/customer-insights/data/copilot-overview",
+        "title": "Copilot features in Customer Insights - Data - Dynamics 365 Customer Insights",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Give consent to use Copilot in Customer Insights – Data",
+          "url": "https://learn.microsoft.com/en-us/dynamics365/customer-insights/data/copilot-global-consent"
+        }
+      ],
+      "note": "",
+      "flag": "The consent page says Copilot in Customer Insights - Data is limited to US and Switzerland environments and labels itself prerelease; confirm current regions.",
+      "confidence": "high"
+    },
+    "p-copilot-in-dynamics-365-commerce": {
+      "summary": "Copilot experiences in Dynamics 365 Commerce for store associates, merchandisers and e-commerce teams. They summarize customer, product and store report insights in the Store Commerce app, summarize statement posting, and generate product page content in site builder.",
+      "highlights": [
+        "Customer insights show profiles, activity timelines, icebreaker questions and recommendations to store associates.",
+        "Copilot in site builder drafts product page content for a chosen brand tone and audience.",
+        "Features such as Customer insights by Copilot are enabled in Feature management in Commerce headquarters."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/dynamics365/copilot/ai-get-started",
+        "title": "Agents, Copilot, and AI capabilities in Dynamics 365 apps - Dynamics 365",
+        "match": "related"
+      },
+      "also": [
+        {
+          "label": "Customer insights by Copilot",
+          "url": "https://learn.microsoft.com/en-us/dynamics365/commerce/copilot-pos-customer-insights"
+        },
+        {
+          "label": "Use Copilot in site builder to enrich product detail pages",
+          "url": "https://learn.microsoft.com/en-us/dynamics365/commerce/copilot-site-builder"
+        }
+      ],
+      "note": "Commerce Copilot features are listed in the Dynamics 365 Commerce section of the linked overview.",
+      "flag": "No single Commerce Copilot overview exists on Learn. The Dynamics 365 AI overview's Commerce section is the closest hub, and the Commerce table of contents groups Copilot pages without a landing page.",
+      "confidence": "medium"
+    },
+    "p-dynamics-365-activate": {
+      "summary": "A unified, AI-assisted implementation and migration experience for Dynamics 365. It helps customers, partners and systems integrators assess an existing business application environment, plan what to move, and run the migration, and it currently supports migration from Salesforce.",
+      "highlights": [
+        "Assessment covers data structures, configurations, customizations, processes, integrations and dependencies.",
+        "Salesforce migration runs from discovery and object mapping through schema deployment, data migration and reconciliation.",
+        "Salesforce flows, Apex code and similar automation are analyzed but not automatically converted."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/dynamics365/dynamics-365-activate/dynamics-365-activate-overview",
+        "title": "Dynamics 365 Activate overview",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Salesforce to Dynamics 365 migration overview",
+          "url": "https://learn.microsoft.com/en-us/dynamics365/dynamics-365-activate/migrate-salesforce-to-dynamics-365-overview"
+        }
+      ],
+      "note": "English is the only supported language.",
+      "flag": "A Partner Center announcement mentions an ERP variant of Activate, but the Learn overview documents only the Salesforce (CRM) migration experience.",
+      "confidence": "high"
+    }
+  }
+}

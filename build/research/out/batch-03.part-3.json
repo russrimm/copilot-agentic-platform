@@ -1,0 +1,172 @@
+{
+  "items": {
+    "f-power-platform-and-copilot-studio-governance": {
+      "summary": "Governance controls, mostly in the Power Platform admin center, for Power Platform and Copilot Studio. They cover managed environments and environment groups, inventory of agents, apps, and flows, Copilot settings, security posture, tenant isolation, and customer-managed encryption keys.",
+      "highlights": [
+        "Environment groups apply rules to many managed environments at once.",
+        "Power Platform inventory lists agents, apps, flows, connectors, and environments in one view.",
+        "Tenant isolation and customer-managed keys control cross-tenant data flow and encryption keys."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/security-and-governance",
+        "title": "Security and governance - Microsoft Copilot Studio",
+        "match": "related"
+      },
+      "also": [
+        {
+          "label": "Power Platform admin center overview for administrators",
+          "url": "https://learn.microsoft.com/en-us/power-platform/admin/admin-documentation"
+        }
+      ],
+      "note": "Focuses on governing Copilot Studio agents with Power Platform controls; the admin center overview maps the feature areas.",
+      "flag": "No Learn hub covers both Power Platform and Copilot Studio governance; used the Copilot Studio security and governance article, which centers on Copilot Studio agents.",
+      "confidence": "medium"
+    },
+    "p-power-platform-managed-environments": {
+      "summary": "A suite of premium capabilities that lets admins manage Power Platform at scale with more control, less effort, and more insights. It works with any environment type and unlocks features such as sharing limits, data policies, and usage insights.",
+      "highlights": [
+        "Features include environment groups, pipelines, solution checker, IP firewall, and customer-managed key.",
+        "Included as an entitlement with standalone Power Apps, Power Automate, Copilot Studio, Power Pages, and Dynamics 365 licenses.",
+        "Enabling or editing needs the Power Platform Administrator or Dynamics 365 Administrator role."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/power-platform/admin/managed-environment-overview",
+        "title": "Managed environments overview - Power Platform",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Enable managed environments",
+          "url": "https://learn.microsoft.com/en-us/power-platform/admin/managed-environment-enable"
+        },
+        {
+          "label": "Licensing requirements for managed environments",
+          "url": "https://learn.microsoft.com/en-us/power-platform/admin/managed-environment-licensing"
+        }
+      ],
+      "note": "Unmanaged developer environments are deprecated. Enable Managed Environments on an existing developer environment before December 15, 2026 to keep it.",
+      "flag": "Note cites the December 15, 2026 deadline from the Learn overview; remove it after that date.",
+      "confidence": "high"
+    },
+    "p-copilot-hub-in-the-power-platform-admin-center": {
+      "summary": "The Copilot area of the Power Platform admin center gives tenant and environment admins one place for usage and cost insights, notices about upcoming AI capabilities, learning documents, and granular controls to scale Copilot and agent adoption.",
+      "highlights": [
+        "Pages include Get started, What's new, Settings, and product pages with usage and cost insights.",
+        "Settings are grouped by product and set per environment, mostly also through environment group rules.",
+        "Tenant and environment admins reach it by selecting Copilot in the navigation pane."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/power-platform/admin/copilot/copilot-hub",
+        "title": "Track, manage, and scale Copilot adoption in the Power Platform - Power Platform",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Power Platform admin center overview for administrators",
+          "url": "https://learn.microsoft.com/en-us/power-platform/admin/admin-documentation"
+        }
+      ],
+      "note": "Learn describes this as the Copilot area, opened by selecting Copilot in the admin center navigation pane.",
+      "flag": "Learn titles this page Track, manage, and scale Copilot adoption in the Power Platform and calls the feature the Copilot area; the Copilot Studio security and governance article uses the name Copilot Hub in the Power Platform admin center.",
+      "confidence": "high"
+    },
+    "p-power-platform-inventory": {
+      "summary": "A unified view for tenant admins of the agents, apps, flows, and sites built on Power Platform across the organization. Admins search, filter, sort, and export resources to map connector usage, find orphaned resources, and check for nonapproved regions.",
+      "highlights": [
+        "Created, updated, or deleted resources appear within 15 minutes.",
+        "Resource types include agents, apps, flows, connectors, environments, and environment groups.",
+        "Viewing requires a Microsoft Entra role such as Power Platform administrator or Global reader."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/power-platform/admin/power-platform-inventory",
+        "title": "Power Platform inventory - Power Platform",
+        "match": "dedicated"
+      },
+      "note": "",
+      "flag": "Learn does not label Power Platform inventory itself as preview (only Power Pages sites and a pac CLI query command are marked preview); chart says Preview.",
+      "confidence": "high"
+    },
+    "p-environment-groups-and-rules": {
+      "summary": "Environment groups organize managed environments into logical collections, like folders, so tenant admins can manage them together. Rules published at the group level apply standard security, sharing, AI, data retention, and lifecycle settings to every member environment.",
+      "highlights": [
+        "Groups can contain only managed environments, and each environment belongs to one group.",
+        "Published rules lock the matching settings so local admins can't override them.",
+        "Rules cover areas such as agent sharing, external models, knowledge sources, and solution checker enforcement."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/power-platform/admin/environment-groups",
+        "title": "Environment groups - Power Platform",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Rules for environment groups",
+          "url": "https://learn.microsoft.com/en-us/power-platform/admin/environment-groups-rules"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-power-platform-security-overview": {
+      "summary": "The Overview page under Security in the Power Platform admin center gives tenant admins one place to assess a security score, act on system-generated recommendations, and manage proactive policies for governance and security.",
+      "highlights": [
+        "The security score uses a qualitative scale of Low, Medium, or High.",
+        "Recommendations follow best practices and can be dismissed when mitigated another way.",
+        "Viewing the score needs tenant-wide analytics turned on and a role such as Power Platform administrator."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/power-platform/admin/security/security-overview",
+        "title": "Security overview - Power Platform",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Managed security",
+          "url": "https://learn.microsoft.com/en-us/power-platform/admin/security/managed-security"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-power-platform-tenant-isolation": {
+      "summary": "Power Platform admins use tenant isolation to govern how tenant data moves to and from other Microsoft Entra tenants through connectors. When it is on, inbound and outbound cross-tenant connections are blocked unless the tenant is on an allow list.",
+      "highlights": [
+        "Off by default, so cross-tenant connections work when users present valid Microsoft Entra credentials.",
+        "Applies to canvas apps and Power Automate flows that use connectors with Microsoft Entra authentication.",
+        "Differs from Microsoft Entra tenant restrictions; it doesn't affect Entra access outside Power Platform."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/power-platform/admin/cross-tenant-restrictions",
+        "title": "Restrict cross-tenant inbound and outbound access - Power Platform",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Create cross-tenant isolation reports",
+          "url": "https://learn.microsoft.com/en-us/power-platform/admin/programmability-tutorial-cross-tenant-reporting"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-customer-managed-key-cmk-for-dataverse-power-platform": {
+      "summary": "With customer-managed key (CMK), administrators supply their own encryption key from Azure Key Vault to encrypt the data in a Microsoft Dataverse environment, instead of the default Microsoft-managed key, and can rotate or swap it on demand.",
+      "highlights": [
+        "Uses an RSA-HSM key in Azure Key Vault, referenced by a Power Platform enterprise policy.",
+        "Applies only to managed environments, and users need qualifying Microsoft 365 or Office 365 licenses.",
+        "Admins can revert an environment to the Microsoft-managed key at any time."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/power-platform/admin/customer-managed-key",
+        "title": "Manage your customer-managed encryption key - Power Platform",
+        "match": "dedicated"
+      },
+      "note": "Environments left locked become inaccessible and data can be lost; Key Vault soft delete and purge protection help recovery.",
+      "flag": "",
+      "confidence": "high"
+    }
+  }
+}

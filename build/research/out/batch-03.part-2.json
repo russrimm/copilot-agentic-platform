@@ -1,0 +1,228 @@
+{
+  "items": {
+    "p-teams-sdk": {
+      "summary": "The developer toolkit for building conversational agents and other app experiences in Microsoft Teams, available for TypeScript, C#, and Python. One programming model covers bots, tabs, and message extensions, with authentication and Microsoft Graph integration built in.",
+      "highlights": [
+        "One of three Teams developer workflow components, alongside the developer CLI and Developer Portal.",
+        "Teams-native agent features include @mentions, reactions, threaded replies, citations, and feedback intake.",
+        "Handles request validation, user authentication, token management, and enterprise single sign-on."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoftteams/platform/teams-sdk-overview",
+        "title": "Microsoft Teams SDK overview - Teams",
+        "match": "dedicated"
+      },
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-microsoft-agent-framework": {
+      "summary": "A framework for building AI agents and multi-agent workflows in .NET, Python, and Go. Agents use LLMs to call tools and MCP servers, and graph-based workflows connect agents and functions through explicit execution paths.",
+      "highlights": [
+        "Supports Microsoft Foundry, Anthropic, Azure OpenAI, OpenAI, Ollama, and other model providers.",
+        "A harness agent handles long, multi-step tasks with planning, memory, file access, and tool approval.",
+        "Provides session state, middleware, and support for long-running and human-in-the-loop scenarios."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/agent-framework/overview/",
+        "title": "Microsoft Agent Framework Overview",
+        "match": "dedicated"
+      },
+      "note": "Direct successor to Semantic Kernel and AutoGen; Learn includes migration guides for both.",
+      "flag": "Learn labels Agent Framework for Go as public preview; chart says Generally available.",
+      "confidence": "high"
+    },
+    "p-microsoft-copilot-sdk-2-0": {
+      "summary": "Developer SDK for adding Copilot to your own apps and services. Your code sends prompts and receives streamed events, the Copilot CLI runs the agent loop, and you can supply custom tools. Available for TypeScript, Python, Go, .NET, Java, and Rust.",
+      "highlights": [
+        "Microsoft Agent Framework can use it as an agent backend through integration packages.",
+        "Authentication options include GitHub sign-in, OAuth, tokens, and bring-your-own-key (BYOK).",
+        "Setup guides range from personal projects to multi-tenant production platforms."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/agent-framework/integrations/by-component/agent-services/github-copilot",
+        "title": "GitHub Copilot",
+        "match": "related"
+      },
+      "also": [
+        {
+          "label": "Copilot SDK documentation (GitHub Docs)",
+          "url": "https://docs.github.com/en/copilot/how-tos/copilot-sdk"
+        },
+        {
+          "label": "Build your first Copilot-powered app (GitHub Docs)",
+          "url": "https://docs.github.com/en/copilot/get-started/sdk-quickstart"
+        }
+      ],
+      "note": "Linked Learn and GitHub Docs pages call this the GitHub Copilot SDK.",
+      "flag": "No Learn page under the name Microsoft Copilot SDK; Learn and docs.github.com document it as the GitHub Copilot SDK. A Microsoft announcement dated 2026-11-17 (not a Learn source) says Microsoft Copilot SDK 2.0 was previously named GitHub Copilot SDK, so confirm the name mapping and version.",
+      "confidence": "medium"
+    },
+    "p-foundry-toolkit-for-vs-code": {
+      "summary": "A Visual Studio Code extension for building, testing, deploying, evaluating, and monitoring AI apps and agents. It works locally or connected to Microsoft Foundry, so developers manage models, agents, and tools without leaving the editor.",
+      "highlights": [
+        "Supports prompt agents and code-based hosted agents, deployed to Foundry Agent Service.",
+        "Model Catalog and Playground compare Foundry, external, and local models (ONNX, Ollama, Foundry Local).",
+        "Agent Inspector debugs local agents, and tracing collects OpenTelemetry spans."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/how-to/develop/get-started-projects-visual-studio-code",
+        "title": "Microsoft Foundry Toolkit for Visual Studio Code overview - Microsoft Foundry",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Install Foundry Toolkit for Visual Studio Code",
+          "url": "https://learn.microsoft.com/en-us/azure/foundry/how-to/develop/install-foundry-toolkit-visual-studio-code"
+        },
+        {
+          "label": "Create a prompt agent with Foundry Toolkit",
+          "url": "https://learn.microsoft.com/en-us/azure/foundry/how-to/develop/create-prompt-agent-visual-studio-code"
+        }
+      ],
+      "note": "New name for AI Toolkit; also includes the capabilities of the separate Microsoft Foundry extension.",
+      "flag": "",
+      "confidence": "high"
+    },
+    "f-identity-and-admin-controls": {
+      "summary": "Admin controls for identity, access, and governance of Copilot and agents. They include agent identities in Microsoft Entra, an MCP server for natural-language admin tasks, Copilot and AI provider settings, and containment for agents that run on Windows.",
+      "highlights": [
+        "Entra Agent ID gives AI agents governed identities, with sign-in and activity logged for audit.",
+        "Copilot and AI provider settings sit mainly in the Microsoft 365 admin center.",
+        "Execution containers limit what agent workloads on Windows can reach in files, network, and UI."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/copilot/implement/copilot-controls-overview",
+        "title": "Copilot controls overview",
+        "match": "related"
+      },
+      "also": [
+        {
+          "label": "Microsoft Entra Agent ID documentation",
+          "url": "https://learn.microsoft.com/en-us/entra/agent-id/"
+        }
+      ],
+      "note": "Copilot controls overview frames admin controls for Copilot and agents; the linked Entra hub covers agent identity.",
+      "flag": "No single Learn hub for this grouping; used the Copilot controls overview (also the page for the Copilot controls member). The Agents hub is an alternative.",
+      "confidence": "medium"
+    },
+    "p-microsoft-entra-agent-id": {
+      "summary": "An identity and security framework that extends Microsoft Entra to AI agents, which are nonhuman identities. It brings together identity management, access protection, governance, and compliance so organizations can authenticate, authorize, and audit agents at scale.",
+      "highlights": [
+        "Agent identity blueprints act as templates for creating agent identities with consistent security policies.",
+        "Works with Microsoft and non-Microsoft agent platforms, including AWS Bedrock and n8n.",
+        "Applying Entra security features to agents requires Microsoft Agent 365."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/entra/agent-id/what-is-microsoft-entra-agent-id",
+        "title": "What is Microsoft Entra Agent ID? - Microsoft Entra Agent ID",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Microsoft Entra Agent ID documentation",
+          "url": "https://learn.microsoft.com/en-us/entra/agent-id/"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-microsoft-mcp-server-for-it-admins": {
+      "summary": "A Model Context Protocol (MCP) server that lets AI agents read and manage data in a Microsoft Entra tenant, and read Microsoft Intune data, by using natural language. It turns requests into Microsoft Graph API calls.",
+      "highlights": [
+        "Write tools ask the user to confirm each change before calling Microsoft Graph.",
+        "Delegated permissions only: a request needs both MCP client consent and the signed-in user's roles.",
+        "Each MCP client needs an app registration and admin consent in your Microsoft Entra tenant."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/graph/mcp-server/overview",
+        "title": "Overview of Microsoft MCP Server for IT Admins - Microsoft Graph",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Get started with Microsoft MCP Server for IT Admins",
+          "url": "https://learn.microsoft.com/en-us/graph/mcp-server/get-started"
+        }
+      ],
+      "note": "Formerly Microsoft MCP Server for Enterprise, which is deprecated; migrate MCP clients to the new endpoint.",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-copilot-controls": {
+      "summary": "An integrated framework of controls to secure, manage, and measure Microsoft Copilot, Copilot Chat, Microsoft 365 prebuilt agents, and agents built in Copilot Studio and published to Microsoft 365 channels. It gives admins one governance structure across all of them.",
+      "highlights": [
+        "Three pillars: security and governance, management controls, and measurement and reporting.",
+        "Management controls cover licensing and metering, agent lifecycle, and customization.",
+        "Measurement and reporting come together mainly in Copilot Analytics."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/copilot/implement/copilot-controls-overview",
+        "title": "Copilot controls overview",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Copilot controls for management",
+          "url": "https://learn.microsoft.com/en-us/copilot/implement/copilot-controls-management"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-ai-provider-and-model-controls": {
+      "summary": "Admin settings that decide which AI providers operating as Microsoft subprocessors, such as Anthropic and OpenAI, can supply models to Copilot and Copilot Studio, and for which users. Set them in the Microsoft 365 admin center, with extra controls in the Power Platform admin center.",
+      "highlights": [
+        "Find it under Copilot, Settings, then AI providers operating as Microsoft subprocessors.",
+        "Requires the AI Administrator or Global Administrator role.",
+        "Access can be limited to specific users or Microsoft Entra security groups."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/copilot/implement/connect-to-ai-subprocessor",
+        "title": "Claude models from Anthropic in Microsoft Online Services",
+        "match": "related"
+      },
+      "also": [
+        {
+          "label": "OpenAI as a subprocessor in Microsoft Online Services",
+          "url": "https://learn.microsoft.com/en-us/copilot/implement/openai-subprocessor"
+        },
+        {
+          "label": "Select a primary AI model for your agent",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/authoring-select-agent-model"
+        }
+      ],
+      "note": "Learn documents this setting provider by provider; this article covers Anthropic, and a companion article covers OpenAI.",
+      "flag": "No single Learn overview for AI provider and model controls; used the Anthropic article (opt-in, user and group access, Power Platform admin center controls). Other provider articles exist and may be added.",
+      "confidence": "medium"
+    },
+    "p-windows-process-container-controls-for-agents": {
+      "summary": "Policy-driven containment for code that agents run, such as AI-generated commands and third-party tools. On Windows, a process sandbox called ProcessContainer enforces the policy, so a workload gets only the file, network, and UI access its task needs.",
+      "highlights": [
+        "Policies describe readable files, writable output folders, network destinations, and UI access.",
+        "ProcessContainer is the default backend on Windows; other options include IsolationSession and WSLc.",
+        "Learning Mode helps create and refine permissions for Windows ProcessContainer workloads."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/windows/apps/develop/mxc/",
+        "title": "Microsoft Execution Containers overview - Windows apps",
+        "match": "related"
+      },
+      "also": [
+        {
+          "label": "Agent governance (Windows security)",
+          "url": "https://learn.microsoft.com/en-us/windows/security/application-security/agent-governance"
+        },
+        {
+          "label": "MXC containment options and platform support",
+          "url": "https://learn.microsoft.com/en-us/windows/apps/develop/mxc/platform-support"
+        }
+      ],
+      "note": "Windows process containment is the ProcessContainer backend of Microsoft Execution Containers (MXC).",
+      "flag": "Chart name maps to the ProcessContainer backend of Microsoft Execution Containers (MXC); no Learn page uses the chart name. Confirm the mapping.",
+      "confidence": "medium"
+    }
+  }
+}

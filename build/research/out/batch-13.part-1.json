@@ -1,0 +1,193 @@
+{
+  "items": {
+    "f-foundry-iq": {
+      "summary": "Foundry IQ is the part of Microsoft IQ that provides curated institutional knowledge: policies, authoritative documents and reusable knowledge bases. Agents query it for permission-aware answers based on organizational data that a model can't access on its own.",
+      "highlights": [
+        "One of four Microsoft IQ capabilities, alongside Work IQ, Fabric IQ and Web IQ.",
+        "Each IQ workload is standalone, and they can be combined for fuller organizational context."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/what-is-foundry-iq",
+        "title": "What is Foundry IQ? - Microsoft Foundry",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Microsoft IQ documentation", "url": "https://learn.microsoft.com/en-us/microsoft-iq/" },
+        { "label": "Foundry IQ FAQ", "url": "https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/foundry-iq-faq" }
+      ],
+      "note": "",
+      "flag": "Family has a single member, so the family and product panels share the same primary page.",
+      "confidence": "high"
+    },
+    "p-foundry-iq": {
+      "summary": "Foundry IQ gives agents a managed, reusable knowledge layer. A knowledge base connects multiple knowledge sources, and agentic retrieval plans queries, searches in parallel and returns permission-aware answers with citations that trace back to source documents.",
+      "highlights": [
+        "Sources include Azure Blob Storage, SharePoint, OneLake and public web data.",
+        "Enforces user permissions at query time and honors Microsoft Purview sensitivity labels.",
+        "Callable from Foundry Agent Service, Microsoft Agent Framework or any app that uses the APIs."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/what-is-foundry-iq",
+        "title": "What is Foundry IQ? - Microsoft Foundry",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Connect agents to Foundry IQ knowledge bases", "url": "https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/foundry-iq-connect" },
+        { "label": "Get started with Microsoft Foundry IQ (training)", "url": "https://learn.microsoft.com/en-us/training/modules/get-started-foundry-iq/" }
+      ],
+      "note": "Azure AI Search is now Foundry IQ, so some Learn pages show both names, such as Foundry IQ (Azure AI Search).",
+      "flag": "",
+      "confidence": "high"
+    },
+    "t1": {
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/overview",
+        "title": "Microsoft Agent 365 overview",
+        "match": "related"
+      },
+      "also": [
+        { "label": "Agent management in Microsoft 365 admin center", "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/agent-365-overview" },
+        { "label": "Security and governance in Microsoft Copilot Studio", "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/security-and-governance" }
+      ],
+      "note": "",
+      "flag": "No single Learn page covers all four families of this layer (Agent 365, identity and admin controls, Power Platform and Copilot Studio governance, measurement). The Agent 365 overview is the closest single overview.",
+      "confidence": "medium"
+    },
+    "f-microsoft-agent-365": {
+      "summary": "Agent 365 is a centralized control plane for AI agents from Microsoft, partners and other platforms. Its capabilities, built on four pillars of management, governance, security and business value, help IT discover, govern, secure and measure those agents.",
+      "highlights": [
+        "Builds on Microsoft Entra, Purview and Defender for access, data and threat protection.",
+        "Licensed per user, and at least one user needs a qualifying Agent 365 license."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/",
+        "title": "Microsoft Agent 365 documentation",
+        "match": "hub"
+      },
+      "also": [
+        { "label": "Microsoft Agent 365 overview", "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/overview" },
+        { "label": "Microsoft Agent 365 service description", "url": "https://learn.microsoft.com/en-us/office365/servicedescriptions/microsoft-agent-365/microsoft-agent-365" }
+      ],
+      "note": "",
+      "flag": "Family links the documentation hub because it spans all 13 members; the overview page is used for the product box.",
+      "confidence": "high"
+    },
+    "p-microsoft-agent-365": {
+      "summary": "Microsoft Agent 365 is the observability platform for AI, giving IT, security and business teams one view of agents from Microsoft and other companies. It rests on four pillars: management, governance, security and business value.",
+      "highlights": [
+        "Agent registry shows each agent's owner, usage and risk in the Microsoft 365 admin center.",
+        "Risk signals from Defender, Entra and Purview appear in one place.",
+        "Works best with Microsoft E5, and at least one user needs a qualifying Agent 365 license."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/overview",
+        "title": "Microsoft Agent 365 overview",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Agent management in Microsoft 365 admin center", "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/agent-365-overview" },
+        { "label": "Microsoft Agent 365 service description", "url": "https://learn.microsoft.com/en-us/office365/servicedescriptions/microsoft-agent-365/microsoft-agent-365" }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-copilot-studio-governance": {
+      "summary": "Agent 365 gives admins one place to observe, govern and secure Copilot Studio agents. Each agent gets an Agent ID and a registry entry automatically and sends telemetry without manual instrumentation, and admins can block it or reassign its owner.",
+      "highlights": [
+        "Power Platform DLP and advanced connector policies apply automatically to each agent.",
+        "Registry metadata includes publisher, connectors used, environment details and applied DLP policies.",
+        "Telemetry feeds admin center activity views, Defender alerts and Purview audit logs."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/builder/overview",
+        "title": "Build agents with Copilot Studio and Agent 365",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Security and governance in Microsoft Copilot Studio", "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/security-and-governance" },
+        { "label": "Agent registry integration for Copilot Studio", "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/builder/agent-registry" }
+      ],
+      "note": "",
+      "flag": "No page is titled Copilot Studio governance under Agent 365; the Copilot Studio integration overview is the closest dedicated page.",
+      "confidence": "high"
+    },
+    "p-agent-registry-and-agent-map": {
+      "summary": "The agent registry in the Microsoft 365 admin center is a central inventory of agents from Microsoft, partners and your own teams, with owner, usage and risk details. Agent Map shows agents visually, grouped by the platform they were built on.",
+      "highlights": [
+        "Registry filters include status, publisher type, channel, platform and data source.",
+        "Surfaces agents without owners so admins can assign an owner, block or delete them.",
+        "Agent Map needs an Agent 365 (E7) license and the Global Administrator or AI Administrator role."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/agent-registry-overview",
+        "title": "Agent Registry in Microsoft 365 admin center",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Use Agent Map in the Microsoft 365 admin center", "url": "https://learn.microsoft.com/en-us/microsoft-365/admin/manage/agent-map" }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-tools-registry": {
+      "summary": "The Tools page in the Microsoft 365 admin center is a central registry of the plugins, skills, Model Context Protocol (MCP) servers and connectors available in the organization. Admins monitor availability, review requests, and block or unblock tools.",
+      "highlights": [
+        "Registry tab lists each tool's name, status, type and publisher.",
+        "Requests tab lets admins review and approve user requests for tools.",
+        "MCP server approval and required Microsoft Entra consent are separate steps."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/agent-tools-overview",
+        "title": "Overview of the Tools page in Microsoft 365 admin center",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Manage plugins, skills, and MCP servers", "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/manage-plugins-skills-mcp-servers" }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-plugin-and-skill-governance": {
+      "summary": "Admins use the Microsoft 365 admin center to control which plugins users can discover and install in Copilot, set availability by publisher category, review access requests, and upload or manage plugins and skills.",
+      "highlights": [
+        "Publisher categories are Microsoft, your organization and certified external publishers.",
+        "Plugin availability controls are separate from MCP server governance in the Tools registry.",
+        "Availability settings apply to the whole plugin package, not to each included skill."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/manage-plugins-skills-mcp-servers",
+        "title": "Manage plugins, skills, and MCP servers in Microsoft 365 admin center",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Overview of the Tools page in Microsoft 365 admin center", "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/agent-tools-overview" }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-observability-and-agent-telemetry": {
+      "summary": "Agents send OpenTelemetry trace data to Agent 365, with spans that describe each agent invocation, model call and tool call. The data surfaces in Microsoft Defender, the Microsoft 365 admin center and Microsoft Purview for activity views, security analysis and compliance policies.",
+      "highlights": [
+        "Copilot Studio agents emit telemetry automatically, with no SDK instrumentation.",
+        "Microsoft OpenTelemetry Distro is the recommended path for new integrations.",
+        "Telemetry is accepted only when a tenant user has an E7 or Agent 365 license assigned."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/developer/observability-concepts",
+        "title": "Agent 365 Observability Data Model and Concepts",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Use the Microsoft OpenTelemetry Distro for Observability", "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/developer/microsoft-opentelemetry" },
+        { "label": "Observability integration for Copilot Studio", "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/builder/observability" }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    }
+  }
+}

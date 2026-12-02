@@ -1,0 +1,191 @@
+{
+  "items": {
+    "p-rayfin-and-fabric-apps": {
+      "summary": "Fabric Apps lets developers build data-driven applications on Microsoft Fabric. Built on the Rayfin SDK and CLI, it generates APIs from TypeScript data models, deploys a managed backend, and hosts the frontend.",
+      "highlights": [
+        "Backend services include GraphQL data APIs, server-side functions, OneLake-backed file storage and Fabric SSO authentication.",
+        "Connectors give typed access to a lakehouse, warehouse, SQL database in Fabric or semantic model.",
+        "A tenant admin enables the Fabric Apps workload; creating apps needs Power BI Pro or Fabric capacity."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/fabric/apps/overview",
+        "title": "What is Fabric Apps? - Microsoft Fabric",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Create your first Fabric apps project",
+          "url": "https://learn.microsoft.com/en-us/fabric/apps/create-app"
+        },
+        {
+          "label": "Choose a licensing option for Fabric Apps",
+          "url": "https://learn.microsoft.com/en-us/fabric/apps/licensing"
+        }
+      ],
+      "note": "Learn calls this Fabric Apps; Rayfin is the SDK and CLI behind it.",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-power-bi-data-apps": {
+      "summary": "Power BI Desktop for Apps lets people create custom Fabric apps from the business data and definitions in existing Power BI semantic models. Describe the app in chat, preview it, refine it through chat or manual edits, and publish it to a Fabric workspace.",
+      "highlights": [
+        "Connects one or more existing semantic models hosted in the Power BI service.",
+        "Requires both Power BI and GitHub sign-in, and a GitHub Copilot license.",
+        "Doesn't create or modify semantic models, and connecting one needs Build permission on it."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/desktop-for-apps/overview",
+        "title": "What is Power BI Desktop for Apps (preview)? - Power BI",
+        "match": "related"
+      },
+      "also": [
+        {
+          "label": "Create a Fabric app connected to a semantic model",
+          "url": "https://learn.microsoft.com/en-us/fabric/apps/data-apps-template"
+        },
+        {
+          "label": "Choose a licensing option for Fabric Apps",
+          "url": "https://learn.microsoft.com/en-us/fabric/apps/licensing"
+        }
+      ],
+      "note": "Closest Learn coverage: Power BI Desktop for Apps and the Fabric data app template for semantic models.",
+      "flag": "No Learn page titled 'Power BI data apps'. Mapped to Power BI Desktop for Apps (preview) and the Fabric data app template; please confirm this is what the chart item means.",
+      "confidence": "medium"
+    },
+    "p-copilot-in-power-bi-power-bi-semantic-models-in-copilot": {
+      "summary": "Copilot in Power BI uses generative AI to analyze data and create reports, with chat for business users, report-authoring help and DAX generation for creators. Microsoft 365 Copilot Chat can also answer data questions from Power BI reports and semantic models.",
+      "highlights": [
+        "The report Copilot pane answers questions about an open report and summarizes key insights.",
+        "Needs paid Fabric capacity or Power BI Premium; trial and free capacities aren't supported.",
+        "Answers in Microsoft 365 Copilot Chat respect existing permissions, including row-level and object-level security."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/copilot-introduction",
+        "title": "Copilot for Power BI overview - Power BI",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Fabric IQ in Microsoft 365 Copilot Chat",
+          "url": "https://learn.microsoft.com/en-us/fabric/iq/connectors/microsoft-365-copilot-overview"
+        },
+        {
+          "label": "Enable Fabric Copilot for Power BI",
+          "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/copilot-enable-power-bi"
+        }
+      ],
+      "note": "Standalone Copilot in Power BI and app-scoped Copilot in workspace apps are retiring; Copilot within reports isn't affected.",
+      "flag": "Learn says standalone Copilot in Power BI and app-scoped Copilot are retiring (no replacement named) while the chart says Available. The second half of the item name is mapped to Fabric IQ in Microsoft 365 Copilot Chat (Power BI data answers); please confirm.",
+      "confidence": "medium"
+    },
+    "p-fabric-data-engineering-data-engineering-agent": {
+      "summary": "An autonomous data engineering capability that plans, executes and validates work against lakehouse resources the user is authorized to access. A user describes the outcome from a command-line client, and the task keeps running in Fabric after the client disconnects.",
+      "highlights": [
+        "Can inspect data, create and test Spark notebooks, transform data and write Delta tables.",
+        "Starts from a skill installed in GitHub Copilot CLI, Claude Code or Codex.",
+        "Before execution, users review settings for permissions, write safety, rerun behavior and schema evolution."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/fabric/data-engineering/data-engineering-agent-overview",
+        "title": "What is Fabric data engineering agent (Project Osmos)? Preview - Microsoft Fabric",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Get started with the data engineering agent (Project Osmos)",
+          "url": "https://learn.microsoft.com/en-us/fabric/data-engineering/data-engineering-agent-get-started"
+        }
+      ],
+      "note": "Learn also refers to it as Project Osmos.",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-fabric-data-science": {
+      "summary": "End-to-end data science workflows in Fabric run directly on governed data in OneLake, from exploration and preparation through experimentation, modeling and scoring to predictive insights in BI reports, without moving data between systems.",
+      "highlights": [
+        "Notebooks use PySpark, Python and R, and a built-in MLflow experience tracks experiments and models.",
+        "Semantic link connects Power BI semantic models to notebooks, so data scientists reuse business measures.",
+        "Batch scoring with PREDICT can write results to OneLake for Power BI Direct Lake reports."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/fabric/data-science/data-science-overview",
+        "title": "Explore Data Science in Microsoft Fabric - Microsoft Fabric",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Fabric data agent concepts",
+          "url": "https://learn.microsoft.com/en-us/fabric/data-science/concept-data-agent"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-fabric-mcp-servers": {
+      "summary": "Microsoft Fabric provides Model Context Protocol servers that let AI agents work with Fabric resources and data. Hosted remote servers cover areas such as workspace management, Data Warehouse T-SQL, Eventhouse KQL, Activator rules and Power BI semantic models, while local servers support development.",
+      "highlights": [
+        "Microsoft hosts remote servers; clients add the server URL and sign in with Microsoft Entra ID.",
+        "Fabric Core MCP Server manages workspaces, items and permissions with nothing to install.",
+        "Local and self-hosted servers cover offline API documentation, OneLake files and Real-Time Intelligence resources."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/rest/api/fabric/articles/mcp-servers/fabric-mcp-servers-list",
+        "title": "List of Microsoft Fabric MCP servers - Microsoft Fabric REST APIs",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Get started with Fabric Core MCP Server",
+          "url": "https://learn.microsoft.com/en-us/rest/api/fabric/articles/mcp-servers/core-remote/get-started-core"
+        },
+        {
+          "label": "Get started with the Fabric IQ MCP server",
+          "url": "https://learn.microsoft.com/en-us/fabric/iq/connectors/fabric-iq-mcp"
+        }
+      ],
+      "note": "",
+      "flag": "Chart status is 'Status not stated'. The list page does not label each server as preview or generally available (Fabric IQ MCP is labeled generally available on its own page).",
+      "confidence": "high"
+    },
+    "p-onelake": {
+      "summary": "Included with every Microsoft Fabric tenant, OneLake is a unified data lake for the whole organization, built on Azure Data Lake Storage. It stores tables in open Delta Parquet or Iceberg formats, so multiple analytical engines can use one copy of data without duplication.",
+      "highlights": [
+        "Each tenant has exactly one OneLake, with no infrastructure to provision or manage.",
+        "Security roles can limit access to folders, tables, rows and columns, enforced across analytics experiences.",
+        "Connect through file explorer, ADLS Gen2 APIs and Azure service integrations."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/fabric/onelake/onelake-overview",
+        "title": "OneLake, the unified data lake - Microsoft Fabric",
+        "match": "dedicated"
+      },
+      "also": [],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-fabric-real-time-intelligence-operations-agents": {
+      "summary": "Operations agents in Real-Time Intelligence monitor real-time data against instructions and rules, surface insights and recommend targeted actions. Each agent is a dedicated Fabric item built for a specific business process, and by default it can message people in Microsoft Teams.",
+      "highlights": [
+        "Needs a workspace on Fabric capacity (trial capacities aren't supported) and an eventhouse or ontology.",
+        "Makers set instructions and a data source, then generate a playbook of goals, rules and actions.",
+        "Fabric admin settings must be enabled for operations agents, Microsoft Copilot and Azure OpenAI."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/fabric/real-time-intelligence/operations-agent",
+        "title": "Create and Configure Operations Agents - Microsoft Fabric",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "What is Real-Time Intelligence?",
+          "url": "https://learn.microsoft.com/en-us/fabric/real-time-intelligence/overview"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    }
+  }
+}

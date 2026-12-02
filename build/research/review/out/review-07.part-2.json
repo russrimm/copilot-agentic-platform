@@ -1,0 +1,56 @@
+{
+  "items": {
+    "l5": {
+      "verdict": "ok",
+      "reason": "Microsoft IQ documentation is the hub for the layer (Work IQ, Fabric IQ, Foundry IQ, Web IQ); no better overview page exists."
+    },
+    "p-copilot-studio-maker-restrictions-and-zoned-governance": {
+      "verdict": "ok",
+      "reason": "Zoned governance page defines the three zones and lists the tenant and environment maker access controls exactly as summarized; also link covers authoring restrictions."
+    },
+    "p-finance-and-legal-plugins-and-skills": {
+      "verdict": "ok",
+      "reason": "Cowork plugin catalog describes Finance for Cowork and Legal for Cowork, the Plugins page install flow, Agents > Tools admin control and the ERP note; Manage Copilot for legal supports the Word policy point."
+    },
+    "p-copilot-in-dynamics-365-commerce": {
+      "verdict": "ok",
+      "reason": "Commerce section of the Dynamics 365 AI overview lists these Copilot features; the customer insights and site builder pages support the highlights and the Commerce headquarters enablement point."
+    },
+    "p-audit-for-copilot-and-agents": {
+      "verdict": "ok",
+      "reason": "Audit logs page supports automatic logging in Audit (Standard), AgentId examples, pay-as-you-go billing and 180-day retention for non-Microsoft AI apps."
+    },
+    "p-sensitivity-labels-and-information-protection-with-copilot": {
+      "verdict": "fix",
+      "reason": "All claims are supported, but the SharePoint and OneDrive enablement point appears only on the Purview Copilot management page, which was not linked. Swapped the generic Information Protection hub link (backs no highlight) for that page.",
+      "fixes": {
+        "also": [
+          {
+            "label": "Purview considerations for Microsoft 365 Copilot and Channel Agent",
+            "url": "https://learn.microsoft.com/en-us/purview/ai-m365-copilot-considerations"
+          },
+          {
+            "label": "Use Purview to manage data security and compliance for Copilot",
+            "url": "https://learn.microsoft.com/en-us/purview/ai-m365-copilot"
+          }
+        ]
+      }
+    },
+    "f-microsoft-fabric": {
+      "verdict": "ok",
+      "reason": "What is Microsoft Fabric? supports the SaaS description, workload list and shared OneLake point; Overview of Copilot in Fabric supports the administrator highlight. Docs hub is an acceptable family-level link."
+    },
+    "p-fabric-iq-connectors-for-chatgpt-and-claude": {
+      "verdict": "fix",
+      "reason": "First highlight relied on the Power BI MCP page, which covers different (Power BI) MCP servers; rewrote it to what the Fabric IQ MCP page says, made the note explain where ChatGPT and Claude are named, and flagged that Learn calls the Fabric IQ MCP server generally available.",
+      "fixes": {
+        "highlights": [
+          "Clients without a preregistered Microsoft Entra app need your own single-tenant app registration.",
+          "Sign-in uses delegated Item.Read.All and Item.Execute.All permissions from the Power BI Service API."
+        ],
+        "note": "Closest Learn page. It doesn't name ChatGPT or Claude; the linked Power BI MCP page covers registering them for Power BI MCP servers.",
+        "flag": "No Learn page names the Fabric IQ connectors for ChatGPT and Claude. Claude Desktop and ChatGPT appear only on the Power BI MCP registration page, which covers the hosted Power BI MCP servers (labeled preview). Learn labels the Fabric IQ MCP server generally available while the chart says Preview."
+      }
+    }
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "items": {
+    "p-microsoft-copilot-app-home": {
+      "verdict": "fix",
+      "reason": "The Home tab appears only in a note on What is Microsoft Copilot?; the Microsoft Copilot app article never mentions Home, so the old note was wrong. 'Chat for quick answers, summaries and drafts' is not stated for Chat on either page, so the summary now sticks to what Learn says (Home is the unified starting point for Chat and Cowork, switch via left navigation or prompt box, Cowork carries out tasks). Highlights verified on the app article and the overview.",
+      "fixes": {
+        "summary": "The Home tab is the unified starting point in the Microsoft Copilot app for Chat and Cowork. People switch between the two from the left navigation or the prompt box, and Cowork carries out tasks across Microsoft 365 on their behalf.",
+        "note": "The Home tab is described in What is Microsoft Copilot?; the Microsoft Copilot app article covers platforms and accounts.",
+        "flag": "No standalone Home article. Only a note in What is Microsoft Copilot? describes the Home tab; the Microsoft Copilot app article (primary link) covers platforms, accounts and admin controls but does not mention Home."
+      }
+    },
+    "p-cowork-in-microsoft-edge-for-business": {
+      "verdict": "fix",
+      "reason": "Summary and highlights match the Cowork local browser article and the CopilotCoworkToolActionsEnabled policy page (linked from that article). The second also link (Edge management service Copilot features) never mentions Cowork, so it was replaced with the Cowork admin governance page that documents the Cowork Browsing setting and browser controls.",
+      "fixes": {
+        "also": [
+          {
+            "label": "Edge policy: CopilotCoworkToolActionsEnabled",
+            "url": "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-policies/copilotcoworktoolactionsenabled"
+          },
+          {
+            "label": "Manage Copilot Cowork for your organization",
+            "url": "https://learn.microsoft.com/en-us/copilot/cowork/cowork-admin-governance"
+          }
+        ]
+      }
+    },
+    "p-copilot-in-onenote": {
+      "verdict": "fix",
+      "reason": "Summary matches the Copilot application card and the license highlight matches What is Microsoft Copilot?. The Active users metric highlight comes from the Microsoft Copilot usage report page, which was not linked, so it was added to also.",
+      "fixes": {
+        "also": [
+          {
+            "label": "What is Microsoft Copilot?",
+            "url": "https://learn.microsoft.com/en-us/copilot/plan/copilot-overview"
+          },
+          {
+            "label": "Microsoft Copilot usage report",
+            "url": "https://learn.microsoft.com/en-us/microsoft-365/admin/activity-reports/microsoft-365-copilot-usage"
+          }
+        ]
+      }
+    },
+    "p-foundry-tools": {
+      "verdict": "ok",
+      "reason": "Summary and highlights match What are Foundry Tools?; 'formerly Azure AI services' is stated on the Foundry SDK page (also link); the retiring services match the list on the page."
+    },
+    "p-azure-ai-content-safety": {
+      "verdict": "ok",
+      "reason": "Summary, highlights and the note (preview capabilities retire April 30, 2027) match the Content Safety overview; both also links open and are relevant."
+    },
+    "p-microsoft-copilot-app-on-windows-work": {
+      "verdict": "fix",
+      "reason": "Summary and highlights verified against the app overview and the deployment article. The note carried date-sensitive deferral and unification dates that are not essential and go stale; replaced them with the durable fact from the deployment article that existing installations update to one app, and kept the supported rename.",
+      "fixes": {
+        "note": "Formerly the Microsoft 365 Copilot app. Existing Microsoft Copilot and Microsoft 365 Copilot app installations update to this single unified app.",
+        "flag": "The deployment article says device unification could be deferred until Nov 30, 2026 and is enabled for all eligible devices from Dec 1, 2026. Removed from the note because it is date-sensitive."
+      }
+    },
+    "f-power-platform-and-copilot-studio-governance": {
+      "verdict": "ok",
+      "reason": "Every claim checked against Learn pages for Managed Environments, environment groups, Power Platform inventory, tenant isolation, customer-managed key, Security overview and the Copilot hub; the related link and the note are honest about the Copilot Studio focus."
+    },
+    "p-facilitator-agent": {
+      "verdict": "ok",
+      "reason": "Summary and highlights match the Facilitator setup article; the partial preview status stays in the maintainer flag; the dedicated match is right."
+    }
+  }
+}

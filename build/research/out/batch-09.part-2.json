@@ -1,0 +1,235 @@
+{
+  "items": {
+    "p-fabric-iq-mcp-and-fabric-iq-in-microsoft-copilot": {
+      "summary": "Brings Power BI reports and semantic models into Microsoft Copilot experiences and, through a remote Model Context Protocol (MCP) server, into agents and other MCP-compatible clients. Answers use the signed-in user's existing permissions, including row-level and object-level security.",
+      "highlights": [
+        "The MCP server is read-only, with tools to find content, inspect metadata and run DAX queries.",
+        "In Copilot Chat, users ask data questions in natural language alongside their files, emails and chats.",
+        "MCP clients must support Streamable HTTP and OAuth 2.0 sign-in with Microsoft Entra ID."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/fabric/iq/connectors/overview",
+        "title": "Fabric IQ integrations overview - Microsoft Fabric",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Get started with the Fabric IQ MCP server",
+          "url": "https://learn.microsoft.com/en-us/fabric/iq/connectors/fabric-iq-mcp"
+        },
+        {
+          "label": "Fabric IQ in Microsoft 365 Copilot Chat",
+          "url": "https://learn.microsoft.com/en-us/fabric/iq/connectors/microsoft-365-copilot-overview"
+        }
+      ],
+      "note": "",
+      "flag": "Bundled item: the integrations overview covers both the MCP server and the Microsoft Copilot integrations; the dedicated pages are in also.",
+      "confidence": "high"
+    },
+    "p-fabric-iq-connectors-for-chatgpt-and-claude": {
+      "summary": "External AI clients such as ChatGPT and Claude can reach Fabric IQ data through Model Context Protocol (MCP) connections. They sign in with Microsoft Entra ID, and the signed-in user's Fabric permissions still decide which Power BI content they can query.",
+      "highlights": [
+        "Claude Desktop and ChatGPT need an OAuth client ID, which requires registering a Microsoft Entra app.",
+        "Sign-in uses delegated Item.Read.All and Item.Execute.All permissions from the Power BI Service API."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/fabric/iq/connectors/fabric-iq-mcp",
+        "title": "Get started with the Fabric IQ MCP server - Microsoft Fabric",
+        "match": "related"
+      },
+      "also": [
+        {
+          "label": "Register Power BI MCP servers for MCP clients",
+          "url": "https://learn.microsoft.com/en-us/power-bi/developer/mcp/remote-mcp-server-external-clients"
+        },
+        {
+          "label": "Fabric IQ integrations overview",
+          "url": "https://learn.microsoft.com/en-us/fabric/iq/connectors/overview"
+        }
+      ],
+      "note": "Closest Learn page: it covers connecting MCP clients to Fabric IQ but doesn't name ChatGPT or Claude.",
+      "flag": "No dedicated Learn page for ChatGPT and Claude connectors after several searches. The Power BI MCP page names Claude Desktop and ChatGPT but covers Power BI MCP servers (preview), not Fabric IQ itself.",
+      "confidence": "low"
+    },
+    "f-web-iq": {
+      "summary": "Microsoft IQ capability that gives AI systems and agents fresh, real-world intelligence from across the web. Its AI-native APIs return ranked, citation-ready context from web pages, news, images, videos and places.",
+      "highlights": [
+        "Sits alongside Work IQ, Fabric IQ and Foundry IQ in Microsoft IQ.",
+        "Documentation covers a quickstart, authentication, Azure deployment, SDKs, MCP server integration and pricing."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/web-iq/",
+        "title": "Microsoft Web IQ documentation",
+        "match": "hub"
+      },
+      "also": [
+        {
+          "label": "Microsoft IQ documentation",
+          "url": "https://learn.microsoft.com/en-us/microsoft-iq/"
+        }
+      ],
+      "note": "",
+      "flag": "Family has a single member; linked the Web IQ documentation hub here and the overview article on the product.",
+      "confidence": "high"
+    },
+    "p-web-iq": {
+      "summary": "Suite of AI-native APIs that give applications and agents access to fresh, real-world intelligence from web pages, news, images, videos and places. Results are ranked, citation-ready context designed for direct use in a large language model's context window.",
+      "highlights": [
+        "Queries go through REST, an MCP server with JSON-RPC 2.0, or an SDK.",
+        "Requires a paid Azure subscription; Azure credits don't work for Web IQ.",
+        "Authenticate with an API key or a Microsoft Entra ID access token."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/web-iq/overview",
+        "title": "Microsoft Web IQ overview",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Use the Microsoft Web IQ MCP server",
+          "url": "https://learn.microsoft.com/en-us/web-iq/integrations/mcp"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "f-microsoft-365-copilot-data-controls": {
+      "summary": "Controls and commitments that govern how Microsoft 365 Copilot handles organizational data: enterprise data protection, data residency, web search settings, memory and personalization, agent management and a deployment blueprint for a secure, governed foundation.",
+      "highlights": [
+        "Copilot respects existing permissions, inherits sensitivity labels, applies retention policies and supports audit of interactions.",
+        "Prompts, responses and data accessed through Microsoft Graph aren't used to train foundation models."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/copilot/plan/microsoft-365-copilot-privacy",
+        "title": "Data, Privacy, and Security for Microsoft Copilot",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Copilot controls overview",
+          "url": "https://learn.microsoft.com/en-us/copilot/implement/copilot-controls-overview"
+        },
+        {
+          "label": "Copilot controls security and governance",
+          "url": "https://learn.microsoft.com/en-us/copilot/implement/copilot-controls-security-governance"
+        }
+      ],
+      "note": "Learn articles on these controls refer to Microsoft Copilot and Microsoft Copilot Chat.",
+      "flag": "No single page for the family; chose the Copilot data, privacy and security article as the overview, with the Copilot controls pages in also.",
+      "confidence": "medium"
+    },
+    "p-agent-registry-and-agent-management-in-the-microsoft-365-admin-center": {
+      "summary": "Centralized inventory in the Microsoft 365 admin center of the agents available to an organization, used to monitor, manage and govern them. Admins can review agent requests, enable, assign, block or remove agents, and find agents that have lost their owners.",
+      "highlights": [
+        "Lists four agent types: Microsoft, external partner-built, published by your organization and shared by creator.",
+        "Open it in the Microsoft 365 admin center under Agents, then All agents, then Registry.",
+        "Risk signals from Defender, Entra and Purview appear in one view with an E7 or A365 license."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/agent-registry-overview",
+        "title": "Agent Registry in Microsoft 365 admin center",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Manage agents in the Microsoft 365 admin center",
+          "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/manage-copilot-agents-integrated-apps"
+        },
+        {
+          "label": "Microsoft Agent 365 overview",
+          "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/overview"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-copilot-memory-and-personalization-controls": {
+      "summary": "Settings that govern Copilot memory, which keeps saved memories, details inferred from chat history and custom instructions to personalize responses. Admins use the Enhanced personalization control to turn memory off for the tenant or for end users.",
+      "highlights": [
+        "Memories are stored in a hidden folder in the user's Exchange mailbox and follow its security policies.",
+        "Purview retention policies and labels don't apply to Copilot memory, and no admin control enforces memory-specific retention.",
+        "Admins can search, export and delete users' memory data with eDiscovery and Microsoft Graph Explorer."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/copilot/manage/copilot-personalization-memory",
+        "title": "Manage Copilot personalization and memory",
+        "match": "dedicated"
+      },
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-data-residency-for-microsoft-365-copilot": {
+      "summary": "Data residency commitments that determine where Microsoft 365 Copilot stores content of interactions, meaning prompts and responses, at rest. Commitments come through Product Terms, the Advanced Data Residency add-on or the Multi-Geo add-on, depending on the tenant.",
+      "highlights": [
+        "Product Terms commitments apply to tenants with a sign-up country or region on the supported list.",
+        "Multi-Geo uses each user's Preferred Data Location to choose where content of interactions is stored.",
+        "Advanced Data Residency requires a valid subscription for all users in the tenant."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-365/enterprise/m365-dr-service-copilot-offerings?view=o365-worldwide",
+        "title": "Data Residency for Microsoft 365 Copilot Offerings - Microsoft 365 Enterprise",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Data Residency for Microsoft 365 Copilot and Copilot Chat",
+          "url": "https://learn.microsoft.com/en-us/microsoft-365/enterprise/m365-dr-service-copilot?view=o365-worldwide"
+        },
+        {
+          "label": "Data, Privacy, and Security for Microsoft Copilot",
+          "url": "https://learn.microsoft.com/en-us/copilot/plan/microsoft-365-copilot-privacy"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-enterprise-data-protection-edp": {
+      "summary": "Controls and commitments under the Data Protection Addendum and Product Terms that apply to customer data in Microsoft Copilot and Copilot Chat, with Microsoft acting as data processor. They cover prompts and responses, and apply your existing permissions and policies.",
+      "highlights": [
+        "Data is protected with encryption at rest and in transit, plus data isolation between tenants.",
+        "Prompts, responses and Microsoft Graph data aren't used to train foundation models.",
+        "Web search queries to Bing have user and tenant identifiers removed and follow separate data-handling practices."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/copilot/plan/enterprise-data-protection",
+        "title": "Enterprise data protection in Microsoft Copilot and Microsoft Copilot Chat",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Data, Privacy, and Security for Microsoft Copilot",
+          "url": "https://learn.microsoft.com/en-us/copilot/plan/microsoft-365-copilot-privacy"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-secure-and-governed-data-foundation-for-microsoft-copilot": {
+      "summary": "Deployment blueprint that outlines the steps for establishing a secure, governed foundation for Microsoft Copilot. It is organized into three pillars (remediate oversharing, set up guardrails, meet regulations) and draws on Microsoft Purview and SharePoint Advanced Management.",
+      "highlights": [
+        "Provided as a downloadable PowerPoint deck and PDF.",
+        "Recommended actions identify high-risk sites and files, apply interim access restrictions and enforce guardrails continuously.",
+        "SharePoint Advanced Management is included with a Microsoft Copilot license."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/copilot/plan/secure-govern-copilot-foundational-deployment-guidance",
+        "title": "Secure & Governed Data Foundation for Microsoft Copilot - Foundational Deployment Guidance",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "SharePoint Advanced Management overview",
+          "url": "https://learn.microsoft.com/en-us/sharepoint/advanced-management"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    }
+  }
+}

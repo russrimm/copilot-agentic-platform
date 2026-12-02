@@ -1,0 +1,79 @@
+{
+  "items": {
+    "l1": {
+      "verdict": "ok",
+      "reason": "What is Microsoft Copilot? covers the Copilot app and the Microsoft 365 apps; the Copilot hub and Viva hub links resolve; the related label and the note about Viva and Windows are honest."
+    },
+    "p-copilot-memory-and-personalization": {
+      "verdict": "fix",
+      "reason": "Summary and highlights match the page (hidden Exchange folder, enhanced personalization control, retention, eDiscovery, Personalization settings). First highlight began 'Available to', which reads as an availability claim for a Preview item; reworded to describe the audience only.",
+      "fixes": {
+        "highlights": [
+          "Works for Copilot Chat users with or without a Copilot license.",
+          "Purview retention policies don't apply, but admins can find and delete memories with eDiscovery.",
+          "Users manage custom instructions, saved memories and chat history in Personalization settings."
+        ]
+      }
+    },
+    "p-copilot-in-excel": {
+      "verdict": "ok",
+      "reason": "Training module description matches the summary and the first two highlights; the Microsoft Copilot usage report page confirms the third. Searched Learn three ways and found no product page for Copilot in Excel, so the related training module plus the honest note is right."
+    },
+    "p-copilot-in-onedrive": {
+      "verdict": "ok",
+      "reason": "Application card describes Copilot in OneDrive exactly as summarized; the usage-based billing page lists 'Advanced work in OneDrive (Copilot license required)'; permission scoping comes from the overview and card. No OneDrive-specific Learn page found."
+    },
+    "p-azure-content-understanding": {
+      "verdict": "fix",
+      "reason": "Summary and highlights match the overview (schema output, confidence scores and grounding, prebuilt analyzers, bring your own Foundry model deployments, Foundry resource). The note gave API version numbers and GA and preview labels: not essential, volatile, and it duplicates status, so it was removed.",
+      "fixes": {
+        "note": ""
+      }
+    },
+    "f-windows-and-copilot-pcs": {
+      "verdict": "fix",
+      "reason": "Summary and highlights are supported by the 25H2 article (Copilot+ section, 40 TOPS NPU, policies, Recall disabled and removed by default on managed devices). Local Click to Do analysis is only stated on its Manage page, so Manage Click to Do and Manage Recall were added as also links.",
+      "fixes": {
+        "also": [
+          {
+            "label": "Manage Click to Do for Windows clients",
+            "url": "https://learn.microsoft.com/en-us/windows/client-management/manage-click-to-do"
+          },
+          {
+            "label": "Manage Recall for Windows clients",
+            "url": "https://learn.microsoft.com/en-us/windows/client-management/manage-recall"
+          },
+          {
+            "label": "What's new in Windows 11, version 26H2 for IT pros",
+            "url": "https://learn.microsoft.com/en-us/windows/whats-new/whats-new-windows-11-version-26h2"
+          }
+        ]
+      }
+    },
+    "f-identity-and-admin-controls": {
+      "verdict": "fix",
+      "reason": "All claims check out (Entra Agent ID audit logging, admin center settings, MCP server natural language, execution containers limiting files, network and UI). The MCP server and execution container claims rested on unlinked pages, so both were added and the note updated.",
+      "fixes": {
+        "also": [
+          {
+            "label": "Microsoft Entra Agent ID documentation",
+            "url": "https://learn.microsoft.com/en-us/entra/agent-id/"
+          },
+          {
+            "label": "Overview of Microsoft MCP Server for IT Admins",
+            "url": "https://learn.microsoft.com/en-us/graph/mcp-server/overview"
+          },
+          {
+            "label": "Microsoft Execution Containers overview",
+            "url": "https://learn.microsoft.com/en-us/windows/apps/develop/mxc/"
+          }
+        ],
+        "note": "Copilot controls overview frames admin controls for Copilot and agents; the other links cover agent identity, the MCP server and execution containers."
+      }
+    },
+    "p-agent-mode-in-word-excel-and-powerpoint": {
+      "verdict": "ok",
+      "reason": "Release notes confirm each claim (Excel Edit with Copilot, formerly Agent Mode; PowerPoint Work IQ and Teams references; Python; federated connectors; multiple asset libraries). No Word coverage or better Learn page found, so related and low confidence fit."
+    }
+  }
+}

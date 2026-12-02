@@ -1,0 +1,640 @@
+{
+  "batch": "batch-13",
+  "items": {
+    "f-foundry-iq": {
+      "summary": "Foundry IQ is the part of Microsoft IQ that provides curated institutional knowledge: policies, authoritative documents and reusable knowledge bases. Agents query it for permission-aware answers based on organizational data that a model can't access on its own.",
+      "highlights": [
+        "One of four Microsoft IQ capabilities, alongside Work IQ, Fabric IQ and Web IQ.",
+        "Each IQ workload is standalone, and they can be combined for fuller organizational context."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/what-is-foundry-iq",
+        "title": "What is Foundry IQ? - Microsoft Foundry",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Microsoft IQ documentation",
+          "url": "https://learn.microsoft.com/en-us/microsoft-iq/"
+        },
+        {
+          "label": "Foundry IQ FAQ",
+          "url": "https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/foundry-iq-faq"
+        }
+      ],
+      "note": "",
+      "flag": "Family has a single member, so the family and product panels share the same primary page.",
+      "confidence": "high"
+    },
+    "p-foundry-iq": {
+      "summary": "Foundry IQ gives agents a managed, reusable knowledge layer. A knowledge base connects multiple knowledge sources, and agentic retrieval plans queries, searches in parallel and returns permission-aware answers with citations that trace back to source documents.",
+      "highlights": [
+        "Sources include Azure Blob Storage, SharePoint, OneLake and public web data.",
+        "Enforces user permissions at query time and honors Microsoft Purview sensitivity labels.",
+        "Callable from Foundry Agent Service, Microsoft Agent Framework or any app that uses the APIs."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/what-is-foundry-iq",
+        "title": "What is Foundry IQ? - Microsoft Foundry",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Connect agents to Foundry IQ knowledge bases",
+          "url": "https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/foundry-iq-connect"
+        },
+        {
+          "label": "Get started with Microsoft Foundry IQ (training)",
+          "url": "https://learn.microsoft.com/en-us/training/modules/get-started-foundry-iq/"
+        }
+      ],
+      "note": "Azure AI Search is now Foundry IQ, so some Learn pages show both names, such as Foundry IQ (Azure AI Search).",
+      "flag": "Learn says some Foundry IQ features are generally available and others remain in preview, depending on the Search REST API version.",
+      "confidence": "high"
+    },
+    "t1": {
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/overview",
+        "title": "Microsoft Agent 365 overview",
+        "match": "related"
+      },
+      "also": [
+        {
+          "label": "Agent management in Microsoft 365 admin center",
+          "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/agent-365-overview"
+        },
+        {
+          "label": "Security and governance in Microsoft Copilot Studio",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/security-and-governance"
+        }
+      ],
+      "note": "Closest single overview: Agent 365 is the control plane for observing and governing agents in this layer.",
+      "flag": "No single Learn page covers all four families of this layer (Agent 365, identity and admin controls, Power Platform and Copilot Studio governance, measurement). The Agent 365 overview is the closest single overview.",
+      "confidence": "medium"
+    },
+    "f-microsoft-agent-365": {
+      "summary": "Agent 365 is a centralized control plane for AI agents from Microsoft, partners and other platforms. Its capabilities, built on four pillars of management, governance, security and business value, help IT discover, govern, secure and measure those agents.",
+      "highlights": [
+        "Builds on Microsoft Entra, Purview and Defender for access, data and threat protection.",
+        "Licensed per user, and at least one user needs a qualifying Agent 365 license."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/",
+        "title": "Microsoft Agent 365 documentation",
+        "match": "hub"
+      },
+      "also": [
+        {
+          "label": "Microsoft Agent 365 overview",
+          "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/overview"
+        },
+        {
+          "label": "Microsoft Agent 365 service description",
+          "url": "https://learn.microsoft.com/en-us/office365/servicedescriptions/microsoft-agent-365/microsoft-agent-365"
+        }
+      ],
+      "note": "",
+      "flag": "Family links the documentation hub because it spans all 13 members; the overview page is used for the product box.",
+      "confidence": "high"
+    },
+    "p-microsoft-agent-365": {
+      "summary": "Microsoft Agent 365 is the observability platform for AI, giving IT, security and business teams one view of agents from Microsoft and other companies. It rests on four pillars: management, governance, security and business value.",
+      "highlights": [
+        "Agent registry shows each agent's owner, usage and risk in the Microsoft 365 admin center.",
+        "Risk signals from Defender, Entra and Purview appear in one place.",
+        "Works best with Microsoft E5, and at least one user needs a qualifying Agent 365 license."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/overview",
+        "title": "Microsoft Agent 365 overview",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Agent management in Microsoft 365 admin center",
+          "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/agent-365-overview"
+        },
+        {
+          "label": "Microsoft Agent 365 service description",
+          "url": "https://learn.microsoft.com/en-us/office365/servicedescriptions/microsoft-agent-365/microsoft-agent-365"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-copilot-studio-governance": {
+      "summary": "Agent 365 gives admins one place to observe, govern and secure Copilot Studio agents. Each agent gets an Agent ID and a registry entry automatically and sends telemetry without manual instrumentation, and admins can block it or reassign its owner.",
+      "highlights": [
+        "Power Platform DLP and advanced connector policies apply automatically to each agent.",
+        "Registry metadata includes publisher, connectors used, environment details and applied DLP policies.",
+        "Telemetry feeds admin center activity views, Defender alerts and Purview audit logs."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/builder/overview",
+        "title": "Build agents with Copilot Studio and Agent 365",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Security and governance in Microsoft Copilot Studio",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/security-and-governance"
+        },
+        {
+          "label": "Agent registry integration for Copilot Studio",
+          "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/builder/agent-registry"
+        }
+      ],
+      "note": "",
+      "flag": "No page is titled Copilot Studio governance under Agent 365; the Copilot Studio integration overview is the closest dedicated page.",
+      "confidence": "high"
+    },
+    "p-agent-registry-and-agent-map": {
+      "summary": "The agent registry in the Microsoft 365 admin center is a central inventory of agents from Microsoft, partners and your own teams, with owner, usage and risk details. Agent Map shows agents visually, grouped by the platform they were built on.",
+      "highlights": [
+        "Registry filters include status, publisher type, channel, platform and data source.",
+        "Surfaces agents without owners so admins can assign an owner, block or delete them.",
+        "Agent Map needs an Agent 365 (E7) license and the Global Administrator or AI Administrator role."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/agent-registry-overview",
+        "title": "Agent Registry in Microsoft 365 admin center",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Use Agent Map in the Microsoft 365 admin center",
+          "url": "https://learn.microsoft.com/en-us/microsoft-365/admin/manage/agent-map?view=o365-worldwide"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-tools-registry": {
+      "summary": "The Tools page in the Microsoft 365 admin center is a central registry of the plugins, skills, Model Context Protocol (MCP) servers and connectors available in the organization. Admins monitor availability, review requests, and block or unblock tools.",
+      "highlights": [
+        "Registry tab lists each tool's name, status, type and publisher.",
+        "Requests tab lets admins review and approve user requests for tools.",
+        "MCP server approval and required Microsoft Entra consent are separate steps."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/agent-tools-overview",
+        "title": "Overview of the Tools page in Microsoft 365 admin center",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Manage plugins, skills, and MCP servers",
+          "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/manage-plugins-skills-mcp-servers"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-plugin-and-skill-governance": {
+      "summary": "Admins use the Microsoft 365 admin center to control which plugins users can discover and install in Copilot, set availability by publisher category, review access requests, and upload or manage plugins and skills.",
+      "highlights": [
+        "Publisher categories are Microsoft, your organization and certified external publishers.",
+        "Plugin availability controls are separate from MCP server governance in the Tools registry.",
+        "Availability settings apply to the whole plugin package, not to each included skill."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/manage-plugins-skills-mcp-servers",
+        "title": "Manage plugins, skills, and MCP servers in Microsoft 365 admin center",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Overview of the Tools page in Microsoft 365 admin center",
+          "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/agent-tools-overview"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-observability-and-agent-telemetry": {
+      "summary": "Agents send OpenTelemetry trace data to Agent 365, with spans that describe each agent invocation, model call and tool call. The data surfaces in Microsoft Defender, the Microsoft 365 admin center and Microsoft Purview for activity views, security analysis and compliance policies.",
+      "highlights": [
+        "Copilot Studio agents emit telemetry automatically, with no SDK instrumentation.",
+        "Microsoft OpenTelemetry Distro is the recommended path for new integrations.",
+        "Telemetry is accepted only when a tenant user has an E7 or Agent 365 license assigned."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/developer/observability-concepts",
+        "title": "Agent 365 Observability Data Model and Concepts",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Use the Microsoft OpenTelemetry Distro for Observability",
+          "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/developer/microsoft-opentelemetry"
+        },
+        {
+          "label": "Observability integration for Copilot Studio",
+          "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/builder/observability"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-cost-management": {
+      "summary": "Cost management is the dashboard in the Microsoft 365 admin center where admins govern Copilot Credit spending. It shows consumption by user, group, agent and service, and supports spending policies, credit requests and alerts when users or policies near their limits.",
+      "highlights": [
+        "Spending policies can target specific users, groups or the whole tenant.",
+        "End users can request first-time access or higher limits, and admins review those requests.",
+        "Overview and Consumption tabs show credit use, funding sources, users, agents and services."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/copilot/plan/usage-based-billing-overview-copilot-credits",
+        "title": "Usage-Based Billing and Cost Management for Copilot Credits",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Monitor Copilot Credit spending",
+          "url": "https://learn.microsoft.com/en-us/copilot/implement/usage-based-billing-copilot-credits-monitor-spending"
+        },
+        {
+          "label": "Managing AI experiences enabled by usage-based billing",
+          "url": "https://learn.microsoft.com/en-us/copilot/implement/usage-based-billing-manage-copilot-credits"
+        }
+      ],
+      "note": "",
+      "flag": "Chart status is Frontier program, but the Learn cost management pages are not labeled Frontier. The Agent 365 service description lists Agent 365 Cost Management features by plan.",
+      "confidence": "high"
+    },
+    "p-agent-365-business-analytics": {
+      "summary": "Agent 365 Business Analytics gives business decision makers and general managers one place to track the cost and usage of their organization's Microsoft AI services, including Microsoft 365 Copilot, Copilot Cowork, agents and GitHub Copilot.",
+      "highlights": [
+        "Pages cover overview, use cases, cost and forecast, users and groups, and each AI service.",
+        "Requires at least 50 Copilot licenses assigned in the tenant.",
+        "Global, AI and Viva Insights administrators manage access with permission sets and partitions."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/a365-business-analytics/introduction",
+        "title": "Introduction to Agent 365 Business Analytics (Frontier)",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Manage access in Agent 365 Business Analytics (Frontier)",
+          "url": "https://learn.microsoft.com/en-us/a365-business-analytics/manage/access"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-dynamic-agent-risk": {
+      "summary": "Agent 365 surfaces risk signals for each registered agent, so administrators see current exposure instead of relying on what was approved. Signals from Microsoft Entra, Purview and Defender arrive in the Microsoft 365 admin center as one view that refreshes regularly.",
+      "highlights": [
+        "Each signal carries a severity and a confidence level.",
+        "Admins can limit access, block an agent, or hand an active threat to the security team.",
+        "Viewing risk signals needs a tenant license for Microsoft 365 E7 or Agent 365."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/guidance/detect-risky-agents",
+        "title": "How do enterprises know which agents are risky?",
+        "match": "related"
+      },
+      "also": [
+        {
+          "label": "Agent Registry in Microsoft 365 admin center",
+          "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/agent-registry-overview"
+        },
+        {
+          "label": "ID Protection for agents (Microsoft Entra)",
+          "url": "https://learn.microsoft.com/en-us/entra/id-protection/concept-risky-agents"
+        }
+      ],
+      "note": "Closest Learn coverage is the agent risk signals Agent 365 shows in the registry, sourced from Entra, Purview and Defender.",
+      "flag": "No Learn page uses the label Dynamic Agent Risk. Linked the Agent 365 agent risk guidance as related; Entra ID Protection for agents and Defender AI agent posture risk are adjacent features. Verify the intended feature.",
+      "confidence": "low"
+    },
+    "p-action-center": {
+      "summary": "Agent 365 includes an action center where administrators can project spend and plan cost-saving measures. Related governance cards on the Agent overview page flag pending agent requests, agents without owners, agents at risk and agents with exceptions.",
+      "highlights": [
+        "Governance cards are driven by pending approvals, ownership gaps and identified risks.",
+        "Approving requests or assigning owners needs the AI Administrator or Global Administrator role.",
+        "Each card opens a filtered Agent Registry view where administrators can take corrective action."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/agent-365-overview",
+        "title": "Agent overview in Microsoft 365 admin center",
+        "match": "related"
+      },
+      "also": [
+        {
+          "label": "Microsoft Agent 365 service description",
+          "url": "https://learn.microsoft.com/en-us/office365/servicedescriptions/microsoft-agent-365/microsoft-agent-365"
+        },
+        {
+          "label": "Monitor Copilot Credit spending",
+          "url": "https://learn.microsoft.com/en-us/copilot/implement/usage-based-billing-copilot-credits-monitor-spending"
+        }
+      ],
+      "note": "Closest Learn coverage: the Top actions for you cards on the Agent overview page, plus a cost-saving action center in the service description.",
+      "flag": "No Learn page is named Action center; the only mention is a Cost Management row in the Agent 365 service description. The summary relies on that row and the Top actions for you cards on the Agent overview page. Verify what the chart item means; Learn gives no status for it.",
+      "confidence": "low"
+    },
+    "p-local-and-shadow-agent-governance": {
+      "summary": "Microsoft 365 admin center pages help IT discover, monitor and govern unmanaged AI agents on user devices. Local agents are developer-chosen tools such as IDE plugins, CLIs and code editors, while shadow AI covers unapproved consumer apps and standalone agents deployed without IT visibility.",
+      "highlights": [
+        "Detection covers many named agents, while blocking is available for only some of them.",
+        "Blocking applies only to managed Windows devices enrolled in Microsoft Intune.",
+        "Viewing needs Microsoft 365 E3 for local agents and E5 for shadow AI agents."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/agent-local",
+        "title": "Understand Local Agents in Microsoft 365 admin center",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Understand Shadow AI in Microsoft 365 admin center",
+          "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/agent-shadow-ai"
+        }
+      ],
+      "note": "",
+      "flag": "Item bundles two Learn pages: Local agents is the primary link and Shadow AI is in also.",
+      "confidence": "high"
+    },
+    "p-mcp-server-governance": {
+      "summary": "Agent 365 supports Model Context Protocol (MCP) servers from different sources and lets admins view and govern them through one experience. In the Microsoft 365 admin center, admins review registrations, approve or block servers, and can control individual tools a supported server exposes.",
+      "highlights": [
+        "Developers register remote MCP servers with the Agent 365 CLI, then admins approve or reject them.",
+        "Approval and required Microsoft Entra consent are separate steps for each server.",
+        "Blocking a server disables all its tools, while tool-level control blocks individual tools."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/tooling-servers-overview",
+        "title": "Understand MCP server options in Agent 365",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Manage plugins, skills, and MCP servers",
+          "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/manage-plugins-skills-mcp-servers"
+        },
+        {
+          "label": "Bring your own (BYO) MCP server in Microsoft 365 admin center",
+          "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/manage-byo-mcp-server"
+        }
+      ],
+      "note": "",
+      "flag": "Governance steps are spread across the MCP options overview, the plugins and MCP page, the BYO MCP page and the Tools Gateway page; the options overview is the entry point.",
+      "confidence": "high"
+    },
+    "p-connected-platforms": {
+      "summary": "An Agent 365 AI administrator can connect supported third-party agent platforms so Agent 365 discovers their agents and adds them to the Microsoft 365 agent registry. Synchronization, management and observability capabilities vary by platform, and the platform administrator supplies credentials.",
+      "highlights": [
+        "Supported platforms include Amazon Bedrock, Google Vertex AI, Salesforce Agentforce and Databricks Genie.",
+        "Connections are read-only, and deleting a synced agent needs a separate optional permission.",
+        "Sync is manual, so rerun Sync agents after agents change in the source platform."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/connected-platforms",
+        "title": "Connected platforms in Microsoft Agent 365",
+        "match": "dedicated"
+      },
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "t3": {
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/security/",
+        "title": "Security hub - Security",
+        "match": "hub"
+      },
+      "also": [
+        {
+          "label": "Protect AI assets using Microsoft Defender",
+          "url": "https://learn.microsoft.com/en-us/defender-xdr/security-for-ai/defender-security-for-ai"
+        },
+        {
+          "label": "Secure AI agents at scale using Microsoft Agent 365",
+          "url": "https://learn.microsoft.com/en-us/security/security-for-ai/agent-365-security"
+        }
+      ],
+      "note": "",
+      "flag": "Layer spans Defender, Security Copilot, Perception, Sentinel, Intune, Entra, Edge and Azure AI. The Security hub (Secure AI apps and agents) is the broadest single hub; no single overview covers all families.",
+      "confidence": "medium"
+    },
+    "f-microsoft-defender": {
+      "summary": "Defender's AI security capabilities help discover AI assets and detect, block and investigate AI-specific threats from build time through runtime. They cover agents (inventory, posture, real-time and local runtime protection), AI infrastructure and workloads, and prompt injection in email.",
+      "highlights": [
+        "Works with Microsoft Agent 365 to secure managed agents, including local agents on supported endpoints.",
+        "Advanced hunting queries agent inventory and activity with Kusto Query Language."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/defender-xdr/security-for-ai/defender-security-for-ai",
+        "title": "Protect AI assets from emerging threats and vulnerabilities using Microsoft Defender - Microsoft Defender XDR",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Enable security for AI agents using Microsoft Defender",
+          "url": "https://learn.microsoft.com/en-us/defender-xdr/security-for-ai/get-started-defender-security-for-ai"
+        }
+      ],
+      "note": "",
+      "flag": "Family header is the broad Microsoft Defender name, but every member is an AI security capability, so the Defender AI security overview is used as the dedicated page.",
+      "confidence": "high"
+    },
+    "p-ai-agent-inventory-and-posture-in-defender": {
+      "summary": "A centralized inventory in the Microsoft Defender portal lists AI agents built with Copilot Studio, Foundry, Microsoft 365 and supported non-Microsoft platforms, plus local agents discovered on endpoint devices. Defender assesses each agent's security posture, risk level and recommendations.",
+      "highlights": [
+        "Inventory columns show risk level, risk indicators, recommendations and active alerts.",
+        "The AgentsInfo table in advanced hunting exposes agent inventory and configuration.",
+        "Cloud agents need security for AI agents enabled, including the Microsoft 365 connector."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/defender-xdr/security-for-ai/ai-agent-inventory",
+        "title": "Discover AI agents and assess security posture using Microsoft Defender - Microsoft Defender XDR",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "AI agent posture risk in Microsoft Defender",
+          "url": "https://learn.microsoft.com/en-us/defender-xdr/security-for-ai/ai-agent-risk-assessment"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-ai-security-posture-management-ai-spm": {
+      "summary": "AI security posture management in Defender for Cloud discovers generative AI workloads and their AI bill of materials across Azure, AWS and Google Cloud. Built-in recommendations, attack path analysis and a view of externally reachable AI endpoints help teams reduce risk.",
+      "highlights": [
+        "Delivered through the Defender CSPM plan in Microsoft Defender for Cloud.",
+        "Discovers workloads on Azure OpenAI, Foundry, Azure Machine Learning, Amazon Bedrock and Google Vertex AI.",
+        "Finds vulnerable generative AI libraries such as TensorFlow, PyTorch and Langchain in code and container images."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/defender-for-cloud/ai-security-posture",
+        "title": "Overview - AI security posture management - Microsoft Defender for Cloud",
+        "match": "dedicated"
+      },
+      "note": "Agent-level discovery and posture for Foundry and third-party cloud agents now requires a Microsoft Agent 365 license rather than Defender CSPM.",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-copilot-prompt-defense-in-depth-and-defender-xdr-prompt-injection-upia-xpia-detections": {
+      "summary": "Microsoft Copilot applies layered protections across the prompt lifecycle, including prompt injection and jailbreak mitigation for direct and indirect attacks. When jailbreak classifiers trigger, signals appear in the Microsoft Defender portal and Purview audit logs, where security teams can investigate.",
+      "highlights": [
+        "Addresses direct attacks typed by users and indirect attacks hidden in files, images or encoded text.",
+        "Copilot audit records carry a JailbreakDetected flag for prompts that attempt a jailbreak.",
+        "Defender detects jailbreak and indirect prompt injection (XPIA) attempts against Agent 365 managed agents."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/copilot/plan/copilot-prompt-defense-in-depth",
+        "title": "Microsoft Copilot prompt defense in depth",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Detect and investigate threats to AI agents using Microsoft Defender",
+          "url": "https://learn.microsoft.com/en-us/defender-xdr/security-for-ai/ai-agent-detection-protection"
+        }
+      ],
+      "note": "Defender detections that name XPIA are covered on the linked page about threats to AI agents.",
+      "flag": "Bundled item. No Learn page uses the term UPIA. The Defender page that names XPIA detections (threats to AI agents) is labeled Preview on Learn.",
+      "confidence": "medium"
+    },
+    "p-defender-for-cloud-apps-generative-ai-discovery-and-control": {
+      "summary": "Defender for Cloud Apps lets security teams discover, monitor or block generative AI apps. The cloud app catalog scores apps for risk, policies alert on newly used apps, and marking an app unsanctioned blocks it on devices onboarded to Defender for Endpoint.",
+      "highlights": [
+        "Filter the cloud app catalog or Cloud discovery by the Generative AI category.",
+        "Apps tagged Unsanctioned are blocked automatically on devices onboarded to Defender for Endpoint.",
+        "Teams can choose to warn and educate users instead of blocking."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/copilot/manage/manage-generative-ai-apps",
+        "title": "Manage generative AI apps for your organization",
+        "match": "related"
+      },
+      "also": [
+        {
+          "label": "Cloud app discovery overview - Microsoft Defender for Cloud Apps",
+          "url": "https://learn.microsoft.com/en-us/defender-cloud-apps/set-up-cloud-discovery"
+        }
+      ],
+      "note": "Defender for Cloud Apps coverage is one section of a page that also covers Purview DSPM for AI and Defender for Cloud.",
+      "flag": "No Defender for Cloud Apps page is specific to generative AI; the best match is a section of the Manage generative AI apps page.",
+      "confidence": "medium"
+    },
+    "p-defender-for-cloud-ai-threat-protection": {
+      "summary": "AI threat protection in Defender for Cloud identifies threats to generative AI applications in real time. It works with Azure AI Content Safety Prompt Shields and Microsoft threat intelligence to raise alerts for data leakage, jailbreak and credential theft, and integrates with Defender XDR.",
+      "highlights": [
+        "Alerts flow into the Defender XDR portal, so teams can correlate AI workload incidents.",
+        "Supports Azure OpenAI and Azure AI Model Inference service models, scanning text tokens only.",
+        "Suspicious prompt evidence can add redacted prompt snippets to alerts."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/defender-for-cloud/ai-threat-protection",
+        "title": "AI threat protection in Microsoft Defender for Cloud - Microsoft Defender for Cloud",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Enable threat protection for AI services",
+          "url": "https://learn.microsoft.com/en-us/azure/defender-for-cloud/ai-onboarding"
+        }
+      ],
+      "note": "Learn also calls the plan Defender for AI services or threat protection for AI services.",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-prompt-injection-protection-in-defender-for-office-365": {
+      "summary": "Defender for Office 365 Plan 2 detects prompt injection in inbound email before it reaches a user or an AI assistant such as Copilot. Detection runs in existing mail flow inspection, combines LLM classification with sender and message signals, and needs no extra configuration.",
+      "highlights": [
+        "Applies to Defender for Office 365 Plan 2 and Microsoft Defender XDR.",
+        "Detections use the High confidence phishing verdict with a Prompt injection protection technology value.",
+        "Currently targets data exfiltration through a URL, system prompt discovery and tool discovery."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/defender-office-365/step-by-step-guides/prompt-injection-protection-defender-for-office-365",
+        "title": "Prompt injection protection in Microsoft Defender for Office 365 - Microsoft Defender for Office 365",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Microsoft Copilot prompt defense in depth",
+          "url": "https://learn.microsoft.com/en-us/copilot/plan/copilot-prompt-defense-in-depth"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-real-time-protection-for-ai-agents": {
+      "summary": "Real-time protection inspects AI agent activity throughout the agentic loop and blocks risky actions before they run. A default rule audits all agents, and custom rules can block matching threats, such as malicious content, secret exfiltration or unsafe email domains, for chosen agents.",
+      "highlights": [
+        "Audited and blocked events are recorded as behaviors in the BehaviorInfo table for hunting.",
+        "Supports Agent 365 tooling servers, Foundry agents and Copilot Studio agents.",
+        "Requires security for AI agents enabled, including the Microsoft 365 app connector."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/defender-xdr/security-for-ai/ai-agent-real-time-protection",
+        "title": "Protect AI agents in real time using Microsoft Defender - Microsoft Defender XDR",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Enable security for AI agents using Microsoft Defender",
+          "url": "https://learn.microsoft.com/en-us/defender-xdr/security-for-ai/get-started-defender-security-for-ai"
+        }
+      ],
+      "note": "Copilot Studio blocking settings from the existing onboarding experience don't migrate when it retires on December 23, 2026; re-create blocking rules before then.",
+      "flag": "Learn labels real-time protection for Foundry and Copilot Studio agents as Preview and Agent 365 tooling servers as GA, while the chart says generally available.",
+      "confidence": "high"
+    },
+    "p-runtime-protection-for-local-ai-agents": {
+      "summary": "Defender for Endpoint inspects critical points in the loop of local AI agents, such as coding assistants, CLI tools and desktop AI apps, to detect prompt injection. It audits detections and can block harmful actions before they run, using agent-native event inspection or network inspection.",
+      "highlights": [
+        "Agent-native event inspection works with agents such as Claude Code, Codex CLI and GitHub Copilot CLI.",
+        "Network inspection covers agents without event interfaces, except those using certificate pinning or HTTP/3.",
+        "Setup covers Windows devices onboarded to Defender for Endpoint with Defender Antivirus in active mode."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/defender-endpoint/ai-agent-runtime-protection-overview",
+        "title": "AI Agent Runtime Protection with Microsoft Defender for Endpoint (Preview) - Microsoft Defender for Endpoint",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Set up AI agent runtime protection with Defender for Endpoint",
+          "url": "https://learn.microsoft.com/en-us/defender-endpoint/configure-ai-agent-runtime-protection"
+        },
+        {
+          "label": "Microsoft Defender for Endpoint AI agent support matrix",
+          "url": "https://learn.microsoft.com/en-us/defender-endpoint/ai-agent-support-matrix"
+        }
+      ],
+      "note": "",
+      "flag": "Learn labels AI agent runtime protection with Defender for Endpoint as Preview (page title and What's new), while the chart says generally available. Local AI agent discovery, a separate feature, is GA on Windows and macOS per What's new.",
+      "confidence": "high"
+    },
+    "p-security-dashboard-for-ai": {
+      "summary": "A unified security dashboard helps security leaders find, assess and address AI risk. It aggregates insights from Microsoft Entra, Defender and Purview, inventories Microsoft and third-party AI assets, and lets leaders review and assign security recommendations.",
+      "highlights": [
+        "Security Reader is the minimum Microsoft Entra role to view all data and assign recommendations.",
+        "Inventory covers Copilot, Copilot Studio agents, Foundry apps and agents, and third-party AI apps.",
+        "Security Copilot offers suggested prompts to explore AI risk and agent activity."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/security/security-for-ai/security-dashboard-for-ai",
+        "title": "Assess your organization's AI risk with Microsoft Security Dashboard for AI",
+        "match": "dedicated"
+      },
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    }
+  }
+}

@@ -1,0 +1,786 @@
+{
+  "batch": "batch-01",
+  "items": [
+    {
+      "id": "l1",
+      "kind": "layer",
+      "name": "People and the flow of work",
+      "layer": "People and the flow of work",
+      "reasons": [
+        "link is related",
+        "note contains a date or number"
+      ],
+      "researcherFlag": "No single Learn page spans Copilot, the Microsoft 365 apps, Viva and Windows. Used the Copilot overview, with the Copilot hub and Viva hub as extras.",
+      "confidence": "medium",
+      "current": {
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/copilot/plan/copilot-overview",
+          "title": "What is Microsoft Copilot?",
+          "match": "related"
+        },
+        "also": [
+          {
+            "label": "Microsoft Copilot hub",
+            "url": "https://learn.microsoft.com/en-us/copilot/"
+          },
+          {
+            "label": "Microsoft Viva documentation",
+            "url": "https://learn.microsoft.com/en-us/viva/"
+          }
+        ],
+        "note": "Covers the Copilot experiences and Microsoft 365 apps in this layer; Viva and Windows are documented separately."
+      }
+    },
+    {
+      "id": "p-copilot-memory-and-personalization",
+      "kind": "product",
+      "name": "Copilot memory and personalization",
+      "layer": "People and the flow of work",
+      "family": "Microsoft Copilot app and core experiences",
+      "status": "Preview",
+      "reasons": [
+        "random sample"
+      ],
+      "confidence": "high",
+      "current": {
+        "summary": "Lets Microsoft Copilot remember saved memories, details inferred from chat history and custom instructions, so responses reflect each person's preferences. Memories are stored in a hidden folder of the user's Exchange mailbox, and admins can turn enhanced personalization off.",
+        "highlights": [
+          "Available to Copilot Chat users with or without a Copilot license.",
+          "Purview retention policies don't apply, but admins can find and delete memories with eDiscovery.",
+          "Users manage custom instructions, saved memories and chat history in Personalization settings."
+        ],
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/copilot/manage/copilot-personalization-memory",
+          "title": "Manage Copilot personalization and memory",
+          "match": "dedicated"
+        }
+      }
+    },
+    {
+      "id": "p-copilot-in-excel",
+      "kind": "product",
+      "name": "Copilot in Excel",
+      "layer": "People and the flow of work",
+      "family": "Copilot in the Microsoft 365 apps",
+      "status": "Generally available",
+      "reasons": [
+        "link is related"
+      ],
+      "researcherFlag": "No product documentation page for Copilot in Excel on Learn (end-user help is on support.microsoft.com). Linked the Learn training module.",
+      "confidence": "medium",
+      "current": {
+        "summary": "Data analysis inside Excel: Copilot generates insights and creates formulas, charts and PivotTables, with advanced options such as Python-powered forecasting and an Analyst agent that explores patterns across files.",
+        "highlights": [
+          "Edit with Copilot builds and restructures workbooks in multiple steps.",
+          "Enriches workbooks with organizational and web data.",
+          "Excel usage is included in the Microsoft Copilot usage report."
+        ],
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/training/modules/uncover-new-data-insights-ai/",
+          "title": "Uncover new data insights with AI - Training",
+          "match": "related"
+        },
+        "also": [
+          {
+            "label": "Application card: Microsoft Copilot (for organizations)",
+            "url": "https://learn.microsoft.com/en-us/copilot/plan/microsoft-365-copilot-application-card"
+          },
+          {
+            "label": "What is Microsoft Copilot?",
+            "url": "https://learn.microsoft.com/en-us/copilot/plan/copilot-overview"
+          }
+        ],
+        "note": "Learn covers this in a training module on Copilot in Excel."
+      }
+    },
+    {
+      "id": "p-copilot-in-onedrive",
+      "kind": "product",
+      "name": "Copilot in OneDrive",
+      "layer": "People and the flow of work",
+      "family": "Copilot in the Microsoft 365 apps",
+      "status": "Available",
+      "reasons": [
+        "link is related"
+      ],
+      "researcherFlag": "No OneDrive-specific Copilot page on Learn; end-user help is on support.microsoft.com. The Learn feature description comes from the application card.",
+      "confidence": "medium",
+      "current": {
+        "summary": "An AI assistant that helps people work with documents stored in OneDrive by extracting information, comparing key differences between files, summarizing files and generating insights.",
+        "highlights": [
+          "Advanced work in OneDrive requires a Copilot license and runs on usage-based billing.",
+          "Access stays scoped to the user's permissions, with security and compliance enforced."
+        ],
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/copilot/plan/microsoft-365-copilot-application-card",
+          "title": "Application card: Microsoft Copilot (for organizations)",
+          "match": "related"
+        },
+        "also": [
+          {
+            "label": "Usage-Based Billing and Cost Management for Copilot Credits",
+            "url": "https://learn.microsoft.com/en-us/copilot/plan/usage-based-billing-overview-copilot-credits"
+          }
+        ],
+        "note": "Learn describes Copilot in OneDrive in the Microsoft Copilot application card."
+      }
+    },
+    {
+      "id": "p-azure-content-understanding",
+      "kind": "product",
+      "name": "Azure Content Understanding",
+      "layer": "Platform – models, data and compute",
+      "family": "Foundry Tools",
+      "status": "Generally available",
+      "reasons": [
+        "note contains a date or number"
+      ],
+      "researcherFlag": "The overview lists API version 2025-11-01 as GA and 2026-06-01-preview as public preview. Chart status is generally available.",
+      "confidence": "high",
+      "current": {
+        "summary": "Generative AI in Azure Content Understanding turns documents, images, audio, and video into structured output in a schema you define. Analyzers extract, classify, or generate field values with confidence scores and grounding, ready for automation, search, and agent workflows.",
+        "highlights": [
+          "Prebuilt analyzers cover scenarios such as tax preparation, procurement, contract analysis, and call center analytics.",
+          "Custom analyzers define the extraction schema; you bring your own Foundry model deployments.",
+          "Part of the Microsoft Foundry resource in the Azure portal."
+        ],
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/overview",
+          "title": "What is Azure Content Understanding in Foundry Tools? - Foundry Tools",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "Choose the right Foundry Tool for document processing",
+            "url": "https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/choosing-right-ai-tool"
+          }
+        ],
+        "note": "Use the GA API version 2025-11-01 for production; the 2026-06-01-preview version adds early-access capabilities."
+      }
+    },
+    {
+      "id": "f-windows-and-copilot-pcs",
+      "kind": "family",
+      "name": "Windows and Copilot+ PCs",
+      "layer": "People and the flow of work",
+      "reasons": [
+        "link is related",
+        "note contains a date or number"
+      ],
+      "researcherFlag": "No Learn hub for Copilot+ PCs found; used the Windows 11 25H2 what's new article, which has a section on features unique to Copilot+ PCs. AI actions in File Explorer and the Copilot app are not Copilot+ specific.",
+      "confidence": "medium",
+      "current": {
+        "summary": "Windows 11 features that bring AI into everyday work. Click to Do, Recall, improved Windows search and the agent in Settings are unique to Copilot+ PCs, which have an NPU that performs more than 40 trillion operations per second. IT can manage them with policies.",
+        "highlights": [
+          "Click to Do, Recall and the Settings agent process content locally on the device.",
+          "Recall is disabled and removed by default on managed devices until IT allows it."
+        ],
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/windows/whats-new/whats-new-windows-11-version-25h2",
+          "title": "What's new in Windows 11, version 25H2 for IT pros",
+          "match": "related"
+        },
+        "also": [
+          {
+            "label": "What's new in Windows 11, version 26H2 for IT pros",
+            "url": "https://learn.microsoft.com/en-us/windows/whats-new/whats-new-windows-11-version-26h2"
+          }
+        ],
+        "note": "The Windows 11 25H2 article lists the Copilot+ PC features together in one section."
+      }
+    },
+    {
+      "id": "f-identity-and-admin-controls",
+      "kind": "family",
+      "name": "Identity and admin controls",
+      "layer": "Observe and govern",
+      "reasons": [
+        "link is related"
+      ],
+      "researcherFlag": "No single Learn hub for this grouping; used the Copilot controls overview (also the page for the Copilot controls member). The Agents hub is an alternative.",
+      "confidence": "medium",
+      "current": {
+        "summary": "Admin controls for identity, access, and governance of Copilot and agents. They include agent identities in Microsoft Entra, an MCP server for natural-language admin tasks, Copilot and AI provider settings, and containment for agents that run on Windows.",
+        "highlights": [
+          "Entra Agent ID gives AI agents governed identities, with sign-in and activity logged for audit.",
+          "Copilot and AI provider settings sit in the Microsoft 365 and Power Platform admin centers.",
+          "Execution containers limit what agent workloads on Windows can reach in files, network, and UI."
+        ],
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/copilot/implement/copilot-controls-overview",
+          "title": "Copilot controls overview",
+          "match": "related"
+        },
+        "also": [
+          {
+            "label": "Microsoft Entra Agent ID documentation",
+            "url": "https://learn.microsoft.com/en-us/entra/agent-id/"
+          }
+        ],
+        "note": "Copilot controls overview frames admin controls for Copilot and agents; the linked Entra hub covers agent identity."
+      }
+    },
+    {
+      "id": "p-agent-mode-in-word-excel-and-powerpoint",
+      "kind": "product",
+      "name": "Agent Mode in Word, Excel and PowerPoint",
+      "layer": "Agentic work",
+      "family": "Cowork, Code, Autopilot and agentic modes",
+      "status": "Available",
+      "reasons": [
+        "link is related",
+        "low confidence"
+      ],
+      "researcherFlag": "No dedicated Learn page for Agent Mode. Release notes cover Excel and PowerPoint only; Word is not mentioned anywhere on Learn that I found, so the summary omits Word specifics. A Business Central article also says the workbook-editing capabilities previously called Agent Mode are now part of the regular Copilot in Excel experience.",
+      "confidence": "low",
+      "current": {
+        "summary": "Agent Mode lets Copilot make changes inside Office apps from a chat request. In Excel it builds and changes workbooks with tables, charts, PivotTables, and formulas; in PowerPoint it can create presentations based on Work IQ, including referenced Teams meetings or chats.",
+        "highlights": [
+          "Excel supports Python for advanced analysis, with results written to the workbook.",
+          "Admins manage the federated connectors available in Excel from the Microsoft admin center.",
+          "In PowerPoint, Copilot can use images from multiple SharePoint organizational asset libraries."
+        ],
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes",
+          "title": "Release Notes for Microsoft 365 Copilot",
+          "match": "related"
+        },
+        "note": "Release notes call the Excel feature Edit with Copilot (formerly Agent Mode); the in-app PowerPoint entry point is also Edit with Copilot."
+      }
+    },
+    {
+      "id": "p-insights-agent",
+      "kind": "product",
+      "name": "Insights Agent",
+      "layer": "Agents and plugins",
+      "family": "Microsoft prebuilt agents",
+      "status": "Frontier program",
+      "reasons": [
+        "note contains a date or number"
+      ],
+      "researcherFlag": "The Learn page is about agent usage analytics. It does not mention Frontier and I could not confirm it is the same Insights Agent shown on the chart; no other Insights agent page was found.",
+      "confidence": "medium",
+      "current": {
+        "summary": "A Copilot agent that brings usage analytics and user feedback for the agents in your tenant into one place. People ask natural-language questions about active users, retention, stickiness, adoption trends, agent comparisons, ratings, and verbatim feedback.",
+        "highlights": [
+          "Computes metrics deterministically from aggregate activity data instead of estimating them with a model.",
+          "Users with a Microsoft 365 Copilot license can query aggregate usage for any visible agent.",
+          "Feedback goes only to verified agent owners, and only when a tenant admin enables sharing."
+        ],
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/plugins/insights-agent-overview",
+          "title": "Microsoft 365 Insights Agent overview",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "Quickstart: Use the Microsoft 365 Insights Agent",
+            "url": "https://learn.microsoft.com/en-us/plugins/insights-agent-quickstart"
+          }
+        ],
+        "note": "Learn calls this agent the Microsoft 365 Insights Agent."
+      }
+    },
+    {
+      "id": "f-microsoft-iq",
+      "kind": "family",
+      "name": "Microsoft IQ",
+      "layer": "Microsoft IQ – intelligence",
+      "reasons": [
+        "link is hub"
+      ],
+      "researcherFlag": "No standalone What is Microsoft IQ article found; the Microsoft IQ documentation home is the best Learn page.",
+      "confidence": "high",
+      "current": {
+        "summary": "Microsoft IQ is the enterprise intelligence layer of the Microsoft stack. It connects how people work, how the business operates and how agents unlock knowledge, so agents and Microsoft 365 Copilot share one continuously updated understanding of the organization.",
+        "highlights": [
+          "Work IQ covers how employees work; Fabric IQ covers the live state of the business.",
+          "Foundry IQ covers curated institutional knowledge; Web IQ covers fresh intelligence from the web."
+        ],
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/microsoft-iq/",
+          "title": "Microsoft IQ documentation",
+          "match": "hub"
+        }
+      }
+    },
+    {
+      "id": "p-customer-managed-keys-for-copilot-studio",
+      "kind": "product",
+      "name": "Customer-managed keys for Copilot Studio",
+      "layer": "Protect data",
+      "family": "Power Platform and Copilot Studio data controls",
+      "status": "Generally available",
+      "reasons": [
+        "note contains a date or number"
+      ],
+      "confidence": "high",
+      "current": {
+        "summary": "Lets organizations encrypt Copilot Studio data at rest with a key they manage instead of the default Microsoft-managed key. Keys can be rotated or swapped, and revoking key access prevents Microsoft from accessing the customer data.",
+        "highlights": [
+          "Uses the standard Power Platform implementation, which supports Managed Environments only.",
+          "Covers agent definitions, published snapshots, agent telemetry and user conversations.",
+          "Doesn't apply to agents built in Microsoft Copilot, because they aren't tied to an environment."
+        ],
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/admin-customer-managed-keys",
+          "title": "Configure customer-managed encryption keys - Microsoft Copilot Studio",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "Manage your customer-managed encryption key (Power Platform)",
+            "url": "https://learn.microsoft.com/en-us/power-platform/admin/customer-managed-key"
+          }
+        ],
+        "note": "Microsoft recommends testing CMK in a new test environment first; first activation can take up to 48 hours."
+      }
+    },
+    {
+      "id": "p-other-dynamics-365-sales-agents",
+      "kind": "product",
+      "name": "Other Dynamics 365 Sales agents",
+      "layer": "Agents and plugins",
+      "family": "Dynamics 365 and business agents",
+      "status": "Preview",
+      "reasons": [
+        "note contains a date or number"
+      ],
+      "researcherFlag": "Sales Close Agent page announces the end of creation and removal dates, yet the Sales AI agents overview still lists it. Confirm which agents the chart means by 'Other'.",
+      "confidence": "medium",
+      "current": {
+        "summary": "Additional AI agents in Dynamics 365 Sales that help sellers work opportunities and answer data questions. They include Sales Opportunity Agent, Sales Close Agent, Sales Research Agent and Recommended Actions Agent, plus AI-powered data enrichment.",
+        "highlights": [
+          "Sales Opportunity Agent combines CRM, email, meeting and web research to flag deal risks.",
+          "Sales Research Agent answers questions across Sales data, Fabric Lakehouse and uploaded files.",
+          "Recommended Actions Agent ranks actions from several agents into one prioritized list for sellers."
+        ],
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/dynamics365/sales/ai-agent-overview",
+          "title": "AI agents in Dynamics 365 Sales",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "Sales Opportunity Agent overview",
+            "url": "https://learn.microsoft.com/en-us/dynamics365/sales/sales-opportunity-agent"
+          },
+          {
+            "label": "Sales Research Agent overview",
+            "url": "https://learn.microsoft.com/en-us/dynamics365/sales/sales-research-agent"
+          }
+        ],
+        "note": "Sales Close Agent can't be created from September 30, 2026; existing instances are removed October 30, 2026. Learn points to Sales Development agent."
+      }
+    },
+    {
+      "id": "p-dynamics-365-activate",
+      "kind": "product",
+      "name": "Dynamics 365 Activate",
+      "layer": "Agents and plugins",
+      "family": "Dynamics 365 and business agents",
+      "status": "Available",
+      "reasons": [
+        "random sample"
+      ],
+      "researcherFlag": "A Partner Center announcement mentions an ERP variant of Activate, but the Learn overview documents only the Salesforce (CRM) migration experience.",
+      "confidence": "high",
+      "current": {
+        "summary": "A unified, AI-assisted implementation and migration experience for Dynamics 365. It helps customers, partners and systems integrators assess an existing business application environment, plan what to move, and run the migration, and it currently supports migration from Salesforce.",
+        "highlights": [
+          "Assessment covers data structures, configurations, customizations, processes, integrations and dependencies.",
+          "Salesforce migration runs from discovery and object mapping through schema deployment, data migration and reconciliation.",
+          "Salesforce flows, Apex code and similar automation are analyzed but not automatically converted."
+        ],
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/dynamics365/dynamics-365-activate/dynamics-365-activate-overview",
+          "title": "Dynamics 365 Activate overview",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "Salesforce to Dynamics 365 migration overview",
+            "url": "https://learn.microsoft.com/en-us/dynamics365/dynamics-365-activate/migrate-salesforce-to-dynamics-365-overview"
+          }
+        ],
+        "note": "English is the only supported language."
+      }
+    },
+    {
+      "id": "p-compliance-manager-ai-regulation-assessments",
+      "kind": "product",
+      "name": "Compliance Manager AI regulation assessments",
+      "layer": "Protect data",
+      "family": "Microsoft Purview",
+      "status": "Generally available",
+      "reasons": [
+        "link is related"
+      ],
+      "researcherFlag": "No dedicated AI regulation page exists; the Assessments for AI regulations section sits on the general assessments page. Learn calls the Foundry product Azure AI Foundry there.",
+      "confidence": "medium",
+      "current": {
+        "summary": "Compliance Manager offers premium regulatory templates for AI regulations, including the EU Artificial Intelligence Act, ISO/IEC 23894, ISO/IEC 42001 and the NIST AI Risk Management Framework. They help assess, implement and strengthen compliance across the generative AI apps that Purview supports.",
+        "highlights": [
+          "AI regulation templates sit under Premium AI templates and count toward purchased premium licenses.",
+          "Automatic assessments sync Foundry evaluation results into Compliance Manager for AI models and agents.",
+          "A baseline assessment for Microsoft 365 Copilot and Copilot Chat is provisioned automatically."
+        ],
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/purview/compliance-manager-assessments",
+          "title": "Build and manage assessments in Microsoft Purview Compliance Manager",
+          "match": "related"
+        },
+        "also": [
+          {
+            "label": "Compliance Manager regulations list",
+            "url": "https://learn.microsoft.com/en-us/purview/compliance-manager-regulations-list"
+          },
+          {
+            "label": "Microsoft Purview Compliance Manager",
+            "url": "https://learn.microsoft.com/en-us/purview/compliance-manager"
+          }
+        ],
+        "note": "AI regulation templates are covered in the Assessments for AI regulations section of this page."
+      }
+    },
+    {
+      "id": "f-microsoft-copilot-studio",
+      "kind": "family",
+      "name": "Microsoft Copilot Studio",
+      "layer": "Build – every maker",
+      "reasons": [
+        "link is hub"
+      ],
+      "confidence": "high",
+      "current": {
+        "summary": "A low-code studio for building, publishing and managing AI agents, workflows and agent flows. Its members cover the three harnesses plus tools such as computer use and MCP, knowledge sources, voice, prompts, and evaluation and analytics.",
+        "highlights": [
+          "Choose a harness before building: Microsoft Copilot, Customer Conversation or standard.",
+          "Agents reach users in Microsoft Teams, Microsoft Copilot, websites, mobile apps and other channels.",
+          "Admins manage agents through an inventory, role-based access and cost management."
+        ],
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/",
+          "title": "Official Microsoft Copilot Studio documentation - Microsoft Copilot Studio",
+          "match": "hub"
+        },
+        "also": [
+          {
+            "label": "What is Microsoft Copilot Studio?",
+            "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio"
+          },
+          {
+            "label": "Harnesses in Copilot Studio",
+            "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/harnesses-overview"
+          }
+        ]
+      }
+    },
+    {
+      "id": "p-power-bi-data-apps",
+      "kind": "product",
+      "name": "Power BI data apps",
+      "layer": "Platform – models, data and compute",
+      "family": "Microsoft Fabric",
+      "status": "Preview",
+      "reasons": [
+        "link is related"
+      ],
+      "researcherFlag": "No Learn page titled 'Power BI data apps'. Mapped to Power BI Desktop for Apps (preview) and the Fabric data app template; please confirm this is what the chart item means.",
+      "confidence": "medium",
+      "current": {
+        "summary": "Power BI Desktop for Apps lets people create custom Fabric apps from the business data and definitions in existing Power BI semantic models. Describe the app in chat, preview it, refine it through chat or manual edits, and publish it to a Fabric workspace.",
+        "highlights": [
+          "Connects one or more existing semantic models hosted in the Power BI service.",
+          "Requires both Power BI and GitHub sign-in, and a GitHub Copilot license.",
+          "Doesn't create or modify semantic models, and connecting one needs Build permission on it."
+        ],
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/desktop-for-apps/overview",
+          "title": "What is Power BI Desktop for Apps (preview)? - Power BI",
+          "match": "related"
+        },
+        "also": [
+          {
+            "label": "Create a Fabric app connected to a semantic model",
+            "url": "https://learn.microsoft.com/en-us/fabric/apps/data-apps-template"
+          },
+          {
+            "label": "Choose a licensing option for Fabric Apps",
+            "url": "https://learn.microsoft.com/en-us/fabric/apps/licensing"
+          }
+        ],
+        "note": "Closest Learn coverage: Power BI Desktop for Apps and the Fabric data app template for semantic models."
+      }
+    },
+    {
+      "id": "f-web-iq",
+      "kind": "family",
+      "name": "Web IQ",
+      "layer": "Microsoft IQ – intelligence",
+      "reasons": [
+        "link is hub"
+      ],
+      "researcherFlag": "Family has a single member; linked the Web IQ documentation hub here and the overview article on the product.",
+      "confidence": "high",
+      "current": {
+        "summary": "Microsoft IQ capability that gives AI systems and agents fresh, real-world intelligence from across the web. Its AI-native APIs return ranked, citation-ready context from web pages, news, images, videos and places.",
+        "highlights": [
+          "Sits alongside Work IQ, Fabric IQ and Foundry IQ in Microsoft IQ.",
+          "Documentation covers a quickstart, authentication, Azure deployment, SDKs, MCP server integration and pricing."
+        ],
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/web-iq/",
+          "title": "Microsoft Web IQ documentation",
+          "match": "hub"
+        },
+        "also": [
+          {
+            "label": "Microsoft IQ documentation",
+            "url": "https://learn.microsoft.com/en-us/microsoft-iq/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "f-extend-microsoft-365-copilot",
+      "kind": "family",
+      "name": "Extend Microsoft 365 Copilot",
+      "layer": "Build – every maker",
+      "reasons": [
+        "random sample"
+      ],
+      "researcherFlag": "Learn now frames extensibility guidance around plugins (hub titled Extend Microsoft 365 Copilot with Plugins, plus a /plugins/ doc set); chart member names still use older terms such as API plugins and declarative agents.",
+      "confidence": "high",
+      "current": {
+        "summary": "The routes for bringing your own agents, data, tools and skills into Microsoft 365 Copilot. Builders can extend supported Copilot experiences with a plugin, or build Copilot capabilities into an app they own.",
+        "highlights": [
+          "Plugins bundle skills, tools (MCP servers, connectors) and agents into one installable package.",
+          "Admins manage plugin availability and access centrally; people find enabled plugins where they work.",
+          "Apps you own can use Copilot APIs, Microsoft Graph and Work IQ APIs without becoming plugins."
+        ],
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/overview",
+          "title": "Ways to extend Microsoft 365 Copilot",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "What is a Microsoft 365 Copilot plugin?",
+            "url": "https://learn.microsoft.com/en-us/plugins/overview"
+          },
+          {
+            "label": "Build Copilot-powered apps",
+            "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/apps-agents-overview"
+          }
+        ]
+      }
+    },
+    {
+      "id": "f-github-copilot",
+      "kind": "family",
+      "name": "GitHub Copilot",
+      "layer": "Build – every maker",
+      "reasons": [
+        "link is related"
+      ],
+      "researcherFlag": "No Learn documentation hub for GitHub Copilot found; used a training module that spans IDE, chat, GitHub.com, CLI and the Copilot app. Its ms.date reads 2024 although the title mentions the app.",
+      "confidence": "medium",
+      "current": {
+        "summary": "GitHub's AI assistant for software development. The family spans assistive features such as suggestions and chat, agentic tools that plan and change code, customization with tools and context, and the administration, security and model controls around them.",
+        "highlights": [
+          "Runs in IDEs, the command line, the desktop app, GitHub.com and GitHub Mobile.",
+          "Available capabilities depend on the Copilot plan, the client and organization policies.",
+          "Third-party coding agents and MCP servers from other providers work alongside Copilot."
+        ],
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/training/modules/github-copilot-across-environments/",
+          "title": "GitHub Copilot Across Environments: IDE, Chat, GitHub.com, Command Line Techniques, and the GitHub Copilot App - Training",
+          "match": "related"
+        },
+        "also": [
+          {
+            "label": "About GitHub Copilot (GitHub Docs)",
+            "url": "https://docs.github.com/en/copilot/get-started/about-github-copilot"
+          },
+          {
+            "label": "Get started with GitHub Copilot in Visual Studio",
+            "url": "https://learn.microsoft.com/en-us/visualstudio/ide/visual-studio-github-copilot-get-started?view=visualstudio"
+          }
+        ],
+        "note": "GitHub Docs is the primary reference; the linked Learn module covers Copilot across IDEs, chat, GitHub.com, the command line and the Copilot app."
+      }
+    },
+    {
+      "id": "p-github-copilot-cli",
+      "kind": "product",
+      "name": "GitHub Copilot CLI",
+      "layer": "Build – every maker",
+      "family": "GitHub Copilot",
+      "status": "Status not stated",
+      "reasons": [
+        "link is related"
+      ],
+      "researcherFlag": "No Learn overview of Copilot CLI found; linked the Work IQ quickstart that uses it. Summary relies on GitHub Docs.",
+      "confidence": "medium",
+      "current": {
+        "summary": "A command-line interface that brings Copilot's AI agent to the terminal. Developers can ask questions, write and debug code, work with GitHub.com and have Copilot change a project and create a pull request, interactively or from a single prompt.",
+        "highlights": [
+          "Interactive sessions include a plan mode that builds a structured plan before any code changes.",
+          "Runs on Linux, macOS and Windows, using PowerShell or WSL.",
+          "Organization members need the Copilot CLI policy enabled in organization settings."
+        ],
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/work-iq/mcp/quickstart/github-copilot-cli",
+          "title": "Connect GitHub Copilot CLI to the Work IQ MCP server",
+          "match": "related"
+        },
+        "also": [
+          {
+            "label": "GitHub Copilot CLI (GitHub Docs)",
+            "url": "https://docs.github.com/en/copilot/concepts/copilot-surfaces/copilot-cli"
+          }
+        ],
+        "note": "The linked Learn quickstart shows Copilot CLI connecting to Work IQ over MCP; GitHub Docs covers the CLI itself."
+      }
+    },
+    {
+      "id": "p-github-copilot-governance",
+      "kind": "product",
+      "name": "GitHub Copilot governance",
+      "layer": "Build – every maker",
+      "family": "GitHub Copilot",
+      "status": "Generally available",
+      "reasons": [
+        "link is related"
+      ],
+      "researcherFlag": "Learn has no GitHub-wide Copilot governance article; linked the Visual Studio admin controls article as related.",
+      "confidence": "medium",
+      "current": {
+        "summary": "Governance of GitHub Copilot combines seat assignment, network settings, policies, model and client settings, rulesets and audit logs. Together they let enterprises and organizations control who uses Copilot, where it is available and what it can do.",
+        "highlights": [
+          "Policies enable clients such as VS Code, Copilot CLI or the Copilot app separately.",
+          "A managed settings file gives granular control over what users and agents can do.",
+          "Audit logs record settings changes to prevent unintended configuration drift."
+        ],
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/visualstudio/ide/visual-studio-github-copilot-admin?view=visualstudio",
+          "title": "Admin controls for GitHub Copilot in Visual Studio - Visual Studio (Windows)",
+          "match": "related"
+        },
+        "also": [
+          {
+            "label": "Governance controls for GitHub Copilot (GitHub Docs)",
+            "url": "https://docs.github.com/en/copilot/concepts/enterprise/governance-controls"
+          }
+        ],
+        "note": "The linked Learn article covers Copilot admin controls in Visual Studio, such as group policy and content exclusion; GitHub Docs covers governance overall."
+      }
+    },
+    {
+      "id": "f-security-copilot-and-microsoft-perception",
+      "kind": "family",
+      "name": "Security Copilot and Microsoft Perception",
+      "layer": "Defend",
+      "reasons": [
+        "link is hub"
+      ],
+      "researcherFlag": "No single Learn page covers both members. Used the Security Copilot docs hub as learn with the Perception docs hub in also. The only explicit link between them found on Learn is that Perception data geography follows the Security Copilot workspace.",
+      "confidence": "medium",
+      "current": {
+        "summary": "Security Copilot and Perception both bring AI agents into security work. Security Copilot pairs a natural-language assistant with agents across Microsoft security products, and Perception runs coordinated red, blue, and green team agents in the Microsoft Defender portal.",
+        "highlights": [
+          "Both surface agents in the Microsoft Defender portal.",
+          "Perception uses the same data geography as an existing Security Copilot workspace, where supported."
+        ],
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/copilot/security/",
+          "title": "Microsoft Security Copilot documentation",
+          "match": "hub"
+        },
+        "also": [
+          {
+            "label": "Perception documentation",
+            "url": "https://learn.microsoft.com/en-us/security/agentic-security/"
+          },
+          {
+            "label": "Security Copilot agents in Microsoft Defender",
+            "url": "https://learn.microsoft.com/en-us/defender-xdr/security-copilot-agents-defender"
+          }
+        ],
+        "note": "The linked hub covers Security Copilot; Perception has its own documentation set, linked here as well."
+      }
+    },
+    {
+      "id": "p-dynamic-agent-risk",
+      "kind": "product",
+      "name": "Dynamic Agent Risk",
+      "layer": "Observe and govern",
+      "family": "Microsoft Agent 365",
+      "status": "Preview",
+      "reasons": [
+        "link is related",
+        "low confidence",
+        "note contains a date or number"
+      ],
+      "researcherFlag": "No Learn page uses the label Dynamic Agent Risk. Linked the Agent 365 agent risk guidance as related; Entra ID Protection for agents and Defender AI agent posture risk are adjacent features. Verify the intended feature.",
+      "confidence": "low",
+      "current": {
+        "summary": "Agent 365 surfaces risk signals for each registered agent, so administrators see current exposure instead of relying on what was approved. Signals from Microsoft Entra, Purview and Defender arrive in the Microsoft 365 admin center as one view that refreshes regularly.",
+        "highlights": [
+          "Each signal carries a severity and a confidence level.",
+          "Admins can limit access, block an agent, or hand an active threat to the security team.",
+          "Viewing risk signals needs a tenant license for Microsoft 365 E7 or Agent 365."
+        ],
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/guidance/detect-risky-agents",
+          "title": "How do enterprises know which agents are risky?",
+          "match": "related"
+        },
+        "also": [
+          {
+            "label": "ID Protection for agents (Microsoft Entra)",
+            "url": "https://learn.microsoft.com/en-us/entra/id-protection/concept-risky-agents"
+          },
+          {
+            "label": "AI agent posture risk in Microsoft Defender",
+            "url": "https://learn.microsoft.com/en-us/defender-xdr/security-for-ai/ai-agent-risk-assessment"
+          }
+        ],
+        "note": "Closest Learn coverage is the agent risk signals Agent 365 shows in the registry, sourced from Entra, Purview and Defender."
+      }
+    },
+    {
+      "id": "p-defender-for-cloud-ai-threat-protection",
+      "kind": "product",
+      "name": "Defender for Cloud – AI threat protection",
+      "layer": "Defend",
+      "family": "Microsoft Defender",
+      "status": "Generally available",
+      "reasons": [
+        "random sample"
+      ],
+      "confidence": "high",
+      "current": {
+        "summary": "AI threat protection in Defender for Cloud identifies threats to generative AI applications in real time. It works with Azure AI Content Safety Prompt Shields and Microsoft threat intelligence to raise alerts for data leakage, jailbreak and credential theft, and integrates with Defender XDR.",
+        "highlights": [
+          "Alerts flow into the Defender XDR portal, so teams can correlate AI workload incidents.",
+          "Supports Azure OpenAI and Azure AI Model Inference service models, scanning text tokens only.",
+          "Suspicious prompt evidence can add redacted prompt snippets to alerts."
+        ],
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/azure/defender-for-cloud/ai-threat-protection",
+          "title": "AI threat protection in Microsoft Defender for Cloud - Microsoft Defender for Cloud",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "Enable threat protection for AI services",
+            "url": "https://learn.microsoft.com/en-us/azure/defender-for-cloud/ai-onboarding"
+          }
+        ],
+        "note": "Learn also calls the plan Defender for AI services or threat protection for AI services."
+      }
+    }
+  ]
+}

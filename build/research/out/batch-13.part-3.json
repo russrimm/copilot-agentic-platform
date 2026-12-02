@@ -1,0 +1,170 @@
+{
+  "items": {
+    "p-ai-agent-inventory-and-posture-in-defender": {
+      "summary": "A centralized inventory in the Microsoft Defender portal lists AI agents built with Copilot Studio, Foundry, Microsoft 365 and supported non-Microsoft platforms, plus local agents discovered on endpoint devices. Defender assesses each agent's security posture, risk level and recommendations.",
+      "highlights": [
+        "Inventory columns show risk level, risk indicators, recommendations and active alerts.",
+        "The AgentsInfo table in advanced hunting exposes agent inventory and configuration.",
+        "Cloud agents need security for AI agents enabled, including the Microsoft 365 connector."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/defender-xdr/security-for-ai/ai-agent-inventory",
+        "title": "Discover AI agents and assess security posture using Microsoft Defender - Microsoft Defender XDR",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "AI agent posture risk in Microsoft Defender", "url": "https://learn.microsoft.com/en-us/defender-xdr/security-for-ai/ai-agent-risk-assessment" }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-ai-security-posture-management-ai-spm": {
+      "summary": "AI security posture management in Defender for Cloud discovers generative AI workloads and their AI bill of materials across Azure, AWS and Google Cloud. Built-in recommendations, attack path analysis and a view of externally reachable AI endpoints help teams reduce risk.",
+      "highlights": [
+        "Delivered through the Defender CSPM plan in Microsoft Defender for Cloud.",
+        "Discovers workloads on Azure OpenAI, Foundry, Azure Machine Learning, Amazon Bedrock and Google Vertex AI.",
+        "Finds vulnerable generative AI libraries such as TensorFlow, PyTorch and Langchain in code and container images."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/defender-for-cloud/ai-security-posture",
+        "title": "Overview - AI security posture management - Microsoft Defender for Cloud",
+        "match": "dedicated"
+      },
+      "note": "Agent-level discovery and posture for Foundry and third-party cloud agents now requires a Microsoft Agent 365 license rather than Defender CSPM.",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-copilot-prompt-defense-in-depth-and-defender-xdr-prompt-injection-upia-xpia-detections": {
+      "summary": "Microsoft Copilot applies layered protections across the prompt lifecycle, including prompt injection and jailbreak mitigation for direct and indirect attacks. When jailbreak classifiers trigger, signals appear in the Microsoft Defender portal and Purview audit logs, where security teams can investigate.",
+      "highlights": [
+        "Addresses direct attacks typed by users and indirect attacks hidden in files, images or encoded text.",
+        "Copilot audit records carry a JailbreakDetected flag for prompts that attempt a jailbreak.",
+        "Defender detects jailbreak and indirect prompt injection (XPIA) attempts against Agent 365 managed agents."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/copilot/plan/copilot-prompt-defense-in-depth",
+        "title": "Microsoft Copilot prompt defense in depth",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Detect and investigate threats to AI agents using Microsoft Defender", "url": "https://learn.microsoft.com/en-us/defender-xdr/security-for-ai/ai-agent-detection-protection" }
+      ],
+      "note": "Defender detections that name XPIA are covered on the linked page about threats to AI agents.",
+      "flag": "Bundled item. No Learn page uses the term UPIA. The Defender page that names XPIA detections (threats to AI agents) is labeled Preview on Learn.",
+      "confidence": "medium"
+    },
+    "p-defender-for-cloud-apps-generative-ai-discovery-and-control": {
+      "summary": "Defender for Cloud Apps lets security teams discover, monitor or block generative AI apps. The cloud app catalog scores apps for risk, policies alert on newly used apps, and marking an app unsanctioned blocks it on devices onboarded to Defender for Endpoint.",
+      "highlights": [
+        "Filter the cloud app catalog or Cloud discovery by the Generative AI category.",
+        "Apps tagged Unsanctioned are blocked automatically on devices onboarded to Defender for Endpoint.",
+        "Teams can choose to warn and educate users instead of blocking."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/copilot/manage/manage-generative-ai-apps",
+        "title": "Manage generative AI apps for your organization",
+        "match": "related"
+      },
+      "also": [
+        { "label": "Cloud app discovery overview - Microsoft Defender for Cloud Apps", "url": "https://learn.microsoft.com/en-us/defender-cloud-apps/set-up-cloud-discovery" }
+      ],
+      "note": "Defender for Cloud Apps coverage is one section of a page that also covers Purview DSPM for AI and Defender for Cloud.",
+      "flag": "No Defender for Cloud Apps page is specific to generative AI; the best match is a section of the Manage generative AI apps page.",
+      "confidence": "medium"
+    },
+    "p-defender-for-cloud-ai-threat-protection": {
+      "summary": "AI threat protection in Defender for Cloud identifies threats to generative AI applications in real time. It works with Azure AI Content Safety Prompt Shields and Microsoft threat intelligence to raise alerts for data leakage, jailbreak and credential theft, and integrates with Defender XDR.",
+      "highlights": [
+        "Alerts flow into the Defender XDR portal, so teams can correlate AI workload incidents.",
+        "Supports Azure OpenAI and Azure AI Model Inference service models, scanning text tokens only.",
+        "Suspicious prompt evidence can add redacted prompt snippets to alerts."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/defender-for-cloud/ai-threat-protection",
+        "title": "AI threat protection in Microsoft Defender for Cloud - Microsoft Defender for Cloud",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Enable threat protection for AI services", "url": "https://learn.microsoft.com/en-us/azure/defender-for-cloud/ai-onboarding" }
+      ],
+      "note": "Learn also calls the plan Defender for AI services or threat protection for AI services.",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-prompt-injection-protection-in-defender-for-office-365": {
+      "summary": "Defender for Office 365 Plan 2 detects prompt injection content in inbound email before it reaches a user or an AI assistant such as Copilot. Detection runs in the existing mail flow inspection, combines LLM classification with sender and message signals, and needs no extra configuration.",
+      "highlights": [
+        "Applies to Defender for Office 365 Plan 2 and Microsoft Defender XDR.",
+        "Detections use the High confidence phishing verdict with a Prompt injection protection technology value.",
+        "Currently targets data exfiltration through a URL, system prompt discovery and tool discovery."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/defender-office-365/step-by-step-guides/prompt-injection-protection-defender-for-office-365",
+        "title": "Prompt injection protection in Microsoft Defender for Office 365 - Microsoft Defender for Office 365",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Microsoft Copilot prompt defense in depth", "url": "https://learn.microsoft.com/en-us/copilot/plan/copilot-prompt-defense-in-depth" }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-real-time-protection-for-ai-agents": {
+      "summary": "Real-time protection inspects AI agent activity throughout the agentic loop and blocks risky actions before they run. A default rule audits all agents, and custom rules can block matching threats, such as malicious content, secret exfiltration or unsafe email domains, for chosen agents.",
+      "highlights": [
+        "Audited and blocked events are recorded as behaviors in the BehaviorInfo table for hunting.",
+        "Supports Agent 365 tooling servers, Foundry agents and Copilot Studio agents.",
+        "Requires security for AI agents enabled, including the Microsoft 365 app connector."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/defender-xdr/security-for-ai/ai-agent-real-time-protection",
+        "title": "Protect AI agents in real time using Microsoft Defender - Microsoft Defender XDR",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Enable security for AI agents using Microsoft Defender", "url": "https://learn.microsoft.com/en-us/defender-xdr/security-for-ai/get-started-defender-security-for-ai" }
+      ],
+      "note": "Copilot Studio blocking settings from the existing onboarding experience don't migrate when it retires on December 23, 2026; re-create blocking rules before then.",
+      "flag": "Learn labels real-time protection for Foundry and Copilot Studio agents as Preview and Agent 365 tooling servers as GA, while the chart says generally available.",
+      "confidence": "high"
+    },
+    "p-runtime-protection-for-local-ai-agents": {
+      "summary": "Defender for Endpoint inspects critical points in the loop of local AI agents, such as coding assistants, CLI tools and desktop AI apps, to detect prompt injection. It audits detections and can block harmful actions before they run, using agent-native event inspection or network inspection.",
+      "highlights": [
+        "Agent-native event inspection works with agents such as Claude Code, Codex CLI and GitHub Copilot CLI.",
+        "Network inspection covers agents without event interfaces, but not certificate pinning or HTTP/3.",
+        "Setup is documented for Windows devices onboarded to Defender for Endpoint with Defender Antivirus in active mode."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/defender-endpoint/ai-agent-runtime-protection-overview",
+        "title": "AI Agent Runtime Protection with Microsoft Defender for Endpoint (Preview) - Microsoft Defender for Endpoint",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Set up AI agent runtime protection with Defender for Endpoint", "url": "https://learn.microsoft.com/en-us/defender-endpoint/configure-ai-agent-runtime-protection" },
+        { "label": "Microsoft Defender for Endpoint AI agent support matrix", "url": "https://learn.microsoft.com/en-us/defender-endpoint/ai-agent-support-matrix" }
+      ],
+      "note": "",
+      "flag": "Learn labels AI agent runtime protection with Defender for Endpoint as Preview (page title and What's new), while the chart says generally available. Local AI agent discovery, a separate feature, is GA on Windows and macOS per What's new.",
+      "confidence": "high"
+    },
+    "p-security-dashboard-for-ai": {
+      "summary": "A unified security dashboard helps security leaders find, assess and address AI risk. It aggregates insights from Microsoft Entra, Defender and Purview, inventories Microsoft and third-party AI assets, and lets leaders review and assign security recommendations.",
+      "highlights": [
+        "Security Reader is the minimum Microsoft Entra role to view all data and assign recommendations.",
+        "Inventory covers Copilot, Copilot Studio agents, Foundry apps and agents, and third-party AI apps.",
+        "Security Copilot offers suggested prompts to explore AI risk and agent activity."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/security/security-for-ai/security-dashboard-for-ai",
+        "title": "Assess your organization's AI risk with Microsoft Security Dashboard for AI",
+        "match": "dedicated"
+      },
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    }
+  }
+}

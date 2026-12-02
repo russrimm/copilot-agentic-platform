@@ -1,0 +1,228 @@
+{
+  "batch": "review-03",
+  "items": {
+    "p-microsoft-copilot-chat-basic": {
+      "verdict": "fix",
+      "reason": "Summary and highlights match the Copilot overview (Copilot Chat (Basic) section) and Copilot controls text. That page covers three license experiences, so match is related, not dedicated; note now names the connection and confidence is medium.",
+      "fixes": {
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/copilot/plan/copilot-overview",
+          "title": "What is Microsoft Copilot?",
+          "match": "related"
+        },
+        "note": "Formerly Microsoft 365 Copilot Chat; older articles might still use that name. The linked overview covers it in its Copilot Chat (Basic) section.",
+        "confidence": "medium"
+      }
+    },
+    "f-copilot-in-the-microsoft-365-apps": {
+      "verdict": "fix",
+      "reason": "Summary, link and note verified against the overview, application card and usage report. Highlights used bare Basic and Premium, which could be read as Copilot Chat (Basic) that has no in-app Copilot; named the Microsoft 365 Copilot licenses and kept the grounding claim to the overview wording.",
+      "fixes": {
+        "highlights": [
+          "Microsoft 365 Copilot (Basic) includes in-app Copilot in Word, Excel, PowerPoint, Outlook, OneNote, Teams and Forms.",
+          "Microsoft 365 Copilot (Premium) grounds responses in work data through Microsoft Graph and Work IQ.",
+          "The Microsoft Copilot usage report shows adoption across apps such as Teams, Outlook and Word."
+        ]
+      }
+    },
+    "p-copilot-in-outlook": {
+      "verdict": "ok",
+      "reason": "Summary matches the Outlook entry in the application card; highlights match the Copilot overview (coaching, open content) and the usage report. Related match is honest; no Outlook-specific Learn page found in three searches."
+    },
+    "p-microsoft-copilot-in-viva-insights": {
+      "verdict": "fix",
+      "reason": "Summary, link (dedicated, matches Copilot for analysts in the Viva intro) and the other highlights verified on the copilot-query and privacy pages. Reworded the highlight that began with Currently limited so it states the scope without a time-bound qualifier that could imply a rollout stage.",
+      "fixes": {
+        "highlights": [
+          "Limited to choosing a Power BI template or query and building person queries.",
+          "On by default; admins can disable it in the Microsoft 365 admin center.",
+          "Uses existing Viva Insights data and prompts; it logs call metadata, not the prompts."
+        ]
+      }
+    },
+    "p-abuse-monitoring-and-modified-abuse-monitoring": {
+      "verdict": "ok",
+      "reason": "Summary, highlights and the November 1, 2026 modified-monitoring note all match the abuse monitoring page (What's changing section). Dedicated link is correct."
+    },
+    "p-ai-actions-in-file-explorer": {
+      "verdict": "fix",
+      "reason": "Summary, highlights and link match the File Explorer improvements text in the 25H2 what's new article (related is honest, no dedicated page found). Removed the non-essential Windows version number from the note.",
+      "fixes": {
+        "note": "Described under File Explorer improvements in the linked Windows 11 what's new article."
+      }
+    },
+    "p-windows-process-container-controls-for-agents": {
+      "verdict": "fix",
+      "reason": "Highlights verified on the MXC overview and platform support pages. Summary said the workload gets only what it needs, which overstates the page (MXC helps limit access); softened. Note stated the chart-name mapping as fact; reworded to what Learn says. The mapping stays in the maintainer flag.",
+      "fixes": {
+        "summary": "Policy-driven containment for code that agents run, such as AI-generated commands and third-party tools. On Windows, a process sandbox called ProcessContainer enforces the policy, helping limit a workload to the file, network, and UI access its task needs.",
+        "note": "Learn describes it under Microsoft Execution Containers (MXC), which includes the ProcessContainer backend for Windows."
+      }
+    },
+    "f-microsoft-prebuilt-agents": {
+      "verdict": "fix",
+      "reason": "Highlight about adding agents from a Plugins page is not on any page read (Learn names the Agent Store; the Researcher page says Agents in Chat), so it was removed. Replaced with install facts from the agent installation page and used its preinstalled or pre-pinned wording. Summary and related link verified (HR and IT scope confirmed on the Employee Self-Service page).",
+      "fixes": {
+        "highlights": [
+          "Researcher and Analyst come preinstalled or pre-pinned for licensed Copilot users.",
+          "Admins can install, block, or remove agents in the Microsoft 365 admin center.",
+          "Users can install available agents based on policies their tenant admins set."
+        ],
+        "flag": "No page covers all 18 members. The training module introduces five of them (Analyst, Researcher, Prompt Coach, Idea Coach, Writing Coach); the rest are documented in Teams, Planner, Viva and Copilot admin docs. Review: removed an unsupported Plugins page claim (Learn names the Agent Store). Learn pages differ on whether Researcher and Analyst fall under agent admin settings."
+      }
+    },
+    "p-intelligent-call-delegation": {
+      "verdict": "ok",
+      "reason": "Summary, highlights and note match the Manage Intelligent call delegation page (overview, live monitoring, admin policies in Teams admin center or PowerShell, Copilot license and spending policy, replaces call routing). Dedicated link is correct; the public preview label versus the chart Frontier program status is already in the maintainer flag."
+    },
+    "f-measurement-and-adoption-programs": {
+      "verdict": "fix",
+      "reason": "Copilot Analytics and Frontier claims verified on their pages (tenant-level Frontier, reporting in the admin center and Viva Insights). The Agent Factory claim is true (listed under Resources on the Microsoft IQ docs home) but no link backed it, so that page is now in also.",
+      "fixes": {
+        "also": [
+          {
+            "label": "Copilot Analytics introduction",
+            "url": "https://learn.microsoft.com/en-us/viva/insights/copilot-analytics-introduction"
+          },
+          {
+            "label": "Get started with the Microsoft Frontier Program",
+            "url": "https://learn.microsoft.com/en-us/microsoft-365/admin/manage/get-started-frontier?view=o365-worldwide"
+          },
+          {
+            "label": "Microsoft IQ documentation (lists Microsoft Agent Factory)",
+            "url": "https://learn.microsoft.com/en-us/microsoft-iq/"
+          }
+        ]
+      }
+    },
+    "p-sentinel-for-agentic-security": {
+      "verdict": "fix",
+      "reason": "Summary, note, link and the other highlights match the Sentinel overview and Sentinel MCP overview (related match is honest). First highlight was 18 words, over the 16-word guideline; shortened without changing the meaning.",
+      "fixes": {
+        "highlights": [
+          "Sentinel data lake supports Kusto, graph, Security Copilot agents and notebooks on one copy of data.",
+          "The Sentinel MCP server is hosted, uses Microsoft Entra for identity and needs no infrastructure deployment.",
+          "Partners can publish Sentinel connectors, notebook jobs and agents through the Security Store or Content Hub."
+        ]
+      }
+    },
+    "p-quality-evaluation-agent": {
+      "verdict": "fix",
+      "reason": "Summary, highlights and link match Manage quality evaluation and Overview of Quality Management. Learn's setup article calls the capability quality evaluation while the chart name is Quality Evaluation Agent, so the note now says so (naming rule); the employment-decision caution is kept.",
+      "fixes": {
+        "note": "Learn's setup article calls the capability quality evaluation. Evaluations aren't intended for decisions that affect employment, such as compensation, rewards or seniority."
+      }
+    },
+    "f-no-code-agent-builders": {
+      "verdict": "fix",
+      "reason": "Summary and highlights verified, but the Copilot Tuning and SharePoint/OneDrive move claims were not backed by any linked page. Added the Copilot Tuning overview and Upgrade agents in SharePoint and OneDrive (both read, 200) to also. Primary Agent Builder overview stays related.",
+      "fixes": {
+        "also": [
+          {
+            "label": "Choose between Agent Builder and Copilot Studio",
+            "url": "https://learn.microsoft.com/en-us/plugins/copilot-studio-experience"
+          },
+          {
+            "label": "Microsoft Copilot Tuning overview",
+            "url": "https://learn.microsoft.com/en-us/copilot/manage/copilot-tuning-overview"
+          },
+          {
+            "label": "Upgrade agents in SharePoint and OneDrive",
+            "url": "https://learn.microsoft.com/en-us/sharepoint/upgrade-sharepoint-agents"
+          }
+        ]
+      }
+    },
+    "p-data-security-for-local-ai-agents-on-windows": {
+      "verdict": "ok",
+      "reason": "Extra searches found no Purview page on local AI agents on Windows. Summary sentence one and both highlights match the Defender local agent discovery and Endpoint DLP pages; sentence two only restates the item name. The note and low confidence already state the weak link honestly."
+    },
+    "p-standard-harness": {
+      "verdict": "fix",
+      "reason": "Researcher said no standalone overview exists, but Learn has Standard harness overview (dedicated, read, 200), so it replaces the related Harnesses page as primary. Summary and highlights match it plus Understand orchestration patterns (match, search, fall back) and Harnesses in Copilot Studio; also now links the two pages that back those claims. Stale flag cleared; confidence high.",
+      "fixes": {
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/standard-harness-overview",
+          "title": "Standard harness overview - Microsoft Copilot Studio",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "Harnesses in Copilot Studio",
+            "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/harnesses-overview"
+          },
+          {
+            "label": "Understand orchestration patterns",
+            "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/understand-harnesses"
+          }
+        ],
+        "note": "Earlier Learn content calls the standard harness the classic experience.",
+        "flag": "",
+        "confidence": "high"
+      }
+    },
+    "p-power-apps": {
+      "verdict": "fix",
+      "reason": "Summary, highlights and link match What is Power Apps? and Start building apps (Plans generates Dataverse tables, apps, Power Pages sites, flows and Copilot Studio agents). Shortened the Plans highlight from 17 to 16 words (guideline 5 to 16).",
+      "fixes": {
+        "highlights": [
+          "Build canvas apps or model-driven apps, or describe an app to Copilot in natural language.",
+          "Plans in Power Apps generates Dataverse tables, apps, flows, sites and agents from a business scenario.",
+          "Admins create and manage environments in the Power Platform admin center."
+        ]
+      }
+    },
+    "p-web-search-controls-for-copilot": {
+      "verdict": "fix",
+      "reason": "Summary, highlights and dedicated link match the web search data, privacy and security page. Shortened the third highlight from 17 to 16 words (guideline 5 to 16) without changing the meaning.",
+      "fixes": {
+        "highlights": [
+          "The Allow web search in Copilot policy in Cloud Policy service can target users or groups.",
+          "Generated queries are a few words long and exclude entire files and Microsoft Entra identifying details.",
+          "Users can turn off the Web content toggle; admins who disable web search lock it off."
+        ]
+      }
+    },
+    "l6": {
+      "verdict": "fix",
+      "reason": "Foundry docs hub (models, agents, Foundry Tools) and Fabric hub (data) are valid. The layer also holds an Azure AI, data and compute family (compute, databases), so I added the Azure documentation hub (read, 200) as a second also link and updated the maintainer flag. Match stays hub, confidence medium.",
+      "fixes": {
+        "also": [
+          {
+            "label": "Microsoft Fabric documentation",
+            "url": "https://learn.microsoft.com/en-us/fabric/"
+          },
+          {
+            "label": "Azure documentation",
+            "url": "https://learn.microsoft.com/en-us/azure/"
+          }
+        ],
+        "flag": "No single Learn page spans models, data, compute and Windows for agents. Used the Foundry hub (models and agents) with the Fabric hub (data) and the Azure hub (compute and Azure AI services) as also; Windows platform for agents is not covered."
+      }
+    },
+    "p-github-copilot-cloud-agent": {
+      "verdict": "ok",
+      "reason": "Summary and the first two highlights match docs.github.com (research, plan and change code, background work, start from issues, Agents tab, GitHub Mobile, CLI, API, MCP; automations on a schedule, events or API). Third highlight and the note match the Azure MCP Server Learn article. Related match is honest and the required GitHub Docs link is present; naming question stays in the maintainer flag."
+    },
+    "p-copilot-code-review": {
+      "verdict": "ok",
+      "reason": "Summary and highlights match the GitHub Docs code review page (any language, multiple angles, one-click fixes, supported clients, Lite, Balanced and Max effort with AI credits) and the Azure Repos article (manual by default, automatic review policies). Related match and note are honest; GitHub Docs link is present."
+    },
+    "p-azure-container-apps-dynamic-sessions-and-sandboxes": {
+      "verdict": "ok",
+      "reason": "Summary, highlights and note match the Sandboxes overview (microVM, sub-second startup, suspend and resume with memory and disk, SandboxGroup Data Owner role, sandboxes preferred for new projects) and the Dynamic sessions page (prewarmed pools, milliseconds, Hyper-V isolation). Bundled item: page covering most of it is primary and the other is in also."
+    },
+    "p-foundry-iq": {
+      "verdict": "ok",
+      "reason": "Summary, highlights and note match What is Foundry IQ (knowledge base, agentic retrieval, sources, permissions, Purview labels, callers; Azure AI Search is now Foundry IQ). The Foundry IQ (Azure AI Search) naming is confirmed on the search docs home. Dedicated link is correct; GA versus preview split stays in the maintainer flag."
+    },
+    "p-connected-platforms": {
+      "verdict": "ok",
+      "reason": "Summary and highlights match Connected platforms in Microsoft Agent 365 (AI administrator and platform administrator roles, supported platforms table, read-only connections with optional delete permission, manual sync). Dedicated link is correct."
+    },
+    "p-security-dashboard-for-ai": {
+      "verdict": "ok",
+      "reason": "Summary and highlights match the Security Dashboard for AI page (aggregated Entra, Defender and Purview insights, AI inventory scope, Security Reader minimum role, Security Copilot suggested prompts, review and assign recommendations). Dedicated link is correct."
+    }
+  }
+}

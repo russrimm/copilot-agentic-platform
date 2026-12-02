@@ -1,0 +1,173 @@
+{
+  "items": {
+    "f-extend-microsoft-365-copilot": {
+      "summary": "The routes for bringing your own agents, data, tools and skills into Microsoft 365 Copilot. Builders can extend supported Copilot experiences with a plugin, or build Copilot capabilities into an app they own.",
+      "highlights": [
+        "Plugins bundle skills, tools (MCP servers, connectors) and agents into one installable package.",
+        "Admins manage plugin availability and access centrally; people find enabled plugins where they work.",
+        "Apps you own can use Copilot APIs, Microsoft Graph and Work IQ APIs without becoming plugins."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/overview",
+        "title": "Ways to extend Microsoft 365 Copilot",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "What is a Microsoft 365 Copilot plugin?", "url": "https://learn.microsoft.com/en-us/plugins/overview" },
+        { "label": "Build Copilot-powered apps", "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/apps-agents-overview" }
+      ],
+      "note": "",
+      "flag": "Learn now frames extensibility guidance around plugins (hub titled Extend Microsoft 365 Copilot with Plugins, plus a /plugins/ doc set); chart member names still use older terms such as API plugins and declarative agents.",
+      "confidence": "high"
+    },
+    "p-declarative-agents-for-microsoft-365-copilot": {
+      "summary": "A goal-directed conversational experience that runs on Microsoft 365 Copilot's orchestrator and models. Makers define the agent's purpose, instructions, knowledge sources and supported actions to address a specific business scenario.",
+      "highlights": [
+        "Users engage with them in Microsoft 365 Copilot and supported Microsoft 365 apps.",
+        "Build quickly in Agent Builder, or use pro-code tools such as Microsoft 365 Agents Toolkit.",
+        "Compare custom engine agents when you need full control of orchestration, model, hosting or user interface."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/plugins/overview-declarative-agent",
+        "title": "Declarative agents for Microsoft 365 Copilot",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Agent Builder overview", "url": "https://learn.microsoft.com/en-us/plugins/agent-builder" }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-custom-engine-agents-for-microsoft-365": {
+      "summary": "Specialized chat experiences built on any large language model, with full control over orchestration, AI models and data integrations. They can be created low-code in Copilot Studio or pro-code with SDKs and Microsoft Foundry.",
+      "highlights": [
+        "Microsoft 365 Agents SDK: multi-channel agents with your own orchestration, such as Semantic Kernel or LangChain.",
+        "Teams SDK includes a built-in action planner and suits collaborative agents in Teams channels and meetings.",
+        "Foundry agents integrate with Microsoft 365 Copilot and Teams via the Foundry portal or Agents Toolkit."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/overview-custom-engine-agent",
+        "title": "Custom Engine Agents for Microsoft 365",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Build Copilot-powered apps", "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/apps-agents-overview" }
+      ],
+      "note": "",
+      "flag": "Chart status is Preview; the Learn overview page (updated 9 Nov 2026) carries no preview or GA label. The page also says Work IQ Dev Tools does not target custom engine agents.",
+      "confidence": "high"
+    },
+    "p-microsoft-365-copilot-connectors": {
+      "summary": "Connectors link Copilot and Microsoft Search to data beyond Microsoft 365. Synced connectors index external content into Microsoft Graph, while federated connectors fetch data in real time through Model Context Protocol (MCP).",
+      "highlights": [
+        "Microsoft offers over 100 prebuilt connectors, including Salesforce, ServiceNow, SAP and Confluence.",
+        "Admins configure and manage connections in the Microsoft 365 admin center.",
+        "Results respect source permissions, so users see only content they can already access."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/overview",
+        "title": "Copilot connectors overview - Microsoft 365 Copilot connectors",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Federated connectors overview", "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview" },
+        { "label": "Copilot connectors as plugin capabilities", "url": "https://learn.microsoft.com/en-us/plugins/plugin-type-connectors" }
+      ],
+      "note": "",
+      "flag": "The overview page still says federated connectors are read-only and write actions start early October 2026; the federated overview (updated 30 Nov 2026) says create, update and delete are supported where a connector provides tools. Summary avoids the read-only claim.",
+      "confidence": "high"
+    },
+    "p-microsoft-365-copilot-apis": {
+      "summary": "APIs that let your own apps and custom engine agents use Microsoft 365 Copilot capabilities, such as retrieval, meeting insights, interaction export and usage reporting, while respecting permissions, sensitivity labels and compliance controls.",
+      "highlights": [
+        "The Retrieval API connects your own AI models to Microsoft 365 content without data extraction.",
+        "Each user who accesses Copilot functionality through the APIs needs a Microsoft 365 Copilot license.",
+        "REST APIs in the Microsoft Graph namespace, using the same authentication as other Graph APIs."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/copilot-apis-overview",
+        "title": "Microsoft 365 Copilot APIs Overview",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Build Copilot-powered apps", "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/apps-agents-overview" }
+      ],
+      "note": "",
+      "flag": "Chart says Available for the whole box, but Learn labels several individual APIs preview (Search, Chat, change notifications, Cost Management) and links Terms of Use (preview). Summary names only APIs without a preview tag.",
+      "confidence": "high"
+    },
+    "p-api-plugins-and-mcp-actions-for-declarative-agents": {
+      "summary": "Custom actions that let a declarative agent in Microsoft 365 Copilot call Model Context Protocol (MCP) servers or REST APIs described by OpenAPI. Users can query the service and, where supported, create, update or delete data through natural language prompts.",
+      "highlights": [
+        "A plugin manifest describes the API or MCP server so Copilot can decide when to use it.",
+        "Only the containing agent can use these actions; they aren't standalone installable plugin packages.",
+        "By default, Copilot asks before first sending data to a plugin and before data-modifying actions."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/plugins/overview-plugins",
+        "title": "MCP and API plugins for declarative agents",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "What is a Microsoft 365 Copilot plugin?", "url": "https://learn.microsoft.com/en-us/plugins/overview" }
+      ],
+      "note": "",
+      "flag": "Chart status is Preview; the Learn page carries no preview label. It says Work IQ Dev Tools is generally available, while the federated connectors page calls the same tools experimental preview, so WIQD is not recommended in the text.",
+      "confidence": "high"
+    },
+    "p-mcp-servers-in-declarative-agents-and-plugins": {
+      "summary": "An MCP server is an external service that exposes tools and resources through the Model Context Protocol. Plugins and declarative agents can use it, but the server is hosted and operated separately from the package that references it.",
+      "highlights": [
+        "A plugin registers a remote server in the agentConnectors array of the Microsoft 365 app manifest.",
+        "Declarative agents use an MCP plugin manifest and discover tools at runtime by default.",
+        "Support for MCP discovery, authentication and protocol features varies by product."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/plugins/plugin-type-mcp-servers",
+        "title": "MCP servers as plugin capabilities",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Configure remote MCP servers for Microsoft 365 Copilot plugins", "url": "https://learn.microsoft.com/en-us/plugins/configure-plugin-mcp-servers" },
+        { "label": "Build a plugin for a declarative agent from an MCP server", "url": "https://learn.microsoft.com/en-us/plugins/build-mcp-plugins" }
+      ],
+      "note": "",
+      "flag": "Learn does not label this capability's status; the page lists Microsoft MCP server certification as preview.",
+      "confidence": "high"
+    },
+    "p-skills-skill-md-in-copilot-chat-declarative-agents-and-cowork-plugins": {
+      "summary": "A skill is a directory with a required SKILL.md file of instructions, plus optional resources and scripts, that helps Copilot perform a specific task reliably and repeatably. Skills work directly in Copilot Chat, in declarative agents and in Cowork plugins.",
+      "highlights": [
+        "The model loads a skill's instructions only when a task requires them, keeping context focused.",
+        "A declarative agent can have up to 8 skills, and skill scripts run in a secure sandbox.",
+        "In Copilot Chat, skills are limited to users with Microsoft Copilot (Premium), not Copilot Chat (Basic)."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/plugins/declarative-agent-skills",
+        "title": "Skills in declarative agents",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Build skills for Microsoft 365 Copilot Chat", "url": "https://learn.microsoft.com/en-us/plugins/build-copilot-chat-skills" },
+        { "label": "Use plugins with Copilot Cowork", "url": "https://learn.microsoft.com/en-us/copilot/cowork/cowork-plugins" }
+      ],
+      "note": "",
+      "flag": "Bundled item: main link covers declarative agents; Chat and Cowork are linked via also. Chat page says Copilot Chat skills are generally available and need Microsoft Copilot (Premium).",
+      "confidence": "high"
+    },
+    "l6": {
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/",
+        "title": "Microsoft Foundry documentation",
+        "match": "hub"
+      },
+      "also": [
+        { "label": "Microsoft Fabric documentation", "url": "https://learn.microsoft.com/en-us/fabric/" }
+      ],
+      "note": "",
+      "flag": "No single Learn page spans models, data, compute and Windows for agents. Used the Foundry hub (models and agents) with the Fabric hub (data) as also; Azure compute and Windows platform for agents are not covered.",
+      "confidence": "medium"
+    }
+  }
+}

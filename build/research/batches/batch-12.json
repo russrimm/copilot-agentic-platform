@@ -1,0 +1,84 @@
+{
+  "batch": "batch-12",
+  "items": [
+    {
+      "id": "f-work-iq",
+      "kind": "family",
+      "name": "Work IQ",
+      "subtitle": "how employees work",
+      "layer": "Microsoft IQ – intelligence",
+      "members": [
+        "Work IQ",
+        "Microsoft Work IQ API"
+      ]
+    },
+    {
+      "id": "p-work-iq",
+      "kind": "product",
+      "name": "Work IQ",
+      "status": "Generally available",
+      "layer": "Microsoft IQ – intelligence",
+      "family": "Work IQ"
+    },
+    {
+      "id": "p-microsoft-work-iq-api",
+      "kind": "product",
+      "name": "Microsoft Work IQ API",
+      "status": "Preview",
+      "layer": "Microsoft IQ – intelligence",
+      "family": "Work IQ"
+    },
+    {
+      "id": "f-windows-platform-for-agents",
+      "kind": "family",
+      "name": "Windows platform for agents",
+      "layer": "Platform – models, data and compute",
+      "members": [
+        "Windows 365 for Agents",
+        "Windows agentic features"
+      ]
+    },
+    {
+      "id": "p-windows-365-for-agents",
+      "kind": "product",
+      "name": "Windows 365 for Agents",
+      "status": "Generally available",
+      "layer": "Platform – models, data and compute",
+      "family": "Windows platform for agents"
+    },
+    {
+      "id": "p-windows-agentic-features",
+      "kind": "product",
+      "name": "Windows agentic features",
+      "status": "Preview",
+      "layer": "Platform – models, data and compute",
+      "family": "Windows platform for agents"
+    },
+    {
+      "id": "f-security-copilot-and-microsoft-perception",
+      "kind": "family",
+      "name": "Security Copilot and Microsoft Perception",
+      "layer": "Defend",
+      "members": [
+        "Microsoft Perception",
+        "Microsoft Security Copilot and its agents"
+      ]
+    },
+    {
+      "id": "p-microsoft-perception",
+      "kind": "product",
+      "name": "Microsoft Perception",
+      "status": "Generally available",
+      "layer": "Defend",
+      "family": "Security Copilot and Microsoft Perception"
+    },
+    {
+      "id": "p-microsoft-security-copilot-and-its-agents",
+      "kind": "product",
+      "name": "Microsoft Security Copilot and its agents",
+      "status": "Generally available",
+      "layer": "Defend",
+      "family": "Security Copilot and Microsoft Perception"
+    }
+  ]
+}

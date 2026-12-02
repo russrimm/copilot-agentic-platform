@@ -1,0 +1,264 @@
+{
+  "batch": "batch-13",
+  "items": [
+    {
+      "id": "f-foundry-iq",
+      "kind": "family",
+      "name": "Foundry IQ",
+      "subtitle": "curated institutional knowledge",
+      "layer": "Microsoft IQ – intelligence",
+      "members": [
+        "Foundry IQ"
+      ]
+    },
+    {
+      "id": "p-foundry-iq",
+      "kind": "product",
+      "name": "Foundry IQ",
+      "status": "Generally available",
+      "layer": "Microsoft IQ – intelligence",
+      "family": "Foundry IQ"
+    },
+    {
+      "id": "t1",
+      "kind": "layer",
+      "name": "Observe and govern",
+      "kicker": "Trust rail",
+      "description": "How IT sees, governs and measures every agent and Copilot experience.",
+      "families": [
+        "Microsoft Agent 365",
+        "Identity and admin controls",
+        "Power Platform and Copilot Studio governance",
+        "Measurement and adoption programs"
+      ]
+    },
+    {
+      "id": "f-microsoft-agent-365",
+      "kind": "family",
+      "name": "Microsoft Agent 365",
+      "layer": "Observe and govern",
+      "members": [
+        "Microsoft Agent 365",
+        "Copilot Studio governance",
+        "Agent registry and Agent Map",
+        "Tools registry",
+        "Plugin and skill governance",
+        "Observability and agent telemetry",
+        "Cost management",
+        "Agent 365 Business Analytics",
+        "Dynamic Agent Risk",
+        "Action center",
+        "Local and shadow agent governance",
+        "MCP server governance",
+        "Connected platforms"
+      ]
+    },
+    {
+      "id": "p-microsoft-agent-365",
+      "kind": "product",
+      "name": "Microsoft Agent 365",
+      "status": "Generally available",
+      "layer": "Observe and govern",
+      "family": "Microsoft Agent 365"
+    },
+    {
+      "id": "p-copilot-studio-governance",
+      "kind": "product",
+      "name": "Copilot Studio governance",
+      "status": "Available",
+      "layer": "Observe and govern",
+      "family": "Microsoft Agent 365"
+    },
+    {
+      "id": "p-agent-registry-and-agent-map",
+      "kind": "product",
+      "name": "Agent registry and Agent Map",
+      "status": "Generally available",
+      "layer": "Observe and govern",
+      "family": "Microsoft Agent 365"
+    },
+    {
+      "id": "p-tools-registry",
+      "kind": "product",
+      "name": "Tools registry",
+      "status": "Available",
+      "layer": "Observe and govern",
+      "family": "Microsoft Agent 365"
+    },
+    {
+      "id": "p-plugin-and-skill-governance",
+      "kind": "product",
+      "name": "Plugin and skill governance",
+      "status": "Generally available",
+      "layer": "Observe and govern",
+      "family": "Microsoft Agent 365"
+    },
+    {
+      "id": "p-observability-and-agent-telemetry",
+      "kind": "product",
+      "name": "Observability and agent telemetry",
+      "status": "Available",
+      "layer": "Observe and govern",
+      "family": "Microsoft Agent 365"
+    },
+    {
+      "id": "p-cost-management",
+      "kind": "product",
+      "name": "Cost management",
+      "status": "Frontier program",
+      "layer": "Observe and govern",
+      "family": "Microsoft Agent 365"
+    },
+    {
+      "id": "p-agent-365-business-analytics",
+      "kind": "product",
+      "name": "Agent 365 Business Analytics",
+      "status": "Frontier program",
+      "layer": "Observe and govern",
+      "family": "Microsoft Agent 365"
+    },
+    {
+      "id": "p-dynamic-agent-risk",
+      "kind": "product",
+      "name": "Dynamic Agent Risk",
+      "status": "Preview",
+      "layer": "Observe and govern",
+      "family": "Microsoft Agent 365"
+    },
+    {
+      "id": "p-action-center",
+      "kind": "product",
+      "name": "Action center",
+      "status": "Preview",
+      "layer": "Observe and govern",
+      "family": "Microsoft Agent 365"
+    },
+    {
+      "id": "p-local-and-shadow-agent-governance",
+      "kind": "product",
+      "name": "Local and shadow agent governance",
+      "status": "Frontier program",
+      "layer": "Observe and govern",
+      "family": "Microsoft Agent 365"
+    },
+    {
+      "id": "p-mcp-server-governance",
+      "kind": "product",
+      "name": "MCP server governance",
+      "status": "Preview",
+      "layer": "Observe and govern",
+      "family": "Microsoft Agent 365"
+    },
+    {
+      "id": "p-connected-platforms",
+      "kind": "product",
+      "name": "Connected platforms",
+      "status": "Available",
+      "layer": "Observe and govern",
+      "family": "Microsoft Agent 365"
+    },
+    {
+      "id": "t3",
+      "kind": "layer",
+      "name": "Defend",
+      "kicker": "Trust rail",
+      "description": "How Microsoft Defender, Security Copilot, Microsoft Perception, Sentinel, Intune, Entra, Edge and Azure AI protect agents and the data they touch.",
+      "families": [
+        "Microsoft Defender",
+        "Security Copilot and Microsoft Perception",
+        "Security operations",
+        "Identity, endpoint and browser",
+        "Azure AI security"
+      ]
+    },
+    {
+      "id": "f-microsoft-defender",
+      "kind": "family",
+      "name": "Microsoft Defender",
+      "layer": "Defend",
+      "members": [
+        "AI agent inventory and posture in Defender",
+        "AI security posture management (AI-SPM)",
+        "Copilot prompt defense in depth and Defender XDR prompt injection (UPIA/XPIA) detections",
+        "Defender for Cloud Apps – generative AI discovery and control",
+        "Defender for Cloud – AI threat protection",
+        "Prompt injection protection in Defender for Office 365",
+        "Real-time protection for AI agents",
+        "Runtime protection for local AI agents",
+        "Security Dashboard for AI"
+      ]
+    },
+    {
+      "id": "p-ai-agent-inventory-and-posture-in-defender",
+      "kind": "product",
+      "name": "AI agent inventory and posture in Defender",
+      "status": "Available",
+      "layer": "Defend",
+      "family": "Microsoft Defender"
+    },
+    {
+      "id": "p-ai-security-posture-management-ai-spm",
+      "kind": "product",
+      "name": "AI security posture management (AI-SPM)",
+      "status": "Generally available",
+      "layer": "Defend",
+      "family": "Microsoft Defender"
+    },
+    {
+      "id": "p-copilot-prompt-defense-in-depth-and-defender-xdr-prompt-injection-upia-xpia-detections",
+      "kind": "product",
+      "name": "Copilot prompt defense in depth and Defender XDR prompt injection (UPIA/XPIA) detections",
+      "status": "Generally available",
+      "layer": "Defend",
+      "family": "Microsoft Defender"
+    },
+    {
+      "id": "p-defender-for-cloud-apps-generative-ai-discovery-and-control",
+      "kind": "product",
+      "name": "Defender for Cloud Apps – generative AI discovery and control",
+      "status": "Generally available",
+      "layer": "Defend",
+      "family": "Microsoft Defender"
+    },
+    {
+      "id": "p-defender-for-cloud-ai-threat-protection",
+      "kind": "product",
+      "name": "Defender for Cloud – AI threat protection",
+      "status": "Generally available",
+      "layer": "Defend",
+      "family": "Microsoft Defender"
+    },
+    {
+      "id": "p-prompt-injection-protection-in-defender-for-office-365",
+      "kind": "product",
+      "name": "Prompt injection protection in Defender for Office 365",
+      "status": "Generally available",
+      "layer": "Defend",
+      "family": "Microsoft Defender"
+    },
+    {
+      "id": "p-real-time-protection-for-ai-agents",
+      "kind": "product",
+      "name": "Real-time protection for AI agents",
+      "status": "Generally available",
+      "layer": "Defend",
+      "family": "Microsoft Defender"
+    },
+    {
+      "id": "p-runtime-protection-for-local-ai-agents",
+      "kind": "product",
+      "name": "Runtime protection for local AI agents",
+      "status": "Generally available",
+      "layer": "Defend",
+      "family": "Microsoft Defender"
+    },
+    {
+      "id": "p-security-dashboard-for-ai",
+      "kind": "product",
+      "name": "Security Dashboard for AI",
+      "status": "Available",
+      "layer": "Defend",
+      "family": "Microsoft Defender"
+    }
+  ]
+}

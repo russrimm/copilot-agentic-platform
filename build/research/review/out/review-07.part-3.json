@@ -1,0 +1,32 @@
+{
+  "items": {
+    "p-site-lifecycle-management-content-management-assessment-and-microsoft-365-archive": {
+      "verdict": "ok",
+      "reason": "Get ready page covers all three tools and the archive highlight; site lifecycle page supports the no-delete point; Content Management Assessment page supports the report list; archive overview supports cost-effective storage."
+    },
+    "p-microsoft-foundry-on-aks": {
+      "verdict": "ok",
+      "reason": "Extra Learn, MCP and Azure updates searches found no Foundry on AKS page. The AKS quickstart and overview support every claim, and the note, flag and low confidence already say the mapping is a best guess."
+    },
+    "p-third-party-coding-agents-on-github-agent-hq": {
+      "verdict": "ok",
+      "reason": "GitHub Docs third-party agents page supports the summary and all highlights. Learn has no page on these agents, and the note and low confidence already say the Visual Studio article is only loosely related."
+    },
+    "p-model-choice-in-github-copilot": {
+      "verdict": "ok",
+      "reason": "GitHub Docs models overview supports the summary and the first two highlights; the Visual Studio page supports the model management and bring-your-own-key points; the note is honest about scope."
+    },
+    "p-windows-agentic-features": {
+      "verdict": "ok",
+      "reason": "MCP on Windows overview, Agent governance and Agent identity pages support every claim; no Learn page is titled Windows agentic features, and the note says so."
+    },
+    "p-agent-registry-and-agent-map": {
+      "verdict": "ok",
+      "reason": "Registry page supports the filters and ownerless agents; Agent Map page supports grouping by platform, the E7 license, roles and the assign-owner action; Agent 365 overview matches the summary wording."
+    },
+    "p-defender-for-cloud-apps-generative-ai-discovery-and-control": {
+      "verdict": "ok",
+      "reason": "Manage generative AI apps page has a Defender for Cloud Apps section that supports every claim; no more specific Defender page was found, and the note explains the broader page."
+    }
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "items": {
+    "f-microsoft-foundry": {
+      "summary": "The platform for building, deploying and governing AI apps and agents on Azure. Members cover the model catalog and model router, Agent Service with tools and memory, governance, observability and evaluations, and ways to run models locally, on Windows or on Kubernetes.",
+      "highlights": [
+        "A top-level Foundry resource handles governance, and projects isolate development work for each team.",
+        "Choose prompt agents for the least to manage, or hosted agents for full control of code."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/concepts/capabilities",
+        "title": "Microsoft Foundry product and capability map - Microsoft Foundry",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "What is Microsoft Foundry?", "url": "https://learn.microsoft.com/en-us/azure/foundry/what-is-foundry" },
+        { "label": "Microsoft Foundry documentation", "url": "https://learn.microsoft.com/en-us/azure/foundry/" }
+      ],
+      "note": "Formerly Azure AI Studio and Azure AI Foundry.",
+      "flag": "Family summary also mentions Windows and Kubernetes options; these rest on the Windows AI overview and Foundry Local on Azure Local pages. The GA overview page (30 Nov 2026) lists several Foundry capabilities as preview even though the portal is GA.",
+      "confidence": "high"
+    },
+    "p-microsoft-foundry": {
+      "summary": "A platform for building AI agents, models and apps. Foundry unifies agents, models and tools under one Azure resource with shared role-based access control, networking and policies, plus built-in tracing, monitoring and evaluations.",
+      "highlights": [
+        "Access more than 10,000 models from Microsoft, OpenAI, Anthropic, Meta and others.",
+        "Build prompt agents in the portal or SDK, or deploy hosted agents that run your own code.",
+        "Work from the Foundry portal, SDKs, the Azure Developer CLI or Visual Studio Code."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/what-is-foundry",
+        "title": "What is Microsoft Foundry? - Microsoft Foundry",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Microsoft Foundry architecture", "url": "https://learn.microsoft.com/en-us/azure/foundry/concepts/architecture" },
+        { "label": "Microsoft Foundry portal general availability overview", "url": "https://learn.microsoft.com/en-us/azure/foundry/concepts/general-availability" }
+      ],
+      "note": "Formerly Azure AI Studio and Azure AI Foundry. Azure AI Services is now Foundry Tools.",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-foundry-models": {
+      "summary": "The model catalog in Foundry for discovering, comparing and deploying more than 10,000 models from Microsoft, OpenAI, Anthropic, Meta and others. Models sold by Azure are hosted and supported by Microsoft, while partner and community models cover specialized needs.",
+      "highlights": [
+        "Models sold by Azure are billed through your Azure subscription and covered by Azure service-level agreements.",
+        "Deploy models to managed compute or as serverless APIs; both support keys and Microsoft Entra authentication.",
+        "Filter the catalog by region, deployment option, lifecycle stage, supported features and inference task."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/concepts/foundry-models-overview",
+        "title": "Microsoft Foundry Models overview - Microsoft Foundry",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Foundry Models sold by Azure", "url": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure" }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-microsoft-foundry-on-windows-and-foundry-local": {
+      "summary": "Local AI for Windows apps: Microsoft Foundry on Windows combines Windows AI APIs, Foundry Local and Windows ML. Foundry Local ships inside an app and runs models entirely on the device, with automatic hardware acceleration and no Azure subscription.",
+      "highlights": [
+        "Windows AI APIs offer built-in features such as Phi Silica and OCR, mostly on Copilot+ PCs.",
+        "Windows ML runs custom ONNX models locally, using ONNX Runtime with CPU, GPU and NPU execution providers.",
+        "Foundry Local provides an SDK for C#, C++, JavaScript, Rust and Python, plus an OpenAI-compatible API."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/windows/ai/overview",
+        "title": "Use local AI with Microsoft Foundry on Windows",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "What is Foundry Local?", "url": "https://learn.microsoft.com/en-us/azure/foundry-local/what-is-foundry-local" }
+      ],
+      "note": "Earlier documentation called this umbrella Windows AI Foundry; it isn't a separate runtime or SDK.",
+      "flag": "Bundled item: main link covers Microsoft Foundry on Windows, which includes Foundry Local; the cross-platform Foundry Local overview is linked via also.",
+      "confidence": "high"
+    },
+    "p-azure-openai-in-foundry-models": {
+      "summary": "OpenAI models, including the GPT series, reasoning models, embeddings, and image, video and audio models, hosted and operated by Azure within Foundry Models. They are billed through your Azure subscription, covered by Azure SLAs and supported by Microsoft.",
+      "highlights": [
+        "Model availability varies by region and cloud, with a separate list for Azure Government.",
+        "The Responses API generates stateful, multi-turn responses and combines chat completions with Assistants API capabilities.",
+        "Deployments can auto-update to new default model versions or stay pinned to a specific version."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
+        "title": "Foundry Models sold by Azure - Microsoft Foundry",
+        "match": "related"
+      },
+      "also": [
+        { "label": "Use the Azure OpenAI Responses API", "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/responses" },
+        { "label": "Azure OpenAI in Foundry Models: working with models", "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/working-with-models" }
+      ],
+      "note": "Learn covers Azure OpenAI models in the Azure OpenAI section of Foundry Models sold by Azure.",
+      "flag": "No standalone Azure OpenAI overview page found; older Azure OpenAI overview URLs (ai-services and ai-foundry paths) now redirect to Foundry Models sold by Azure, so it is linked as related.",
+      "confidence": "medium"
+    },
+    "p-model-router-in-foundry-models": {
+      "summary": "A routing model, trained by Microsoft, that judges how demanding each request is and sends it to the best-suited model. You call one model name, and the router chooses from a pool of models from OpenAI, Anthropic, Microsoft AI, xAI, DeepSeek, Meta and others.",
+      "highlights": [
+        "Routing modes shift the tradeoff between quality and cost; Balanced is the default.",
+        "Works with the Responses and Chat Completions APIs from existing SDKs, agent frameworks and coding tools.",
+        "A dedicated deployment adds its own rate limits, routing mode, model subset and content filter."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-router",
+        "title": "What is model router in Microsoft Foundry? - Microsoft Foundry",
+        "match": "dedicated"
+      },
+      "also": [],
+      "note": "",
+      "flag": "Learn marks several model router sub-features preview (Auto, Messages API, session affinity); chart says Generally available for the item. Text avoids them.",
+      "confidence": "high"
+    },
+    "p-microsoft-ai-mai-models-in-foundry": {
+      "summary": "Models built by Microsoft AI and offered in Foundry. They include MAI-Thinking for reasoning, MAI-Image for text-to-image generation and editing, and the MAI-Voice and MAI-Transcribe speech models.",
+      "highlights": [
+        "MAI-Image models generate images from text prompts and, for some models, edit existing images.",
+        "MAI-Thinking targets multi-step reasoning workloads such as math, coding and enterprise scenarios.",
+        "MAI-Voice (text to speech) and MAI-Transcribe (speech to text) are called through the Azure Speech API."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
+        "title": "Foundry Models sold by Azure - Microsoft Foundry",
+        "match": "related"
+      },
+      "also": [
+        { "label": "Deploy and use MAI image models in Microsoft Foundry", "url": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/how-to/use-foundry-models-mai-image" },
+        { "label": "Deploy and use MAI-Thinking-1 in Microsoft Foundry", "url": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/how-to/use-foundry-models-mai-thinking" }
+      ],
+      "note": "MAI models are documented per model family; this page lists them under Microsoft models sold by Azure.",
+      "flag": "No single MAI overview page. Chart says Available, but Learn labels MAI-Thinking-1, several MAI-Image versions and MAI-Voice-2.1 as preview while MAI-Transcribe-2 carries no preview label.",
+      "confidence": "medium"
+    },
+    "p-foundry-agent-service": {
+      "summary": "A managed platform for building, deploying and scaling AI agents. Teams can define prompt agents that Foundry runs, package their own code as hosted agents, or call the Responses API from agents they already run elsewhere.",
+      "highlights": [
+        "Works with any framework and any supported model from the Foundry model catalog.",
+        "Security includes Microsoft Entra identity, RBAC, content filters and virtual network isolation.",
+        "Version agents, create stable endpoints and share them through Teams, Microsoft Copilot and the Entra Agent Registry."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/agents/overview",
+        "title": "What is Microsoft Foundry Agent Service? - Microsoft Foundry",
+        "match": "dedicated"
+      },
+      "also": [],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-foundry-agent-service-prompt-agents": {
+      "summary": "Agents that you define entirely through configuration: instructions, a model and tools. Foundry runs the agent, so there's no application code, container or infrastructure to maintain.",
+      "highlights": [
+        "Author in the Foundry portal, or define agents with the SDKs, REST API or Azure Developer CLI.",
+        "Best for getting started fast, internal tools and production agents that need no custom orchestration.",
+        "Voice-based prompt agents add real-time spoken conversations with Foundry-managed voice orchestration."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/agents/quickstarts/prompt-agent",
+        "title": "Quickstart: Create a prompt agent - Microsoft Foundry",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "What is Microsoft Foundry Agent Service?", "url": "https://learn.microsoft.com/en-us/azure/foundry/agents/overview" }
+      ],
+      "note": "",
+      "flag": "No standalone prompt agents concept page; linked the main quickstart plus the Agent Service overview (prompt agents section).",
+      "confidence": "high"
+    }
+  }
+}

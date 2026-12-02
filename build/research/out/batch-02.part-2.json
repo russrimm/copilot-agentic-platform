@@ -1,0 +1,190 @@
+{
+  "items": {
+    "p-azure-speech": {
+      "summary": "Transcribe audio, synthesize natural-sounding voices, translate speech, and hold live AI voice conversations with Azure Speech, delivered through a Microsoft Foundry resource. It runs in the cloud or at the edge in containers.",
+      "highlights": [
+        "Speech to text options include real-time, fast, and batch transcription, plus custom speech models.",
+        "Voice Live supports natural, humanlike conversational interfaces between a person and an agent.",
+        "Integrate through the Speech CLI, Speech SDK, or REST APIs."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/overview",
+        "title": "What is Azure Speech?",
+        "match": "dedicated"
+      },
+      "also": [],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-azure-language": {
+      "summary": "Natural language processing for understanding and analyzing text is available in Azure Language through the Foundry portal, REST APIs, and client libraries. The Azure Language MCP server also exposes the capabilities as tools for AI agents, remote or self-hosted.",
+      "highlights": [
+        "Core capabilities are PII detection, language detection, NER, custom NER, and text analytics for health.",
+        "Prebuilt Azure Language agents handle intent routing and exact question answering.",
+        "Most features can be used in Microsoft Foundry without writing code."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/ai-services/language-service/overview",
+        "title": "What is Azure Language in Foundry Tools",
+        "match": "dedicated"
+      },
+      "also": [],
+      "note": "Features such as sentiment analysis and key phrase extraction are labeled legacy, supported for existing workloads. Core capabilities are recommended for new development.",
+      "flag": "The Language overview calls sentiment analysis, key phrase extraction, summarization, CLU, and question answering legacy, while the Foundry SDK and endpoints page calls them retiring. Verify retirement status and dates.",
+      "confidence": "high"
+    },
+    "p-azure-translator": {
+      "summary": "A cloud-based neural machine translation service, Azure Translator translates text and documents across many languages and dialects. Features include real-time text translation, batch and single-file document translation, adaptive custom translation, and Custom Translator.",
+      "highlights": [
+        "Batch document translation needs Blob storage; single-file translation returns the result directly.",
+        "Adaptive custom translation adapts supported LLMs using 5 to 10,000 aligned segment pairs.",
+        "Foundry offers a no-code interface for text and synchronous document translation."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/ai-services/translator/overview",
+        "title": "What is Azure Translator in Foundry Tools?",
+        "match": "dedicated"
+      },
+      "also": [],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-azure-vision": {
+      "summary": "Algorithms in Azure Vision process images and return information about the visual features you request. Service categories include Face (detect, recognize, and analyze faces), Image Analysis (objects, captions), and OCR (printed and handwritten text).",
+      "highlights": [
+        "Face access is limited to Microsoft managed customers and partners; apply through an intake form.",
+        "The Document Intelligence Read model is the OCR option for text-heavy scanned and digital documents.",
+        "Supported images: JPEG, PNG, GIF, or BMP, under 4 MB, and over 50 x 50 pixels."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/overview",
+        "title": "What is Azure Vision in Foundry Tools?",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Migrate from Azure Vision Image Analysis", "url": "https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/migration-options" },
+        { "label": "What is the Azure Face service?", "url": "https://learn.microsoft.com/en-us/azure/ai-services/face/overview-identity" }
+      ],
+      "note": "Image Analysis API retires September 25, 2028; the migration guide lists replacements such as Document Intelligence and Face.",
+      "flag": "The overview labels Image Analysis and OCR as legacy and says the Image Analysis API retires on 2028-09-25; Face has limited access. Chart says generally available, so verify the scope of that status.",
+      "confidence": "high"
+    },
+    "p-azure-document-intelligence": {
+      "summary": "A machine-learning based OCR and intelligent document processing service, Azure Document Intelligence extracts text, tables, structure, and key data from forms and documents. It offers prebuilt models for common document types and custom models for your own.",
+      "highlights": [
+        "Document analysis models include Read for printed and handwritten text and Layout for tables and structure.",
+        "Prebuilt models cover invoices, receipts, contracts, bank statements, US tax forms, and US mortgage forms.",
+        "Best for structured documents with common templates; Content Understanding covers complex, unstructured, multimodal content."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/overview",
+        "title": "What is Azure Document Intelligence in Foundry Tools?",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Choose the right Foundry Tool for document processing", "url": "https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/choosing-right-ai-tool" }
+      ],
+      "note": "Versions 2.1 and 3.0 of the API retire on September 15, 2027 and March 30, 2029, respectively; migrate to v4.0.",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-azure-content-understanding": {
+      "summary": "Generative AI in Azure Content Understanding turns documents, images, audio, and video into structured output in a schema you define. Analyzers extract, classify, or generate field values with confidence scores and grounding, ready for automation, search, and agent workflows.",
+      "highlights": [
+        "Prebuilt analyzers cover scenarios such as tax preparation, procurement, contract analysis, and call center analytics.",
+        "Custom analyzers define the extraction schema; you bring your own Foundry model deployments.",
+        "Part of the Microsoft Foundry resource in the Azure portal."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/overview",
+        "title": "What is Azure Content Understanding in Foundry Tools?",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Choose the right Foundry Tool for document processing", "url": "https://learn.microsoft.com/en-us/azure/ai-services/content-understanding/choosing-right-ai-tool" }
+      ],
+      "note": "Use the GA API version 2025-11-01 for production; the 2026-06-01-preview version adds early-access capabilities.",
+      "flag": "The overview lists API version 2025-11-01 as GA and 2026-06-01-preview as public preview. Chart status is generally available.",
+      "confidence": "high"
+    },
+    "f-azure-ai-security": {
+      "summary": "Protections for AI apps and agents on Azure and Microsoft Foundry include identity and access controls, network isolation, encryption and confidential computing, data residency, policy governance, and content safety with red teaming.",
+      "highlights": [
+        "Foundry's capability reference lists many of these under Trust and safety and Manage, secure, and govern.",
+        "Foundry governance combines built-in controls with optional AI Gateway, Purview, and Defender integrations."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/concepts/capability-reference",
+        "title": "Microsoft Foundry capability reference",
+        "match": "hub"
+      },
+      "also": [
+        { "label": "Microsoft Foundry governance", "url": "https://learn.microsoft.com/en-us/azure/foundry/control-plane/overview" },
+        { "label": "Guardrails and controls overview in Microsoft Foundry", "url": "https://learn.microsoft.com/en-us/azure/foundry/guardrails/guardrails-overview" }
+      ],
+      "note": "No single Learn page covers Azure AI security; this reference indexes the related Foundry controls.",
+      "flag": "No Azure AI security overview page found on Learn, so the Foundry capability reference is used as a hub. Confidential computing, Content Safety, and the API Management AI gateway are documented outside the Foundry docs.",
+      "confidence": "medium"
+    },
+    "p-abuse-monitoring-and-modified-abuse-monitoring": {
+      "summary": "Abuse monitoring in Foundry Models sold by Azure detects and mitigates recurring content or behavior that might violate the Code of Conduct. It combines content classification, usage-pattern analysis, and review; eligible customers can apply for modified abuse monitoring.",
+      "highlights": [
+        "Components: content classification, abuse pattern capture, automated or human review, and notification and action.",
+        "Customers meeting Limited Access criteria can apply for modified monitoring, which skips human review.",
+        "Confirmed abuse triggers an email notification; unaddressed or severe abuse can lead to suspended access."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/abuse-monitoring",
+        "title": "Foundry Models sold by Azure abuse monitoring",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Data, privacy, and security for Foundry Models sold by Azure", "url": "https://learn.microsoft.com/en-us/azure/foundry/responsible-ai/openai/data-privacy" }
+      ],
+      "note": "Existing approvals continue for models released before November 1, 2026. Models released from then on lose modified monitoring from a date to be announced.",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-ai-red-teaming-agent": {
+      "summary": "Automated adversarial probing helps teams find safety risks in generative AI models and applications before and after deployment. The AI Red Teaming Agent scans a target, scores each attack-response pair, and produces a scorecard by attack technique and risk category.",
+      "highlights": [
+        "Builds on the open-source PyRIT framework and Foundry risk and safety evaluations.",
+        "Runs locally during development or in the cloud, including scheduled post-deployment scans.",
+        "Cloud runs add agent risk scenarios such as prohibited actions, sensitive data leakage, and task adherence."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/concepts/ai-red-teaming-agent",
+        "title": "AI Red Teaming Agent",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Run AI Red Teaming Agent in the cloud (Microsoft Foundry SDK)", "url": "https://learn.microsoft.com/en-us/azure/foundry/how-to/develop/run-ai-red-teaming-cloud" }
+      ],
+      "note": "",
+      "flag": "The Foundry documentation home labels the AI Red Teaming Agent as preview, but the overview page read has no preview label. Chart says generally available; verify.",
+      "confidence": "high"
+    },
+    "p-azure-ai-content-safety": {
+      "summary": "Harmful user-generated and AI-generated content in models, agents, and services is detected by Azure AI Content Safety, which powers Foundry guardrails and is also available as a standalone offering through Content Safety Studio and APIs.",
+      "highlights": [
+        "APIs scan text and images for sexual content, violence, hate, and self-harm with multiple severity levels.",
+        "AI safety features include Prompt Shields, protected material detection, and task adherence detection for agents.",
+        "Standalone use needs a Content Safety resource in a supported region."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/ai-services/content-safety/overview",
+        "title": "What is Azure AI Content Safety?",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Prompt Shields in Azure AI Content Safety", "url": "https://learn.microsoft.com/en-us/azure/ai-services/content-safety/concepts/jailbreak-detection" },
+        { "label": "Guardrails and controls overview in Microsoft Foundry", "url": "https://learn.microsoft.com/en-us/azure/foundry/guardrails/guardrails-overview" }
+      ],
+      "note": "Several public preview capabilities, such as Analyze Multimodal, custom categories (rapid), and groundedness detection, retire April 30, 2027.",
+      "flag": "",
+      "confidence": "high"
+    }
+  }
+}

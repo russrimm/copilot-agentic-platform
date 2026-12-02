@@ -1,0 +1,259 @@
+{
+  "batch": "batch-01",
+  "items": [
+    {
+      "id": "l1",
+      "kind": "layer",
+      "name": "People and the flow of work",
+      "kicker": "Layer 1",
+      "description": "Where people meet AI every day: the Microsoft Copilot app, Copilot in every Microsoft 365 app, Viva and Windows.",
+      "families": [
+        "Microsoft Copilot app and core experiences",
+        "Copilot in the Microsoft 365 apps",
+        "Microsoft Viva",
+        "Windows and Copilot+ PCs"
+      ]
+    },
+    {
+      "id": "f-microsoft-copilot-app-and-core-experiences",
+      "kind": "family",
+      "name": "Microsoft Copilot app and core experiences",
+      "layer": "People and the flow of work",
+      "members": [
+        "Microsoft 365 Copilot (Premium)",
+        "Microsoft 365 Copilot (Basic)",
+        "Microsoft Copilot Chat (Basic)",
+        "Microsoft Copilot app – Home",
+        "Auto",
+        "Office in Copilot",
+        "Today",
+        "Microsoft Copilot Pages",
+        "Microsoft Copilot Search",
+        "Copilot memory and personalization",
+        "Copilot Workspaces"
+      ]
+    },
+    {
+      "id": "p-microsoft-365-copilot-premium",
+      "kind": "product",
+      "name": "Microsoft 365 Copilot (Premium)",
+      "status": "Generally available",
+      "layer": "People and the flow of work",
+      "family": "Microsoft Copilot app and core experiences"
+    },
+    {
+      "id": "p-microsoft-365-copilot-basic",
+      "kind": "product",
+      "name": "Microsoft 365 Copilot (Basic)",
+      "status": "Generally available",
+      "layer": "People and the flow of work",
+      "family": "Microsoft Copilot app and core experiences"
+    },
+    {
+      "id": "p-microsoft-copilot-chat-basic",
+      "kind": "product",
+      "name": "Microsoft Copilot Chat (Basic)",
+      "status": "Generally available",
+      "layer": "People and the flow of work",
+      "family": "Microsoft Copilot app and core experiences"
+    },
+    {
+      "id": "p-microsoft-copilot-app-home",
+      "kind": "product",
+      "name": "Microsoft Copilot app – Home",
+      "status": "Generally available",
+      "layer": "People and the flow of work",
+      "family": "Microsoft Copilot app and core experiences"
+    },
+    {
+      "id": "p-auto",
+      "kind": "product",
+      "name": "Auto",
+      "status": "Generally available",
+      "layer": "People and the flow of work",
+      "family": "Microsoft Copilot app and core experiences"
+    },
+    {
+      "id": "p-office-in-copilot",
+      "kind": "product",
+      "name": "Office in Copilot",
+      "status": "Generally available",
+      "layer": "People and the flow of work",
+      "family": "Microsoft Copilot app and core experiences"
+    },
+    {
+      "id": "p-today",
+      "kind": "product",
+      "name": "Today",
+      "status": "Frontier program",
+      "layer": "People and the flow of work",
+      "family": "Microsoft Copilot app and core experiences"
+    },
+    {
+      "id": "p-microsoft-copilot-pages",
+      "kind": "product",
+      "name": "Microsoft Copilot Pages",
+      "status": "Available",
+      "layer": "People and the flow of work",
+      "family": "Microsoft Copilot app and core experiences"
+    },
+    {
+      "id": "p-microsoft-copilot-search",
+      "kind": "product",
+      "name": "Microsoft Copilot Search",
+      "status": "Available",
+      "layer": "People and the flow of work",
+      "family": "Microsoft Copilot app and core experiences"
+    },
+    {
+      "id": "p-copilot-memory-and-personalization",
+      "kind": "product",
+      "name": "Copilot memory and personalization",
+      "status": "Preview",
+      "layer": "People and the flow of work",
+      "family": "Microsoft Copilot app and core experiences"
+    },
+    {
+      "id": "p-copilot-workspaces",
+      "kind": "product",
+      "name": "Copilot Workspaces",
+      "status": "Rolling out",
+      "layer": "People and the flow of work",
+      "family": "Microsoft Copilot app and core experiences"
+    },
+    {
+      "id": "f-copilot-in-the-microsoft-365-apps",
+      "kind": "family",
+      "name": "Copilot in the Microsoft 365 apps",
+      "layer": "People and the flow of work",
+      "members": [
+        "Copilot in Teams",
+        "Cowork in Microsoft Edge for Business",
+        "Copilot in Microsoft Stream",
+        "Copilot in Whiteboard",
+        "Copilot in SharePoint",
+        "Copilot in Word",
+        "Copilot in Excel",
+        "Copilot in PowerPoint",
+        "Copilot in Outlook",
+        "Copilot in OneNote",
+        "Copilot in Loop",
+        "Copilot in Forms",
+        "AI video creation in Clipchamp (Copilot) and video recap",
+        "Copilot in OneDrive"
+      ]
+    },
+    {
+      "id": "p-copilot-in-teams",
+      "kind": "product",
+      "name": "Copilot in Teams",
+      "status": "Generally available",
+      "layer": "People and the flow of work",
+      "family": "Copilot in the Microsoft 365 apps"
+    },
+    {
+      "id": "p-cowork-in-microsoft-edge-for-business",
+      "kind": "product",
+      "name": "Cowork in Microsoft Edge for Business",
+      "status": "Generally available",
+      "layer": "People and the flow of work",
+      "family": "Copilot in the Microsoft 365 apps"
+    },
+    {
+      "id": "p-copilot-in-microsoft-stream",
+      "kind": "product",
+      "name": "Copilot in Microsoft Stream",
+      "status": "Generally available",
+      "layer": "People and the flow of work",
+      "family": "Copilot in the Microsoft 365 apps"
+    },
+    {
+      "id": "p-copilot-in-whiteboard",
+      "kind": "product",
+      "name": "Copilot in Whiteboard",
+      "status": "Available",
+      "layer": "People and the flow of work",
+      "family": "Copilot in the Microsoft 365 apps"
+    },
+    {
+      "id": "p-copilot-in-sharepoint",
+      "kind": "product",
+      "name": "Copilot in SharePoint",
+      "status": "Generally available",
+      "layer": "People and the flow of work",
+      "family": "Copilot in the Microsoft 365 apps"
+    },
+    {
+      "id": "p-copilot-in-word",
+      "kind": "product",
+      "name": "Copilot in Word",
+      "status": "Generally available",
+      "layer": "People and the flow of work",
+      "family": "Copilot in the Microsoft 365 apps"
+    },
+    {
+      "id": "p-copilot-in-excel",
+      "kind": "product",
+      "name": "Copilot in Excel",
+      "status": "Generally available",
+      "layer": "People and the flow of work",
+      "family": "Copilot in the Microsoft 365 apps"
+    },
+    {
+      "id": "p-copilot-in-powerpoint",
+      "kind": "product",
+      "name": "Copilot in PowerPoint",
+      "status": "Generally available",
+      "layer": "People and the flow of work",
+      "family": "Copilot in the Microsoft 365 apps"
+    },
+    {
+      "id": "p-copilot-in-outlook",
+      "kind": "product",
+      "name": "Copilot in Outlook",
+      "status": "Generally available",
+      "layer": "People and the flow of work",
+      "family": "Copilot in the Microsoft 365 apps"
+    },
+    {
+      "id": "p-copilot-in-onenote",
+      "kind": "product",
+      "name": "Copilot in OneNote",
+      "status": "Generally available",
+      "layer": "People and the flow of work",
+      "family": "Copilot in the Microsoft 365 apps"
+    },
+    {
+      "id": "p-copilot-in-loop",
+      "kind": "product",
+      "name": "Copilot in Loop",
+      "status": "Available",
+      "layer": "People and the flow of work",
+      "family": "Copilot in the Microsoft 365 apps"
+    },
+    {
+      "id": "p-copilot-in-forms",
+      "kind": "product",
+      "name": "Copilot in Forms",
+      "status": "Generally available",
+      "layer": "People and the flow of work",
+      "family": "Copilot in the Microsoft 365 apps"
+    },
+    {
+      "id": "p-ai-video-creation-in-clipchamp-copilot-and-video-recap",
+      "kind": "product",
+      "name": "AI video creation in Clipchamp (Copilot) and video recap",
+      "status": "Available",
+      "layer": "People and the flow of work",
+      "family": "Copilot in the Microsoft 365 apps"
+    },
+    {
+      "id": "p-copilot-in-onedrive",
+      "kind": "product",
+      "name": "Copilot in OneDrive",
+      "status": "Available",
+      "layer": "People and the flow of work",
+      "family": "Copilot in the Microsoft 365 apps"
+    }
+  ]
+}

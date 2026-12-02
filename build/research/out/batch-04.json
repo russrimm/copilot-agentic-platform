@@ -1,0 +1,620 @@
+{
+  "batch": "batch-04",
+  "items": {
+    "l2": {
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/copilot/",
+        "title": "Microsoft Copilot hub",
+        "match": "hub"
+      },
+      "also": [
+        {
+          "label": "What is Microsoft Copilot?",
+          "url": "https://learn.microsoft.com/en-us/copilot/plan/copilot-overview"
+        }
+      ],
+      "note": "",
+      "flag": "No single overview page covers the whole layer; the Copilot docs hub lists Chat, Cowork, Code and Autopilot as capabilities, so the hub is used.",
+      "confidence": "medium"
+    },
+    "f-cowork-code-autopilot-and-agentic-modes": {
+      "summary": "Copilot experiences that take action for you instead of only answering questions. Cowork carries out multi-step tasks, Code builds software, Autopilot keeps ongoing work moving, Managed Runtime hosts apps built in Cowork or Code, and Agent Mode works inside Office apps.",
+      "highlights": [
+        "Cowork, Code, and Autopilot run on usage-based billing and need a spending policy.",
+        "Users reach Cowork, Code, and Autopilot from the Microsoft Copilot app on the web or desktop.",
+        "Approval prompts let people review sensitive or out-of-scope actions before they run."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/copilot/",
+        "title": "Microsoft Copilot hub",
+        "match": "hub"
+      },
+      "also": [
+        {
+          "label": "Usage-based billing and cost management for Copilot Credits",
+          "url": "https://learn.microsoft.com/en-us/copilot/plan/usage-based-billing-overview-copilot-credits"
+        }
+      ],
+      "note": "",
+      "flag": "No page covers all six members together; the Copilot docs hub (Cowork, Code, Autopilot tiles) is the closest family-level page. Projects and Agent Mode are not on the hub. The hub labels Copilot Managed Runtime preview while the chart lists it as generally available. Learn release notes call Agent Mode in Excel 'Edit with Copilot in Excel (formerly Agent Mode)'; check the Agent Mode member item. Autopilot has its own docs set under /copilot/autopilot/.",
+      "confidence": "medium"
+    },
+    "p-microsoft-copilot-cowork": {
+      "summary": "Delegates multi-step work to Copilot: describe the outcome, and Cowork sends emails, schedules meetings, builds Word, Excel, and PowerPoint files, posts in Teams, and manages OneDrive and SharePoint files. It shows each step and asks for your approval before important actions.",
+      "highlights": [
+        "Built-in skills include documents, email, scheduling, deep research, and an App skill that builds apps.",
+        "Runs prompts on a schedule or when an event occurs, such as a new email.",
+        "Extends with Microsoft 365 App Store plugins and up to 50 custom skills."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/copilot/cowork/",
+        "title": "Copilot Cowork overview",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Manage Copilot Cowork for your organization",
+          "url": "https://learn.microsoft.com/en-us/copilot/cowork/cowork-admin-governance"
+        },
+        {
+          "label": "Get started with Copilot Cowork",
+          "url": "https://learn.microsoft.com/en-us/copilot/cowork/get-started"
+        }
+      ],
+      "note": "Access requires a usage-based billing spending policy that selects Cowork. The older Cowork agent entry in the admin center no longer controls access.",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-microsoft-copilot-code": {
+      "summary": "The Code tab in Microsoft Copilot turns a plain-language description into working software, such as dashboards, internal tools, static websites, data transforms, and scripts. It shows a live preview and refines the result as you give feedback.",
+      "highlights": [
+        "Runs locally in a project folder or in a secure, isolated cloud environment.",
+        "Connects to GitHub to clone repositories and create branches, commits, and draft pull requests.",
+        "Admins can restrict execution location and GitHub connections, and audit actions."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/copilot/code/overview",
+        "title": "Copilot Code overview (Frontier)",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Manage Copilot Code for your organization (Frontier)",
+          "url": "https://learn.microsoft.com/en-us/copilot/code/code-admin"
+        },
+        {
+          "label": "Get started with Copilot Code (Frontier)",
+          "url": "https://learn.microsoft.com/en-us/copilot/code/get-started"
+        }
+      ],
+      "note": "Requires a Microsoft Copilot license and a usage-based billing spending policy.",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-autopilot": {
+      "summary": "A constant, cloud-based agent in Microsoft Copilot that works toward an outcome you describe, within the sources and limits you set. It prepares documents, follows up on commitments, and runs recurring tasks, with its own identity, memory, mailbox, and calendar.",
+      "highlights": [
+        "Each person can have one Autopilot, with its own Microsoft Entra identity.",
+        "Runs scheduled routines while your device is off, subject to access and approvals.",
+        "An automated review compares actions with your request and holds non-matching ones for approval."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/copilot/autopilot/overview",
+        "title": "Autopilot (Frontier) overview",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Autopilot (Frontier) requirements",
+          "url": "https://learn.microsoft.com/en-us/copilot/autopilot/requirements"
+        },
+        {
+          "label": "Get started with Autopilot (Frontier)",
+          "url": "https://learn.microsoft.com/en-us/copilot/autopilot/get-started"
+        }
+      ],
+      "note": "Off by default: an admin must license it, set a spending policy that includes Autopilot, and activate it.",
+      "flag": "Learn says availability is initially limited to eligible customers in the United States; not stated in the panel text.",
+      "confidence": "high"
+    },
+    "p-copilot-managed-runtime": {
+      "summary": "An IT-governed platform for running line-of-business apps inside a Microsoft 365 tenant. Apps built with Cowork, Copilot Studio, Copilot Code, or the SDK run in a Microsoft-hosted environment and sign users in with Microsoft Entra.",
+      "highlights": [
+        "A default environment group controls approved connectors and MCP servers, sharing, and external content.",
+        "Every app appears in the Microsoft 365 admin center with its owner, usage, and health.",
+        "Running an app needs a Power Apps Premium license or Copilot Credits through a spending policy."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot-managed-runtime/overview?view=o365-worldwide",
+        "title": "What is Microsoft Copilot Managed Runtime",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Copilot Managed Runtime overview for admins",
+          "url": "https://learn.microsoft.com/en-us/microsoft-365/admin/manage/apps/?view=o365-worldwide"
+        },
+        {
+          "label": "Microsoft Copilot Managed Runtime documentation",
+          "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot-managed-runtime/?view=o365-worldwide"
+        }
+      ],
+      "note": "",
+      "flag": "The Copilot docs hub labels Managed Runtime as preview while the chart says generally available; the Managed Runtime pages themselves carry no preview label (only the Copilot Studio app path is labeled preview).",
+      "confidence": "high"
+    },
+    "p-projects": {
+      "summary": "A project keeps related Cowork tasks, instructions, and context together, so people can start tasks from one place, return to related chats, and review the files those tasks produce. Projects are private to the person who creates them.",
+      "highlights": [
+        "Project instructions take precedence over global Cowork or chat instructions.",
+        "Each project page shows recent chats and tasks, outputs, and project context.",
+        "Existing chats can be added to a project, and projects can be archived and restored."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/copilot/cowork/cowork-projects",
+        "title": "Use projects in Copilot Cowork",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Copilot Cowork overview",
+          "url": "https://learn.microsoft.com/en-us/copilot/cowork/"
+        }
+      ],
+      "note": "Described for Copilot Cowork. Copilot Code also organizes work in projects with multiple sessions.",
+      "flag": "The chart does not say which Copilot experience Projects belongs to; the only dedicated Learn page found is for projects in Cowork.",
+      "confidence": "medium"
+    },
+    "p-agent-mode-in-word-excel-and-powerpoint": {
+      "summary": "Agent Mode lets Copilot make changes inside Office apps from a chat request. In Excel it builds and changes workbooks with tables, charts, PivotTables, and formulas; in PowerPoint it can create presentations based on Work IQ, including referenced Teams meetings or chats.",
+      "highlights": [
+        "Excel supports Python for advanced analysis, with results written to the workbook.",
+        "Admins manage the federated connectors available in Excel from the Microsoft admin center.",
+        "In PowerPoint, Copilot can use images from multiple SharePoint organizational asset libraries."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes",
+        "title": "Release Notes for Microsoft 365 Copilot",
+        "match": "related"
+      },
+      "also": [],
+      "note": "Release notes call the Excel feature Edit with Copilot (formerly Agent Mode); the in-app PowerPoint entry point is also Edit with Copilot.",
+      "flag": "No dedicated Learn page for Agent Mode. Release notes cover Excel and PowerPoint only; Word is not mentioned anywhere on Learn that I found, so the summary omits Word specifics. A Business Central article also says the workbook-editing capabilities previously called Agent Mode are now part of the regular Copilot in Excel experience.",
+      "confidence": "low"
+    },
+    "l3": {
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/copilot/manage/copilot-agent-store",
+        "title": "Understand Agents in Microsoft Copilot",
+        "match": "related"
+      },
+      "also": [
+        {
+          "label": "Plugins hub: build and manage Copilot plugins",
+          "url": "https://learn.microsoft.com/en-us/plugins/"
+        },
+        {
+          "label": "Agents, Copilot, and AI capabilities in Dynamics 365 apps",
+          "url": "https://learn.microsoft.com/en-us/dynamics365/copilot/ai-get-started"
+        }
+      ],
+      "note": "",
+      "flag": "No single page covers the whole layer. The primary page covers Microsoft-built, partner and custom agents and the Plugins page (agent store); Dynamics 365 business agents are covered only through the added overview.",
+      "confidence": "medium"
+    },
+    "f-microsoft-prebuilt-agents": {
+      "summary": "Microsoft-built agents for specific kinds of work, such as research, data analysis, meetings, calls, project tracking, HR and IT help, and learning. They appear in Microsoft Copilot and Microsoft 365 apps such as Teams, Word, and Excel, and admin controls vary by agent.",
+      "highlights": [
+        "Researcher and Analyst come preinstalled or pre-pinned for licensed Copilot users.",
+        "Admins can install, block, or remove agents in the Microsoft 365 admin center.",
+        "Users can install available agents based on policies their tenant admins set."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/training/modules/explore-prebuilt-microsoft-365-copilot-agents/",
+        "title": "Explore Prebuilt Microsoft Copilot Agents - Training",
+        "match": "related"
+      },
+      "also": [
+        {
+          "label": "Agent installation in Microsoft Copilot",
+          "url": "https://learn.microsoft.com/en-us/copilot/manage/copilot-agent-install"
+        }
+      ],
+      "note": "",
+      "flag": "No page covers all 18 members. The training module introduces five of them (Analyst, Researcher, Prompt Coach, Idea Coach, Writing Coach); the rest are documented in Teams, Planner, Viva and Copilot admin docs. Review: removed an unsupported Plugins page claim (Learn names the Agent Store). Learn pages differ on whether Researcher and Analyst fall under agent admin settings.",
+      "confidence": "medium"
+    },
+    "p-researcher-agent": {
+      "summary": "A Microsoft Copilot agent for complex, multi-step research that gathers insights from the web and from work content you can access, such as files, emails, meetings, and chats. It returns a structured report with cited sources and visuals.",
+      "highlights": [
+        "Reasons longer than standard Copilot chat, which is better for quick summaries and short replies.",
+        "Found under Agents in Chat; it may ask clarifying questions to steer the research.",
+        "Admins can block it, and the tenant web search setting controls whether it uses web data."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/copilot/manage/researcher-agent",
+        "title": "What is Researcher Agent in Microsoft Copilot?",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Microsoft Copilot Researcher agent FAQ",
+          "url": "https://learn.microsoft.com/en-us/copilot/manage/faq-researcher"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-analyst-agent": {
+      "summary": "A prebuilt agent in Microsoft Copilot Chat that explores, interprets, and summarizes business data from natural-language prompts. It returns summaries, comparisons, forecasts, and charts, and in supported experiences it runs Python code and shows its analysis steps.",
+      "highlights": [
+        "Works best with well-organized, structured data such as tables and spreadsheets.",
+        "Respects file permissions, so it only accesses data you're authorized to see.",
+        "Treat results for complex or critical decisions as a draft that a person reviews."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/training/modules/explore-prebuilt-microsoft-365-copilot-agents/2-examine-analyst-agent",
+        "title": "Examine the Analyst Agent - Training",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Agent installation in Microsoft Copilot",
+          "url": "https://learn.microsoft.com/en-us/copilot/manage/copilot-agent-install"
+        }
+      ],
+      "note": "",
+      "flag": "No reference doc page for Analyst on Learn; the training unit is the closest dedicated page. The product help article is on support.microsoft.com, which is not an allowed host.",
+      "confidence": "high"
+    },
+    "p-facilitator-agent": {
+      "summary": "An AI-powered agent for Microsoft Teams meetings that keeps discussions focused by surfacing agendas, tracking progress, and capturing key highlights in real time. People can ask it questions or request follow-up documents by mentioning it in the meeting chat.",
+      "highlights": [
+        "Real-time notes that all participants can edit in the Notes tab.",
+        "Replies appear in the meeting conversation for everyone, unlike private Copilot in Teams chats.",
+        "Works in Teams meetings and Teams Rooms, and can create Word documents from a meeting."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoftteams/facilitator-teams",
+        "title": "Set up Facilitator in Microsoft Teams - Microsoft Teams",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Make your meetings more productive with AI (training)",
+          "url": "https://learn.microsoft.com/en-us/training/modules/make-your-meetings-more-productive-ai/"
+        }
+      ],
+      "note": "",
+      "flag": "Learn says some Facilitator capabilities (Planner task tracking, PowerPoint deck creation) are in public preview while the core features are generally available.",
+      "confidence": "high"
+    },
+    "p-interpreter-agent": {
+      "summary": "Interpreter agent translates speech in Microsoft Teams meetings and calls in real time so participants who speak different languages can understand each other. It offers simultaneous and consecutive interpretation, and admins control which modes the organization can use.",
+      "highlights": [
+        "Supports nine languages, including English, French, German, Japanese, and Spanish.",
+        "Admins manage it org-wide with PowerShell, using the AIInterpreter parameter in Teams policies.",
+        "Simultaneous interpretation is included with a Copilot license; consecutive interpretation consumes Copilot Credits."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoftteams/interpreter-agent-teams",
+        "title": "Manage Interpreter agent for your organization - Microsoft Teams",
+        "match": "dedicated"
+      },
+      "also": [],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-project-manager-agent": {
+      "summary": "An agent in Microsoft Planner that helps move work forward by creating plans from goals, executing tasks, and acting on feedback with less manual effort.",
+      "highlights": [
+        "Responses are web-grounded and include source links for task updates and recommendations.",
+        "A floating Planner button opens the agent or a chat without leaving your plan.",
+        "Needs a Microsoft Copilot license; admins can limit access to a security group with PowerShell."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/planner/turn-off-planner-agent",
+        "title": "Turn off or restrict access to Planner Agent and Planner Agent chat in Planner - Microsoft Planner",
+        "match": "related"
+      },
+      "also": [
+        {
+          "label": "2025 Release Notes for Microsoft 365 Copilot",
+          "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/previous-year-release-notes"
+        },
+        {
+          "label": "Microsoft Planner for admins",
+          "url": "https://learn.microsoft.com/en-us/planner/planner-for-admins"
+        }
+      ],
+      "note": "Current Planner documentation uses the name Planner Agent; the 2025 release notes refer to a Project Manager agent.",
+      "flag": "Chart lists both Project Manager agent (Preview) and Planner Agent (GA). Only the 2025 release notes name the Project Manager agent, and they list its features as generally available. Current Planner docs and 2026 release notes use the name Planner Agent. Likely the same capability under a newer name, but Learn does not say so. The license and admin-control highlight comes from the Planner Agent admin page.",
+      "confidence": "low"
+    },
+    "p-workforce-insights-agent": {
+      "summary": "An agent that helps Copilot understand your organization, not just access its data. Admins define business-specific terms, org structures, and data definitions, then test and validate AI responses. Users ask natural-language questions about organization structure and workforce data, within their access rules.",
+      "highlights": [
+        "Reads data from Microsoft 365 Profile, loaded through Microsoft Entra or Organizational Data Service.",
+        "Admins review current settings, draft updates, and preview changes; every change needs confirmation.",
+        "Can also use People Skills data when it is set up and licensed."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/copilot/manage/overview-wfi-agent",
+        "title": "Workforce Insights Agent overview",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Configure Workforce Insights Agent (Frontier)",
+          "url": "https://learn.microsoft.com/en-us/copilot/manage/configure-workforce-insights-agent"
+        },
+        {
+          "label": "Manage access to Workforce Insights Agent",
+          "url": "https://learn.microsoft.com/en-us/copilot/manage/manage-access-wfi-agent"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-workflows-agent-and-people-agent": {
+      "summary": "Workflows agent is an AI assistant in Microsoft Copilot that creates, edits, and explains automation flows across Microsoft 365 apps such as Outlook, Teams, SharePoint, and Planner from a plain-language description. It is grouped here with People agent, another Microsoft prebuilt agent.",
+      "highlights": [
+        "Supports a limited set of Microsoft 365 connectors; custom and non-Microsoft connectors aren't supported.",
+        "Generated flows should be reviewed and tested in the visual designer before they're enabled.",
+        "Admins manage access for all users or specific groups in the Microsoft 365 admin center."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/copilot/manage/flow-builder-responsible-ai-faq",
+        "title": "FAQ for Workflows agent",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Copilot workflows environment for Copilot workflows experiences",
+          "url": "https://learn.microsoft.com/en-us/copilot/manage/workflows-environment-workflows-agents"
+        }
+      ],
+      "note": "The linked page covers Workflows agent; no separate Learn page for People agent was found.",
+      "flag": "People agent: no Learn page found after several searches (Learn search, MCP search, release notes, TOC walks). Workflows half is well supported. The FAQ is the TOC's Overview of Workflows page.",
+      "confidence": "low"
+    },
+    "p-employee-self-service": {
+      "summary": "Employee Self-Service brings HR and IT self-service into Microsoft 365 Copilot through prebuilt declarative agent templates that organizations configure and extend. Employees find trusted answers and complete supported tasks through connected enterprise systems such as Workday and ServiceNow.",
+      "highlights": [
+        "Starter templates cover HR, IT, and a Hub agent that unifies several agents in one experience.",
+        "Knowledge comes from SharePoint and ServiceNow; preconfigured scenarios cover Workday and ServiceNow HR and IT.",
+        "Usage is included with a Microsoft 365 Copilot license, within fair usage limits; otherwise Copilot Credits apply."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/copilot/employee-self-service/declarative-agent-overview",
+        "title": "Introduction to Employee Self-Service Declarative Agents",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Deploy Employee Self-Service declarative agents",
+          "url": "https://learn.microsoft.com/en-us/copilot/employee-self-service/maker-journey-declarative-agent"
+        },
+        {
+          "label": "Install an Employee Self-Service declarative agent",
+          "url": "https://learn.microsoft.com/en-us/copilot/employee-self-service/install-declarative-agent"
+        }
+      ],
+      "note": "",
+      "flag": "Learn also documents an older Employee Self-Service custom engine agent (see its Responsible AI FAQ); the linked page covers the declarative agent templates. Learn says access is rolling out in waves.",
+      "confidence": "high"
+    },
+    "p-insights-agent": {
+      "summary": "A Copilot agent that brings usage analytics and user feedback for the agents in your tenant into one place. People ask natural-language questions about active users, retention, stickiness, adoption trends, agent comparisons, ratings, and verbatim feedback.",
+      "highlights": [
+        "Computes metrics deterministically from aggregate activity data instead of estimating them with a model.",
+        "Users with a Microsoft 365 Copilot license can query aggregate usage for any visible agent.",
+        "Feedback goes only to verified agent owners, and only when a tenant admin enables sharing."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/plugins/insights-agent-overview",
+        "title": "Microsoft 365 Insights Agent overview",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Quickstart: Use the Microsoft 365 Insights Agent",
+          "url": "https://learn.microsoft.com/en-us/plugins/insights-agent-quickstart"
+        }
+      ],
+      "note": "Learn calls this agent the Microsoft 365 Insights Agent.",
+      "flag": "The Learn page is about agent usage analytics. It does not mention Frontier and I could not confirm it is the same Insights Agent shown on the chart; no other Insights agent page was found.",
+      "confidence": "medium"
+    },
+    "p-frontline-agent": {
+      "summary": "An AI agent that keeps frontline workers and managers aligned and informed. It reduces time spent searching SharePoint and Teams for information and instructions, summarizes key updates and action items at the start of a shift, and helps draft end-of-shift handovers.",
+      "highlights": [
+        "Works in Microsoft Teams like any other teammate.",
+        "Operates within your existing security, compliance, and device management framework."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-365/frontline/flw-overview?view=o365-worldwide",
+        "title": "Get started with Microsoft 365 for frontline workers - Microsoft 365 for frontline workers",
+        "match": "related"
+      },
+      "also": [],
+      "note": "The linked article covers Microsoft 365 for frontline workers; Frontline Agent appears in its Simplify frontline work with an AI Agent section.",
+      "flag": "Learn says Frontline Agent is rolling out in Microsoft Copilot while the chart says Available. The Set up and Prerequisites links in the AI-powered productivity table point back to the same page, so setup details could not be verified. No dedicated page found.",
+      "confidence": "medium"
+    },
+    "p-writing-coach": {
+      "summary": "A prebuilt Microsoft Copilot agent that helps improve written content such as emails, reports, and presentations. It suggests changes to clarity, tone, structure, and style, and can reshape a draft or generate a starting point, leaving final wording and judgment to you.",
+      "highlights": [
+        "Checks grammar, flow, and consistency in style, format, and punctuation.",
+        "Adapts writing for different audiences or communication goals.",
+        "Can suggest introductions, conclusions, and transitions for a draft."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/training/modules/explore-prebuilt-microsoft-365-copilot-agents/9-examine-writing-coach-agent",
+        "title": "Examine the Writing Coach Agent - Training",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Create a Writing Coach agent from a template",
+          "url": "https://learn.microsoft.com/en-us/plugins/agent-template-writing-coach"
+        }
+      ],
+      "note": "",
+      "flag": "Link is a training unit; the reference article on Learn covers the Writing Coach template for building your own agent.",
+      "confidence": "high"
+    },
+    "p-prompt-coach": {
+      "summary": "Prompt Coach is a prebuilt Copilot agent that helps people write clearer, more effective prompts. It offers suggestions, examples, and explanations, and helps revise vague or complex prompts. It coaches on prompt design rather than performing the task itself.",
+      "highlights": [
+        "Helps rewrite unclear or underperforming prompts to be more specific and action-oriented.",
+        "Teaches prompt patterns for tasks such as writing, data analysis, and brainstorming.",
+        "Helps troubleshoot prompts when Copilot doesn't return the results you expected."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/training/modules/explore-prebuilt-microsoft-365-copilot-agents/7-examine-prompt-coach-agent",
+        "title": "Examine the Prompt Coach Agent - Training",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Create a Prompt Coach agent from a template",
+          "url": "https://learn.microsoft.com/en-us/plugins/agent-template-prompt-coach"
+        }
+      ],
+      "note": "",
+      "flag": "Link is a training unit; the reference article on Learn covers the Prompt Coach template for building your own agent.",
+      "confidence": "high"
+    },
+    "p-idea-coach": {
+      "summary": "A sounding board for ideas, built into Microsoft Copilot as a prebuilt agent. It helps clarify thinking, test assumptions, and uncover opportunities or gaps, and it can challenge, expand, and improve a proposal or plan, starting from a rough thought or outline.",
+      "highlights": [
+        "Stress-tests proposals by identifying risks, gaps, and unseen factors.",
+        "Refines early-stage ideas into more structured, actionable concepts.",
+        "Helps rework messaging so an idea is clearer or more compelling."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/training/modules/explore-prebuilt-microsoft-365-copilot-agents/8-examine-idea-coach-agent",
+        "title": "Examine the Idea Coach Agent - Training",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Create an Idea Coach agent from a template",
+          "url": "https://learn.microsoft.com/en-us/plugins/agent-template-idea-coach"
+        }
+      ],
+      "note": "",
+      "flag": "Link is a training unit; the reference article on Learn covers the Idea Coach template for building your own agent.",
+      "confidence": "high"
+    },
+    "p-intelligent-call-delegation": {
+      "summary": "An AI-powered voice agent in Microsoft Teams that answers calls for a user, gathers the caller's intent, and acts based on the user's availability and settings. It can screen calls, route urgent ones to the user, and schedule follow-ups through Microsoft Bookings.",
+      "highlights": [
+        "Users can monitor calls live and join at any time, with post-call summaries when available.",
+        "Admins control it with Teams intelligent call delegation policies in the Teams admin center or PowerShell.",
+        "Needs a Microsoft Copilot license and a Copilot Credits spending policy for Intelligent call delegation."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoftteams/intelligent-call-delegation",
+        "title": "Manage Intelligent call delegation in Microsoft Teams - Microsoft Teams",
+        "match": "dedicated"
+      },
+      "also": [],
+      "note": "When turned on, Intelligent call delegation replaces the user's existing call routing settings.",
+      "flag": "Learn labels this feature public preview; the chart says Frontier program.",
+      "confidence": "high"
+    },
+    "p-teams-phone-agent": {
+      "summary": "Teams Phone Agents extend auto attendants with AI-driven, human-like conversations that screen calls, answer questions, manage appointments, and route callers without fixed menus. They help callers self-serve and reduce call volume, and can hand specialized workflows to Microsoft Copilot Studio.",
+      "highlights": [
+        "Admins create and configure agents in the Teams admin center, with PowerShell for extra settings.",
+        "Features include spam detection, appointment booking with Microsoft Bookings, and automatic call recording.",
+        "Usage-based billing applies, and the Copilot Credit Estimator supports Teams Phone Agent."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoftteams/aa-cq-plan-overview",
+        "title": "Planning - Overview of voice applications - Microsoft Teams",
+        "match": "related"
+      },
+      "also": [
+        {
+          "label": "Setup - Teams Phone Agent",
+          "url": "https://learn.microsoft.com/en-us/microsoftteams/aa-cq-setup-teams-phone-agent"
+        }
+      ],
+      "note": "The overview page also covers auto attendants and call queues.",
+      "flag": "Overview page shared with auto attendants and call queues, hence related; a dedicated setup how-to is linked under also. Usage-based billing is stated on the Learn billing overview page, which lists Teams Phone Agent.",
+      "confidence": "medium"
+    },
+    "p-word-excel-and-powerpoint-agents-in-microsoft-copilot": {
+      "summary": "Dedicated agents in the Microsoft Copilot app that use advanced AI models to create Word, Excel, and PowerPoint files within a conversation. Microsoft installs them, and admins manage them like other Microsoft-installed agents.",
+      "highlights": [
+        "Appear in the Tools menu and under All Agents once Anthropic models are enabled.",
+        "Admins can block the Anthropic model provider, which makes the agents unavailable to everyone.",
+        "Premium capabilities for users with a paid Microsoft 365 Copilot license."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/copilot/manage/wordexcelppt-agents",
+        "title": "Create files with Word, Excel, and PowerPoint Agents in Microsoft Copilot",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Word, Excel, and PowerPoint Agents FAQ",
+          "url": "https://learn.microsoft.com/en-us/copilot/manage/faq-wordexcelppt-agents"
+        }
+      ],
+      "note": "These agents exclusively use Anthropic models, which an admin must enable for the tenant.",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-planner-agent": {
+      "summary": "Planner Agent automates plan creation and task execution for teams in Microsoft Planner. In premium plans, Planner Agent chat, previously called Copilot in Planner, adds an in-app natural-language chat for requesting plan updates and getting summaries and insights.",
+      "highlights": [
+        "Task execution and status reporting work in both basic and premium plans.",
+        "Admins can turn it off for everyone or limit it to a security group with PowerShell.",
+        "Users need a Microsoft Copilot license to access it in Planner."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/planner/turn-off-planner-agent",
+        "title": "Turn off or restrict access to Planner Agent and Planner Agent chat in Planner - Microsoft Planner",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Microsoft Planner for admins",
+          "url": "https://learn.microsoft.com/en-us/planner/planner-for-admins"
+        }
+      ],
+      "note": "",
+      "flag": "Learn has no Planner Agent overview article; the admin article defines the agent in its overview section. The chart also lists Project Manager agent separately.",
+      "confidence": "medium"
+    },
+    "p-learning-agent": {
+      "summary": "An AI-powered learning experience in Microsoft Copilot that helps people build skills in the flow of work. It offers role-specific Copilot and AI learning recommendations, task-based guidance, role play, assessments, microlearning, and learning plans, personalized by role and skills signals.",
+      "highlights": [
+        "Available in Microsoft Copilot and Microsoft Teams, on web and desktop.",
+        "Admins deploy it in the Microsoft 365 admin center to all users or selected groups.",
+        "Connects learning content from your organization's content sources."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/viva/learning/learning-agent-overview",
+        "title": "Overview of Learning Agent",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Set up Learning Agent",
+          "url": "https://learn.microsoft.com/en-us/viva/learning/learning-agent-setup"
+        }
+      ],
+      "note": "",
+      "flag": "Learn labels some Learning agent capabilities (AI Skills Navigator, Copilot starter prompt) as preview.",
+      "confidence": "high"
+    }
+  }
+}

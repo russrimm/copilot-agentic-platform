@@ -1,0 +1,179 @@
+{
+  "batch": "review-06",
+  "items": {
+    "p-office-in-copilot": {
+      "verdict": "fix",
+      "reason": "Only the Partner Center Ignite recap names Office in Copilot. The highlights described the Word, Excel and PowerPoint Agents (a separate chart item) as if they were Office in Copilot, and the summary used marketing wording ('full power'). Scoped the text to what each page supports, added the Anthropic prerequisite, and clarified the note and flag.",
+      "fixes": {
+        "summary": "Brings Word, Excel, and PowerPoint into Copilot so people and agents can create and refine content together. The related Word, Excel, and PowerPoint Agents use advanced AI models to create files within Microsoft Copilot.",
+        "highlights": [
+          "The agents use Work IQ to retrieve files, emails and meetings the licensed user can access.",
+          "The agents need a paid Microsoft 365 Copilot license; Copilot Chat users without one can't use them.",
+          "The agents work only when admins enable Anthropic models; blocking the provider disables them."
+        ],
+        "note": "The Ignite recap in Partner Center names Office in Copilot; the linked article covers the related Word, Excel, and PowerPoint Agents.",
+        "flag": "No Learn page names Office in Copilot except the Partner Center Ignite recap. The linked agents article also fits the separate chart item for Word, Excel and PowerPoint Agents in Microsoft Copilot, so mapping this item to it is an inference. Article footer says last updated 2026-11-03."
+      }
+    },
+    "p-copilot-in-whiteboard": {
+      "verdict": "fix",
+      "reason": "Summary matches the application card and audit page. The audit highlight said Whiteboard appears as its own Copilot app, but the audit table lists Whiteboard as an AppHost value for Microsoft 365 Copilot, so it was reworded. Added the documented tenant prerequisite from the Copilot requirements page and swapped the generic Whiteboard intro link (no Copilot content) for that page.",
+      "fixes": {
+        "highlights": [
+          "Works during Whiteboard sessions in Teams or in the Whiteboard app.",
+          "Whiteboard must be enabled for your tenant before people can use Copilot with it.",
+          "Purview audit logs record Copilot use in Whiteboard with the AppHost value Whiteboard."
+        ],
+        "also": [
+          {
+            "label": "Microsoft Copilot requirements",
+            "url": "https://learn.microsoft.com/en-us/copilot/plan/microsoft-copilot-requirements"
+          },
+          {
+            "label": "Audit logs for Copilot and AI applications",
+            "url": "https://learn.microsoft.com/en-us/purview/audit-copilot"
+          }
+        ]
+      }
+    },
+    "p-copilot-in-forms": {
+      "verdict": "fix",
+      "reason": "Summary matches the application card and the overview (Basic drafts questions). The chat pane highlight sat next to the Basic claim, but the release notes limit the Forms chat pane to Microsoft 365 Copilot licensed users on the web, so that is now explicit. Added the release notes page that supports it.",
+      "fixes": {
+        "highlights": [
+          "Included in Microsoft 365 Copilot (Basic), where users can draft questions for surveys and polls.",
+          "With a Microsoft 365 Copilot license, a web chat pane recommends improvements, drafts invitations and analyzes responses."
+        ],
+        "also": [
+          {
+            "label": "What is Microsoft Copilot?",
+            "url": "https://learn.microsoft.com/en-us/copilot/plan/copilot-overview"
+          },
+          {
+            "label": "Microsoft 365 Copilot release notes",
+            "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes"
+          }
+        ]
+      }
+    },
+    "p-azure-vision": {
+      "verdict": "fix",
+      "reason": "Overview, Face, OCR and migration pages support the summary, Face access, Document Intelligence and retirement note. The image requirement highlight (JPEG, PNG, GIF or BMP, under 4 MB, over 50 x 50 pixels) is only the older v3.2 limit: the Image Analysis page says 4.0 accepts more formats up to 20 MB and Read has its own limits. Replaced it with a Face use-case highlight from the overview.",
+      "fixes": {
+        "highlights": [
+          "Face access is limited to Microsoft managed customers and partners; apply through an intake form.",
+          "The Document Intelligence Read model is the OCR option for text-heavy scanned and digital documents.",
+          "Face scenarios include identification, touchless access control and face blurring for privacy."
+        ],
+        "flag": "Overview labels Image Analysis and OCR legacy and says the Image Analysis 4.0 service retires September 25, 2028; Face has limited access. Chart says generally available, so verify the scope of that status. The overview's 4 MB image limit is the v3.2 limit (4.0 allows 20 MB), so it was dropped."
+      }
+    },
+    "p-customer-managed-keys-for-microsoft-foundry": {
+      "verdict": "ok",
+      "reason": "Concept page supports the summary, the per-capability coverage and the region note; the configure page supports same-region key store, soft delete and purge protection, and granting the managed identity key access first."
+    },
+    "p-microsoft-copilot-sdk-2-0": {
+      "verdict": "ok",
+      "reason": "Agent Framework page and docs.github.com SDK pages support every claim (CLI-run agent loop, six languages, auth options, setup paths, Agent Framework backend). The note is honest that Learn and GitHub Docs still say GitHub Copilot SDK; Learn's Copilot hub lists a Copilot SDK entry that links to docs.github.com, while the rename itself is only confirmed outside Learn."
+    },
+    "l2": {
+      "verdict": "ok",
+      "reason": "The Copilot hub lists Chat, Cowork, Code and Autopilot under Explore Copilot capabilities plus Copilot Managed Runtime; hub match is honest and no single better page spans the layer."
+    },
+    "p-workflows-agent-and-people-agent": {
+      "verdict": "ok",
+      "reason": "FAQ for Workflows agent supports every claim (limited connectors, review and test before enabling, admin center access for all users or groups). Searches on Learn and the docs MCP found no People agent page, so the note is honest and low confidence stays."
+    },
+    "p-plugin-catalog-and-unified-plugin-registry": {
+      "verdict": "fix",
+      "reason": "Summary, highlights and note are supported (plugin overview Key terms define the Copilot Plugin Catalog and plugin registry and the approval caveat). The publish-once registry sentence appears only on the Cowork plugins page, and the 'users or groups' and publisher category detail on the manage plugins page, neither of which was linked. Swapped the Tools overview link (its content is already in the plugin overview key terms) and the govern link for those two pages.",
+      "fixes": {
+        "also": [
+          {
+            "label": "Use plugins with Copilot Cowork",
+            "url": "https://learn.microsoft.com/en-us/copilot/cowork/cowork-plugins"
+          },
+          {
+            "label": "Manage plugins, skills, and MCP servers",
+            "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/manage-plugins-skills-mcp-servers"
+          }
+        ]
+      }
+    },
+    "f-power-platform-and-copilot-studio-data-controls": {
+      "verdict": "fix",
+      "reason": "Security and governance page supports data policies, customer-managed keys and the Agent 365 highlight; the zoned governance page supports zones, maker access controls and the environments highlight; the memory page confirms maker and user memory controls. Zoned governance and memory claims were not reachable from the linked page, so both pages were added as also links.",
+      "fixes": {
+        "also": [
+          {
+            "label": "Implement a zoned governance strategy",
+            "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/sec-gov-phase2"
+          },
+          {
+            "label": "Memory management and privacy (Microsoft Copilot)",
+            "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/memory-manage-privacy"
+          }
+        ]
+      }
+    },
+    "p-global-secure-access-for-ai": {
+      "verdict": "ok",
+      "reason": "Prompt injection, Shadow AI discovery and Generative AI Insights pages support all three highlights; the Secure Web and AI Gateway for Copilot Studio agents pages support the web filtering clause and the Agent 365 license note; the Internet Access license is in the prompt injection prerequisites. The Global Secure Access TOC has no AI overview page, so the related match is honest."
+    },
+    "p-dynamics-365-erp-apps-plugin-for-copilot-cowork": {
+      "verdict": "ok",
+      "reason": "Enable page supports the summary, both license requirements, the Cowork and Dataverse admin settings, the security role scoping, and the Tier 2 or Unified Developer Environment note. The ERP in Work IQ page links back to this plugin for Cowork."
+    },
+    "t2": {
+      "verdict": "ok",
+      "reason": "Purview AI overview is a reasonable related hub for the layer and the note says it covers Purview; no single Learn page spans Purview, Copilot controls, SharePoint Advanced Management, Fabric and Power Platform data controls. Both also links resolve and are relevant."
+    },
+    "p-microsoft-purview-unified-catalog": {
+      "verdict": "ok",
+      "reason": "Page supports the summary, governance domains (Marketing or Finance), data products (tables, files, Power BI reports), data quality and health controls. Its retirement banner supports the note: consolidation in Microsoft Fabric and maintenance mode through November 12, 2027, with Purview as a whole not retiring."
+    },
+    "p-prompt-builder-and-prompt-assistant": {
+      "verdict": "ok",
+      "reason": "Prompts overview supports prompt builder, tools and workflow nodes, and prerequisites; the Prompt assistant page supports drafting from intent, the new-drafts-only limit and the rename note."
+    },
+    "p-fabric-iq-mcp-and-fabric-iq-in-microsoft-copilot": {
+      "verdict": "ok",
+      "reason": "Integrations overview, MCP server page and Copilot Chat page support every claim (read-only tools, DAX, RLS and OLS, files and emails and chats alongside, Streamable HTTP and OAuth 2.0 with Microsoft Entra ID). Dedicated match is fair for a bundled item."
+    },
+    "p-site-access-reviews": {
+      "verdict": "ok",
+      "reason": "Site access review page supports every claim: delegating to site owners, tailored email and review page, up to 100 sites from a report with PowerShell for more, the three supported reports, SharePoint sites only, and the My review requests tab."
+    },
+    "p-microsoft-ai-mai-models-in-foundry": {
+      "verdict": "ok",
+      "reason": "Models sold by Azure page lists MAI-Image, MAI-Thinking, MAI-Voice and MAI-Transcribe; the MAI-Thinking, MAI-Image, MAI-Voice and MAI-Transcribe pages support the reasoning, text-to-image and edit, and Azure Speech API claims. No MAI overview page exists on Learn, so related and medium confidence are honest. Preview labels on several models stay in the flag, not in the visible text."
+    },
+    "p-github-copilot-fusion": {
+      "verdict": "ok",
+      "reason": "docs.github.com Fusion page supports the router and orchestrator wording, the three execution patterns, the Standard, High and Max effort levels and the system health point. Learn has no Fusion page (searched Learn and the docs MCP); the Visual Studio model selection page is a weak but honest related link, as the note and low confidence say."
+    },
+    "p-github-advanced-security-with-copilot-autofix-and-secret-scanning": {
+      "verdict": "fix",
+      "reason": "Summary and the other highlights are supported by docs.github.com and the Azure Repos page. docs.github.com treats agentic autofix and Copilot Autofix as two separate experiences, but the first highlight presented agentic autofix as if it were Copilot Autofix, so it now says separate.",
+      "fixes": {
+        "highlights": [
+          "A separate agentic autofix explores the codebase, validates a fix and opens a draft pull request.",
+          "Secret scanning and push protection come with GitHub Secret Protection.",
+          "Private and internal repositories need a GitHub Code Security license for Copilot Autofix."
+        ]
+      }
+    },
+    "f-windows-platform-for-agents": {
+      "verdict": "ok",
+      "reason": "Windows 365 for Agents hub and overview support governed Cloud PCs with check-out and check-in; the Agent 365 page states it is the execution layer for computer-using agents and that Cloud PCs are Entra-backed and Intune-managed; MCP on Windows and the Windows agent identity and governance pages support tool discovery, Entra Agent ID and Intune control. Hub match and the note are honest."
+    },
+    "p-microsoft-agent-365": {
+      "verdict": "ok",
+      "reason": "Overview supports the observability platform wording, the four pillars, the agent registry showing owner, usage and risk, risk signals from Defender, Entra and Purview, and the E5 and license prerequisite."
+    },
+    "p-copilot-prompt-defense-in-depth-and-defender-xdr-prompt-injection-upia-xpia-detections": {
+      "verdict": "ok",
+      "reason": "Defense in depth page supports the layered protections, direct versus indirect attacks, jailbreak classifier signals in Defender and Purview audit logs, and the JailbreakDetected flag; the Defender page supports jailbreak and XPIA detection for Agent 365 managed agents. No Learn page uses UPIA. The Defender page is labeled Preview on Learn, which stays in the flag only."
+    }
+  }
+}

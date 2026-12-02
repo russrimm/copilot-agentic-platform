@@ -1,0 +1,160 @@
+{
+  "items": {
+    "f-microsoft-viva": {
+      "summary": "An employee experience platform built within Microsoft 365 and Teams, Microsoft Viva supports connection, insight, purpose, and growth. The members shown here are Copilot-related experiences inside individual Viva apps, from analytics and feedback to learning and communities.",
+      "highlights": [
+        "Apps include Viva Engage, Connections, Amplify, Insights, Pulse, Glint, and Learning.",
+        "Admins use the Microsoft 365 admin center for guided Viva setup and Copilot access controls.",
+        "Open and extensible: partners and developers can use toolkits and APIs for supported Viva apps."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/viva/microsoft-viva-overview",
+        "title": "Microsoft Viva Overview",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Introduction to Microsoft Copilot in Microsoft Viva", "url": "https://learn.microsoft.com/en-us/viva/copilot/viva-copilot-overview" },
+        { "label": "Manage access to Microsoft Copilot in Viva", "url": "https://learn.microsoft.com/en-us/viva/copilot/copilot-access-management" }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-microsoft-copilot-in-viva-insights": {
+      "summary": "Copilot in the Viva Insights analyst experience turns a plain-language question into a suggested Power BI report or custom person query, and proposes metrics, filters, and attributes for the analysis.",
+      "highlights": [
+        "Currently limited to choosing a Power BI template or query and building person queries.",
+        "On by default; admins can disable it in the Microsoft 365 admin center.",
+        "Uses existing Viva Insights data and prompts; it logs call metadata, not the prompts."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/viva/insights/advanced/analyst/copilot-query",
+        "title": "Set up your queries using Microsoft Copilot in Viva Insights",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Data, privacy, and security for Copilot in Viva Insights", "url": "https://learn.microsoft.com/en-us/viva/insights/copilot-data-privacy-security" },
+        { "label": "Introduction to Microsoft Copilot in Microsoft Viva", "url": "https://learn.microsoft.com/en-us/viva/copilot/viva-copilot-overview" }
+      ],
+      "note": "",
+      "flag": "Chart status is Preview, but the Learn pages read (copilot-query and the Copilot in Viva introduction) do not label this feature as preview. Confirm the status.",
+      "confidence": "high"
+    },
+    "p-microsoft-copilot-academy": {
+      "summary": "Structured learning content inside Viva Learning helps people build skills for using Microsoft Copilot. Organizations can also duplicate and customize the academy to fit their industry, culture, and strategic needs.",
+      "highlights": [
+        "Enabled by default and discoverable on the Academies menu for all Microsoft 365 users.",
+        "Knowledge administrators manage it in Viva Learning and can limit access to Microsoft Copilot licensed users.",
+        "Duplicating the academy requires a Viva Suite or Viva Learning license."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/viva/learning/academy-copilot",
+        "title": "Microsoft Copilot Academy",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Introduction to Microsoft Viva Learning", "url": "https://learn.microsoft.com/en-us/viva/learning/" }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-microsoft-copilot-in-viva-glint": {
+      "summary": "HR teams, leaders, and managers use Copilot in Viva Glint to understand and act on employee survey feedback. Copilot Highlights summarizes survey scores in reports, and comment summarization finds themes in open-ended comments through chat.",
+      "highlights": [
+        "Comment summarization covers completed survey cycles and handles up to 8,000 comments per summary.",
+        "Needs a Viva Glint, Viva Suite, or Workplace Analytics and Employee Feedback license; no Copilot license.",
+        "Admins control access through Viva Feature Access Management in the Microsoft 365 admin center."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/viva/glint/copilot/copilot-admin-intro",
+        "title": "Introduction to Microsoft Copilot in Viva Glint",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Manage Viva Glint Copilot access in the Microsoft 365 admin center", "url": "https://learn.microsoft.com/en-us/viva/glint/copilot/mac-copilot-access" }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-microsoft-copilot-in-viva-pulse": {
+      "summary": "Pulse authors get an AI-generated summary of their survey report, shown in the app and included in report notifications. Copilot in Viva Pulse uses large language model technology with Microsoft Responsible AI protections.",
+      "highlights": [
+        "Enabled by default for users with a premium Viva Pulse license or a Microsoft Copilot license.",
+        "Access is managed through Viva feature access management in the Microsoft 365 admin center or PowerShell.",
+        "Turning Copilot off hides report summaries in Pulse reports and in author notifications."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/viva/pulse/copilot-in-pulse/configure-copilot-in-pulse",
+        "title": "Set up Microsoft Copilot in Viva Pulse",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Measure Copilot impact with Viva Pulse", "url": "https://learn.microsoft.com/en-us/viva/pulse/viva-integrations/measure-copilot-impact-in-your-organization" },
+        { "label": "Introduction to Microsoft Viva Pulse", "url": "https://learn.microsoft.com/en-us/viva/pulse/introduction-to-viva-pulse" }
+      ],
+      "note": "Report summarization is the capability listed; Copilot help authoring Pulse questions and requests is described as a future addition.",
+      "flag": "The setup page intro says Copilot helps create Pulse questions and requests, but its feature table lists only Report Summarization and says authoring support is coming later. Verify current capabilities.",
+      "confidence": "high"
+    },
+    "p-microsoft-copilot-in-viva-engage": {
+      "summary": "The Microsoft Copilot experience inside Viva Engage opens beside the user's work and uses the current page as context. It helps people explore conversations, communities, and storylines, synthesize discussions, and turn insights into content.",
+      "highlights": [
+        "Users can also open Microsoft 365 agents and Copilot Cowork from the Copilot pane in Engage.",
+        "Needs a Microsoft Copilot license; access follows license assignment, with no separate Engage setting.",
+        "Uses only data the user can already access, based on existing Microsoft 365 role-based access controls."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/viva/engage/configure-microsoft-365-copilot-in-viva-engage",
+        "title": "Set up enhanced Microsoft Copilot in Viva Engage",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Viva Engage content in Microsoft Copilot", "url": "https://learn.microsoft.com/en-us/viva/engage/viva-engage-content-copilot" },
+        { "label": "Use Viva Engage in Microsoft 365 Copilot Cowork", "url": "https://learn.microsoft.com/en-us/viva/engage/integrate-viva-engage-with-other-apps/use-viva-engage-microsoft-365-copilot-cowork" }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "f-foundry-tools": {
+      "summary": "A family of cloud-based AI services, Foundry Tools covers speech, language, translation, vision, document intelligence, and content understanding. Members share prebuilt and customizable APIs and models that developers call through REST APIs and SDKs.",
+      "highlights": [
+        "Most services are available through REST APIs and client library SDKs in popular languages.",
+        "Many services can run in containers for on-premises access.",
+        "Billing is based on transactions, and many services have a free F0 tier."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/ai-services/what-are-ai-services",
+        "title": "What are Foundry Tools?",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Microsoft Foundry documentation", "url": "https://learn.microsoft.com/en-us/azure/foundry/" }
+      ],
+      "note": "Formerly Azure AI services.",
+      "flag": "No separate Learn page for the family; the What are Foundry Tools? overview is also used for the Foundry Tools product item.",
+      "confidence": "high"
+    },
+    "p-foundry-tools": {
+      "summary": "Foundry Tools let developers add speech, language, translation, vision, and document capabilities to applications through prebuilt and customizable APIs and models, without direct AI or data science skills.",
+      "highlights": [
+        "Designer-driven tools are quickest to set up; REST APIs and client libraries offer more control.",
+        "Try services in the Foundry portal; many offer a free tier using the F0 SKU.",
+        "Pricing tiers set the transactions per second, enabled features, and cost per transaction block."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/ai-services/what-are-ai-services",
+        "title": "What are Foundry Tools?",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Foundry Tools SDKs and endpoints", "url": "https://learn.microsoft.com/en-us/azure/foundry/how-to/develop/sdk-overview" }
+      ],
+      "note": "Formerly Azure AI services. Anomaly Detector, Content Moderator, Language understanding, Metrics Advisor, Personalizer, and QnA Maker are retiring; avoid them for new applications.",
+      "flag": "",
+      "confidence": "high"
+    }
+  }
+}

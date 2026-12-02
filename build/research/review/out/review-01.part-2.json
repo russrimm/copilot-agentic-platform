@@ -1,0 +1,41 @@
+{
+  "items": {
+    "p-insights-agent": {
+      "verdict": "ok",
+      "reason": "Overview and quickstart confirm the summary and all highlights. The quickstart tells users to pick 'Insights Agent' in the agent picker, which supports the researcher's open identity question. The page does not mention Frontier; nothing contradicts the chart."
+    },
+    "f-microsoft-iq": {
+      "verdict": "ok",
+      "reason": "The Microsoft IQ documentation home states the summary almost verbatim and lists Work IQ, Fabric IQ, Foundry IQ and Web IQ as the highlights say. Two searches found no standalone overview, so the hub label is honest."
+    },
+    "p-customer-managed-keys-for-copilot-studio": {
+      "verdict": "ok",
+      "reason": "Page confirms every claim: rotate or swap keys, revoking access, Managed Environments only, the four covered data types, the Microsoft Copilot exclusion, the test-environment advice and the 48-hour first activation."
+    },
+    "p-other-dynamics-365-sales-agents": {
+      "verdict": "fix",
+      "reason": "Sales Close Agent page says new instances stop September 30, 2026 and existing ones are removed October 30, 2026 (before the chart date), so it should not be listed, though the overview still does. Summary, note and flag updated; the other highlights match their pages.",
+      "fixes": {
+        "summary": "Additional AI agents in Dynamics 365 Sales that help sellers work opportunities and answer data questions. They include Sales Opportunity Agent, Sales Research Agent and Recommended Actions Agent, plus AI-powered data enrichment for sales records.",
+        "note": "Learn says Sales Close Agent can't be created from September 30, 2026 and existing instances are removed October 30, 2026; use Sales Development agent.",
+        "flag": "Sales Close Agent was dropped from the summary because Learn says existing instances are removed October 30, 2026, although the AI agents overview still lists it. Confirm which agents the chart means by 'Other'."
+      }
+    },
+    "p-dynamics-365-activate": {
+      "verdict": "ok",
+      "reason": "Overview and Salesforce migration pages confirm the unified AI-assisted experience, the assessment scope, discovery through reconciliation, flows and Apex analyzed but not converted, and English only. Learn documents no ERP variant."
+    },
+    "p-compliance-manager-ai-regulation-assessments": {
+      "verdict": "ok",
+      "reason": "The Assessments for AI regulations section confirms the four premium templates, Premium AI templates placement, counting toward premium licenses, the Foundry evaluation sync and the automatic Copilot baseline. No dedicated page exists (searched), so related is honest."
+    },
+    "f-microsoft-copilot-studio": {
+      "verdict": "ok",
+      "reason": "Hub, overview and harness pages confirm the low-code studio description, harness choice, channels (Teams, Microsoft Copilot, websites, mobile apps) and admin inventory with role-based access and cost management. Hub label is honest."
+    },
+    "p-power-bi-data-apps": {
+      "verdict": "ok",
+      "reason": "Power BI Desktop for Apps overview confirms every claim. No page titled Power BI data apps exists (searched Learn, Fabric and Power BI hubs); the note says this is the closest coverage, so related is honest."
+    }
+  }
+}

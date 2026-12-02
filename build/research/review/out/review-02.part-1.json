@@ -1,0 +1,106 @@
+{
+  "items": {
+    "p-microsoft-365-copilot-basic": {
+      "verdict": "fix",
+      "reason": "The overview covers the Basic experience only as one section of a broader page, so match changed to related; the Teams 30-day figure is ambiguous in the source and was removed.",
+      "fixes": {
+        "highlights": [
+          "Word drafts and summarizes, Excel analyzes data, PowerPoint builds decks from prompts.",
+          "Teams summarizes and transcribes meetings and captures action items.",
+          "Pay-as-you-go agents can use work data; some features have fair use limits."
+        ],
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/copilot/plan/copilot-overview",
+          "title": "What is Microsoft Copilot?",
+          "match": "related"
+        },
+        "note": "Learn describes this experience in the Microsoft 365 Copilot (Basic) section of the Microsoft Copilot overview.",
+        "flag": "Learn text reads Summarize (up to 30 days) for Teams meetings; the 30-day figure was dropped because the wording is ambiguous. No page dedicated to the Basic experience was found in three searches.",
+        "confidence": "medium"
+      }
+    },
+    "p-copilot-workspaces": {
+      "verdict": "fix",
+      "reason": "All three highlights described Autopilot only; replaced one with a Workspaces statement from the Partner Center recap. Evidence is still thin, so confidence stays low.",
+      "fixes": {
+        "highlights": [
+          "Workspaces, part of Microsoft Copilot, are where people and agents work together.",
+          "Each person can have one Autopilot, with its own memory, mailbox and calendar.",
+          "Autopilot also uses a private one-on-one Teams chat for updates, questions and approvals."
+        ],
+        "flag": "Only one Learn page names Copilot Workspaces: the Partner Center Ignite recap, which labels it Frontier while the chart says Rolling out. Autopilot facts come from the Autopilot overview. A support article title suggests Notebooks became Workspaces; unverified on Learn."
+      }
+    },
+    "p-copilot-in-powerpoint": {
+      "verdict": "ok",
+      "reason": "Summary matches the Copilot in PowerPoint paragraph of the application card; highlights match the training module objectives; related match is honest."
+    },
+    "f-microsoft-viva": {
+      "verdict": "ok",
+      "reason": "Summary and highlights match the Viva overview, the Copilot in Viva introduction and the access management page; chart members are Copilot experiences inside Viva apps."
+    },
+    "f-azure-ai-security": {
+      "verdict": "fix",
+      "reason": "The confidential computing claim in the summary was not supported by any linked page, so the Azure Confidential AI page was added; other claims match the Cloud Adoption Framework, capability reference and governance pages.",
+      "fixes": {
+        "also": [
+          {
+            "label": "Microsoft Foundry capability reference",
+            "url": "https://learn.microsoft.com/en-us/azure/foundry/concepts/capability-reference"
+          },
+          {
+            "label": "Microsoft Foundry governance",
+            "url": "https://learn.microsoft.com/en-us/azure/foundry/control-plane/overview"
+          },
+          {
+            "label": "Confidential AI (Azure confidential computing)",
+            "url": "https://learn.microsoft.com/en-us/azure/confidential-computing/confidential-ai"
+          }
+        ],
+        "flag": "No page named Azure AI security exists on Learn, so Cloud Adoption Framework guidance is used as the related page. Content Safety and the API Management AI gateway are documented outside the Foundry docs and are not linked."
+      }
+    },
+    "p-improved-windows-search": {
+      "verdict": "fix",
+      "reason": "The 26H2 changes are general Windows Search improvements that the article does not tie to Copilot+ PCs or semantic indexing, so that highlight was reworded neutrally; added the Search policy reference that backs the policies highlight.",
+      "fixes": {
+        "highlights": [
+          "Continues to respect existing search policies, so current search settings keep applying.",
+          "The 26H2 article lists further Windows Search changes, such as result previews and app typo handling."
+        ],
+        "also": [
+          {
+            "label": "What's new in Windows 11, version 26H2 for IT pros",
+            "url": "https://learn.microsoft.com/en-us/windows/whats-new/whats-new-windows-11-version-26h2"
+          },
+          {
+            "label": "Search Policy CSP",
+            "url": "https://learn.microsoft.com/en-us/windows/client-management/mdm/policy-csp-search"
+          }
+        ],
+        "flag": "No dedicated Learn page for Improved Windows Search; semantic indexing is described only in the 25H2 what's new article. The 26H2 article describes Windows Search improvements without mentioning Copilot+ PCs or semantic indexing."
+      }
+    },
+    "p-ai-provider-and-model-controls": {
+      "verdict": "ok",
+      "reason": "Summary and highlights match the Anthropic and OpenAI subprocessor articles (setting path, AI Administrator or Global Administrator role, user and group access, Power Platform admin center controls); related match and note are honest."
+    },
+    "l3": {
+      "verdict": "fix",
+      "reason": "Primary page is a good overview of Microsoft, partner and custom agents in the Plugins page, but Dynamics 365 business agents were not covered; added the Dynamics 365 agents overview as an also link.",
+      "fixes": {
+        "also": [
+          {
+            "label": "Plugins hub: build and manage Copilot plugins",
+            "url": "https://learn.microsoft.com/en-us/plugins/"
+          },
+          {
+            "label": "Agents, Copilot, and AI capabilities in Dynamics 365 apps",
+            "url": "https://learn.microsoft.com/en-us/dynamics365/copilot/ai-get-started"
+          }
+        ],
+        "flag": "No single page covers the whole layer. The primary page covers Microsoft-built, partner and custom agents and the Plugins page (agent store); Dynamics 365 business agents are covered only through the added overview."
+      }
+    }
+  }
+}

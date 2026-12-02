@@ -1,0 +1,3085 @@
+[
+  {
+    "id": "l1",
+    "kind": "layer",
+    "name": "People and the flow of work",
+    "kicker": "Layer 1",
+    "description": "Where people meet AI every day: the Microsoft Copilot app, Copilot in every Microsoft 365 app, Viva and Windows.",
+    "families": [
+      "Microsoft Copilot app and core experiences",
+      "Copilot in the Microsoft 365 apps",
+      "Microsoft Viva",
+      "Windows and Copilot+ PCs"
+    ]
+  },
+  {
+    "id": "f-microsoft-copilot-app-and-core-experiences",
+    "kind": "family",
+    "name": "Microsoft Copilot app and core experiences",
+    "layer": "People and the flow of work",
+    "members": [
+      "Microsoft 365 Copilot (Premium)",
+      "Microsoft 365 Copilot (Basic)",
+      "Microsoft Copilot Chat (Basic)",
+      "Microsoft Copilot app – Home",
+      "Auto",
+      "Office in Copilot",
+      "Today",
+      "Microsoft Copilot Pages",
+      "Microsoft Copilot Search",
+      "Copilot memory and personalization",
+      "Copilot Workspaces"
+    ]
+  },
+  {
+    "id": "p-microsoft-365-copilot-premium",
+    "kind": "product",
+    "name": "Microsoft 365 Copilot (Premium)",
+    "status": "Generally available",
+    "layer": "People and the flow of work",
+    "family": "Microsoft Copilot app and core experiences"
+  },
+  {
+    "id": "p-microsoft-365-copilot-basic",
+    "kind": "product",
+    "name": "Microsoft 365 Copilot (Basic)",
+    "status": "Generally available",
+    "layer": "People and the flow of work",
+    "family": "Microsoft Copilot app and core experiences"
+  },
+  {
+    "id": "p-microsoft-copilot-chat-basic",
+    "kind": "product",
+    "name": "Microsoft Copilot Chat (Basic)",
+    "status": "Generally available",
+    "layer": "People and the flow of work",
+    "family": "Microsoft Copilot app and core experiences"
+  },
+  {
+    "id": "p-microsoft-copilot-app-home",
+    "kind": "product",
+    "name": "Microsoft Copilot app – Home",
+    "status": "Generally available",
+    "layer": "People and the flow of work",
+    "family": "Microsoft Copilot app and core experiences"
+  },
+  {
+    "id": "p-auto",
+    "kind": "product",
+    "name": "Auto",
+    "status": "Generally available",
+    "layer": "People and the flow of work",
+    "family": "Microsoft Copilot app and core experiences"
+  },
+  {
+    "id": "p-office-in-copilot",
+    "kind": "product",
+    "name": "Office in Copilot",
+    "status": "Generally available",
+    "layer": "People and the flow of work",
+    "family": "Microsoft Copilot app and core experiences"
+  },
+  {
+    "id": "p-today",
+    "kind": "product",
+    "name": "Today",
+    "status": "Frontier program",
+    "layer": "People and the flow of work",
+    "family": "Microsoft Copilot app and core experiences"
+  },
+  {
+    "id": "p-microsoft-copilot-pages",
+    "kind": "product",
+    "name": "Microsoft Copilot Pages",
+    "status": "Available",
+    "layer": "People and the flow of work",
+    "family": "Microsoft Copilot app and core experiences"
+  },
+  {
+    "id": "p-microsoft-copilot-search",
+    "kind": "product",
+    "name": "Microsoft Copilot Search",
+    "status": "Available",
+    "layer": "People and the flow of work",
+    "family": "Microsoft Copilot app and core experiences"
+  },
+  {
+    "id": "p-copilot-memory-and-personalization",
+    "kind": "product",
+    "name": "Copilot memory and personalization",
+    "status": "Preview",
+    "layer": "People and the flow of work",
+    "family": "Microsoft Copilot app and core experiences"
+  },
+  {
+    "id": "p-copilot-workspaces",
+    "kind": "product",
+    "name": "Copilot Workspaces",
+    "status": "Rolling out",
+    "layer": "People and the flow of work",
+    "family": "Microsoft Copilot app and core experiences"
+  },
+  {
+    "id": "f-copilot-in-the-microsoft-365-apps",
+    "kind": "family",
+    "name": "Copilot in the Microsoft 365 apps",
+    "layer": "People and the flow of work",
+    "members": [
+      "Copilot in Teams",
+      "Cowork in Microsoft Edge for Business",
+      "Copilot in Microsoft Stream",
+      "Copilot in Whiteboard",
+      "Copilot in SharePoint",
+      "Copilot in Word",
+      "Copilot in Excel",
+      "Copilot in PowerPoint",
+      "Copilot in Outlook",
+      "Copilot in OneNote",
+      "Copilot in Loop",
+      "Copilot in Forms",
+      "AI video creation in Clipchamp (Copilot) and video recap",
+      "Copilot in OneDrive"
+    ]
+  },
+  {
+    "id": "p-copilot-in-teams",
+    "kind": "product",
+    "name": "Copilot in Teams",
+    "status": "Generally available",
+    "layer": "People and the flow of work",
+    "family": "Copilot in the Microsoft 365 apps"
+  },
+  {
+    "id": "p-cowork-in-microsoft-edge-for-business",
+    "kind": "product",
+    "name": "Cowork in Microsoft Edge for Business",
+    "status": "Generally available",
+    "layer": "People and the flow of work",
+    "family": "Copilot in the Microsoft 365 apps"
+  },
+  {
+    "id": "p-copilot-in-microsoft-stream",
+    "kind": "product",
+    "name": "Copilot in Microsoft Stream",
+    "status": "Generally available",
+    "layer": "People and the flow of work",
+    "family": "Copilot in the Microsoft 365 apps"
+  },
+  {
+    "id": "p-copilot-in-whiteboard",
+    "kind": "product",
+    "name": "Copilot in Whiteboard",
+    "status": "Available",
+    "layer": "People and the flow of work",
+    "family": "Copilot in the Microsoft 365 apps"
+  },
+  {
+    "id": "p-copilot-in-sharepoint",
+    "kind": "product",
+    "name": "Copilot in SharePoint",
+    "status": "Generally available",
+    "layer": "People and the flow of work",
+    "family": "Copilot in the Microsoft 365 apps"
+  },
+  {
+    "id": "p-copilot-in-word",
+    "kind": "product",
+    "name": "Copilot in Word",
+    "status": "Generally available",
+    "layer": "People and the flow of work",
+    "family": "Copilot in the Microsoft 365 apps"
+  },
+  {
+    "id": "p-copilot-in-excel",
+    "kind": "product",
+    "name": "Copilot in Excel",
+    "status": "Generally available",
+    "layer": "People and the flow of work",
+    "family": "Copilot in the Microsoft 365 apps"
+  },
+  {
+    "id": "p-copilot-in-powerpoint",
+    "kind": "product",
+    "name": "Copilot in PowerPoint",
+    "status": "Generally available",
+    "layer": "People and the flow of work",
+    "family": "Copilot in the Microsoft 365 apps"
+  },
+  {
+    "id": "p-copilot-in-outlook",
+    "kind": "product",
+    "name": "Copilot in Outlook",
+    "status": "Generally available",
+    "layer": "People and the flow of work",
+    "family": "Copilot in the Microsoft 365 apps"
+  },
+  {
+    "id": "p-copilot-in-onenote",
+    "kind": "product",
+    "name": "Copilot in OneNote",
+    "status": "Generally available",
+    "layer": "People and the flow of work",
+    "family": "Copilot in the Microsoft 365 apps"
+  },
+  {
+    "id": "p-copilot-in-loop",
+    "kind": "product",
+    "name": "Copilot in Loop",
+    "status": "Available",
+    "layer": "People and the flow of work",
+    "family": "Copilot in the Microsoft 365 apps"
+  },
+  {
+    "id": "p-copilot-in-forms",
+    "kind": "product",
+    "name": "Copilot in Forms",
+    "status": "Generally available",
+    "layer": "People and the flow of work",
+    "family": "Copilot in the Microsoft 365 apps"
+  },
+  {
+    "id": "p-ai-video-creation-in-clipchamp-copilot-and-video-recap",
+    "kind": "product",
+    "name": "AI video creation in Clipchamp (Copilot) and video recap",
+    "status": "Available",
+    "layer": "People and the flow of work",
+    "family": "Copilot in the Microsoft 365 apps"
+  },
+  {
+    "id": "p-copilot-in-onedrive",
+    "kind": "product",
+    "name": "Copilot in OneDrive",
+    "status": "Available",
+    "layer": "People and the flow of work",
+    "family": "Copilot in the Microsoft 365 apps"
+  },
+  {
+    "id": "f-microsoft-viva",
+    "kind": "family",
+    "name": "Microsoft Viva",
+    "layer": "People and the flow of work",
+    "members": [
+      "Microsoft Copilot in Viva Insights",
+      "Microsoft Copilot Academy",
+      "Microsoft Copilot in Viva Glint",
+      "Microsoft Copilot in Viva Pulse",
+      "Microsoft Copilot in Viva Engage"
+    ]
+  },
+  {
+    "id": "p-microsoft-copilot-in-viva-insights",
+    "kind": "product",
+    "name": "Microsoft Copilot in Viva Insights",
+    "status": "Preview",
+    "layer": "People and the flow of work",
+    "family": "Microsoft Viva"
+  },
+  {
+    "id": "p-microsoft-copilot-academy",
+    "kind": "product",
+    "name": "Microsoft Copilot Academy",
+    "status": "Available",
+    "layer": "People and the flow of work",
+    "family": "Microsoft Viva"
+  },
+  {
+    "id": "p-microsoft-copilot-in-viva-glint",
+    "kind": "product",
+    "name": "Microsoft Copilot in Viva Glint",
+    "status": "Available",
+    "layer": "People and the flow of work",
+    "family": "Microsoft Viva"
+  },
+  {
+    "id": "p-microsoft-copilot-in-viva-pulse",
+    "kind": "product",
+    "name": "Microsoft Copilot in Viva Pulse",
+    "status": "Available",
+    "layer": "People and the flow of work",
+    "family": "Microsoft Viva"
+  },
+  {
+    "id": "p-microsoft-copilot-in-viva-engage",
+    "kind": "product",
+    "name": "Microsoft Copilot in Viva Engage",
+    "status": "Available",
+    "layer": "People and the flow of work",
+    "family": "Microsoft Viva"
+  },
+  {
+    "id": "f-foundry-tools",
+    "kind": "family",
+    "name": "Foundry Tools",
+    "layer": "Platform – models, data and compute",
+    "members": [
+      "Foundry Tools",
+      "Azure Speech",
+      "Azure Language",
+      "Azure Translator",
+      "Azure Vision",
+      "Azure Document Intelligence",
+      "Azure Content Understanding"
+    ]
+  },
+  {
+    "id": "p-foundry-tools",
+    "kind": "product",
+    "name": "Foundry Tools",
+    "status": "Generally available",
+    "layer": "Platform – models, data and compute",
+    "family": "Foundry Tools"
+  },
+  {
+    "id": "p-azure-speech",
+    "kind": "product",
+    "name": "Azure Speech",
+    "status": "Generally available",
+    "layer": "Platform – models, data and compute",
+    "family": "Foundry Tools"
+  },
+  {
+    "id": "p-azure-language",
+    "kind": "product",
+    "name": "Azure Language",
+    "status": "Generally available",
+    "layer": "Platform – models, data and compute",
+    "family": "Foundry Tools"
+  },
+  {
+    "id": "p-azure-translator",
+    "kind": "product",
+    "name": "Azure Translator",
+    "status": "Generally available",
+    "layer": "Platform – models, data and compute",
+    "family": "Foundry Tools"
+  },
+  {
+    "id": "p-azure-vision",
+    "kind": "product",
+    "name": "Azure Vision",
+    "status": "Generally available",
+    "layer": "Platform – models, data and compute",
+    "family": "Foundry Tools"
+  },
+  {
+    "id": "p-azure-document-intelligence",
+    "kind": "product",
+    "name": "Azure Document Intelligence",
+    "status": "Generally available",
+    "layer": "Platform – models, data and compute",
+    "family": "Foundry Tools"
+  },
+  {
+    "id": "p-azure-content-understanding",
+    "kind": "product",
+    "name": "Azure Content Understanding",
+    "status": "Generally available",
+    "layer": "Platform – models, data and compute",
+    "family": "Foundry Tools"
+  },
+  {
+    "id": "f-azure-ai-security",
+    "kind": "family",
+    "name": "Azure AI security",
+    "layer": "Defend",
+    "members": [
+      "Abuse monitoring and modified abuse monitoring",
+      "AI Red Teaming Agent",
+      "Azure AI Content Safety",
+      "Azure API Management AI gateway",
+      "Azure Key Vault connection for Foundry",
+      "Azure Policy built-in definitions for Foundry",
+      "Confidential computing for AI",
+      "Customer-managed keys for Microsoft Foundry",
+      "Data Zone deployments and data residency for Foundry Models",
+      "Foundry guardrails and controls",
+      "Foundry network isolation and Agent Service private networking",
+      "Foundry RBAC, Entra ID keyless authentication and managed identities",
+      "Prompt Shields and Foundry guardrails"
+    ]
+  },
+  {
+    "id": "p-abuse-monitoring-and-modified-abuse-monitoring",
+    "kind": "product",
+    "name": "Abuse monitoring and modified abuse monitoring",
+    "status": "Generally available",
+    "layer": "Defend",
+    "family": "Azure AI security"
+  },
+  {
+    "id": "p-ai-red-teaming-agent",
+    "kind": "product",
+    "name": "AI Red Teaming Agent",
+    "status": "Generally available",
+    "layer": "Defend",
+    "family": "Azure AI security"
+  },
+  {
+    "id": "p-azure-ai-content-safety",
+    "kind": "product",
+    "name": "Azure AI Content Safety",
+    "status": "Generally available",
+    "layer": "Defend",
+    "family": "Azure AI security"
+  },
+  {
+    "id": "p-azure-api-management-ai-gateway",
+    "kind": "product",
+    "name": "Azure API Management AI gateway",
+    "status": "Generally available",
+    "layer": "Defend",
+    "family": "Azure AI security"
+  },
+  {
+    "id": "p-azure-key-vault-connection-for-foundry",
+    "kind": "product",
+    "name": "Azure Key Vault connection for Foundry",
+    "status": "Generally available",
+    "layer": "Defend",
+    "family": "Azure AI security"
+  },
+  {
+    "id": "p-azure-policy-built-in-definitions-for-foundry",
+    "kind": "product",
+    "name": "Azure Policy built-in definitions for Foundry",
+    "status": "Preview",
+    "layer": "Defend",
+    "family": "Azure AI security"
+  },
+  {
+    "id": "p-confidential-computing-for-ai",
+    "kind": "product",
+    "name": "Confidential computing for AI",
+    "status": "Preview",
+    "layer": "Defend",
+    "family": "Azure AI security"
+  },
+  {
+    "id": "p-customer-managed-keys-for-microsoft-foundry",
+    "kind": "product",
+    "name": "Customer-managed keys for Microsoft Foundry",
+    "status": "Generally available",
+    "layer": "Defend",
+    "family": "Azure AI security"
+  },
+  {
+    "id": "p-data-zone-deployments-and-data-residency-for-foundry-models",
+    "kind": "product",
+    "name": "Data Zone deployments and data residency for Foundry Models",
+    "status": "Generally available",
+    "layer": "Defend",
+    "family": "Azure AI security"
+  },
+  {
+    "id": "p-foundry-guardrails-and-controls",
+    "kind": "product",
+    "name": "Foundry guardrails and controls",
+    "status": "Preview",
+    "layer": "Defend",
+    "family": "Azure AI security"
+  },
+  {
+    "id": "p-foundry-network-isolation-and-agent-service-private-networking",
+    "kind": "product",
+    "name": "Foundry network isolation and Agent Service private networking",
+    "status": "Generally available",
+    "layer": "Defend",
+    "family": "Azure AI security"
+  },
+  {
+    "id": "p-foundry-rbac-entra-id-keyless-authentication-and-managed-identities",
+    "kind": "product",
+    "name": "Foundry RBAC, Entra ID keyless authentication and managed identities",
+    "status": "Generally available",
+    "layer": "Defend",
+    "family": "Azure AI security"
+  },
+  {
+    "id": "p-prompt-shields-and-foundry-guardrails",
+    "kind": "product",
+    "name": "Prompt Shields and Foundry guardrails",
+    "status": "Generally available",
+    "layer": "Defend",
+    "family": "Azure AI security"
+  },
+  {
+    "id": "f-windows-and-copilot-pcs",
+    "kind": "family",
+    "name": "Windows and Copilot+ PCs",
+    "layer": "People and the flow of work",
+    "members": [
+      "Click to Do",
+      "Recall",
+      "Improved Windows Search",
+      "Agent in Settings",
+      "AI actions in File Explorer",
+      "Microsoft Copilot app on Windows (work)"
+    ]
+  },
+  {
+    "id": "p-click-to-do",
+    "kind": "product",
+    "name": "Click to Do",
+    "status": "Generally available",
+    "layer": "People and the flow of work",
+    "family": "Windows and Copilot+ PCs"
+  },
+  {
+    "id": "p-recall",
+    "kind": "product",
+    "name": "Recall",
+    "status": "Preview",
+    "layer": "People and the flow of work",
+    "family": "Windows and Copilot+ PCs"
+  },
+  {
+    "id": "p-improved-windows-search",
+    "kind": "product",
+    "name": "Improved Windows Search",
+    "status": "Available",
+    "layer": "People and the flow of work",
+    "family": "Windows and Copilot+ PCs"
+  },
+  {
+    "id": "p-agent-in-settings",
+    "kind": "product",
+    "name": "Agent in Settings",
+    "status": "Generally available",
+    "layer": "People and the flow of work",
+    "family": "Windows and Copilot+ PCs"
+  },
+  {
+    "id": "p-ai-actions-in-file-explorer",
+    "kind": "product",
+    "name": "AI actions in File Explorer",
+    "status": "Rolling out",
+    "layer": "People and the flow of work",
+    "family": "Windows and Copilot+ PCs"
+  },
+  {
+    "id": "p-microsoft-copilot-app-on-windows-work",
+    "kind": "product",
+    "name": "Microsoft Copilot app on Windows (work)",
+    "status": "Available",
+    "layer": "People and the flow of work",
+    "family": "Windows and Copilot+ PCs"
+  },
+  {
+    "id": "f-pro-code-sdks-and-frameworks",
+    "kind": "family",
+    "name": "Pro-code SDKs and frameworks",
+    "layer": "Build – every maker",
+    "members": [
+      "Microsoft 365 Agents Toolkit",
+      "Microsoft 365 Agents SDK",
+      "Teams SDK",
+      "Microsoft Agent Framework",
+      "Microsoft Copilot SDK 2.0",
+      "Foundry Toolkit for VS Code"
+    ]
+  },
+  {
+    "id": "p-microsoft-365-agents-toolkit",
+    "kind": "product",
+    "name": "Microsoft 365 Agents Toolkit",
+    "status": "Generally available",
+    "layer": "Build – every maker",
+    "family": "Pro-code SDKs and frameworks"
+  },
+  {
+    "id": "p-microsoft-365-agents-sdk",
+    "kind": "product",
+    "name": "Microsoft 365 Agents SDK",
+    "status": "Generally available",
+    "layer": "Build – every maker",
+    "family": "Pro-code SDKs and frameworks"
+  },
+  {
+    "id": "p-teams-sdk",
+    "kind": "product",
+    "name": "Teams SDK",
+    "status": "Generally available",
+    "layer": "Build – every maker",
+    "family": "Pro-code SDKs and frameworks"
+  },
+  {
+    "id": "p-microsoft-agent-framework",
+    "kind": "product",
+    "name": "Microsoft Agent Framework",
+    "status": "Generally available",
+    "layer": "Build – every maker",
+    "family": "Pro-code SDKs and frameworks"
+  },
+  {
+    "id": "p-microsoft-copilot-sdk-2-0",
+    "kind": "product",
+    "name": "Microsoft Copilot SDK 2.0",
+    "status": "Generally available",
+    "layer": "Build – every maker",
+    "family": "Pro-code SDKs and frameworks"
+  },
+  {
+    "id": "p-foundry-toolkit-for-vs-code",
+    "kind": "product",
+    "name": "Foundry Toolkit for VS Code",
+    "status": "Generally available",
+    "layer": "Build – every maker",
+    "family": "Pro-code SDKs and frameworks"
+  },
+  {
+    "id": "f-identity-and-admin-controls",
+    "kind": "family",
+    "name": "Identity and admin controls",
+    "layer": "Observe and govern",
+    "members": [
+      "Microsoft Entra Agent ID",
+      "Microsoft MCP Server for IT Admins",
+      "Copilot controls",
+      "AI provider and model controls",
+      "Windows process container controls for agents"
+    ]
+  },
+  {
+    "id": "p-microsoft-entra-agent-id",
+    "kind": "product",
+    "name": "Microsoft Entra Agent ID",
+    "status": "Generally available",
+    "layer": "Observe and govern",
+    "family": "Identity and admin controls"
+  },
+  {
+    "id": "p-microsoft-mcp-server-for-it-admins",
+    "kind": "product",
+    "name": "Microsoft MCP Server for IT Admins",
+    "status": "Available",
+    "layer": "Observe and govern",
+    "family": "Identity and admin controls"
+  },
+  {
+    "id": "p-copilot-controls",
+    "kind": "product",
+    "name": "Copilot controls",
+    "status": "Generally available",
+    "layer": "Observe and govern",
+    "family": "Identity and admin controls"
+  },
+  {
+    "id": "p-ai-provider-and-model-controls",
+    "kind": "product",
+    "name": "AI provider and model controls",
+    "status": "Generally available",
+    "layer": "Observe and govern",
+    "family": "Identity and admin controls"
+  },
+  {
+    "id": "p-windows-process-container-controls-for-agents",
+    "kind": "product",
+    "name": "Windows process container controls for agents",
+    "status": "Available",
+    "layer": "Observe and govern",
+    "family": "Identity and admin controls"
+  },
+  {
+    "id": "f-power-platform-and-copilot-studio-governance",
+    "kind": "family",
+    "name": "Power Platform and Copilot Studio governance",
+    "layer": "Observe and govern",
+    "members": [
+      "Power Platform Managed Environments",
+      "Copilot Hub in the Power Platform admin center",
+      "Power Platform inventory",
+      "Environment groups and rules",
+      "Power Platform security overview",
+      "Power Platform tenant isolation",
+      "Customer-managed key (CMK) for Dataverse / Power Platform"
+    ]
+  },
+  {
+    "id": "p-power-platform-managed-environments",
+    "kind": "product",
+    "name": "Power Platform Managed Environments",
+    "status": "Generally available",
+    "layer": "Observe and govern",
+    "family": "Power Platform and Copilot Studio governance"
+  },
+  {
+    "id": "p-copilot-hub-in-the-power-platform-admin-center",
+    "kind": "product",
+    "name": "Copilot Hub in the Power Platform admin center",
+    "status": "Available",
+    "layer": "Observe and govern",
+    "family": "Power Platform and Copilot Studio governance"
+  },
+  {
+    "id": "p-power-platform-inventory",
+    "kind": "product",
+    "name": "Power Platform inventory",
+    "status": "Preview",
+    "layer": "Observe and govern",
+    "family": "Power Platform and Copilot Studio governance"
+  },
+  {
+    "id": "p-environment-groups-and-rules",
+    "kind": "product",
+    "name": "Environment groups and rules",
+    "status": "Available",
+    "layer": "Observe and govern",
+    "family": "Power Platform and Copilot Studio governance"
+  },
+  {
+    "id": "p-power-platform-security-overview",
+    "kind": "product",
+    "name": "Power Platform security overview",
+    "status": "Preview",
+    "layer": "Observe and govern",
+    "family": "Power Platform and Copilot Studio governance"
+  },
+  {
+    "id": "p-power-platform-tenant-isolation",
+    "kind": "product",
+    "name": "Power Platform tenant isolation",
+    "status": "Generally available",
+    "layer": "Observe and govern",
+    "family": "Power Platform and Copilot Studio governance"
+  },
+  {
+    "id": "p-customer-managed-key-cmk-for-dataverse-power-platform",
+    "kind": "product",
+    "name": "Customer-managed key (CMK) for Dataverse / Power Platform",
+    "status": "Generally available",
+    "layer": "Observe and govern",
+    "family": "Power Platform and Copilot Studio governance"
+  },
+  {
+    "id": "l2",
+    "kind": "layer",
+    "name": "Agentic work",
+    "kicker": "Layer 2",
+    "description": "Ways to hand Copilot real work – delegate it, build an app, keep it moving, or let the agent do it inside Office.",
+    "families": [
+      "Cowork, Code, Autopilot and agentic modes"
+    ]
+  },
+  {
+    "id": "f-cowork-code-autopilot-and-agentic-modes",
+    "kind": "family",
+    "name": "Cowork, Code, Autopilot and agentic modes",
+    "layer": "Agentic work",
+    "members": [
+      "Microsoft Copilot Cowork",
+      "Microsoft Copilot Code",
+      "Autopilot",
+      "Copilot Managed Runtime",
+      "Projects",
+      "Agent Mode in Word, Excel and PowerPoint"
+    ]
+  },
+  {
+    "id": "p-microsoft-copilot-cowork",
+    "kind": "product",
+    "name": "Microsoft Copilot Cowork",
+    "status": "Generally available",
+    "layer": "Agentic work",
+    "family": "Cowork, Code, Autopilot and agentic modes"
+  },
+  {
+    "id": "p-microsoft-copilot-code",
+    "kind": "product",
+    "name": "Microsoft Copilot Code",
+    "status": "Frontier program",
+    "layer": "Agentic work",
+    "family": "Cowork, Code, Autopilot and agentic modes"
+  },
+  {
+    "id": "p-autopilot",
+    "kind": "product",
+    "name": "Autopilot",
+    "status": "Frontier program",
+    "layer": "Agentic work",
+    "family": "Cowork, Code, Autopilot and agentic modes"
+  },
+  {
+    "id": "p-copilot-managed-runtime",
+    "kind": "product",
+    "name": "Copilot Managed Runtime",
+    "status": "Generally available",
+    "layer": "Agentic work",
+    "family": "Cowork, Code, Autopilot and agentic modes"
+  },
+  {
+    "id": "p-projects",
+    "kind": "product",
+    "name": "Projects",
+    "status": "Available",
+    "layer": "Agentic work",
+    "family": "Cowork, Code, Autopilot and agentic modes"
+  },
+  {
+    "id": "p-agent-mode-in-word-excel-and-powerpoint",
+    "kind": "product",
+    "name": "Agent Mode in Word, Excel and PowerPoint",
+    "status": "Available",
+    "layer": "Agentic work",
+    "family": "Cowork, Code, Autopilot and agentic modes"
+  },
+  {
+    "id": "l3",
+    "kind": "layer",
+    "name": "Agents and plugins",
+    "kicker": "Layer 3",
+    "description": "Microsoft-built agents, Dynamics 365 business agents, and the plugins and store that bring partner and custom capability into the flow of work.",
+    "families": [
+      "Microsoft prebuilt agents",
+      "Plugins, connectors and the Agent Store",
+      "Dynamics 365 and business agents"
+    ]
+  },
+  {
+    "id": "f-microsoft-prebuilt-agents",
+    "kind": "family",
+    "name": "Microsoft prebuilt agents",
+    "layer": "Agents and plugins",
+    "members": [
+      "Researcher agent",
+      "Analyst agent",
+      "Facilitator agent",
+      "Interpreter agent",
+      "Project Manager agent",
+      "Workforce Insights agent",
+      "Workflows agent and People agent",
+      "Employee Self-Service",
+      "Insights Agent",
+      "Frontline Agent",
+      "Writing Coach",
+      "Prompt Coach",
+      "Idea Coach",
+      "Intelligent Call Delegation",
+      "Teams Phone Agent",
+      "Word, Excel and PowerPoint Agents in Microsoft Copilot",
+      "Planner Agent",
+      "Learning agent"
+    ]
+  },
+  {
+    "id": "p-researcher-agent",
+    "kind": "product",
+    "name": "Researcher agent",
+    "status": "Generally available",
+    "layer": "Agents and plugins",
+    "family": "Microsoft prebuilt agents"
+  },
+  {
+    "id": "p-analyst-agent",
+    "kind": "product",
+    "name": "Analyst agent",
+    "status": "Generally available",
+    "layer": "Agents and plugins",
+    "family": "Microsoft prebuilt agents"
+  },
+  {
+    "id": "p-facilitator-agent",
+    "kind": "product",
+    "name": "Facilitator agent",
+    "status": "Generally available",
+    "layer": "Agents and plugins",
+    "family": "Microsoft prebuilt agents"
+  },
+  {
+    "id": "p-interpreter-agent",
+    "kind": "product",
+    "name": "Interpreter agent",
+    "status": "Generally available",
+    "layer": "Agents and plugins",
+    "family": "Microsoft prebuilt agents"
+  },
+  {
+    "id": "p-project-manager-agent",
+    "kind": "product",
+    "name": "Project Manager agent",
+    "status": "Preview",
+    "layer": "Agents and plugins",
+    "family": "Microsoft prebuilt agents"
+  },
+  {
+    "id": "p-workforce-insights-agent",
+    "kind": "product",
+    "name": "Workforce Insights agent",
+    "status": "Frontier program",
+    "layer": "Agents and plugins",
+    "family": "Microsoft prebuilt agents"
+  },
+  {
+    "id": "p-workflows-agent-and-people-agent",
+    "kind": "product",
+    "name": "Workflows agent and People agent",
+    "status": "Available",
+    "layer": "Agents and plugins",
+    "family": "Microsoft prebuilt agents"
+  },
+  {
+    "id": "p-employee-self-service",
+    "kind": "product",
+    "name": "Employee Self-Service",
+    "status": "Rolling out",
+    "layer": "Agents and plugins",
+    "family": "Microsoft prebuilt agents"
+  },
+  {
+    "id": "p-insights-agent",
+    "kind": "product",
+    "name": "Insights Agent",
+    "status": "Frontier program",
+    "layer": "Agents and plugins",
+    "family": "Microsoft prebuilt agents"
+  },
+  {
+    "id": "p-frontline-agent",
+    "kind": "product",
+    "name": "Frontline Agent",
+    "status": "Available",
+    "layer": "Agents and plugins",
+    "family": "Microsoft prebuilt agents"
+  },
+  {
+    "id": "p-writing-coach",
+    "kind": "product",
+    "name": "Writing Coach",
+    "status": "Available",
+    "layer": "Agents and plugins",
+    "family": "Microsoft prebuilt agents"
+  },
+  {
+    "id": "p-prompt-coach",
+    "kind": "product",
+    "name": "Prompt Coach",
+    "status": "Available",
+    "layer": "Agents and plugins",
+    "family": "Microsoft prebuilt agents"
+  },
+  {
+    "id": "p-idea-coach",
+    "kind": "product",
+    "name": "Idea Coach",
+    "status": "Available",
+    "layer": "Agents and plugins",
+    "family": "Microsoft prebuilt agents"
+  },
+  {
+    "id": "p-intelligent-call-delegation",
+    "kind": "product",
+    "name": "Intelligent Call Delegation",
+    "status": "Frontier program",
+    "layer": "Agents and plugins",
+    "family": "Microsoft prebuilt agents"
+  },
+  {
+    "id": "p-teams-phone-agent",
+    "kind": "product",
+    "name": "Teams Phone Agent",
+    "status": "Generally available",
+    "layer": "Agents and plugins",
+    "family": "Microsoft prebuilt agents"
+  },
+  {
+    "id": "p-word-excel-and-powerpoint-agents-in-microsoft-copilot",
+    "kind": "product",
+    "name": "Word, Excel and PowerPoint Agents in Microsoft Copilot",
+    "status": "Generally available",
+    "layer": "Agents and plugins",
+    "family": "Microsoft prebuilt agents"
+  },
+  {
+    "id": "p-planner-agent",
+    "kind": "product",
+    "name": "Planner Agent",
+    "status": "Generally available",
+    "layer": "Agents and plugins",
+    "family": "Microsoft prebuilt agents"
+  },
+  {
+    "id": "p-learning-agent",
+    "kind": "product",
+    "name": "Learning agent",
+    "status": "Frontier program",
+    "layer": "Agents and plugins",
+    "family": "Microsoft prebuilt agents"
+  },
+  {
+    "id": "f-plugins-connectors-and-the-agent-store",
+    "kind": "family",
+    "name": "Plugins, connectors and the Agent Store",
+    "layer": "Agents and plugins",
+    "members": [
+      "Workforce Intelligence and HR Documents & Policies plugins",
+      "Plugin Catalog and unified plugin registry",
+      "Agent Store in Microsoft Copilot"
+    ]
+  },
+  {
+    "id": "p-workforce-intelligence-and-hr-documents-and-policies-plugins",
+    "kind": "product",
+    "name": "Workforce Intelligence and HR Documents & Policies plugins",
+    "status": "Frontier program",
+    "layer": "Agents and plugins",
+    "family": "Plugins, connectors and the Agent Store"
+  },
+  {
+    "id": "p-plugin-catalog-and-unified-plugin-registry",
+    "kind": "product",
+    "name": "Plugin Catalog and unified plugin registry",
+    "status": "Generally available",
+    "layer": "Agents and plugins",
+    "family": "Plugins, connectors and the Agent Store"
+  },
+  {
+    "id": "p-agent-store-in-microsoft-copilot",
+    "kind": "product",
+    "name": "Agent Store in Microsoft Copilot",
+    "status": "Preview",
+    "layer": "Agents and plugins",
+    "family": "Plugins, connectors and the Agent Store"
+  },
+  {
+    "id": "l5",
+    "kind": "layer",
+    "name": "Microsoft IQ – intelligence",
+    "kicker": "Layer 5",
+    "description": "The shared context layer: how employees work, the live state of the business, institutional knowledge and the web.",
+    "families": [
+      "Microsoft IQ",
+      "Work IQ",
+      "Fabric IQ",
+      "Foundry IQ",
+      "Web IQ"
+    ]
+  },
+  {
+    "id": "f-microsoft-iq",
+    "kind": "family",
+    "name": "Microsoft IQ",
+    "subtitle": "The enterprise context layer shared by Copilot and every agent",
+    "layer": "Microsoft IQ – intelligence",
+    "members": [
+      "Microsoft IQ"
+    ]
+  },
+  {
+    "id": "p-microsoft-iq",
+    "kind": "product",
+    "name": "Microsoft IQ",
+    "status": "Generally available",
+    "layer": "Microsoft IQ – intelligence",
+    "family": "Microsoft IQ"
+  },
+  {
+    "id": "f-measurement-and-adoption-programs",
+    "kind": "family",
+    "name": "Measurement and adoption programs",
+    "layer": "Observe and govern",
+    "members": [
+      "Copilot Analytics",
+      "Frontier program",
+      "Microsoft Agent Factory"
+    ]
+  },
+  {
+    "id": "p-copilot-analytics",
+    "kind": "product",
+    "name": "Copilot Analytics",
+    "status": "Generally available",
+    "layer": "Observe and govern",
+    "family": "Measurement and adoption programs"
+  },
+  {
+    "id": "p-frontier-program",
+    "kind": "product",
+    "name": "Frontier program",
+    "status": "Available",
+    "layer": "Observe and govern",
+    "family": "Measurement and adoption programs"
+  },
+  {
+    "id": "p-microsoft-agent-factory",
+    "kind": "product",
+    "name": "Microsoft Agent Factory",
+    "status": "Available",
+    "layer": "Observe and govern",
+    "family": "Measurement and adoption programs"
+  },
+  {
+    "id": "f-microsoft-fabric-and-onelake-governance",
+    "kind": "family",
+    "name": "Microsoft Fabric and OneLake governance",
+    "layer": "Protect data",
+    "members": [
+      "Information Protection in Fabric – sensitivity label inheritance",
+      "Microsoft Purview protection policies for Fabric",
+      "OneLake catalog governance with Microsoft Purview integration",
+      "OneLake security"
+    ]
+  },
+  {
+    "id": "p-information-protection-in-fabric-sensitivity-label-inheritance",
+    "kind": "product",
+    "name": "Information Protection in Fabric – sensitivity label inheritance",
+    "status": "Generally available",
+    "layer": "Protect data",
+    "family": "Microsoft Fabric and OneLake governance"
+  },
+  {
+    "id": "p-microsoft-purview-protection-policies-for-fabric",
+    "kind": "product",
+    "name": "Microsoft Purview protection policies for Fabric",
+    "status": "Preview",
+    "layer": "Protect data",
+    "family": "Microsoft Fabric and OneLake governance"
+  },
+  {
+    "id": "p-onelake-catalog-governance-with-microsoft-purview-integration",
+    "kind": "product",
+    "name": "OneLake catalog governance with Microsoft Purview integration",
+    "status": "Generally available",
+    "layer": "Protect data",
+    "family": "Microsoft Fabric and OneLake governance"
+  },
+  {
+    "id": "p-onelake-security",
+    "kind": "product",
+    "name": "OneLake security",
+    "status": "Generally available",
+    "layer": "Protect data",
+    "family": "Microsoft Fabric and OneLake governance"
+  },
+  {
+    "id": "f-power-platform-and-copilot-studio-data-controls",
+    "kind": "family",
+    "name": "Power Platform and Copilot Studio data controls",
+    "layer": "Protect data",
+    "members": [
+      "Copilot Studio agent memory controls",
+      "Copilot Studio maker restrictions and zoned governance",
+      "Customer-managed keys for Copilot Studio",
+      "Power Platform data policies for Copilot Studio agents"
+    ]
+  },
+  {
+    "id": "p-copilot-studio-agent-memory-controls",
+    "kind": "product",
+    "name": "Copilot Studio agent memory controls",
+    "status": "Rolling out",
+    "layer": "Protect data",
+    "family": "Power Platform and Copilot Studio data controls"
+  },
+  {
+    "id": "p-copilot-studio-maker-restrictions-and-zoned-governance",
+    "kind": "product",
+    "name": "Copilot Studio maker restrictions and zoned governance",
+    "status": "Generally available",
+    "layer": "Protect data",
+    "family": "Power Platform and Copilot Studio data controls"
+  },
+  {
+    "id": "p-customer-managed-keys-for-copilot-studio",
+    "kind": "product",
+    "name": "Customer-managed keys for Copilot Studio",
+    "status": "Generally available",
+    "layer": "Protect data",
+    "family": "Power Platform and Copilot Studio data controls"
+  },
+  {
+    "id": "p-power-platform-data-policies-for-copilot-studio-agents",
+    "kind": "product",
+    "name": "Power Platform data policies for Copilot Studio agents",
+    "status": "Generally available",
+    "layer": "Protect data",
+    "family": "Power Platform and Copilot Studio data controls"
+  },
+  {
+    "id": "f-security-operations",
+    "kind": "family",
+    "name": "Security operations",
+    "layer": "Defend",
+    "members": [
+      "Sentinel for agentic security"
+    ]
+  },
+  {
+    "id": "p-sentinel-for-agentic-security",
+    "kind": "product",
+    "name": "Sentinel for agentic security",
+    "status": "Preview",
+    "layer": "Defend",
+    "family": "Security operations"
+  },
+  {
+    "id": "f-identity-endpoint-and-browser",
+    "kind": "family",
+    "name": "Identity, endpoint and browser",
+    "layer": "Defend",
+    "members": [
+      "Conditional Access, ID Protection and governance for agents",
+      "Edge for Business agent controls",
+      "Global Secure Access for AI",
+      "Intune controls for local AI agents"
+    ]
+  },
+  {
+    "id": "p-conditional-access-id-protection-and-governance-for-agents",
+    "kind": "product",
+    "name": "Conditional Access, ID Protection and governance for agents",
+    "status": "Generally available",
+    "layer": "Defend",
+    "family": "Identity, endpoint and browser"
+  },
+  {
+    "id": "p-edge-for-business-agent-controls",
+    "kind": "product",
+    "name": "Edge for Business agent controls",
+    "status": "Preview",
+    "layer": "Defend",
+    "family": "Identity, endpoint and browser"
+  },
+  {
+    "id": "p-global-secure-access-for-ai",
+    "kind": "product",
+    "name": "Global Secure Access for AI",
+    "status": "Preview",
+    "layer": "Defend",
+    "family": "Identity, endpoint and browser"
+  },
+  {
+    "id": "p-intune-controls-for-local-ai-agents",
+    "kind": "product",
+    "name": "Intune controls for local AI agents",
+    "status": "Preview",
+    "layer": "Defend",
+    "family": "Identity, endpoint and browser"
+  },
+  {
+    "id": "f-dynamics-365-and-business-agents",
+    "kind": "family",
+    "name": "Dynamics 365 and business agents",
+    "layer": "Agents and plugins",
+    "members": [
+      "Finance and Legal plugins and skills",
+      "Salesforce in Copilot",
+      "Microsoft Contact Center Intelligence (CCI)",
+      "Sales Qualification Agent",
+      "Sales Development agent",
+      "Other Dynamics 365 Sales agents",
+      "Dynamics 365 Sales plugin for Copilot / Cowork",
+      "Case Management Agent",
+      "Customer Intent Agent",
+      "Customer Knowledge Management Agent",
+      "Quality Evaluation Agent",
+      "Dynamics 365 Contact Center – AI agents and Copilot",
+      "Dynamics 365 Customer Service plugin for Copilot Cowork",
+      "Scheduling Operations Agent",
+      "Field Service capabilities in Service Agent",
+      "Account Reconciliation Agent",
+      "Financial Reconciliation agent",
+      "Expense Agent / Time and Expense Agent",
+      "Procurement Agent – supplier communications",
+      "Dynamics 365 ERP apps plugin for Copilot Cowork",
+      "Sales Order Agent",
+      "Payables Agent",
+      "Customer Insights – Journeys agents and Copilot",
+      "Copilot in Customer Insights – Data",
+      "Copilot in Dynamics 365 Commerce",
+      "Dynamics 365 Activate"
+    ]
+  },
+  {
+    "id": "p-finance-and-legal-plugins-and-skills",
+    "kind": "product",
+    "name": "Finance and Legal plugins and skills",
+    "status": "Generally available",
+    "layer": "Agents and plugins",
+    "family": "Dynamics 365 and business agents"
+  },
+  {
+    "id": "p-salesforce-in-copilot",
+    "kind": "product",
+    "name": "Salesforce in Copilot",
+    "status": "Preview",
+    "layer": "Agents and plugins",
+    "family": "Dynamics 365 and business agents"
+  },
+  {
+    "id": "p-microsoft-contact-center-intelligence-cci",
+    "kind": "product",
+    "name": "Microsoft Contact Center Intelligence (CCI)",
+    "status": "Generally available",
+    "layer": "Agents and plugins",
+    "family": "Dynamics 365 and business agents"
+  },
+  {
+    "id": "p-sales-qualification-agent",
+    "kind": "product",
+    "name": "Sales Qualification Agent",
+    "status": "Generally available",
+    "layer": "Agents and plugins",
+    "family": "Dynamics 365 and business agents"
+  },
+  {
+    "id": "p-sales-development-agent",
+    "kind": "product",
+    "name": "Sales Development agent",
+    "status": "Frontier program",
+    "layer": "Agents and plugins",
+    "family": "Dynamics 365 and business agents"
+  },
+  {
+    "id": "p-other-dynamics-365-sales-agents",
+    "kind": "product",
+    "name": "Other Dynamics 365 Sales agents",
+    "status": "Preview",
+    "layer": "Agents and plugins",
+    "family": "Dynamics 365 and business agents"
+  },
+  {
+    "id": "p-dynamics-365-sales-plugin-for-copilot-cowork",
+    "kind": "product",
+    "name": "Dynamics 365 Sales plugin for Copilot / Cowork",
+    "status": "Generally available",
+    "layer": "Agents and plugins",
+    "family": "Dynamics 365 and business agents"
+  },
+  {
+    "id": "p-case-management-agent",
+    "kind": "product",
+    "name": "Case Management Agent",
+    "status": "Preview",
+    "layer": "Agents and plugins",
+    "family": "Dynamics 365 and business agents"
+  },
+  {
+    "id": "p-customer-intent-agent",
+    "kind": "product",
+    "name": "Customer Intent Agent",
+    "status": "Preview",
+    "layer": "Agents and plugins",
+    "family": "Dynamics 365 and business agents"
+  },
+  {
+    "id": "p-customer-knowledge-management-agent",
+    "kind": "product",
+    "name": "Customer Knowledge Management Agent",
+    "status": "Preview",
+    "layer": "Agents and plugins",
+    "family": "Dynamics 365 and business agents"
+  },
+  {
+    "id": "p-quality-evaluation-agent",
+    "kind": "product",
+    "name": "Quality Evaluation Agent",
+    "status": "Status not stated",
+    "layer": "Agents and plugins",
+    "family": "Dynamics 365 and business agents"
+  },
+  {
+    "id": "p-dynamics-365-contact-center-ai-agents-and-copilot",
+    "kind": "product",
+    "name": "Dynamics 365 Contact Center – AI agents and Copilot",
+    "status": "Available",
+    "layer": "Agents and plugins",
+    "family": "Dynamics 365 and business agents"
+  },
+  {
+    "id": "p-dynamics-365-customer-service-plugin-for-copilot-cowork",
+    "kind": "product",
+    "name": "Dynamics 365 Customer Service plugin for Copilot Cowork",
+    "status": "Status not stated",
+    "layer": "Agents and plugins",
+    "family": "Dynamics 365 and business agents"
+  },
+  {
+    "id": "p-scheduling-operations-agent",
+    "kind": "product",
+    "name": "Scheduling Operations Agent",
+    "status": "Preview",
+    "layer": "Agents and plugins",
+    "family": "Dynamics 365 and business agents"
+  },
+  {
+    "id": "p-field-service-capabilities-in-service-agent",
+    "kind": "product",
+    "name": "Field Service capabilities in Service Agent",
+    "status": "Preview",
+    "layer": "Agents and plugins",
+    "family": "Dynamics 365 and business agents"
+  },
+  {
+    "id": "p-account-reconciliation-agent",
+    "kind": "product",
+    "name": "Account Reconciliation Agent",
+    "status": "Preview",
+    "layer": "Agents and plugins",
+    "family": "Dynamics 365 and business agents"
+  },
+  {
+    "id": "p-financial-reconciliation-agent",
+    "kind": "product",
+    "name": "Financial Reconciliation agent",
+    "status": "Status not stated",
+    "layer": "Agents and plugins",
+    "family": "Dynamics 365 and business agents"
+  },
+  {
+    "id": "p-expense-agent-time-and-expense-agent",
+    "kind": "product",
+    "name": "Expense Agent / Time and Expense Agent",
+    "status": "Preview",
+    "layer": "Agents and plugins",
+    "family": "Dynamics 365 and business agents"
+  },
+  {
+    "id": "p-procurement-agent-supplier-communications",
+    "kind": "product",
+    "name": "Procurement Agent – supplier communications",
+    "status": "Preview",
+    "layer": "Agents and plugins",
+    "family": "Dynamics 365 and business agents"
+  },
+  {
+    "id": "p-dynamics-365-erp-apps-plugin-for-copilot-cowork",
+    "kind": "product",
+    "name": "Dynamics 365 ERP apps plugin for Copilot Cowork",
+    "status": "Generally available",
+    "layer": "Agents and plugins",
+    "family": "Dynamics 365 and business agents"
+  },
+  {
+    "id": "p-sales-order-agent",
+    "kind": "product",
+    "name": "Sales Order Agent",
+    "status": "Status not stated",
+    "layer": "Agents and plugins",
+    "family": "Dynamics 365 and business agents"
+  },
+  {
+    "id": "p-payables-agent",
+    "kind": "product",
+    "name": "Payables Agent",
+    "status": "Preview",
+    "layer": "Agents and plugins",
+    "family": "Dynamics 365 and business agents"
+  },
+  {
+    "id": "p-customer-insights-journeys-agents-and-copilot",
+    "kind": "product",
+    "name": "Customer Insights – Journeys agents and Copilot",
+    "status": "Preview",
+    "layer": "Agents and plugins",
+    "family": "Dynamics 365 and business agents"
+  },
+  {
+    "id": "p-copilot-in-customer-insights-data",
+    "kind": "product",
+    "name": "Copilot in Customer Insights – Data",
+    "status": "Available",
+    "layer": "Agents and plugins",
+    "family": "Dynamics 365 and business agents"
+  },
+  {
+    "id": "p-copilot-in-dynamics-365-commerce",
+    "kind": "product",
+    "name": "Copilot in Dynamics 365 Commerce",
+    "status": "Available",
+    "layer": "Agents and plugins",
+    "family": "Dynamics 365 and business agents"
+  },
+  {
+    "id": "p-dynamics-365-activate",
+    "kind": "product",
+    "name": "Dynamics 365 Activate",
+    "status": "Available",
+    "layer": "Agents and plugins",
+    "family": "Dynamics 365 and business agents"
+  },
+  {
+    "id": "l4",
+    "kind": "layer",
+    "name": "Build – every maker",
+    "kicker": "Layer 4",
+    "description": "The tools makers and developers use to build agents, apps and automations, and to extend Microsoft 365 Copilot.",
+    "families": [
+      "No-code agent builders",
+      "Microsoft Copilot Studio",
+      "Power Platform",
+      "Extend Microsoft 365 Copilot",
+      "Pro-code SDKs and frameworks",
+      "GitHub Copilot"
+    ]
+  },
+  {
+    "id": "f-no-code-agent-builders",
+    "kind": "family",
+    "name": "No-code agent builders",
+    "layer": "Build – every maker",
+    "members": [
+      "Agent Builder",
+      "SharePoint agents move to Agent Builder",
+      "Microsoft Copilot Tuning and Frontier Tuning"
+    ]
+  },
+  {
+    "id": "p-agent-builder",
+    "kind": "product",
+    "name": "Agent Builder",
+    "status": "Generally available",
+    "layer": "Build – every maker",
+    "family": "No-code agent builders"
+  },
+  {
+    "id": "p-sharepoint-agents-move-to-agent-builder",
+    "kind": "product",
+    "name": "SharePoint agents move to Agent Builder",
+    "status": "Retiring",
+    "layer": "Build – every maker",
+    "family": "No-code agent builders"
+  },
+  {
+    "id": "p-microsoft-copilot-tuning-and-frontier-tuning",
+    "kind": "product",
+    "name": "Microsoft Copilot Tuning and Frontier Tuning",
+    "status": "Preview",
+    "layer": "Build – every maker",
+    "family": "No-code agent builders"
+  },
+  {
+    "id": "t2",
+    "kind": "layer",
+    "name": "Protect data",
+    "kicker": "Trust rail",
+    "description": "How Microsoft Purview, Microsoft 365 Copilot's own controls, SharePoint Advanced Management, Fabric and Power Platform keep sensitive information protected and visible as it flows through Copilot and agents.",
+    "families": [
+      "Microsoft Purview",
+      "Microsoft 365 Copilot data controls",
+      "SharePoint Advanced Management",
+      "Microsoft Fabric and OneLake governance",
+      "Power Platform and Copilot Studio data controls"
+    ]
+  },
+  {
+    "id": "f-microsoft-purview",
+    "kind": "family",
+    "name": "Microsoft Purview",
+    "layer": "Protect data",
+    "members": [
+      "Audit for Copilot and agents",
+      "Communication Compliance for AI interactions",
+      "Compliance Manager AI regulation assessments",
+      "Customer Key and Double Key Encryption (DKE) with Copilot",
+      "Data Loss Prevention for Microsoft 365 Copilot, Copilot Chat and Cowork",
+      "Data security for local AI agents on Windows",
+      "Data Security Investigations",
+      "Data Security Posture Management (DSPM)",
+      "eDiscovery and Data Lifecycle Management for AI",
+      "Endpoint and network DLP for third-party AI",
+      "Information Barriers with Copilot and agents",
+      "Insider Risk Management for AI and agents",
+      "Microsoft Purview Data Map",
+      "Microsoft Purview DLP policies for Fabric and Power BI",
+      "Microsoft Purview for Copilot Studio agents",
+      "Microsoft Purview for Microsoft Agent 365",
+      "Microsoft Purview for Microsoft Foundry",
+      "Microsoft Purview Unified Catalog",
+      "Purview APIs and SDK for custom agents",
+      "Security Copilot agents in Purview",
+      "Sensitivity labels and Information Protection with Copilot"
+    ]
+  },
+  {
+    "id": "p-audit-for-copilot-and-agents",
+    "kind": "product",
+    "name": "Audit for Copilot and agents",
+    "status": "Generally available",
+    "layer": "Protect data",
+    "family": "Microsoft Purview"
+  },
+  {
+    "id": "p-communication-compliance-for-ai-interactions",
+    "kind": "product",
+    "name": "Communication Compliance for AI interactions",
+    "status": "Available",
+    "layer": "Protect data",
+    "family": "Microsoft Purview"
+  },
+  {
+    "id": "p-compliance-manager-ai-regulation-assessments",
+    "kind": "product",
+    "name": "Compliance Manager AI regulation assessments",
+    "status": "Generally available",
+    "layer": "Protect data",
+    "family": "Microsoft Purview"
+  },
+  {
+    "id": "p-customer-key-and-double-key-encryption-dke-with-copilot",
+    "kind": "product",
+    "name": "Customer Key and Double Key Encryption (DKE) with Copilot",
+    "status": "Generally available",
+    "layer": "Protect data",
+    "family": "Microsoft Purview"
+  },
+  {
+    "id": "p-data-loss-prevention-for-microsoft-365-copilot-copilot-chat-and-cowork",
+    "kind": "product",
+    "name": "Data Loss Prevention for Microsoft 365 Copilot, Copilot Chat and Cowork",
+    "status": "Generally available",
+    "layer": "Protect data",
+    "family": "Microsoft Purview"
+  },
+  {
+    "id": "p-data-security-for-local-ai-agents-on-windows",
+    "kind": "product",
+    "name": "Data security for local AI agents on Windows",
+    "status": "Preview",
+    "layer": "Protect data",
+    "family": "Microsoft Purview"
+  },
+  {
+    "id": "p-data-security-investigations",
+    "kind": "product",
+    "name": "Data Security Investigations",
+    "status": "Preview",
+    "layer": "Protect data",
+    "family": "Microsoft Purview"
+  },
+  {
+    "id": "p-data-security-posture-management-dspm",
+    "kind": "product",
+    "name": "Data Security Posture Management (DSPM)",
+    "status": "Preview",
+    "layer": "Protect data",
+    "family": "Microsoft Purview"
+  },
+  {
+    "id": "p-ediscovery-and-data-lifecycle-management-for-ai",
+    "kind": "product",
+    "name": "eDiscovery and Data Lifecycle Management for AI",
+    "status": "Generally available",
+    "layer": "Protect data",
+    "family": "Microsoft Purview"
+  },
+  {
+    "id": "p-endpoint-and-network-dlp-for-third-party-ai",
+    "kind": "product",
+    "name": "Endpoint and network DLP for third-party AI",
+    "status": "Generally available",
+    "layer": "Protect data",
+    "family": "Microsoft Purview"
+  },
+  {
+    "id": "p-information-barriers-with-copilot-and-agents",
+    "kind": "product",
+    "name": "Information Barriers with Copilot and agents",
+    "status": "Generally available",
+    "layer": "Protect data",
+    "family": "Microsoft Purview"
+  },
+  {
+    "id": "p-insider-risk-management-for-ai-and-agents",
+    "kind": "product",
+    "name": "Insider Risk Management for AI and agents",
+    "status": "Preview",
+    "layer": "Protect data",
+    "family": "Microsoft Purview"
+  },
+  {
+    "id": "p-microsoft-purview-data-map",
+    "kind": "product",
+    "name": "Microsoft Purview Data Map",
+    "status": "Retiring",
+    "layer": "Protect data",
+    "family": "Microsoft Purview"
+  },
+  {
+    "id": "p-microsoft-purview-dlp-policies-for-fabric-and-power-bi",
+    "kind": "product",
+    "name": "Microsoft Purview DLP policies for Fabric and Power BI",
+    "status": "Generally available",
+    "layer": "Protect data",
+    "family": "Microsoft Purview"
+  },
+  {
+    "id": "p-microsoft-purview-for-copilot-studio-agents",
+    "kind": "product",
+    "name": "Microsoft Purview for Copilot Studio agents",
+    "status": "Generally available",
+    "layer": "Protect data",
+    "family": "Microsoft Purview"
+  },
+  {
+    "id": "p-microsoft-purview-for-microsoft-agent-365",
+    "kind": "product",
+    "name": "Microsoft Purview for Microsoft Agent 365",
+    "status": "Generally available",
+    "layer": "Protect data",
+    "family": "Microsoft Purview"
+  },
+  {
+    "id": "p-microsoft-purview-for-microsoft-foundry",
+    "kind": "product",
+    "name": "Microsoft Purview for Microsoft Foundry",
+    "status": "Generally available",
+    "layer": "Protect data",
+    "family": "Microsoft Purview"
+  },
+  {
+    "id": "p-microsoft-purview-unified-catalog",
+    "kind": "product",
+    "name": "Microsoft Purview Unified Catalog",
+    "status": "Retiring",
+    "layer": "Protect data",
+    "family": "Microsoft Purview"
+  },
+  {
+    "id": "p-purview-apis-and-sdk-for-custom-agents",
+    "kind": "product",
+    "name": "Purview APIs and SDK for custom agents",
+    "status": "Available",
+    "layer": "Protect data",
+    "family": "Microsoft Purview"
+  },
+  {
+    "id": "p-security-copilot-agents-in-purview",
+    "kind": "product",
+    "name": "Security Copilot agents in Purview",
+    "status": "Preview",
+    "layer": "Protect data",
+    "family": "Microsoft Purview"
+  },
+  {
+    "id": "p-sensitivity-labels-and-information-protection-with-copilot",
+    "kind": "product",
+    "name": "Sensitivity labels and Information Protection with Copilot",
+    "status": "Generally available",
+    "layer": "Protect data",
+    "family": "Microsoft Purview"
+  },
+  {
+    "id": "f-microsoft-copilot-studio",
+    "kind": "family",
+    "name": "Microsoft Copilot Studio",
+    "layer": "Build – every maker",
+    "members": [
+      "Microsoft Copilot Studio",
+      "Microsoft Copilot harness",
+      "Customer Conversation harness",
+      "Standard harness",
+      "Computer use",
+      "Agent flows and workflows",
+      "Autonomous agents and agent accounts",
+      "Multi-agent orchestration",
+      "MCP",
+      "Knowledge sources",
+      "Voice agents and Teams Phone integration",
+      "Agent evaluations and analytics",
+      "Prompt builder and Prompt assistant",
+      "Copilot Studio MCP server for VS Code / GitHub Copilot CLI"
+    ]
+  },
+  {
+    "id": "p-microsoft-copilot-studio",
+    "kind": "product",
+    "name": "Microsoft Copilot Studio",
+    "status": "Generally available",
+    "layer": "Build – every maker",
+    "family": "Microsoft Copilot Studio"
+  },
+  {
+    "id": "p-microsoft-copilot-harness",
+    "kind": "product",
+    "name": "Microsoft Copilot harness",
+    "status": "Preview",
+    "layer": "Build – every maker",
+    "family": "Microsoft Copilot Studio"
+  },
+  {
+    "id": "p-customer-conversation-harness",
+    "kind": "product",
+    "name": "Customer Conversation harness",
+    "status": "Preview",
+    "layer": "Build – every maker",
+    "family": "Microsoft Copilot Studio"
+  },
+  {
+    "id": "p-standard-harness",
+    "kind": "product",
+    "name": "Standard harness",
+    "status": "Generally available",
+    "layer": "Build – every maker",
+    "family": "Microsoft Copilot Studio"
+  },
+  {
+    "id": "p-computer-use",
+    "kind": "product",
+    "name": "Computer use",
+    "status": "Available",
+    "layer": "Build – every maker",
+    "family": "Microsoft Copilot Studio"
+  },
+  {
+    "id": "p-agent-flows-and-workflows",
+    "kind": "product",
+    "name": "Agent flows and workflows",
+    "status": "Available",
+    "layer": "Build – every maker",
+    "family": "Microsoft Copilot Studio"
+  },
+  {
+    "id": "p-autonomous-agents-and-agent-accounts",
+    "kind": "product",
+    "name": "Autonomous agents and agent accounts",
+    "status": "Preview",
+    "layer": "Build – every maker",
+    "family": "Microsoft Copilot Studio"
+  },
+  {
+    "id": "p-multi-agent-orchestration",
+    "kind": "product",
+    "name": "Multi-agent orchestration",
+    "status": "Available",
+    "layer": "Build – every maker",
+    "family": "Microsoft Copilot Studio"
+  },
+  {
+    "id": "p-mcp",
+    "kind": "product",
+    "name": "MCP",
+    "status": "Available",
+    "layer": "Build – every maker",
+    "family": "Microsoft Copilot Studio"
+  },
+  {
+    "id": "p-knowledge-sources",
+    "kind": "product",
+    "name": "Knowledge sources",
+    "status": "Available",
+    "layer": "Build – every maker",
+    "family": "Microsoft Copilot Studio"
+  },
+  {
+    "id": "p-voice-agents-and-teams-phone-integration",
+    "kind": "product",
+    "name": "Voice agents and Teams Phone integration",
+    "status": "Available",
+    "layer": "Build – every maker",
+    "family": "Microsoft Copilot Studio"
+  },
+  {
+    "id": "p-agent-evaluations-and-analytics",
+    "kind": "product",
+    "name": "Agent evaluations and analytics",
+    "status": "Available",
+    "layer": "Build – every maker",
+    "family": "Microsoft Copilot Studio"
+  },
+  {
+    "id": "p-prompt-builder-and-prompt-assistant",
+    "kind": "product",
+    "name": "Prompt builder and Prompt assistant",
+    "status": "Available",
+    "layer": "Build – every maker",
+    "family": "Microsoft Copilot Studio"
+  },
+  {
+    "id": "p-copilot-studio-mcp-server-for-vs-code-github-copilot-cli",
+    "kind": "product",
+    "name": "Copilot Studio MCP server for VS Code / GitHub Copilot CLI",
+    "status": "Preview",
+    "layer": "Build – every maker",
+    "family": "Microsoft Copilot Studio"
+  },
+  {
+    "id": "f-microsoft-fabric",
+    "kind": "family",
+    "name": "Microsoft Fabric",
+    "layer": "Platform – models, data and compute",
+    "members": [
+      "Microsoft Fabric",
+      "Database Hub in Fabric and database agents",
+      "Microsoft Fabric HorizonDB",
+      "Rayfin and Fabric apps",
+      "Power BI data apps",
+      "Copilot in Power BI / Power BI semantic models in Copilot",
+      "Fabric Data Engineering – data engineering agent",
+      "Fabric Data Science",
+      "Fabric MCP servers",
+      "OneLake",
+      "Fabric Real-Time Intelligence – operations agents"
+    ]
+  },
+  {
+    "id": "p-microsoft-fabric",
+    "kind": "product",
+    "name": "Microsoft Fabric",
+    "status": "Generally available",
+    "layer": "Platform – models, data and compute",
+    "family": "Microsoft Fabric"
+  },
+  {
+    "id": "p-database-hub-in-fabric-and-database-agents",
+    "kind": "product",
+    "name": "Database Hub in Fabric and database agents",
+    "status": "Available",
+    "layer": "Platform – models, data and compute",
+    "family": "Microsoft Fabric"
+  },
+  {
+    "id": "p-microsoft-fabric-horizondb",
+    "kind": "product",
+    "name": "Microsoft Fabric HorizonDB",
+    "status": "Preview",
+    "layer": "Platform – models, data and compute",
+    "family": "Microsoft Fabric"
+  },
+  {
+    "id": "p-rayfin-and-fabric-apps",
+    "kind": "product",
+    "name": "Rayfin and Fabric apps",
+    "status": "Generally available",
+    "layer": "Platform – models, data and compute",
+    "family": "Microsoft Fabric"
+  },
+  {
+    "id": "p-power-bi-data-apps",
+    "kind": "product",
+    "name": "Power BI data apps",
+    "status": "Preview",
+    "layer": "Platform – models, data and compute",
+    "family": "Microsoft Fabric"
+  },
+  {
+    "id": "p-copilot-in-power-bi-power-bi-semantic-models-in-copilot",
+    "kind": "product",
+    "name": "Copilot in Power BI / Power BI semantic models in Copilot",
+    "status": "Available",
+    "layer": "Platform – models, data and compute",
+    "family": "Microsoft Fabric"
+  },
+  {
+    "id": "p-fabric-data-engineering-data-engineering-agent",
+    "kind": "product",
+    "name": "Fabric Data Engineering – data engineering agent",
+    "status": "Preview",
+    "layer": "Platform – models, data and compute",
+    "family": "Microsoft Fabric"
+  },
+  {
+    "id": "p-fabric-data-science",
+    "kind": "product",
+    "name": "Fabric Data Science",
+    "status": "Generally available",
+    "layer": "Platform – models, data and compute",
+    "family": "Microsoft Fabric"
+  },
+  {
+    "id": "p-fabric-mcp-servers",
+    "kind": "product",
+    "name": "Fabric MCP servers",
+    "status": "Status not stated",
+    "layer": "Platform – models, data and compute",
+    "family": "Microsoft Fabric"
+  },
+  {
+    "id": "p-onelake",
+    "kind": "product",
+    "name": "OneLake",
+    "status": "Generally available",
+    "layer": "Platform – models, data and compute",
+    "family": "Microsoft Fabric"
+  },
+  {
+    "id": "p-fabric-real-time-intelligence-operations-agents",
+    "kind": "product",
+    "name": "Fabric Real-Time Intelligence – operations agents",
+    "status": "Preview",
+    "layer": "Platform – models, data and compute",
+    "family": "Microsoft Fabric"
+  },
+  {
+    "id": "f-power-platform",
+    "kind": "family",
+    "name": "Power Platform",
+    "layer": "Build – every maker",
+    "members": [
+      "Power Apps",
+      "Power Automate",
+      "Power Pages",
+      "Dataverse MCP server"
+    ]
+  },
+  {
+    "id": "p-power-apps",
+    "kind": "product",
+    "name": "Power Apps",
+    "status": "Generally available",
+    "layer": "Build – every maker",
+    "family": "Power Platform"
+  },
+  {
+    "id": "p-power-automate",
+    "kind": "product",
+    "name": "Power Automate",
+    "status": "Generally available",
+    "layer": "Build – every maker",
+    "family": "Power Platform"
+  },
+  {
+    "id": "p-power-pages",
+    "kind": "product",
+    "name": "Power Pages",
+    "status": "Generally available",
+    "layer": "Build – every maker",
+    "family": "Power Platform"
+  },
+  {
+    "id": "p-dataverse-mcp-server",
+    "kind": "product",
+    "name": "Dataverse MCP server",
+    "status": "Generally available",
+    "layer": "Build – every maker",
+    "family": "Power Platform"
+  },
+  {
+    "id": "f-fabric-iq",
+    "kind": "family",
+    "name": "Fabric IQ",
+    "subtitle": "the live state of the business",
+    "layer": "Microsoft IQ – intelligence",
+    "members": [
+      "Fabric IQ",
+      "Fabric data agents",
+      "Fabric IQ ontology",
+      "Graph in Microsoft Fabric",
+      "Fabric IQ MCP and Fabric IQ in Microsoft Copilot",
+      "Fabric IQ connectors for ChatGPT and Claude"
+    ]
+  },
+  {
+    "id": "p-fabric-iq",
+    "kind": "product",
+    "name": "Fabric IQ",
+    "status": "Generally available",
+    "layer": "Microsoft IQ – intelligence",
+    "family": "Fabric IQ"
+  },
+  {
+    "id": "p-fabric-data-agents",
+    "kind": "product",
+    "name": "Fabric data agents",
+    "status": "Generally available",
+    "layer": "Microsoft IQ – intelligence",
+    "family": "Fabric IQ"
+  },
+  {
+    "id": "p-fabric-iq-ontology",
+    "kind": "product",
+    "name": "Fabric IQ ontology",
+    "status": "Preview",
+    "layer": "Microsoft IQ – intelligence",
+    "family": "Fabric IQ"
+  },
+  {
+    "id": "p-graph-in-microsoft-fabric",
+    "kind": "product",
+    "name": "Graph in Microsoft Fabric",
+    "status": "Available",
+    "layer": "Microsoft IQ – intelligence",
+    "family": "Fabric IQ"
+  },
+  {
+    "id": "p-fabric-iq-mcp-and-fabric-iq-in-microsoft-copilot",
+    "kind": "product",
+    "name": "Fabric IQ MCP and Fabric IQ in Microsoft Copilot",
+    "status": "Available",
+    "layer": "Microsoft IQ – intelligence",
+    "family": "Fabric IQ"
+  },
+  {
+    "id": "p-fabric-iq-connectors-for-chatgpt-and-claude",
+    "kind": "product",
+    "name": "Fabric IQ connectors for ChatGPT and Claude",
+    "status": "Preview",
+    "layer": "Microsoft IQ – intelligence",
+    "family": "Fabric IQ"
+  },
+  {
+    "id": "f-web-iq",
+    "kind": "family",
+    "name": "Web IQ",
+    "subtitle": "real-world intelligence",
+    "layer": "Microsoft IQ – intelligence",
+    "members": [
+      "Web IQ"
+    ]
+  },
+  {
+    "id": "p-web-iq",
+    "kind": "product",
+    "name": "Web IQ",
+    "status": "Generally available",
+    "layer": "Microsoft IQ – intelligence",
+    "family": "Web IQ"
+  },
+  {
+    "id": "f-microsoft-365-copilot-data-controls",
+    "kind": "family",
+    "name": "Microsoft 365 Copilot data controls",
+    "layer": "Protect data",
+    "members": [
+      "Agent Registry and agent management in the Microsoft 365 admin center",
+      "Copilot memory and personalization controls",
+      "Data residency for Microsoft 365 Copilot",
+      "Enterprise Data Protection (EDP)",
+      "Secure & governed data foundation for Microsoft Copilot",
+      "Web search controls for Copilot"
+    ]
+  },
+  {
+    "id": "p-agent-registry-and-agent-management-in-the-microsoft-365-admin-center",
+    "kind": "product",
+    "name": "Agent Registry and agent management in the Microsoft 365 admin center",
+    "status": "Generally available",
+    "layer": "Protect data",
+    "family": "Microsoft 365 Copilot data controls"
+  },
+  {
+    "id": "p-copilot-memory-and-personalization-controls",
+    "kind": "product",
+    "name": "Copilot memory and personalization controls",
+    "status": "Preview",
+    "layer": "Protect data",
+    "family": "Microsoft 365 Copilot data controls"
+  },
+  {
+    "id": "p-data-residency-for-microsoft-365-copilot",
+    "kind": "product",
+    "name": "Data residency for Microsoft 365 Copilot",
+    "status": "Generally available",
+    "layer": "Protect data",
+    "family": "Microsoft 365 Copilot data controls"
+  },
+  {
+    "id": "p-enterprise-data-protection-edp",
+    "kind": "product",
+    "name": "Enterprise Data Protection (EDP)",
+    "status": "Generally available",
+    "layer": "Protect data",
+    "family": "Microsoft 365 Copilot data controls"
+  },
+  {
+    "id": "p-secure-and-governed-data-foundation-for-microsoft-copilot",
+    "kind": "product",
+    "name": "Secure & governed data foundation for Microsoft Copilot",
+    "status": "Generally available",
+    "layer": "Protect data",
+    "family": "Microsoft 365 Copilot data controls"
+  },
+  {
+    "id": "p-web-search-controls-for-copilot",
+    "kind": "product",
+    "name": "Web search controls for Copilot",
+    "status": "Generally available",
+    "layer": "Protect data",
+    "family": "Microsoft 365 Copilot data controls"
+  },
+  {
+    "id": "f-sharepoint-advanced-management",
+    "kind": "family",
+    "name": "SharePoint Advanced Management",
+    "layer": "Protect data",
+    "members": [
+      "Data access governance (DAG) reports, including the oversharing baseline report",
+      "Restricted Access Control",
+      "Restricted Content Discovery and oversharing controls",
+      "Restricted SharePoint Search",
+      "Site access reviews",
+      "Site lifecycle management, Content Management Assessment and Microsoft 365 Archive"
+    ]
+  },
+  {
+    "id": "p-data-access-governance-dag-reports-including-the-oversharing-baseline-report",
+    "kind": "product",
+    "name": "Data access governance (DAG) reports, including the oversharing baseline report",
+    "status": "Generally available",
+    "layer": "Protect data",
+    "family": "SharePoint Advanced Management"
+  },
+  {
+    "id": "p-restricted-access-control",
+    "kind": "product",
+    "name": "Restricted Access Control",
+    "status": "Generally available",
+    "layer": "Protect data",
+    "family": "SharePoint Advanced Management"
+  },
+  {
+    "id": "p-restricted-content-discovery-and-oversharing-controls",
+    "kind": "product",
+    "name": "Restricted Content Discovery and oversharing controls",
+    "status": "Generally available",
+    "layer": "Protect data",
+    "family": "SharePoint Advanced Management"
+  },
+  {
+    "id": "p-restricted-sharepoint-search",
+    "kind": "product",
+    "name": "Restricted SharePoint Search",
+    "status": "Retiring",
+    "layer": "Protect data",
+    "family": "SharePoint Advanced Management"
+  },
+  {
+    "id": "p-site-access-reviews",
+    "kind": "product",
+    "name": "Site access reviews",
+    "status": "Generally available",
+    "layer": "Protect data",
+    "family": "SharePoint Advanced Management"
+  },
+  {
+    "id": "p-site-lifecycle-management-content-management-assessment-and-microsoft-365-archive",
+    "kind": "product",
+    "name": "Site lifecycle management, Content Management Assessment and Microsoft 365 Archive",
+    "status": "Generally available",
+    "layer": "Protect data",
+    "family": "SharePoint Advanced Management"
+  },
+  {
+    "id": "f-extend-microsoft-365-copilot",
+    "kind": "family",
+    "name": "Extend Microsoft 365 Copilot",
+    "layer": "Build – every maker",
+    "members": [
+      "Declarative agents for Microsoft 365 Copilot",
+      "Custom engine agents for Microsoft 365",
+      "Microsoft 365 Copilot connectors",
+      "Microsoft 365 Copilot APIs",
+      "API plugins and MCP actions for declarative agents",
+      "MCP servers in declarative agents and plugins",
+      "Skills (SKILL.md) in Copilot Chat, declarative agents and Cowork plugins"
+    ]
+  },
+  {
+    "id": "p-declarative-agents-for-microsoft-365-copilot",
+    "kind": "product",
+    "name": "Declarative agents for Microsoft 365 Copilot",
+    "status": "Generally available",
+    "layer": "Build – every maker",
+    "family": "Extend Microsoft 365 Copilot"
+  },
+  {
+    "id": "p-custom-engine-agents-for-microsoft-365",
+    "kind": "product",
+    "name": "Custom engine agents for Microsoft 365",
+    "status": "Preview",
+    "layer": "Build – every maker",
+    "family": "Extend Microsoft 365 Copilot"
+  },
+  {
+    "id": "p-microsoft-365-copilot-connectors",
+    "kind": "product",
+    "name": "Microsoft 365 Copilot connectors",
+    "status": "Available",
+    "layer": "Build – every maker",
+    "family": "Extend Microsoft 365 Copilot"
+  },
+  {
+    "id": "p-microsoft-365-copilot-apis",
+    "kind": "product",
+    "name": "Microsoft 365 Copilot APIs",
+    "status": "Available",
+    "layer": "Build – every maker",
+    "family": "Extend Microsoft 365 Copilot"
+  },
+  {
+    "id": "p-api-plugins-and-mcp-actions-for-declarative-agents",
+    "kind": "product",
+    "name": "API plugins and MCP actions for declarative agents",
+    "status": "Preview",
+    "layer": "Build – every maker",
+    "family": "Extend Microsoft 365 Copilot"
+  },
+  {
+    "id": "p-mcp-servers-in-declarative-agents-and-plugins",
+    "kind": "product",
+    "name": "MCP servers in declarative agents and plugins",
+    "status": "Available",
+    "layer": "Build – every maker",
+    "family": "Extend Microsoft 365 Copilot"
+  },
+  {
+    "id": "p-skills-skill-md-in-copilot-chat-declarative-agents-and-cowork-plugins",
+    "kind": "product",
+    "name": "Skills (SKILL.md) in Copilot Chat, declarative agents and Cowork plugins",
+    "status": "Available",
+    "layer": "Build – every maker",
+    "family": "Extend Microsoft 365 Copilot"
+  },
+  {
+    "id": "l6",
+    "kind": "layer",
+    "name": "Platform – models, data and compute",
+    "kicker": "Layer 6",
+    "description": "The AI, data and compute foundation agents run on.",
+    "families": [
+      "Microsoft Foundry",
+      "Foundry Tools",
+      "Microsoft Fabric",
+      "Azure AI, data and compute",
+      "Windows platform for agents"
+    ]
+  },
+  {
+    "id": "f-microsoft-foundry",
+    "kind": "family",
+    "name": "Microsoft Foundry",
+    "layer": "Platform – models, data and compute",
+    "members": [
+      "Microsoft Foundry",
+      "Foundry Models",
+      "Microsoft Foundry on Windows and Foundry Local",
+      "Azure OpenAI in Foundry Models",
+      "Model router in Foundry Models",
+      "Microsoft AI (MAI) models in Foundry",
+      "Foundry Agent Service",
+      "Foundry Agent Service – prompt agents",
+      "Foundry Agent Service – hosted agents",
+      "Foundry Agent Service – memory",
+      "Foundry tool catalog and Toolboxes",
+      "Microsoft Foundry governance",
+      "Foundry observability and evaluations",
+      "Foundry Local on Azure Local",
+      "Microsoft Foundry on AKS",
+      "Agent Grid",
+      "Agent Sandbox extension for AKS"
+    ]
+  },
+  {
+    "id": "p-microsoft-foundry",
+    "kind": "product",
+    "name": "Microsoft Foundry",
+    "status": "Generally available",
+    "layer": "Platform – models, data and compute",
+    "family": "Microsoft Foundry"
+  },
+  {
+    "id": "p-foundry-models",
+    "kind": "product",
+    "name": "Foundry Models",
+    "status": "Generally available",
+    "layer": "Platform – models, data and compute",
+    "family": "Microsoft Foundry"
+  },
+  {
+    "id": "p-microsoft-foundry-on-windows-and-foundry-local",
+    "kind": "product",
+    "name": "Microsoft Foundry on Windows and Foundry Local",
+    "status": "Generally available",
+    "layer": "Platform – models, data and compute",
+    "family": "Microsoft Foundry"
+  },
+  {
+    "id": "p-azure-openai-in-foundry-models",
+    "kind": "product",
+    "name": "Azure OpenAI in Foundry Models",
+    "status": "Generally available",
+    "layer": "Platform – models, data and compute",
+    "family": "Microsoft Foundry"
+  },
+  {
+    "id": "p-model-router-in-foundry-models",
+    "kind": "product",
+    "name": "Model router in Foundry Models",
+    "status": "Generally available",
+    "layer": "Platform – models, data and compute",
+    "family": "Microsoft Foundry"
+  },
+  {
+    "id": "p-microsoft-ai-mai-models-in-foundry",
+    "kind": "product",
+    "name": "Microsoft AI (MAI) models in Foundry",
+    "status": "Available",
+    "layer": "Platform – models, data and compute",
+    "family": "Microsoft Foundry"
+  },
+  {
+    "id": "p-foundry-agent-service",
+    "kind": "product",
+    "name": "Foundry Agent Service",
+    "status": "Generally available",
+    "layer": "Platform – models, data and compute",
+    "family": "Microsoft Foundry"
+  },
+  {
+    "id": "p-foundry-agent-service-prompt-agents",
+    "kind": "product",
+    "name": "Foundry Agent Service – prompt agents",
+    "status": "Generally available",
+    "layer": "Platform – models, data and compute",
+    "family": "Microsoft Foundry"
+  },
+  {
+    "id": "p-foundry-agent-service-hosted-agents",
+    "kind": "product",
+    "name": "Foundry Agent Service – hosted agents",
+    "status": "Generally available",
+    "layer": "Platform – models, data and compute",
+    "family": "Microsoft Foundry"
+  },
+  {
+    "id": "p-foundry-agent-service-memory",
+    "kind": "product",
+    "name": "Foundry Agent Service – memory",
+    "status": "Preview",
+    "layer": "Platform – models, data and compute",
+    "family": "Microsoft Foundry"
+  },
+  {
+    "id": "p-foundry-tool-catalog-and-toolboxes",
+    "kind": "product",
+    "name": "Foundry tool catalog and Toolboxes",
+    "status": "Preview",
+    "layer": "Platform – models, data and compute",
+    "family": "Microsoft Foundry"
+  },
+  {
+    "id": "p-microsoft-foundry-governance",
+    "kind": "product",
+    "name": "Microsoft Foundry governance",
+    "status": "Generally available",
+    "layer": "Platform – models, data and compute",
+    "family": "Microsoft Foundry"
+  },
+  {
+    "id": "p-foundry-observability-and-evaluations",
+    "kind": "product",
+    "name": "Foundry observability and evaluations",
+    "status": "Available",
+    "layer": "Platform – models, data and compute",
+    "family": "Microsoft Foundry"
+  },
+  {
+    "id": "p-foundry-local-on-azure-local",
+    "kind": "product",
+    "name": "Foundry Local on Azure Local",
+    "status": "Status not stated",
+    "layer": "Platform – models, data and compute",
+    "family": "Microsoft Foundry"
+  },
+  {
+    "id": "p-microsoft-foundry-on-aks",
+    "kind": "product",
+    "name": "Microsoft Foundry on AKS",
+    "status": "Preview",
+    "layer": "Platform – models, data and compute",
+    "family": "Microsoft Foundry"
+  },
+  {
+    "id": "p-agent-grid",
+    "kind": "product",
+    "name": "Agent Grid",
+    "status": "Preview",
+    "layer": "Platform – models, data and compute",
+    "family": "Microsoft Foundry"
+  },
+  {
+    "id": "p-agent-sandbox-extension-for-aks",
+    "kind": "product",
+    "name": "Agent Sandbox extension for AKS",
+    "status": "Preview",
+    "layer": "Platform – models, data and compute",
+    "family": "Microsoft Foundry"
+  },
+  {
+    "id": "f-github-copilot",
+    "kind": "family",
+    "name": "GitHub Copilot",
+    "layer": "Build – every maker",
+    "members": [
+      "GitHub Copilot",
+      "GitHub Copilot cloud agent",
+      "GitHub Copilot app (desktop)",
+      "Copilot projects",
+      "GitHub Copilot Fusion",
+      "Third-party coding agents on GitHub (Agent HQ)",
+      "Agent mode in IDEs",
+      "GitHub Copilot CLI",
+      "Code completions and next edit suggestions",
+      "Copilot Chat / Copilot in the cloud",
+      "Copilot code review",
+      "Copilot for issues and pull requests",
+      "Copilot Spaces",
+      "MCP, connectors and plugins in GitHub Copilot",
+      "GitHub Copilot modernization",
+      "GitHub Advanced Security with Copilot Autofix and secret scanning",
+      "Model choice in GitHub Copilot",
+      "GitHub Copilot governance"
+    ]
+  },
+  {
+    "id": "p-github-copilot",
+    "kind": "product",
+    "name": "GitHub Copilot",
+    "status": "Generally available",
+    "layer": "Build – every maker",
+    "family": "GitHub Copilot"
+  },
+  {
+    "id": "p-github-copilot-cloud-agent",
+    "kind": "product",
+    "name": "GitHub Copilot cloud agent",
+    "status": "Generally available",
+    "layer": "Build – every maker",
+    "family": "GitHub Copilot"
+  },
+  {
+    "id": "p-github-copilot-app-desktop",
+    "kind": "product",
+    "name": "GitHub Copilot app (desktop)",
+    "status": "Preview",
+    "layer": "Build – every maker",
+    "family": "GitHub Copilot"
+  },
+  {
+    "id": "p-copilot-projects",
+    "kind": "product",
+    "name": "Copilot projects",
+    "status": "Preview",
+    "layer": "Build – every maker",
+    "family": "GitHub Copilot"
+  },
+  {
+    "id": "p-github-copilot-fusion",
+    "kind": "product",
+    "name": "GitHub Copilot Fusion",
+    "status": "Generally available",
+    "layer": "Build – every maker",
+    "family": "GitHub Copilot"
+  },
+  {
+    "id": "p-third-party-coding-agents-on-github-agent-hq",
+    "kind": "product",
+    "name": "Third-party coding agents on GitHub (Agent HQ)",
+    "status": "Preview",
+    "layer": "Build – every maker",
+    "family": "GitHub Copilot"
+  },
+  {
+    "id": "p-agent-mode-in-ides",
+    "kind": "product",
+    "name": "Agent mode in IDEs",
+    "status": "Generally available",
+    "layer": "Build – every maker",
+    "family": "GitHub Copilot"
+  },
+  {
+    "id": "p-github-copilot-cli",
+    "kind": "product",
+    "name": "GitHub Copilot CLI",
+    "status": "Status not stated",
+    "layer": "Build – every maker",
+    "family": "GitHub Copilot"
+  },
+  {
+    "id": "p-code-completions-and-next-edit-suggestions",
+    "kind": "product",
+    "name": "Code completions and next edit suggestions",
+    "status": "Generally available",
+    "layer": "Build – every maker",
+    "family": "GitHub Copilot"
+  },
+  {
+    "id": "p-copilot-chat-copilot-in-the-cloud",
+    "kind": "product",
+    "name": "Copilot Chat / Copilot in the cloud",
+    "status": "Generally available",
+    "layer": "Build – every maker",
+    "family": "GitHub Copilot"
+  },
+  {
+    "id": "p-copilot-code-review",
+    "kind": "product",
+    "name": "Copilot code review",
+    "status": "Generally available",
+    "layer": "Build – every maker",
+    "family": "GitHub Copilot"
+  },
+  {
+    "id": "p-copilot-for-issues-and-pull-requests",
+    "kind": "product",
+    "name": "Copilot for issues and pull requests",
+    "status": "Available",
+    "layer": "Build – every maker",
+    "family": "GitHub Copilot"
+  },
+  {
+    "id": "p-copilot-spaces",
+    "kind": "product",
+    "name": "Copilot Spaces",
+    "status": "Status not stated",
+    "layer": "Build – every maker",
+    "family": "GitHub Copilot"
+  },
+  {
+    "id": "p-mcp-connectors-and-plugins-in-github-copilot",
+    "kind": "product",
+    "name": "MCP, connectors and plugins in GitHub Copilot",
+    "status": "Available",
+    "layer": "Build – every maker",
+    "family": "GitHub Copilot"
+  },
+  {
+    "id": "p-github-copilot-modernization",
+    "kind": "product",
+    "name": "GitHub Copilot modernization",
+    "status": "Preview",
+    "layer": "Build – every maker",
+    "family": "GitHub Copilot"
+  },
+  {
+    "id": "p-github-advanced-security-with-copilot-autofix-and-secret-scanning",
+    "kind": "product",
+    "name": "GitHub Advanced Security with Copilot Autofix and secret scanning",
+    "status": "Preview",
+    "layer": "Build – every maker",
+    "family": "GitHub Copilot"
+  },
+  {
+    "id": "p-model-choice-in-github-copilot",
+    "kind": "product",
+    "name": "Model choice in GitHub Copilot",
+    "status": "Generally available",
+    "layer": "Build – every maker",
+    "family": "GitHub Copilot"
+  },
+  {
+    "id": "p-github-copilot-governance",
+    "kind": "product",
+    "name": "GitHub Copilot governance",
+    "status": "Generally available",
+    "layer": "Build – every maker",
+    "family": "GitHub Copilot"
+  },
+  {
+    "id": "f-azure-ai-data-and-compute",
+    "kind": "family",
+    "name": "Azure AI, data and compute",
+    "layer": "Platform – models, data and compute",
+    "members": [
+      "Azure Copilot agents",
+      "Azure SRE Agent",
+      "Azure Catalyst",
+      "Azure Container Apps dynamic sessions and sandboxes",
+      "Azure Machine Learning",
+      "Microsoft Discovery",
+      "Azure HorizonDB",
+      "Azure Cosmos DB"
+    ]
+  },
+  {
+    "id": "p-azure-copilot-agents",
+    "kind": "product",
+    "name": "Azure Copilot agents",
+    "status": "Generally available",
+    "layer": "Platform – models, data and compute",
+    "family": "Azure AI, data and compute"
+  },
+  {
+    "id": "p-azure-sre-agent",
+    "kind": "product",
+    "name": "Azure SRE Agent",
+    "status": "Preview",
+    "layer": "Platform – models, data and compute",
+    "family": "Azure AI, data and compute"
+  },
+  {
+    "id": "p-azure-catalyst",
+    "kind": "product",
+    "name": "Azure Catalyst",
+    "status": "Generally available",
+    "layer": "Platform – models, data and compute",
+    "family": "Azure AI, data and compute"
+  },
+  {
+    "id": "p-azure-container-apps-dynamic-sessions-and-sandboxes",
+    "kind": "product",
+    "name": "Azure Container Apps dynamic sessions and sandboxes",
+    "status": "Preview",
+    "layer": "Platform – models, data and compute",
+    "family": "Azure AI, data and compute"
+  },
+  {
+    "id": "p-azure-machine-learning",
+    "kind": "product",
+    "name": "Azure Machine Learning",
+    "status": "Generally available",
+    "layer": "Platform – models, data and compute",
+    "family": "Azure AI, data and compute"
+  },
+  {
+    "id": "p-microsoft-discovery",
+    "kind": "product",
+    "name": "Microsoft Discovery",
+    "status": "Generally available",
+    "layer": "Platform – models, data and compute",
+    "family": "Azure AI, data and compute"
+  },
+  {
+    "id": "p-azure-horizondb",
+    "kind": "product",
+    "name": "Azure HorizonDB",
+    "status": "Generally available",
+    "layer": "Platform – models, data and compute",
+    "family": "Azure AI, data and compute"
+  },
+  {
+    "id": "p-azure-cosmos-db",
+    "kind": "product",
+    "name": "Azure Cosmos DB",
+    "status": "Preview",
+    "layer": "Platform – models, data and compute",
+    "family": "Azure AI, data and compute"
+  },
+  {
+    "id": "f-work-iq",
+    "kind": "family",
+    "name": "Work IQ",
+    "subtitle": "how employees work",
+    "layer": "Microsoft IQ – intelligence",
+    "members": [
+      "Work IQ",
+      "Microsoft Work IQ API"
+    ]
+  },
+  {
+    "id": "p-work-iq",
+    "kind": "product",
+    "name": "Work IQ",
+    "status": "Generally available",
+    "layer": "Microsoft IQ – intelligence",
+    "family": "Work IQ"
+  },
+  {
+    "id": "p-microsoft-work-iq-api",
+    "kind": "product",
+    "name": "Microsoft Work IQ API",
+    "status": "Preview",
+    "layer": "Microsoft IQ – intelligence",
+    "family": "Work IQ"
+  },
+  {
+    "id": "f-windows-platform-for-agents",
+    "kind": "family",
+    "name": "Windows platform for agents",
+    "layer": "Platform – models, data and compute",
+    "members": [
+      "Windows 365 for Agents",
+      "Windows agentic features"
+    ]
+  },
+  {
+    "id": "p-windows-365-for-agents",
+    "kind": "product",
+    "name": "Windows 365 for Agents",
+    "status": "Generally available",
+    "layer": "Platform – models, data and compute",
+    "family": "Windows platform for agents"
+  },
+  {
+    "id": "p-windows-agentic-features",
+    "kind": "product",
+    "name": "Windows agentic features",
+    "status": "Preview",
+    "layer": "Platform – models, data and compute",
+    "family": "Windows platform for agents"
+  },
+  {
+    "id": "f-security-copilot-and-microsoft-perception",
+    "kind": "family",
+    "name": "Security Copilot and Microsoft Perception",
+    "layer": "Defend",
+    "members": [
+      "Microsoft Perception",
+      "Microsoft Security Copilot and its agents"
+    ]
+  },
+  {
+    "id": "p-microsoft-perception",
+    "kind": "product",
+    "name": "Microsoft Perception",
+    "status": "Generally available",
+    "layer": "Defend",
+    "family": "Security Copilot and Microsoft Perception"
+  },
+  {
+    "id": "p-microsoft-security-copilot-and-its-agents",
+    "kind": "product",
+    "name": "Microsoft Security Copilot and its agents",
+    "status": "Generally available",
+    "layer": "Defend",
+    "family": "Security Copilot and Microsoft Perception"
+  },
+  {
+    "id": "f-foundry-iq",
+    "kind": "family",
+    "name": "Foundry IQ",
+    "subtitle": "curated institutional knowledge",
+    "layer": "Microsoft IQ – intelligence",
+    "members": [
+      "Foundry IQ"
+    ]
+  },
+  {
+    "id": "p-foundry-iq",
+    "kind": "product",
+    "name": "Foundry IQ",
+    "status": "Generally available",
+    "layer": "Microsoft IQ – intelligence",
+    "family": "Foundry IQ"
+  },
+  {
+    "id": "t1",
+    "kind": "layer",
+    "name": "Observe and govern",
+    "kicker": "Trust rail",
+    "description": "How IT sees, governs and measures every agent and Copilot experience.",
+    "families": [
+      "Microsoft Agent 365",
+      "Identity and admin controls",
+      "Power Platform and Copilot Studio governance",
+      "Measurement and adoption programs"
+    ]
+  },
+  {
+    "id": "f-microsoft-agent-365",
+    "kind": "family",
+    "name": "Microsoft Agent 365",
+    "layer": "Observe and govern",
+    "members": [
+      "Microsoft Agent 365",
+      "Copilot Studio governance",
+      "Agent registry and Agent Map",
+      "Tools registry",
+      "Plugin and skill governance",
+      "Observability and agent telemetry",
+      "Cost management",
+      "Agent 365 Business Analytics",
+      "Dynamic Agent Risk",
+      "Action center",
+      "Local and shadow agent governance",
+      "MCP server governance",
+      "Connected platforms"
+    ]
+  },
+  {
+    "id": "p-microsoft-agent-365",
+    "kind": "product",
+    "name": "Microsoft Agent 365",
+    "status": "Generally available",
+    "layer": "Observe and govern",
+    "family": "Microsoft Agent 365"
+  },
+  {
+    "id": "p-copilot-studio-governance",
+    "kind": "product",
+    "name": "Copilot Studio governance",
+    "status": "Available",
+    "layer": "Observe and govern",
+    "family": "Microsoft Agent 365"
+  },
+  {
+    "id": "p-agent-registry-and-agent-map",
+    "kind": "product",
+    "name": "Agent registry and Agent Map",
+    "status": "Generally available",
+    "layer": "Observe and govern",
+    "family": "Microsoft Agent 365"
+  },
+  {
+    "id": "p-tools-registry",
+    "kind": "product",
+    "name": "Tools registry",
+    "status": "Available",
+    "layer": "Observe and govern",
+    "family": "Microsoft Agent 365"
+  },
+  {
+    "id": "p-plugin-and-skill-governance",
+    "kind": "product",
+    "name": "Plugin and skill governance",
+    "status": "Generally available",
+    "layer": "Observe and govern",
+    "family": "Microsoft Agent 365"
+  },
+  {
+    "id": "p-observability-and-agent-telemetry",
+    "kind": "product",
+    "name": "Observability and agent telemetry",
+    "status": "Available",
+    "layer": "Observe and govern",
+    "family": "Microsoft Agent 365"
+  },
+  {
+    "id": "p-cost-management",
+    "kind": "product",
+    "name": "Cost management",
+    "status": "Frontier program",
+    "layer": "Observe and govern",
+    "family": "Microsoft Agent 365"
+  },
+  {
+    "id": "p-agent-365-business-analytics",
+    "kind": "product",
+    "name": "Agent 365 Business Analytics",
+    "status": "Frontier program",
+    "layer": "Observe and govern",
+    "family": "Microsoft Agent 365"
+  },
+  {
+    "id": "p-dynamic-agent-risk",
+    "kind": "product",
+    "name": "Dynamic Agent Risk",
+    "status": "Preview",
+    "layer": "Observe and govern",
+    "family": "Microsoft Agent 365"
+  },
+  {
+    "id": "p-action-center",
+    "kind": "product",
+    "name": "Action center",
+    "status": "Preview",
+    "layer": "Observe and govern",
+    "family": "Microsoft Agent 365"
+  },
+  {
+    "id": "p-local-and-shadow-agent-governance",
+    "kind": "product",
+    "name": "Local and shadow agent governance",
+    "status": "Frontier program",
+    "layer": "Observe and govern",
+    "family": "Microsoft Agent 365"
+  },
+  {
+    "id": "p-mcp-server-governance",
+    "kind": "product",
+    "name": "MCP server governance",
+    "status": "Preview",
+    "layer": "Observe and govern",
+    "family": "Microsoft Agent 365"
+  },
+  {
+    "id": "p-connected-platforms",
+    "kind": "product",
+    "name": "Connected platforms",
+    "status": "Available",
+    "layer": "Observe and govern",
+    "family": "Microsoft Agent 365"
+  },
+  {
+    "id": "t3",
+    "kind": "layer",
+    "name": "Defend",
+    "kicker": "Trust rail",
+    "description": "How Microsoft Defender, Security Copilot, Microsoft Perception, Sentinel, Intune, Entra, Edge and Azure AI protect agents and the data they touch.",
+    "families": [
+      "Microsoft Defender",
+      "Security Copilot and Microsoft Perception",
+      "Security operations",
+      "Identity, endpoint and browser",
+      "Azure AI security"
+    ]
+  },
+  {
+    "id": "f-microsoft-defender",
+    "kind": "family",
+    "name": "Microsoft Defender",
+    "layer": "Defend",
+    "members": [
+      "AI agent inventory and posture in Defender",
+      "AI security posture management (AI-SPM)",
+      "Copilot prompt defense in depth and Defender XDR prompt injection (UPIA/XPIA) detections",
+      "Defender for Cloud Apps – generative AI discovery and control",
+      "Defender for Cloud – AI threat protection",
+      "Prompt injection protection in Defender for Office 365",
+      "Real-time protection for AI agents",
+      "Runtime protection for local AI agents",
+      "Security Dashboard for AI"
+    ]
+  },
+  {
+    "id": "p-ai-agent-inventory-and-posture-in-defender",
+    "kind": "product",
+    "name": "AI agent inventory and posture in Defender",
+    "status": "Available",
+    "layer": "Defend",
+    "family": "Microsoft Defender"
+  },
+  {
+    "id": "p-ai-security-posture-management-ai-spm",
+    "kind": "product",
+    "name": "AI security posture management (AI-SPM)",
+    "status": "Generally available",
+    "layer": "Defend",
+    "family": "Microsoft Defender"
+  },
+  {
+    "id": "p-copilot-prompt-defense-in-depth-and-defender-xdr-prompt-injection-upia-xpia-detections",
+    "kind": "product",
+    "name": "Copilot prompt defense in depth and Defender XDR prompt injection (UPIA/XPIA) detections",
+    "status": "Generally available",
+    "layer": "Defend",
+    "family": "Microsoft Defender"
+  },
+  {
+    "id": "p-defender-for-cloud-apps-generative-ai-discovery-and-control",
+    "kind": "product",
+    "name": "Defender for Cloud Apps – generative AI discovery and control",
+    "status": "Generally available",
+    "layer": "Defend",
+    "family": "Microsoft Defender"
+  },
+  {
+    "id": "p-defender-for-cloud-ai-threat-protection",
+    "kind": "product",
+    "name": "Defender for Cloud – AI threat protection",
+    "status": "Generally available",
+    "layer": "Defend",
+    "family": "Microsoft Defender"
+  },
+  {
+    "id": "p-prompt-injection-protection-in-defender-for-office-365",
+    "kind": "product",
+    "name": "Prompt injection protection in Defender for Office 365",
+    "status": "Generally available",
+    "layer": "Defend",
+    "family": "Microsoft Defender"
+  },
+  {
+    "id": "p-real-time-protection-for-ai-agents",
+    "kind": "product",
+    "name": "Real-time protection for AI agents",
+    "status": "Generally available",
+    "layer": "Defend",
+    "family": "Microsoft Defender"
+  },
+  {
+    "id": "p-runtime-protection-for-local-ai-agents",
+    "kind": "product",
+    "name": "Runtime protection for local AI agents",
+    "status": "Generally available",
+    "layer": "Defend",
+    "family": "Microsoft Defender"
+  },
+  {
+    "id": "p-security-dashboard-for-ai",
+    "kind": "product",
+    "name": "Security Dashboard for AI",
+    "status": "Available",
+    "layer": "Defend",
+    "family": "Microsoft Defender"
+  }
+]

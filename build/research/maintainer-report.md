@@ -1,0 +1,147 @@
+# Maintainer report
+
+Items: 342. Link match: {"related":78,"dedicated":244,"hub":20}. Confidence: {"medium":89,"high":235,"low":18}.
+
+## Low-confidence items (18)
+
+- Office in Copilot (p-office-in-copilot): No Learn page names Office in Copilot except the Partner Center Ignite recap. The linked agents article also fits the separate chart item for Word, Excel and PowerPoint Agents in Microsoft Copilot, so mapping this item to it is an inference. Article footer says last updated 2026-11-03.
+- Today (p-today): Re-checked with Learn search and Learn MCP search: no dedicated Today page; the Partner Center Ignite recap is still the only Learn page that describes it. The Frontier admin page does not mention Today, so the Frontier enrollment and license highlight was removed from user text.
+- Copilot Workspaces (p-copilot-workspaces): Only one Learn page names Copilot Workspaces: the Partner Center Ignite recap, which labels it Frontier while the chart says Rolling out. Autopilot facts come from the Autopilot overview. A support article title suggests Notebooks became Workspaces; unverified on Learn.
+- Copilot in Microsoft Stream (p-copilot-in-microsoft-stream): No Stream-named Copilot page found on Learn. The Learn /stream/ path redirects to the Clipchamp docs, the application card describes Copilot in the Clipchamp video player, and the Purview audit page separately lists Copilot in Microsoft Stream. The match between the two names is inferred, not stated by Learn.
+- AI video creation in Clipchamp (Copilot) and video recap (p-ai-video-creation-in-clipchamp-copilot-and-video-recap): No Learn page describes Clipchamp Copilot video creation beyond its listing in the usage-based billing article (its how-to link goes to support.microsoft.com). Video recap is covered by the Teams Meeting Recaps article.
+- Agent Mode in Word, Excel and PowerPoint (p-agent-mode-in-word-excel-and-powerpoint): No dedicated Learn page for Agent Mode. Release notes cover Excel and PowerPoint only; Word is not mentioned anywhere on Learn that I found, so the summary omits Word specifics. A Business Central article also says the workbook-editing capabilities previously called Agent Mode are now part of the regular Copilot in Excel experience.
+- Project Manager agent (p-project-manager-agent): Chart lists both Project Manager agent (Preview) and Planner Agent (GA). Only the 2025 release notes name the Project Manager agent, and they list its features as generally available. Current Planner docs and 2026 release notes use the name Planner Agent. Likely the same capability under a newer name, but Learn does not say so. The license and admin-control highlight comes from the Planner Agent admin page.
+- Workflows agent and People agent (p-workflows-agent-and-people-agent): People agent: no Learn page found after several searches (Learn search, MCP search, release notes, TOC walks). Workflows half is well supported. The FAQ is the TOC's Overview of Workflows page.
+- Microsoft Agent Factory (p-microsoft-agent-factory): Low confidence. Microsoft Agent Factory appears on Learn only as a link in the Resources card of the Microsoft IQ docs home (it points to microsoft.com/ai/agent-factory, outside the allowed hosts). Summary kept to what that page supports. Do not confuse with the agent factory articles in the Teams developer docs, which are a different concept. Please verify what the program is.
+- Edge for Business agent controls (p-edge-for-business-agent-controls): Low confidence. Learn has no page titled Edge for Business agent controls; these controls are documented as individual Edge policies plus the Cowork local browser article. Neither is labeled preview on Learn while the chart says Preview. Please verify the intended scope.
+- Data security for local AI agents on Windows (p-data-security-for-local-ai-agents-on-windows): No Learn page found for Purview data security of local AI agents on Windows after several searches (Purview, Defender, Windows 365 for Agents, What's new). Summary uses the Defender local agent page, the Endpoint DLP article and the item name.
+- Fabric IQ connectors for ChatGPT and Claude (p-fabric-iq-connectors-for-chatgpt-and-claude): No Learn page names the Fabric IQ connectors for ChatGPT and Claude. Claude Desktop and ChatGPT appear only on the Power BI MCP registration page, which covers the hosted Power BI MCP servers (labeled preview). Learn labels the Fabric IQ MCP server generally available while the chart says Preview.
+- Microsoft Foundry on AKS (p-microsoft-foundry-on-aks): No Learn page named Microsoft Foundry on AKS found after repeated Learn search, MCP search and Azure updates checks. Linked the AKS quickstart for Agents and Tools with Foundry Local (Azure Arc docs, preview) as the closest related page. The mapping to the chart item is a best guess, please verify.
+- Copilot projects (p-copilot-projects): No Learn page covers Copilot projects. The linked Learn unit describes the GitHub Copilot app (agent sessions, session modes) but does not mention projects. Summary and highlights come from GitHub Docs, which says projects in the app are in public preview.
+- GitHub Copilot Fusion (p-github-copilot-fusion): No Learn page for Copilot Fusion found; linked the Visual Studio model selection and usage page. Omitted a time-limited discount mentioned in GitHub Docs.
+- Third-party coding agents on GitHub (Agent HQ) (p-third-party-coding-agents-on-github-agent-hq): No Learn page covers third-party coding agents or Agent HQ; GitHub Docs does not use the name Agent HQ on the page read. Linked the closest Visual Studio agents article.
+- Dynamic Agent Risk (p-dynamic-agent-risk): No Learn page uses the label Dynamic Agent Risk. Linked the Agent 365 agent risk guidance as related; Entra ID Protection for agents and Defender AI agent posture risk are adjacent features. Verify the intended feature.
+- Action center (p-action-center): No Learn page is named Action center; the only mention is a Cost Management row in the Agent 365 service description. The summary relies on that row and the Top actions for you cards on the Agent overview page. Verify what the chart item means; Learn gives no status for it.
+
+## Products without a dedicated Learn page (65)
+
+- Microsoft 365 Copilot (Basic): related -> https://learn.microsoft.com/en-us/copilot/plan/copilot-overview
+- Microsoft Copilot Chat (Basic): related -> https://learn.microsoft.com/en-us/copilot/plan/copilot-overview
+- Microsoft Copilot app – Home: related -> https://learn.microsoft.com/en-us/copilot/plan/copilot-app-overview
+- Auto: related -> https://learn.microsoft.com/en-us/copilot/plan/copilot-overview
+- Office in Copilot: related -> https://learn.microsoft.com/en-us/copilot/manage/wordexcelppt-agents
+- Today: related -> https://learn.microsoft.com/en-us/partner-center/announcements/2026-november
+- Copilot Workspaces: related -> https://learn.microsoft.com/en-us/partner-center/announcements/2026-november
+- Cowork in Microsoft Edge for Business: related -> https://learn.microsoft.com/en-us/copilot/cowork/cowork-local-browser
+- Copilot in Microsoft Stream: related -> https://learn.microsoft.com/en-us/copilot/plan/microsoft-365-copilot-application-card
+- Copilot in Whiteboard: related -> https://learn.microsoft.com/en-us/copilot/plan/microsoft-365-copilot-application-card
+- Copilot in Word: related -> https://learn.microsoft.com/en-us/training/modules/draft-impactful-documents-using-ai/
+- Copilot in Excel: related -> https://learn.microsoft.com/en-us/training/modules/uncover-new-data-insights-ai/
+- Copilot in PowerPoint: related -> https://learn.microsoft.com/en-us/training/modules/present-copilot-microsoft-powerpoint/
+- Copilot in Outlook: related -> https://learn.microsoft.com/en-us/copilot/plan/microsoft-365-copilot-application-card
+- Copilot in OneNote: related -> https://learn.microsoft.com/en-us/copilot/plan/microsoft-365-copilot-application-card
+- Copilot in Loop: related -> https://learn.microsoft.com/en-us/copilot/plan/microsoft-365-copilot-application-card
+- Copilot in Forms: related -> https://learn.microsoft.com/en-us/copilot/plan/microsoft-365-copilot-application-card
+- AI video creation in Clipchamp (Copilot) and video recap: related -> https://learn.microsoft.com/en-us/microsoftteams/manage-meeting-recaps-app
+- Copilot in OneDrive: related -> https://learn.microsoft.com/en-us/copilot/plan/microsoft-365-copilot-application-card
+- Data Zone deployments and data residency for Foundry Models: related -> https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types
+- Improved Windows Search: related -> https://learn.microsoft.com/en-us/windows/whats-new/whats-new-windows-11-version-25h2
+- AI actions in File Explorer: related -> https://learn.microsoft.com/en-us/windows/whats-new/whats-new-windows-11-version-25h2
+- Microsoft Copilot SDK 2.0: related -> https://learn.microsoft.com/en-us/agent-framework/integrations/by-component/agent-services/github-copilot
+- AI provider and model controls: related -> https://learn.microsoft.com/en-us/copilot/implement/connect-to-ai-subprocessor
+- Windows process container controls for agents: related -> https://learn.microsoft.com/en-us/windows/apps/develop/mxc/
+- Agent Mode in Word, Excel and PowerPoint: related -> https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes
+- Project Manager agent: related -> https://learn.microsoft.com/en-us/planner/turn-off-planner-agent
+- Frontline Agent: related -> https://learn.microsoft.com/en-us/microsoft-365/frontline/flw-overview?view=o365-worldwide
+- Teams Phone Agent: related -> https://learn.microsoft.com/en-us/microsoftteams/aa-cq-plan-overview
+- Plugin Catalog and unified plugin registry: related -> https://learn.microsoft.com/en-us/plugins/overview
+- Microsoft IQ: hub -> https://learn.microsoft.com/en-us/microsoft-iq/
+- Microsoft Agent Factory: hub -> https://learn.microsoft.com/en-us/microsoft-iq/
+- Sentinel for agentic security: related -> https://learn.microsoft.com/en-us/azure/sentinel/sentinel-overview
+- Edge for Business agent controls: related -> https://learn.microsoft.com/en-us/copilot/cowork/cowork-local-browser
+- Global Secure Access for AI: related -> https://learn.microsoft.com/en-us/entra/global-secure-access/how-to-ai-prompt-injection-protection
+- Finance and Legal plugins and skills: related -> https://learn.microsoft.com/en-us/copilot/cowork/cowork-available-plugins
+- Copilot in Dynamics 365 Commerce: related -> https://learn.microsoft.com/en-us/dynamics365/copilot/ai-get-started
+- Compliance Manager AI regulation assessments: related -> https://learn.microsoft.com/en-us/purview/compliance-manager-assessments
+- Customer Key and Double Key Encryption (DKE) with Copilot: related -> https://learn.microsoft.com/en-us/purview/ai-m365-copilot-considerations
+- Data security for local AI agents on Windows: related -> https://learn.microsoft.com/en-us/defender-endpoint/local-agent-discovery-overview
+- Information Barriers with Copilot and agents: related -> https://learn.microsoft.com/en-us/purview/information-barriers
+- Sensitivity labels and Information Protection with Copilot: related -> https://learn.microsoft.com/en-us/purview/sensitivity-labels
+- Power BI data apps: related -> https://learn.microsoft.com/en-us/power-bi/create-reports/desktop-for-apps/overview
+- Fabric IQ connectors for ChatGPT and Claude: related -> https://learn.microsoft.com/en-us/fabric/iq/connectors/fabric-iq-mcp
+- Site lifecycle management, Content Management Assessment and Microsoft 365 Archive: related -> https://learn.microsoft.com/en-us/sharepoint/get-ready-copilot-sharepoint-advanced-management
+- Azure OpenAI in Foundry Models: related -> https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure
+- Microsoft AI (MAI) models in Foundry: related -> https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure
+- Microsoft Foundry on AKS: related -> https://learn.microsoft.com/en-us/azure/azure-arc/agents-tools-foundry-local/quickstart-edge-rag
+- GitHub Copilot: related -> https://learn.microsoft.com/en-us/visualstudio/ide/visual-studio-github-copilot-get-started?view=visualstudio
+- GitHub Copilot cloud agent: related -> https://learn.microsoft.com/en-us/azure/developer/azure-mcp-server/how-to/github-copilot-cloud-agent
+- Copilot projects: related -> https://learn.microsoft.com/en-us/training/modules/github-copilot-across-environments/5-1-github-copilot-app
+- GitHub Copilot Fusion: related -> https://learn.microsoft.com/en-us/visualstudio/ide/copilot-usage-and-models?view=visualstudio
+- Third-party coding agents on GitHub (Agent HQ): related -> https://learn.microsoft.com/en-us/visualstudio/ide/copilot-specialized-agents?view=visualstudio
+- GitHub Copilot CLI: related -> https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/work-iq/mcp/quickstart/github-copilot-cli
+- Copilot Chat / Copilot in the cloud: related -> https://learn.microsoft.com/en-us/visualstudio/ide/visual-studio-github-copilot-chat?view=visualstudio
+- Copilot code review: related -> https://learn.microsoft.com/en-us/azure/devops/repos/git/copilot-code-reviews?view=azure-devops
+- Copilot for issues and pull requests: related -> https://learn.microsoft.com/en-us/training/modules/github-copilot-across-environments/4-git-hub-copilot-github-web
+- MCP, connectors and plugins in GitHub Copilot: related -> https://learn.microsoft.com/en-us/visualstudio/ide/mcp-servers?view=visualstudio
+- GitHub Advanced Security with Copilot Autofix and secret scanning: related -> https://learn.microsoft.com/en-us/azure/devops/repos/security/configure-github-advanced-security-features?view=azure-devops
+- Model choice in GitHub Copilot: related -> https://learn.microsoft.com/en-us/visualstudio/ide/copilot-select-add-models?view=visualstudio
+- GitHub Copilot governance: related -> https://learn.microsoft.com/en-us/visualstudio/ide/visual-studio-github-copilot-admin?view=visualstudio
+- Windows agentic features: related -> https://learn.microsoft.com/en-us/windows/ai/mcp/overview
+- Dynamic Agent Risk: related -> https://learn.microsoft.com/en-us/microsoft-agent-365/guidance/detect-risky-agents
+- Action center: related -> https://learn.microsoft.com/en-us/microsoft-agent-365/admin/agent-365-overview
+- Defender for Cloud Apps – generative AI discovery and control: related -> https://learn.microsoft.com/en-us/copilot/manage/manage-generative-ai-apps
+
+## Researcher flags that mention a status disagreement (52)
+
+- Copilot Workspaces (chart: rolling): Only one Learn page names Copilot Workspaces: the Partner Center Ignite recap, which labels it Frontier while the chart says Rolling out. Autopilot facts come from the Autopilot overview. A support article title suggests Notebooks became Workspaces; unverified on Learn.
+- Microsoft Copilot in Viva Insights (chart: preview): Chart status is Preview, but the Learn pages read (copilot-query and the Copilot in Viva introduction) do not label this feature as preview. Confirm the status.
+- Azure Language (chart: ga): The Language overview labels sentiment analysis, key phrase extraction, summarization, CLU, question answering and others legacy (supported for existing implementations). The Foundry SDKs and endpoints page says sentiment analysis, key phrase extraction, summarization, entity linking, CLU and CQA retire March 31, 2029. Re-check the date before publishing.
+- Azure Vision (chart: ga): Overview labels Image Analysis and OCR legacy and says the Image Analysis 4.0 service retires September 25, 2028; Face has limited access. Chart says generally available, so verify the scope of that status. The overview's 4 MB image limit is the v3.2 limit (4.0 allows 20 MB), so it was dropped.
+- AI Red Teaming Agent (chart: ga): The Foundry documentation home labels the AI Red Teaming Agent as preview, but the overview page read has no preview label. Chart says generally available; verify.
+- Microsoft 365 Agents Toolkit (chart: ga): Learn overview sits under previous-versions and says the toolkit is deprecated for Teams agent and app development, while the chart says Generally available. No current, non-archived overview found. Current Learn guidance also recommends Work IQ Dev Tools first for pro-code declarative agent and plugin scenarios.
+- Microsoft Agent Framework (chart: ga): Learn labels Agent Framework for Go as public preview; chart says Generally available.
+- Power Platform inventory (chart: preview): Learn does not label Power Platform inventory itself as preview (only Power Pages sites and a pac CLI query command are marked preview); chart says Preview.
+- Cowork, Code, Autopilot and agentic modes (chart: ): No page covers all six members together; the Copilot docs hub (Cowork, Code, Autopilot tiles) is the closest family-level page. Projects and Agent Mode are not on the hub. The hub labels Copilot Managed Runtime preview while the chart lists it as generally available. Learn release notes call Agent Mode in Excel 'Edit with Copilot in Excel (formerly Agent Mode)'; check the Agent Mode member item. Autopilot has its own docs set under /copilot/autopilot/.
+- Copilot Managed Runtime (chart: ga): The Copilot docs hub labels Managed Runtime as preview while the chart says generally available; the Managed Runtime pages themselves carry no preview label (only the Copilot Studio app path is labeled preview).
+- Facilitator agent (chart: ga): Learn says some Facilitator capabilities (Planner task tracking, PowerPoint deck creation) are in public preview while the core features are generally available.
+- Project Manager agent (chart: preview): Chart lists both Project Manager agent (Preview) and Planner Agent (GA). Only the 2025 release notes name the Project Manager agent, and they list its features as generally available. Current Planner docs and 2026 release notes use the name Planner Agent. Likely the same capability under a newer name, but Learn does not say so. The license and admin-control highlight comes from the Planner Agent admin page.
+- Intelligent Call Delegation (chart: frontier): Learn labels this feature public preview; the chart says Frontier program.
+- Learning agent (chart: frontier): Learn labels some Learning agent capabilities (AI Skills Navigator, Copilot starter prompt) as preview.
+- Microsoft Purview protection policies for Fabric (chart: preview): The Fabric protection policies pages do not label the feature preview while the chart says Preview. Purview Data Map protection policy pages marked preview describe a different feature.
+- Copilot Studio agent memory controls (chart: rolling): Page covers agents powered by the Microsoft Copilot harness; Customer Conversation agents have a separate Memory article. Learn says Memory might still be in preview in some regions.
+- Edge for Business agent controls (chart: preview): Low confidence. Learn has no page titled Edge for Business agent controls; these controls are documented as individual Edge policies plus the Cowork local browser article. Neither is labeled preview on Learn while the chart says Preview. Please verify the intended scope.
+- Field Service capabilities in Service Agent (chart: preview): Learn says Field Service capabilities need public preview enrollment, separate from other Service Agent offerings.
+- SharePoint agents move to Agent Builder (chart: retiring): Learn says agents in SharePoint and OneDrive are not retired, only the .agent file format. The upgrade experience rolls out from mid-November 2026.
+- Copilot in Power BI / Power BI semantic models in Copilot (chart: available): Learn says standalone Copilot in Power BI and app-scoped Copilot are retiring (no replacement named) while the chart says Available. The second half of the item name is mapped to Fabric IQ in Microsoft 365 Copilot Chat (Power BI data answers); please confirm.
+- Fabric MCP servers (chart: nostatus): Chart status is 'Status not stated'. The list page does not label each server as preview or generally available (Fabric IQ MCP is labeled generally available on its own page).
+- Fabric IQ (chart: ): Get started article calls the IQ workload preview and the Fabric IQ docs hub still reads preview, while the chart shows Fabric IQ as generally available.
+- Fabric IQ (chart: ga): Get started article calls the IQ workload preview while the chart shows Generally available; the overview marks only ontology and semantic views as preview.
+- Graph in Microsoft Fabric (chart: available): Chart status is Available; the Fabric IQ overview labels the graph link preview, and the graph page marks only graph-powered AI reasoning with data agents as preview.
+- Fabric IQ connectors for ChatGPT and Claude (chart: preview): No Learn page names the Fabric IQ connectors for ChatGPT and Claude. Claude Desktop and ChatGPT appear only on the Power BI MCP registration page, which covers the hosted Power BI MCP servers (labeled preview). Learn labels the Fabric IQ MCP server generally available while the chart says Preview.
+- Microsoft 365 Copilot APIs (chart: available): Chart says Available for the whole box, but Learn labels several individual APIs preview (Search, Chat, change notifications, Cost Management) and links Terms of Use (preview). Summary names only APIs without a preview tag.
+- MCP servers in declarative agents and plugins (chart: available): Learn does not label this capability's status; the page lists Microsoft MCP server certification as preview.
+- Model router in Foundry Models (chart: ga): Learn marks several model router sub-features preview (Auto, Messages API, session affinity); chart says Generally available for the item. Text avoids them.
+- Microsoft AI (MAI) models in Foundry (chart: available): No single MAI overview page. Chart says Available, but Learn labels MAI-Thinking-1, several MAI-Image versions and MAI-Voice-2.1 as preview while MAI-Transcribe-2 carries no preview label.
+- Foundry Agent Service – memory (chart: preview): Concept page was last updated 2 Jun 2026, so limits and requirements (model deployments, no virtual network support) might have changed; Learn labels memory preview, consistent with the chart.
+- Foundry tool catalog and Toolboxes (chart: preview): Chart status is Preview, but the Foundry GA overview (30 Nov 2026) lists Toolboxes as GA; the Toolbox page labels only its Skills feature preview. Learn's Tool catalog URL redirects to this Toolbox overview, so no separate catalog page exists.
+- Microsoft Foundry governance (chart: ga): Chart says Generally available; the governance page labels cost controls preview and the Foundry GA overview lists Fleet, Cost, Operations, Compliance and AI Gateway as preview.
+- Foundry observability and evaluations (chart: available): Chart says Available; the Foundry GA overview lists tracing and evaluations as GA (some evaluators preview) but monitoring as preview.
+- Foundry Local on Azure Local (chart: nostatus): Chart status is not stated; the Learn page has no overall status label (two sub-features, content safety guardrails and ARM64 support, are marked preview). Page sits under Azure sovereign clouds private docs.
+- Agent Grid (chart: preview): Learn labels it limited preview with an access request form; chart says Preview. Learn lists region limits and says Foundry hosted agents, Container Apps and Copilot Studio are not supported in the preview.
+- Agent Sandbox extension for AKS (chart: preview): Learn page was found through the Learn MCP search (the Learn search script did not return it). Page and Azure update (17 Nov 2026) both label the extension public preview, consistent with the chart.
+- Copilot for issues and pull requests (chart: available): docs.github.com labels Copilot issue creation (create or update issues) as public preview while the chart says Available. The assigned-issue-to-pull-request claim is verified on the GitHub Docs page 'Kick off a task with Copilot agents on GitHub' (not linked). Learn link changed from the Azure Boards article (Azure DevOps work items) to the Copilot on GitHub.com training unit, which is dated 2024.
+- GitHub Copilot modernization (chart: preview): Chart says Preview; the Learn page lists the IDE experience and the modernization agent CLI as generally available. No GitHub Docs page for modernization; the technical debt tutorial is the closest. Learn also has a GitHub Copilot upgrade agent page; confirm naming.
+- GitHub Advanced Security with Copilot Autofix and secret scanning (chart: preview): Learn labels Copilot Autofix for Azure DevOps as preview, consistent with the chart. GitHub Docs shows no preview label for Copilot Autofix on GitHub. Learn link covers Azure Repos, not GitHub repositories.
+- Azure Copilot agents (chart: ga): Chart says Generally available; the Learn page lists the Optimization and Resiliency agents as preview and says access is rolling out gradually.
+- Azure SRE Agent (chart: preview): Chart says Preview; the Learn overview shows no preview or GA label in the text read.
+- Azure Catalyst (chart: ga): Chart says Generally available; Learn labels the Azure Catalyst agent as preview. Learn URLs still use the azure/migrate path.
+- Azure Container Apps dynamic sessions and sandboxes (chart: preview): Chart says Preview; neither Learn page read shows a preview or GA label.
+- Microsoft Discovery (chart: ga): Chart says Generally available; Learn pages for the Discovery Studio preview experience and GitHub Copilot in Microsoft Discovery carry preview labels. The overview page itself shows none.
+- Azure Cosmos DB (chart: preview): Chart says Preview; the Learn overview describes Azure Cosmos DB as an established fully managed service with no preview label, so the chart status may refer to a specific capability.
+- Microsoft Work IQ API (chart: preview): The Learn pages read (API overview, Work IQ overview, REST overview, tenant setup) do not label the API preview or GA; only the MCP retrieve tool is called public preview. Chart says Preview.
+- Windows 365 for Agents (chart: ga): The overview labels some related integrations preview (Copilot Studio computer use) or Frontier (Project Opal). Chart says GA for Windows 365 for Agents itself.
+- Microsoft Perception (chart: ga): Learn mostly says Perception; the overview and concepts pages show Applies to: Project Perception. The application card says some capabilities may be in preview and the Web App Pen Test Agent is labeled preview. Chart says GA.
+- Microsoft Security Copilot and its agents (chart: ga): The agents overview carries a prerelease notice; chart says GA. The government cloud statement comes from the overview page dated 2026-04-20, so confirm it is still current.
+- Foundry IQ (chart: ga): Learn says some Foundry IQ features are generally available and others remain in preview, depending on the Search REST API version.
+- Real-time protection for AI agents (chart: ga): Learn labels real-time protection for Foundry and Copilot Studio agents as Preview and Agent 365 tooling servers as GA, while the chart says generally available.
+- Runtime protection for local AI agents (chart: ga): Learn labels AI agent runtime protection with Defender for Endpoint as Preview (page title and What's new), while the chart says generally available. Local AI agent discovery, a separate feature, is GA on Windows and macOS per What's new.

@@ -1,0 +1,170 @@
+{
+  "items": {
+    "p-cost-management": {
+      "summary": "Cost management is the dashboard in the Microsoft 365 admin center where admins govern Copilot Credit spending. It shows consumption by user, group, agent and service, and supports spending policies, credit requests and alerts when users or policies near their limits.",
+      "highlights": [
+        "Spending policies can target specific users, groups or the whole tenant.",
+        "End users can request first-time access or higher limits, and admins review those requests.",
+        "Overview and Consumption tabs show credit use, funding sources, users, agents and services."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/copilot/plan/usage-based-billing-overview-copilot-credits",
+        "title": "Usage-Based Billing and Cost Management for Copilot Credits",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Monitor Copilot Credit spending", "url": "https://learn.microsoft.com/en-us/copilot/implement/usage-based-billing-copilot-credits-monitor-spending" },
+        { "label": "Managing AI experiences enabled by usage-based billing", "url": "https://learn.microsoft.com/en-us/copilot/implement/usage-based-billing-manage-copilot-credits" }
+      ],
+      "note": "",
+      "flag": "Chart status is Frontier program, but the Learn cost management pages are not labeled Frontier. The Agent 365 service description lists Agent 365 Cost Management features by plan.",
+      "confidence": "high"
+    },
+    "p-agent-365-business-analytics": {
+      "summary": "Agent 365 Business Analytics gives business decision makers and general managers one place to track the cost and usage of their organization's Microsoft AI services, including Microsoft 365 Copilot, Copilot Cowork, agents and GitHub Copilot.",
+      "highlights": [
+        "Pages cover overview, use cases, cost and forecast, users and groups, and each AI service.",
+        "Requires at least 50 Copilot licenses assigned in the tenant.",
+        "Global, AI and Viva Insights administrators manage access with permission sets and partitions."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/a365-business-analytics/introduction",
+        "title": "Introduction to Agent 365 Business Analytics (Frontier)",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Manage access in Agent 365 Business Analytics (Frontier)", "url": "https://learn.microsoft.com/en-us/a365-business-analytics/manage/access" }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-dynamic-agent-risk": {
+      "summary": "Agent 365 surfaces risk signals for each registered agent, so administrators see current exposure instead of relying on what was approved. Signals from Microsoft Entra, Purview and Defender arrive in the Microsoft 365 admin center as one view that refreshes regularly.",
+      "highlights": [
+        "Each signal carries a severity and a confidence level.",
+        "Admins can limit access, block an agent, or hand an active threat to the security team.",
+        "Viewing risk signals needs a tenant license for Microsoft 365 E7 or Agent 365."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/guidance/detect-risky-agents",
+        "title": "How do enterprises know which agents are risky?",
+        "match": "related"
+      },
+      "also": [
+        { "label": "ID Protection for agents (Microsoft Entra)", "url": "https://learn.microsoft.com/en-us/entra/id-protection/concept-risky-agents" },
+        { "label": "AI agent posture risk in Microsoft Defender", "url": "https://learn.microsoft.com/en-us/defender-xdr/security-for-ai/ai-agent-risk-assessment" }
+      ],
+      "note": "Closest Learn coverage is the agent risk signals Agent 365 shows in the registry, sourced from Entra, Purview and Defender.",
+      "flag": "No Learn page uses the label Dynamic Agent Risk. Linked the Agent 365 agent risk guidance as related; Entra ID Protection for agents and Defender AI agent posture risk are adjacent features. Verify the intended feature.",
+      "confidence": "low"
+    },
+    "p-action-center": {
+      "summary": "Action center points administrators to what needs attention across their agents. Related governance cards in the admin center cover pending agent requests, agents without owners, agents at risk and agents with exceptions, each opening a filtered registry view for corrective action.",
+      "highlights": [
+        "Governance actions are driven by pending approvals, ownership gaps and identified risks.",
+        "Approving requests or assigning owners needs the AI Administrator or Global Administrator role.",
+        "Agent 365 Cost Management features include projecting spend and planning cost-saving measures in action center."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/agent-365-overview",
+        "title": "Agent overview in Microsoft 365 admin center",
+        "match": "related"
+      },
+      "also": [
+        { "label": "Microsoft Agent 365 service description", "url": "https://learn.microsoft.com/en-us/office365/servicedescriptions/microsoft-agent-365/microsoft-agent-365" },
+        { "label": "Monitor Copilot Credit spending", "url": "https://learn.microsoft.com/en-us/copilot/implement/usage-based-billing-copilot-credits-monitor-spending" }
+      ],
+      "note": "Closest Learn coverage: the Top actions for you cards on the Agent overview page, plus a cost-saving action center in the service description.",
+      "flag": "No Learn page is named Action center. Linked the Agent overview page (Top actions for you cards) as related; the service description mentions action center only under Agent 365 Cost Management. Verify what the chart item means.",
+      "confidence": "low"
+    },
+    "p-local-and-shadow-agent-governance": {
+      "summary": "Microsoft 365 admin center pages help IT discover, monitor and govern unmanaged AI agents on user devices. Local agents are developer-chosen tools such as IDE plugins, CLIs and code editors, while shadow AI covers unapproved consumer apps and standalone agents deployed without IT visibility.",
+      "highlights": [
+        "Detection covers many named agents, while blocking is available for only some of them.",
+        "Blocking applies only to managed Windows devices enrolled in Microsoft Intune.",
+        "Viewing needs Microsoft 365 E3 for local agents and E5 for shadow AI agents."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/agent-local",
+        "title": "Understand Local Agents in Microsoft 365 admin center",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Understand Shadow AI in Microsoft 365 admin center", "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/agent-shadow-ai" }
+      ],
+      "note": "",
+      "flag": "Item bundles two Learn pages: Local agents is the primary link and Shadow AI is in also.",
+      "confidence": "high"
+    },
+    "p-mcp-server-governance": {
+      "summary": "Agent 365 supports Model Context Protocol (MCP) servers from different sources and lets admins view and govern them through one experience. In the Microsoft 365 admin center, admins review registrations, approve or block servers, and can control individual tools a supported server exposes.",
+      "highlights": [
+        "Developers register remote MCP servers with the Agent 365 CLI, then admins approve or reject them.",
+        "Approval and required Microsoft Entra consent are separate steps for each server.",
+        "Blocking a server disables all its tools, while tool-level control blocks individual tools."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/tooling-servers-overview",
+        "title": "Understand MCP server options in Agent 365",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Manage plugins, skills, and MCP servers", "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/manage-plugins-skills-mcp-servers" },
+        { "label": "Bring your own (BYO) MCP server in Microsoft 365 admin center", "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/manage-byo-mcp-server" }
+      ],
+      "note": "",
+      "flag": "Governance steps are spread across the MCP options overview, the plugins and MCP page, the BYO MCP page and the Tools Gateway page; the options overview is the entry point.",
+      "confidence": "high"
+    },
+    "p-connected-platforms": {
+      "summary": "An Agent 365 AI administrator can connect supported third-party agent platforms so Agent 365 discovers their agents and adds them to the Microsoft 365 agent registry. Synchronization, management and observability capabilities vary by platform, and the platform administrator supplies credentials.",
+      "highlights": [
+        "Supported platforms include Amazon Bedrock, Google Vertex AI, Salesforce Agentforce and Databricks Genie.",
+        "Connections are read-only, and deleting a synced agent needs a separate optional permission.",
+        "Sync is manual, so rerun Sync agents after agents change in the source platform."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/connected-platforms",
+        "title": "Connected platforms in Microsoft Agent 365",
+        "match": "dedicated"
+      },
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "t3": {
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/security/",
+        "title": "Security hub - Security",
+        "match": "hub"
+      },
+      "also": [
+        { "label": "Protect AI assets using Microsoft Defender", "url": "https://learn.microsoft.com/en-us/defender-xdr/security-for-ai/defender-security-for-ai" },
+        { "label": "Secure AI agents at scale using Microsoft Agent 365", "url": "https://learn.microsoft.com/en-us/security/security-for-ai/agent-365-security" }
+      ],
+      "note": "",
+      "flag": "Layer spans Defender, Security Copilot, Perception, Sentinel, Intune, Entra, Edge and Azure AI. The Security hub (Secure AI apps and agents) is the broadest single hub; no single overview covers all families.",
+      "confidence": "medium"
+    },
+    "f-microsoft-defender": {
+      "summary": "Defender's AI security capabilities help discover AI assets and detect, block and investigate AI-specific threats from build time through runtime. They cover agents (inventory, posture, real-time and local runtime protection), AI infrastructure and workloads, and prompt injection in email.",
+      "highlights": [
+        "Works with Microsoft Agent 365 to secure managed agents, including local agents on supported endpoints.",
+        "Advanced hunting queries agent inventory and activity with Kusto Query Language."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/defender-xdr/security-for-ai/defender-security-for-ai",
+        "title": "Protect AI assets from emerging threats and vulnerabilities using Microsoft Defender - Microsoft Defender XDR",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Enable security for AI agents using Microsoft Defender", "url": "https://learn.microsoft.com/en-us/defender-xdr/security-for-ai/get-started-defender-security-for-ai" }
+      ],
+      "note": "",
+      "flag": "Family header is the broad Microsoft Defender name, but every member is an AI security capability, so the Defender AI security overview is used as the dedicated page.",
+      "confidence": "high"
+    }
+  }
+}

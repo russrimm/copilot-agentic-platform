@@ -1,0 +1,253 @@
+{
+  "batch": "batch-03",
+  "items": [
+    {
+      "id": "f-windows-and-copilot-pcs",
+      "kind": "family",
+      "name": "Windows and Copilot+ PCs",
+      "layer": "People and the flow of work",
+      "members": [
+        "Click to Do",
+        "Recall",
+        "Improved Windows Search",
+        "Agent in Settings",
+        "AI actions in File Explorer",
+        "Microsoft Copilot app on Windows (work)"
+      ]
+    },
+    {
+      "id": "p-click-to-do",
+      "kind": "product",
+      "name": "Click to Do",
+      "status": "Generally available",
+      "layer": "People and the flow of work",
+      "family": "Windows and Copilot+ PCs"
+    },
+    {
+      "id": "p-recall",
+      "kind": "product",
+      "name": "Recall",
+      "status": "Preview",
+      "layer": "People and the flow of work",
+      "family": "Windows and Copilot+ PCs"
+    },
+    {
+      "id": "p-improved-windows-search",
+      "kind": "product",
+      "name": "Improved Windows Search",
+      "status": "Available",
+      "layer": "People and the flow of work",
+      "family": "Windows and Copilot+ PCs"
+    },
+    {
+      "id": "p-agent-in-settings",
+      "kind": "product",
+      "name": "Agent in Settings",
+      "status": "Generally available",
+      "layer": "People and the flow of work",
+      "family": "Windows and Copilot+ PCs"
+    },
+    {
+      "id": "p-ai-actions-in-file-explorer",
+      "kind": "product",
+      "name": "AI actions in File Explorer",
+      "status": "Rolling out",
+      "layer": "People and the flow of work",
+      "family": "Windows and Copilot+ PCs"
+    },
+    {
+      "id": "p-microsoft-copilot-app-on-windows-work",
+      "kind": "product",
+      "name": "Microsoft Copilot app on Windows (work)",
+      "status": "Available",
+      "layer": "People and the flow of work",
+      "family": "Windows and Copilot+ PCs"
+    },
+    {
+      "id": "f-pro-code-sdks-and-frameworks",
+      "kind": "family",
+      "name": "Pro-code SDKs and frameworks",
+      "layer": "Build – every maker",
+      "members": [
+        "Microsoft 365 Agents Toolkit",
+        "Microsoft 365 Agents SDK",
+        "Teams SDK",
+        "Microsoft Agent Framework",
+        "Microsoft Copilot SDK 2.0",
+        "Foundry Toolkit for VS Code"
+      ]
+    },
+    {
+      "id": "p-microsoft-365-agents-toolkit",
+      "kind": "product",
+      "name": "Microsoft 365 Agents Toolkit",
+      "status": "Generally available",
+      "layer": "Build – every maker",
+      "family": "Pro-code SDKs and frameworks"
+    },
+    {
+      "id": "p-microsoft-365-agents-sdk",
+      "kind": "product",
+      "name": "Microsoft 365 Agents SDK",
+      "status": "Generally available",
+      "layer": "Build – every maker",
+      "family": "Pro-code SDKs and frameworks"
+    },
+    {
+      "id": "p-teams-sdk",
+      "kind": "product",
+      "name": "Teams SDK",
+      "status": "Generally available",
+      "layer": "Build – every maker",
+      "family": "Pro-code SDKs and frameworks"
+    },
+    {
+      "id": "p-microsoft-agent-framework",
+      "kind": "product",
+      "name": "Microsoft Agent Framework",
+      "status": "Generally available",
+      "layer": "Build – every maker",
+      "family": "Pro-code SDKs and frameworks"
+    },
+    {
+      "id": "p-microsoft-copilot-sdk-2-0",
+      "kind": "product",
+      "name": "Microsoft Copilot SDK 2.0",
+      "status": "Generally available",
+      "layer": "Build – every maker",
+      "family": "Pro-code SDKs and frameworks"
+    },
+    {
+      "id": "p-foundry-toolkit-for-vs-code",
+      "kind": "product",
+      "name": "Foundry Toolkit for VS Code",
+      "status": "Generally available",
+      "layer": "Build – every maker",
+      "family": "Pro-code SDKs and frameworks"
+    },
+    {
+      "id": "f-identity-and-admin-controls",
+      "kind": "family",
+      "name": "Identity and admin controls",
+      "layer": "Observe and govern",
+      "members": [
+        "Microsoft Entra Agent ID",
+        "Microsoft MCP Server for IT Admins",
+        "Copilot controls",
+        "AI provider and model controls",
+        "Windows process container controls for agents"
+      ]
+    },
+    {
+      "id": "p-microsoft-entra-agent-id",
+      "kind": "product",
+      "name": "Microsoft Entra Agent ID",
+      "status": "Generally available",
+      "layer": "Observe and govern",
+      "family": "Identity and admin controls"
+    },
+    {
+      "id": "p-microsoft-mcp-server-for-it-admins",
+      "kind": "product",
+      "name": "Microsoft MCP Server for IT Admins",
+      "status": "Available",
+      "layer": "Observe and govern",
+      "family": "Identity and admin controls"
+    },
+    {
+      "id": "p-copilot-controls",
+      "kind": "product",
+      "name": "Copilot controls",
+      "status": "Generally available",
+      "layer": "Observe and govern",
+      "family": "Identity and admin controls"
+    },
+    {
+      "id": "p-ai-provider-and-model-controls",
+      "kind": "product",
+      "name": "AI provider and model controls",
+      "status": "Generally available",
+      "layer": "Observe and govern",
+      "family": "Identity and admin controls"
+    },
+    {
+      "id": "p-windows-process-container-controls-for-agents",
+      "kind": "product",
+      "name": "Windows process container controls for agents",
+      "status": "Available",
+      "layer": "Observe and govern",
+      "family": "Identity and admin controls"
+    },
+    {
+      "id": "f-power-platform-and-copilot-studio-governance",
+      "kind": "family",
+      "name": "Power Platform and Copilot Studio governance",
+      "layer": "Observe and govern",
+      "members": [
+        "Power Platform Managed Environments",
+        "Copilot Hub in the Power Platform admin center",
+        "Power Platform inventory",
+        "Environment groups and rules",
+        "Power Platform security overview",
+        "Power Platform tenant isolation",
+        "Customer-managed key (CMK) for Dataverse / Power Platform"
+      ]
+    },
+    {
+      "id": "p-power-platform-managed-environments",
+      "kind": "product",
+      "name": "Power Platform Managed Environments",
+      "status": "Generally available",
+      "layer": "Observe and govern",
+      "family": "Power Platform and Copilot Studio governance"
+    },
+    {
+      "id": "p-copilot-hub-in-the-power-platform-admin-center",
+      "kind": "product",
+      "name": "Copilot Hub in the Power Platform admin center",
+      "status": "Available",
+      "layer": "Observe and govern",
+      "family": "Power Platform and Copilot Studio governance"
+    },
+    {
+      "id": "p-power-platform-inventory",
+      "kind": "product",
+      "name": "Power Platform inventory",
+      "status": "Preview",
+      "layer": "Observe and govern",
+      "family": "Power Platform and Copilot Studio governance"
+    },
+    {
+      "id": "p-environment-groups-and-rules",
+      "kind": "product",
+      "name": "Environment groups and rules",
+      "status": "Available",
+      "layer": "Observe and govern",
+      "family": "Power Platform and Copilot Studio governance"
+    },
+    {
+      "id": "p-power-platform-security-overview",
+      "kind": "product",
+      "name": "Power Platform security overview",
+      "status": "Preview",
+      "layer": "Observe and govern",
+      "family": "Power Platform and Copilot Studio governance"
+    },
+    {
+      "id": "p-power-platform-tenant-isolation",
+      "kind": "product",
+      "name": "Power Platform tenant isolation",
+      "status": "Generally available",
+      "layer": "Observe and govern",
+      "family": "Power Platform and Copilot Studio governance"
+    },
+    {
+      "id": "p-customer-managed-key-cmk-for-dataverse-power-platform",
+      "kind": "product",
+      "name": "Customer-managed key (CMK) for Dataverse / Power Platform",
+      "status": "Generally available",
+      "layer": "Observe and govern",
+      "family": "Power Platform and Copilot Studio governance"
+    }
+  ]
+}

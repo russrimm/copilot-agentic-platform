@@ -1,0 +1,177 @@
+{
+  "batch": "review-01",
+  "items": {
+    "l1": {
+      "verdict": "ok",
+      "reason": "What is Microsoft Copilot? covers the Copilot app and the Microsoft 365 apps; the Copilot hub and Viva hub links resolve; the related label and the note about Viva and Windows are honest."
+    },
+    "p-copilot-memory-and-personalization": {
+      "verdict": "fix",
+      "reason": "Summary and highlights match the page (hidden Exchange folder, enhanced personalization control, retention, eDiscovery, Personalization settings). First highlight began 'Available to', which reads as an availability claim for a Preview item; reworded to describe the audience only.",
+      "fixes": {
+        "highlights": [
+          "Works for Copilot Chat users with or without a Copilot license.",
+          "Purview retention policies don't apply, but admins can find and delete memories with eDiscovery.",
+          "Users manage custom instructions, saved memories and chat history in Personalization settings."
+        ]
+      }
+    },
+    "p-copilot-in-excel": {
+      "verdict": "ok",
+      "reason": "Training module description matches the summary and the first two highlights; the Microsoft Copilot usage report page confirms the third. Searched Learn three ways and found no product page for Copilot in Excel, so the related training module plus the honest note is right."
+    },
+    "p-copilot-in-onedrive": {
+      "verdict": "ok",
+      "reason": "Application card describes Copilot in OneDrive exactly as summarized; the usage-based billing page lists 'Advanced work in OneDrive (Copilot license required)'; permission scoping comes from the overview and card. No OneDrive-specific Learn page found."
+    },
+    "p-azure-content-understanding": {
+      "verdict": "fix",
+      "reason": "Summary and highlights match the overview (schema output, confidence scores and grounding, prebuilt analyzers, bring your own Foundry model deployments, Foundry resource). The note gave API version numbers and GA and preview labels: not essential, volatile, and it duplicates status, so it was removed.",
+      "fixes": {
+        "note": ""
+      }
+    },
+    "f-windows-and-copilot-pcs": {
+      "verdict": "fix",
+      "reason": "Summary and highlights are supported by the 25H2 article (Copilot+ section, 40 TOPS NPU, policies, Recall disabled and removed by default on managed devices). Local Click to Do analysis is only stated on its Manage page, so Manage Click to Do and Manage Recall were added as also links.",
+      "fixes": {
+        "also": [
+          {
+            "label": "Manage Click to Do for Windows clients",
+            "url": "https://learn.microsoft.com/en-us/windows/client-management/manage-click-to-do"
+          },
+          {
+            "label": "Manage Recall for Windows clients",
+            "url": "https://learn.microsoft.com/en-us/windows/client-management/manage-recall"
+          },
+          {
+            "label": "What's new in Windows 11, version 26H2 for IT pros",
+            "url": "https://learn.microsoft.com/en-us/windows/whats-new/whats-new-windows-11-version-26h2"
+          }
+        ]
+      }
+    },
+    "f-identity-and-admin-controls": {
+      "verdict": "fix",
+      "reason": "All claims check out (Entra Agent ID audit logging, admin center settings, MCP server natural language, execution containers limiting files, network and UI). The MCP server and execution container claims rested on unlinked pages, so both were added and the note updated.",
+      "fixes": {
+        "also": [
+          {
+            "label": "Microsoft Entra Agent ID documentation",
+            "url": "https://learn.microsoft.com/en-us/entra/agent-id/"
+          },
+          {
+            "label": "Overview of Microsoft MCP Server for IT Admins",
+            "url": "https://learn.microsoft.com/en-us/graph/mcp-server/overview"
+          },
+          {
+            "label": "Microsoft Execution Containers overview",
+            "url": "https://learn.microsoft.com/en-us/windows/apps/develop/mxc/"
+          }
+        ],
+        "note": "Copilot controls overview frames admin controls for Copilot and agents; the other links cover agent identity, the MCP server and execution containers."
+      }
+    },
+    "p-agent-mode-in-word-excel-and-powerpoint": {
+      "verdict": "ok",
+      "reason": "Release notes confirm each claim (Excel Edit with Copilot, formerly Agent Mode; PowerPoint Work IQ and Teams references; Python; federated connectors; multiple asset libraries). No Word coverage or better Learn page found, so related and low confidence fit."
+    },
+    "p-insights-agent": {
+      "verdict": "ok",
+      "reason": "Overview and quickstart confirm the summary and all highlights. The quickstart tells users to pick 'Insights Agent' in the agent picker, which supports the researcher's open identity question. The page does not mention Frontier; nothing contradicts the chart."
+    },
+    "f-microsoft-iq": {
+      "verdict": "ok",
+      "reason": "The Microsoft IQ documentation home states the summary almost verbatim and lists Work IQ, Fabric IQ, Foundry IQ and Web IQ as the highlights say. Two searches found no standalone overview, so the hub label is honest."
+    },
+    "p-customer-managed-keys-for-copilot-studio": {
+      "verdict": "ok",
+      "reason": "Page confirms every claim: rotate or swap keys, revoking access, Managed Environments only, the four covered data types, the Microsoft Copilot exclusion, the test-environment advice and the 48-hour first activation."
+    },
+    "p-other-dynamics-365-sales-agents": {
+      "verdict": "fix",
+      "reason": "Sales Close Agent page says new instances stop September 30, 2026 and existing ones are removed October 30, 2026 (before the chart date), so it should not be listed, though the overview still does. Summary, note and flag updated; the other highlights match their pages.",
+      "fixes": {
+        "summary": "Additional AI agents in Dynamics 365 Sales that help sellers work opportunities and answer data questions. They include Sales Opportunity Agent, Sales Research Agent and Recommended Actions Agent, plus AI-powered data enrichment for sales records.",
+        "note": "Learn says Sales Close Agent can't be created from September 30, 2026 and existing instances are removed October 30, 2026; use Sales Development agent.",
+        "flag": "Sales Close Agent was dropped from the summary because Learn says existing instances are removed October 30, 2026, although the AI agents overview still lists it. Confirm which agents the chart means by 'Other'."
+      }
+    },
+    "p-dynamics-365-activate": {
+      "verdict": "ok",
+      "reason": "Overview and Salesforce migration pages confirm the unified AI-assisted experience, the assessment scope, discovery through reconciliation, flows and Apex analyzed but not converted, and English only. Learn documents no ERP variant."
+    },
+    "p-compliance-manager-ai-regulation-assessments": {
+      "verdict": "ok",
+      "reason": "The Assessments for AI regulations section confirms the four premium templates, Premium AI templates placement, counting toward premium licenses, the Foundry evaluation sync and the automatic Copilot baseline. No dedicated page exists (searched), so related is honest."
+    },
+    "f-microsoft-copilot-studio": {
+      "verdict": "ok",
+      "reason": "Hub, overview and harness pages confirm the low-code studio description, harness choice, channels (Teams, Microsoft Copilot, websites, mobile apps) and admin inventory with role-based access and cost management. Hub label is honest."
+    },
+    "p-power-bi-data-apps": {
+      "verdict": "ok",
+      "reason": "Power BI Desktop for Apps overview confirms every claim. No page titled Power BI data apps exists (searched Learn, Fabric and Power BI hubs); the note says this is the closest coverage, so related is honest."
+    },
+    "f-web-iq": {
+      "verdict": "ok",
+      "reason": "Web IQ hub and overview confirm the AI-native APIs, ranked citation-ready context and the content types; the Microsoft IQ hub confirms it sits with Work IQ, Fabric IQ and Foundry IQ; the hub lists the documentation topics named in the second highlight. Hub label is honest."
+    },
+    "f-extend-microsoft-365-copilot": {
+      "verdict": "ok",
+      "reason": "Ways to extend Microsoft 365 Copilot, the plugin overview and the Copilot-powered apps page confirm all three highlights (plugin bundles, central admin control with discovery where people work, apps using APIs without becoming plugins). Dedicated label is fair."
+    },
+    "f-github-copilot": {
+      "verdict": "fix",
+      "reason": "Summary and highlights match About GitHub Copilot. The surfaces list (IDEs, command line, desktop app, GitHub.com, GitHub Mobile) is on the Copilot surfaces page, which was not linked, so it was added. The Learn module covers only part of that list.",
+      "fixes": {
+        "also": [
+          {
+            "label": "About GitHub Copilot (GitHub Docs)",
+            "url": "https://docs.github.com/en/copilot/get-started/about-github-copilot"
+          },
+          {
+            "label": "GitHub Copilot surfaces (GitHub Docs)",
+            "url": "https://docs.github.com/en/copilot/concepts/copilot-surfaces"
+          },
+          {
+            "label": "Get started with GitHub Copilot in Visual Studio",
+            "url": "https://learn.microsoft.com/en-us/visualstudio/ide/visual-studio-github-copilot-get-started?view=visualstudio"
+          }
+        ]
+      }
+    },
+    "p-github-copilot-cli": {
+      "verdict": "ok",
+      "reason": "GitHub Docs confirms every claim (modes, plan mode, operating systems, organization policy). The Work IQ quickstart is the only Learn page centered on Copilot CLI, and the note says it is an integration page."
+    },
+    "p-github-copilot-governance": {
+      "verdict": "ok",
+      "reason": "GitHub Docs governance controls page confirms seats, network settings, policies per client, model settings, managed-settings.json, rulesets and audit logs against configuration drift. The Visual Studio admin article is honestly labeled related."
+    },
+    "f-security-copilot-and-microsoft-perception": {
+      "verdict": "ok",
+      "reason": "Security Copilot hub, Perception documentation and get-started page, and the Defender agents article confirm both product descriptions, red, blue and green team agents, agents surfaced in the Defender portal, and Perception using the Security Copilot workspace geography where supported. Hub label is honest."
+    },
+    "p-dynamic-agent-risk": {
+      "verdict": "fix",
+      "reason": "Summary and first two highlights match the Agent 365 risky agents article; the license prerequisite is on the Agent Registry page, so it was added in place of the Defender posture link (two also links max). No Learn page uses the label Dynamic Agent Risk, so low confidence stays.",
+      "fixes": {
+        "also": [
+          {
+            "label": "Agent Registry in Microsoft 365 admin center",
+            "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/agent-registry-overview"
+          },
+          {
+            "label": "ID Protection for agents (Microsoft Entra)",
+            "url": "https://learn.microsoft.com/en-us/entra/id-protection/concept-risky-agents"
+          }
+        ]
+      }
+    },
+    "p-defender-for-cloud-ai-threat-protection": {
+      "verdict": "ok",
+      "reason": "Overview confirms real-time detection, Prompt Shields, threat intelligence alerts, Defender XDR integration, supported models and text tokens only; the onboarding page confirms redacted prompt evidence and the Defender for AI services naming."
+    }
+  }
+}

@@ -1,0 +1,650 @@
+{
+  "batch": "batch-09",
+  "items": {
+    "f-power-platform": {
+      "summary": "Low-code platform for building apps, automations and websites that can share business data stored in Microsoft Dataverse. The Dataverse MCP server lets AI clients reach that same data, and admins manage environments, security and governance in the Power Platform admin center.",
+      "highlights": [
+        "Extend solutions with AI Builder, connectors, Copilot, Dataverse and the Power Fx language.",
+        "Guidance covers adoption, governance, the Center of Excellence Starter Kit and application lifecycle management.",
+        "Licensing includes user licenses, capacity-based licenses and consumption-based meters."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/power-platform/",
+        "title": "Official Microsoft Power Platform documentation - Power Platform",
+        "match": "hub"
+      },
+      "also": [
+        {
+          "label": "Licensing overview for Microsoft Power Platform",
+          "url": "https://learn.microsoft.com/en-us/power-platform/admin/pricing-billing-skus"
+        },
+        {
+          "label": "Connect to Dataverse with Model Context Protocol",
+          "url": "https://learn.microsoft.com/en-us/power-apps/maker/data-platform/data-platform-mcp"
+        }
+      ],
+      "note": "",
+      "flag": "No single what-is page exists for the family; linked the Power Platform documentation hub.",
+      "confidence": "medium"
+    },
+    "p-power-apps": {
+      "summary": "Rapid development environment for custom business apps that connect to Microsoft Dataverse or sources such as SharePoint, Microsoft 365, Dynamics 365 and SQL Server. Makers can build without writing code, and the apps run in a browser or on phones and tablets.",
+      "highlights": [
+        "Build canvas apps or model-driven apps, or describe an app to Copilot in natural language.",
+        "Plans in Power Apps generates Dataverse tables, apps, flows, sites and agents from a business scenario.",
+        "Admins create and manage environments in the Power Platform admin center."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/power-apps/powerapps-overview",
+        "title": "What is Power Apps? - Power Apps",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Start building apps in Power Apps",
+          "url": "https://learn.microsoft.com/en-us/power-apps/maker/"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-power-automate": {
+      "summary": "Automation service for building workflows between apps and services to sync files, send notifications and collect data, with little or no coding. It handles simple tasks and complex multi-app processes, and Copilot can help create flows from natural-language descriptions.",
+      "highlights": [
+        "Cloud flows start automatically, instantly or on a schedule.",
+        "Desktop flows automate repetitive web and desktop tasks, including legacy applications, through robotic process automation.",
+        "Admins manage environments and data loss prevention policies through the Power Platform admin center."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/power-automate/flow-types",
+        "title": "What is Power Automate? - Power Automate",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Copilot in Power Automate",
+          "url": "https://learn.microsoft.com/en-us/power-automate/copilot-overview"
+        },
+        {
+          "label": "Introduction to desktop flows",
+          "url": "https://learn.microsoft.com/en-us/power-automate/desktop-flows/introduction"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-power-pages": {
+      "summary": "Software as a service platform where low-code makers and professional developers create, host and administer external-facing business websites. Sites use the same Microsoft Dataverse data as other Power Platform components, and visitors can sign in with many identities or browse anonymously.",
+      "highlights": [
+        "Customizable templates and a visual design studio help makers build and publish sites quickly.",
+        "Copilot can generate pages, themes, forms and text, and agents can be added to sites.",
+        "Admins configure sites in the Power Platform admin center, including restarts, diagnostic logs and security."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/power-pages/introduction",
+        "title": "What is Power Pages?",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Copilot and AI features in Power Pages",
+          "url": "https://learn.microsoft.com/en-us/power-pages/copilot-ai"
+        },
+        {
+          "label": "Use the Power Pages admin center",
+          "url": "https://learn.microsoft.com/en-us/power-pages/admin/admin-overview"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-dataverse-mcp-server": {
+      "summary": "Microsoft Dataverse acts as a Model Context Protocol (MCP) server, giving clients such as Copilot Studio agents, GitHub Copilot and Claude access to tables and records. Admins enable the server and its allowed clients for each Power Platform environment.",
+      "highlights": [
+        "Tools search data, run SQL SELECT queries, change records and tables, transfer files and call Custom APIs.",
+        "Copilot Studio is enabled by default; admins must enable other clients, such as GitHub Copilot and Claude.",
+        "Advanced connector policies need a Managed Environment, and settings access needs the Power Platform administrator role."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/power-apps/maker/data-platform/data-platform-mcp",
+        "title": "Connect to Dataverse with model context protocol (MCP) - Power Apps",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Configure the Dataverse MCP server for an environment",
+          "url": "https://learn.microsoft.com/en-us/power-apps/maker/data-platform/data-platform-mcp-disable"
+        }
+      ],
+      "note": "Several tools were removed or renamed; review any MCP client allow or deny lists that reference tool names.",
+      "flag": "",
+      "confidence": "high"
+    },
+    "f-fabric-iq": {
+      "summary": "Set of related capabilities in Microsoft IQ that give people and AI agents live business context. Members cover ontology, graph, data agents and ways to use Power BI data in Microsoft Copilot, agents and MCP clients.",
+      "highlights": [
+        "Delivers three layers of context: unified data in OneLake, business intelligence and operational intelligence.",
+        "Works alongside Work IQ, Foundry IQ and Web IQ within Microsoft IQ.",
+        "Entry points cover ontology, Power BI semantic models, planning, graph, data agents and operations agents."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/fabric/iq/get-started-with-fabric-iq",
+        "title": "Get Started with Fabric IQ - Microsoft Fabric",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "What is Fabric IQ?",
+          "url": "https://learn.microsoft.com/en-us/fabric/iq/overview"
+        }
+      ],
+      "note": "",
+      "flag": "Get started article calls the IQ workload preview and the Fabric IQ docs hub still reads preview, while the chart shows Fabric IQ as generally available.",
+      "confidence": "high"
+    },
+    "p-fabric-iq": {
+      "summary": "Workload in Microsoft Fabric that provides context on business entities and data, so people and AI agents can reason in business terms such as Customer, Shipment and Asset. It builds on OneLake data, Power BI semantic models and ontologies.",
+      "highlights": [
+        "Ontologies can be generated from Power BI semantic models so terminology and KPIs stay consistent.",
+        "OneLake is the foundation, unifying data across clouds and on-premises into one governed source.",
+        "Agents can monitor live data, detect anomalies and take governed action using shared ontology context."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/fabric/iq/overview",
+        "title": "What is Fabric IQ? - Microsoft Fabric",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Get started with Fabric IQ",
+          "url": "https://learn.microsoft.com/en-us/fabric/iq/get-started-with-fabric-iq"
+        }
+      ],
+      "note": "",
+      "flag": "Get started article calls the IQ workload preview while the chart shows Generally available; the overview marks only ontology and semantic views as preview.",
+      "confidence": "high"
+    },
+    "p-fabric-data-agents": {
+      "summary": "Lets teams build conversational Q&A over organizational data in OneLake by using generative AI. People ask plain-English questions and get answers from lakehouses, warehouses, semantic models, KQL databases or ontologies, without writing queries.",
+      "highlights": [
+        "Requires a paid F2 or higher Fabric capacity, or Power BI Premium P1 or higher with Fabric enabled.",
+        "Runs read-only, uses the asker's credentials and respects Microsoft Purview data loss prevention and access policies.",
+        "Makers add instructions and examples to tune answers, and agents can be published to Microsoft Copilot."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/fabric/data-science/concept-data-agent",
+        "title": "Fabric data agent creation - Microsoft Fabric",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Create a Fabric data agent",
+          "url": "https://learn.microsoft.com/en-us/fabric/data-science/how-to-create-data-agent"
+        },
+        {
+          "label": "Consume a data agent from Microsoft Copilot",
+          "url": "https://learn.microsoft.com/en-us/fabric/data-science/data-agent-microsoft-365-copilot"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-fabric-iq-ontology": {
+      "summary": "Item in Fabric IQ that models the business as shared, machine-understandable concepts such as customers, products, assets and orders, with their properties, relationships, rules and metrics. Definitions bind to enterprise data so people, apps and AI agents use the same vocabulary.",
+      "highlights": [
+        "Generate it from Power BI semantic models to carry over calculated columns and DAX measures as metrics.",
+        "Binds to lakehouses, eventhouses, warehouses, SQL databases and semantic models while data stays in the source.",
+        "A built-in ontology agent generates definitions and bindings and proposes changes for review."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/fabric/iq/ontology/overview",
+        "title": "What Is Ontology (Preview)? - Microsoft Fabric",
+        "match": "dedicated"
+      },
+      "note": "The old ontology experience retires on January 31, 2027; the Learn page explains how to migrate to the new experience.",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-graph-in-microsoft-fabric": {
+      "summary": "Scalable graph capability in Fabric for modeling, visualizing and analyzing relationships in data. It builds a labeled property graph over structured data in OneLake, with no ETL or data replication, and queries it with the GQL standard or natural language.",
+      "highlights": [
+        "Supports GQL (ISO/IEC 39075) and natural-language-to-GQL, plus built-in graph analytics algorithms.",
+        "Uses existing Fabric capacity units, with no separate graph license or SKU to buy.",
+        "Business users explore relationships visually or in natural language, while data engineers model graphs with low-code tools."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/fabric/graph/overview",
+        "title": "What is graph in Microsoft Fabric? - Microsoft Fabric",
+        "match": "dedicated"
+      },
+      "note": "",
+      "flag": "Chart status is Available; the Fabric IQ overview labels the graph link preview, and the graph page marks only graph-powered AI reasoning with data agents as preview.",
+      "confidence": "high"
+    },
+    "p-fabric-iq-mcp-and-fabric-iq-in-microsoft-copilot": {
+      "summary": "Brings Power BI reports and semantic models into Microsoft Copilot experiences and, through a remote Model Context Protocol (MCP) server, into agents and other MCP-compatible clients. Answers use the signed-in user's existing permissions, including row-level and object-level security.",
+      "highlights": [
+        "The MCP server is read-only, with tools to find content, inspect metadata and run DAX queries.",
+        "In Copilot Chat, users ask data questions in natural language alongside their files, emails and chats.",
+        "MCP clients must support Streamable HTTP and OAuth 2.0 sign-in with Microsoft Entra ID."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/fabric/iq/connectors/overview",
+        "title": "Fabric IQ integrations overview - Microsoft Fabric",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Get started with the Fabric IQ MCP server",
+          "url": "https://learn.microsoft.com/en-us/fabric/iq/connectors/fabric-iq-mcp"
+        },
+        {
+          "label": "Fabric IQ in Microsoft 365 Copilot Chat",
+          "url": "https://learn.microsoft.com/en-us/fabric/iq/connectors/microsoft-365-copilot-overview"
+        }
+      ],
+      "note": "",
+      "flag": "Bundled item: the integrations overview covers both the MCP server and the Microsoft Copilot integrations; the dedicated pages are in also.",
+      "confidence": "high"
+    },
+    "p-fabric-iq-connectors-for-chatgpt-and-claude": {
+      "summary": "External AI clients such as ChatGPT and Claude can reach Fabric IQ data through Model Context Protocol (MCP) connections. They sign in with Microsoft Entra ID, and the signed-in user's Fabric permissions still decide which Power BI content they can query.",
+      "highlights": [
+        "Clients without a preregistered Microsoft Entra app need your own single-tenant app registration.",
+        "Sign-in uses delegated Item.Read.All and Item.Execute.All permissions from the Power BI Service API."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/fabric/iq/connectors/fabric-iq-mcp",
+        "title": "Get started with the Fabric IQ MCP server - Microsoft Fabric",
+        "match": "related"
+      },
+      "also": [
+        {
+          "label": "Register Power BI MCP servers for MCP clients",
+          "url": "https://learn.microsoft.com/en-us/power-bi/developer/mcp/remote-mcp-server-external-clients"
+        },
+        {
+          "label": "Fabric IQ integrations overview",
+          "url": "https://learn.microsoft.com/en-us/fabric/iq/connectors/overview"
+        }
+      ],
+      "note": "Closest Learn page. It doesn't name ChatGPT or Claude; the linked Power BI MCP page covers registering them for Power BI MCP servers.",
+      "flag": "No Learn page names the Fabric IQ connectors for ChatGPT and Claude. Claude Desktop and ChatGPT appear only on the Power BI MCP registration page, which covers the hosted Power BI MCP servers (labeled preview). Learn labels the Fabric IQ MCP server generally available while the chart says Preview.",
+      "confidence": "low"
+    },
+    "f-web-iq": {
+      "summary": "Microsoft IQ capability that gives AI systems and agents fresh, real-world intelligence from across the web. Its AI-native APIs return ranked, citation-ready context from web pages, news, images, videos and places.",
+      "highlights": [
+        "Sits alongside Work IQ, Fabric IQ and Foundry IQ in Microsoft IQ.",
+        "Documentation covers a quickstart, authentication, Azure deployment, SDKs, MCP server integration and pricing."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/web-iq/",
+        "title": "Microsoft Web IQ documentation",
+        "match": "hub"
+      },
+      "also": [
+        {
+          "label": "Microsoft IQ documentation",
+          "url": "https://learn.microsoft.com/en-us/microsoft-iq/"
+        }
+      ],
+      "note": "",
+      "flag": "Family has a single member; linked the Web IQ documentation hub here and the overview article on the product.",
+      "confidence": "high"
+    },
+    "p-web-iq": {
+      "summary": "Suite of AI-native APIs that give applications and agents access to fresh, real-world intelligence from web pages, news, images, videos and places. Results are ranked, citation-ready context designed for direct use in a large language model's context window.",
+      "highlights": [
+        "Queries go through REST, an MCP server with JSON-RPC 2.0, or an SDK.",
+        "Requires a paid Azure subscription; Azure credits don't work for Web IQ.",
+        "Authenticate with an API key or a Microsoft Entra ID access token."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/web-iq/overview",
+        "title": "Microsoft Web IQ overview",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Use the Microsoft Web IQ MCP server",
+          "url": "https://learn.microsoft.com/en-us/web-iq/integrations/mcp"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "f-microsoft-365-copilot-data-controls": {
+      "summary": "Controls and commitments that govern how Microsoft 365 Copilot handles organizational data: enterprise data protection, data residency, web search settings, memory and personalization, agent management and a deployment blueprint for a secure, governed foundation.",
+      "highlights": [
+        "Copilot respects existing permissions, inherits sensitivity labels, applies retention policies and supports audit of interactions.",
+        "Prompts, responses and data accessed through Microsoft Graph aren't used to train foundation models."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/copilot/plan/microsoft-365-copilot-privacy",
+        "title": "Data, Privacy, and Security for Microsoft Copilot",
+        "match": "related"
+      },
+      "also": [
+        {
+          "label": "Security for Microsoft Copilot",
+          "url": "https://learn.microsoft.com/en-us/copilot/plan/security-microsoft-copilot"
+        },
+        {
+          "label": "Data protection and auditing for Microsoft Copilot",
+          "url": "https://learn.microsoft.com/en-us/copilot/plan/architecture-data-protection-auditing"
+        },
+        {
+          "label": "Copilot controls overview",
+          "url": "https://learn.microsoft.com/en-us/copilot/implement/copilot-controls-overview"
+        }
+      ],
+      "note": "Learn refers to Microsoft Copilot and Copilot Chat; no single article covers every control, so the linked page covers data use, protection and residency.",
+      "flag": "No single page covers the family. The privacy article stays as the overview but is relabeled related. Added Security for Microsoft Copilot and Data protection and auditing to back enterprise data protection, residency, the deployment blueprint, labels, retention and audit. Memory and web search controls have their own Learn pages that are not linked.",
+      "confidence": "medium"
+    },
+    "p-agent-registry-and-agent-management-in-the-microsoft-365-admin-center": {
+      "summary": "Centralized inventory in the Microsoft 365 admin center of the agents available to an organization, used to monitor, manage and govern them. Admins can review agent requests, enable, assign, block or remove agents, and find agents that have lost their owners.",
+      "highlights": [
+        "Lists four agent types: Microsoft, external partner-built, published by your organization and shared by creator.",
+        "Open it in the Microsoft 365 admin center under Agents, then All agents, then Registry.",
+        "Risk signals from Defender, Entra and Purview appear in one view with an E7 or A365 license."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/agent-registry-overview",
+        "title": "Agent Registry in Microsoft 365 admin center",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Manage agents in the Microsoft 365 admin center",
+          "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/manage-copilot-agents-integrated-apps"
+        },
+        {
+          "label": "Microsoft Agent 365 overview",
+          "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/overview"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-copilot-memory-and-personalization-controls": {
+      "summary": "Settings that govern Copilot memory, which keeps saved memories, details inferred from chat history and custom instructions to personalize responses. Admins use the Enhanced personalization control to turn memory off for the tenant or for end users.",
+      "highlights": [
+        "Memories are stored in a hidden folder in the user's Exchange mailbox and follow its security policies.",
+        "Purview retention policies and labels don't apply to Copilot memory, and no admin control enforces memory-specific retention.",
+        "Admins can search, export and delete users' memory data with eDiscovery and Microsoft Graph Explorer."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/copilot/manage/copilot-personalization-memory",
+        "title": "Manage Copilot personalization and memory",
+        "match": "dedicated"
+      },
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-data-residency-for-microsoft-365-copilot": {
+      "summary": "Data residency commitments that determine where Microsoft 365 Copilot stores content of interactions, meaning prompts and responses, at rest. Commitments come through Product Terms, the Advanced Data Residency add-on or the Multi-Geo add-on, depending on the tenant.",
+      "highlights": [
+        "Product Terms commitments apply to tenants with a sign-up country or region on the supported list.",
+        "Multi-Geo uses each user's Preferred Data Location to choose where content of interactions is stored.",
+        "Advanced Data Residency requires a valid subscription for all users in the tenant."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-365/enterprise/m365-dr-service-copilot-offerings?view=o365-worldwide",
+        "title": "Data Residency for Microsoft 365 Copilot Offerings - Microsoft 365 Enterprise",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Data Residency for Microsoft 365 Copilot and Copilot Chat",
+          "url": "https://learn.microsoft.com/en-us/microsoft-365/enterprise/m365-dr-service-copilot?view=o365-worldwide"
+        },
+        {
+          "label": "Data, Privacy, and Security for Microsoft Copilot",
+          "url": "https://learn.microsoft.com/en-us/copilot/plan/microsoft-365-copilot-privacy"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-enterprise-data-protection-edp": {
+      "summary": "Controls and commitments under the Data Protection Addendum and Product Terms that apply to customer data in Microsoft Copilot and Copilot Chat, with Microsoft acting as data processor. They cover prompts and responses, and apply your existing permissions and policies.",
+      "highlights": [
+        "Data is protected with encryption at rest and in transit, plus data isolation between tenants.",
+        "Prompts, responses and Microsoft Graph data aren't used to train foundation models.",
+        "Web search queries to Bing have user and tenant identifiers removed and follow separate data-handling practices."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/copilot/plan/enterprise-data-protection",
+        "title": "Enterprise data protection in Microsoft Copilot and Microsoft Copilot Chat",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Data, Privacy, and Security for Microsoft Copilot",
+          "url": "https://learn.microsoft.com/en-us/copilot/plan/microsoft-365-copilot-privacy"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-secure-and-governed-data-foundation-for-microsoft-copilot": {
+      "summary": "Deployment blueprint that outlines the steps for establishing a secure, governed foundation for Microsoft Copilot. It is organized into three pillars (remediate oversharing, set up guardrails, meet regulations) and draws on Microsoft Purview and SharePoint Advanced Management.",
+      "highlights": [
+        "Provided as a downloadable PowerPoint deck and PDF.",
+        "Recommended actions identify high-risk sites and files, apply interim access restrictions and enforce guardrails continuously.",
+        "SharePoint Advanced Management is included with a Microsoft Copilot license."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/copilot/plan/secure-govern-copilot-foundational-deployment-guidance",
+        "title": "Secure & Governed Data Foundation for Microsoft Copilot - Foundational Deployment Guidance",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "SharePoint Advanced Management overview",
+          "url": "https://learn.microsoft.com/en-us/sharepoint/advanced-management"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-web-search-controls-for-copilot": {
+      "summary": "Controls that decide whether Microsoft Copilot and Copilot Chat can reference web content to ground responses in the latest information from the Bing search service. IT admins set a tenant policy, and users get a Web content toggle.",
+      "highlights": [
+        "The Allow web search in Copilot policy in Cloud Policy service can target users or groups.",
+        "Generated queries are a few words long and exclude entire files and Microsoft Entra identifying details.",
+        "Users can turn off the Web content toggle; admins who disable web search lock it off."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/copilot/plan/manage-public-web-access",
+        "title": "Data, privacy, and security for web search in Microsoft Copilot and Microsoft Copilot Chat",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Enterprise data protection in Microsoft Copilot",
+          "url": "https://learn.microsoft.com/en-us/copilot/plan/enterprise-data-protection"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "f-sharepoint-advanced-management": {
+      "summary": "Governance controls for SharePoint and OneDrive that help administrators manage content sprawl, manage the content lifecycle and prevent oversharing, mainly from the SharePoint admin center. Members here cover reports, access restrictions, reviews and lifecycle policies that prepare content for Copilot.",
+      "highlights": [
+        "Access requires at least one assigned Microsoft Copilot license, the Plan 1 add-on or Microsoft 365 E7.",
+        "Administrators primarily manage it in the SharePoint admin center.",
+        "A SharePoint Advanced Management Administrator role adds governance capabilities beyond the SharePoint Administrator role."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/sharepoint/advanced-management",
+        "title": "SharePoint Advanced Management overview - SharePoint in Microsoft 365",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Prerequisites for SharePoint Advanced Management",
+          "url": "https://learn.microsoft.com/en-us/sharepoint/sharepoint-advanced-management-prerequisites"
+        },
+        {
+          "label": "Get ready for Microsoft Copilot with SharePoint Advanced Management",
+          "url": "https://learn.microsoft.com/en-us/sharepoint/get-ready-copilot-sharepoint-advanced-management"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-data-access-governance-dag-reports-including-the-oversharing-baseline-report": {
+      "summary": "Reports in the SharePoint admin center that help administrators find SharePoint and OneDrive sites with potentially overshared or sensitive content. Snapshot reports, including the site permissions baseline, show current exposure, while activity reports track sharing from the last 28 days.",
+      "highlights": [
+        "Snapshot reports cover site permissions, permissions for users or groups, and sensitivity labels on files.",
+        "Activity reports cover sharing links and content shared with Everyone except external users.",
+        "Guidance is to run snapshot reports quarterly and activity reports monthly."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/sharepoint/data-access-governance-reports",
+        "title": "Data access governance reports for SharePoint sites - SharePoint in Microsoft 365",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Initiate site access reviews for data access governance reports",
+          "url": "https://learn.microsoft.com/en-us/sharepoint/site-access-review"
+        },
+        {
+          "label": "Get ready for Microsoft Copilot with SharePoint Advanced Management",
+          "url": "https://learn.microsoft.com/en-us/sharepoint/get-ready-copilot-sharepoint-advanced-management"
+        }
+      ],
+      "note": "",
+      "flag": "Learn uses site permissions baseline report in the Get ready article and oversharing baseline report using permissions in the site access review article; no standalone oversharing baseline page found.",
+      "confidence": "high"
+    },
+    "p-restricted-access-control": {
+      "summary": "Restricts access to a SharePoint or OneDrive site to members of designated Microsoft 365 groups or Microsoft Entra security groups. Users outside the group can't open the site or its content, even with earlier permissions or a link, and Copilot and search honor the policy.",
+      "highlights": [
+        "A site can have up to 10 control groups.",
+        "Administrators enable it for the organization and can delegate management to site admins.",
+        "Adding someone to the control group doesn't grant site permissions by itself."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/sharepoint/restricted-access-control",
+        "title": "Restrict SharePoint site access with Microsoft 365 groups and Microsoft Entra security groups - SharePoint in Microsoft 365",
+        "match": "dedicated"
+      },
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-restricted-content-discovery-and-oversharing-controls": {
+      "summary": "Site-level setting that limits discovery of content from chosen SharePoint sites in organization-wide search and Microsoft Copilot while permissions are reviewed. It is a temporary control that complements the wider set of SharePoint Advanced Management oversharing controls.",
+      "highlights": [
+        "It doesn't change permissions: people with existing access can still open the content directly.",
+        "Restricted sites also lose AI entry points such as the Copilot button and Create pages with AI.",
+        "It applies only to SharePoint sites, not OneDrive, and requires a Microsoft Copilot license."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/sharepoint/restricted-content-discovery",
+        "title": "Restrict discovery of SharePoint sites and content - SharePoint in Microsoft 365",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Get ready for Microsoft Copilot with SharePoint Advanced Management",
+          "url": "https://learn.microsoft.com/en-us/sharepoint/get-ready-copilot-sharepoint-advanced-management"
+        },
+        {
+          "label": "Copilot controls security and governance",
+          "url": "https://learn.microsoft.com/en-us/copilot/implement/copilot-controls-security-governance"
+        }
+      ],
+      "note": "Combined box: the main page covers Restricted Content Discovery; the linked pages cover the wider oversharing controls.",
+      "flag": "Bundled item; no single Learn page covers Restricted Content Discovery plus all oversharing controls.",
+      "confidence": "medium"
+    },
+    "p-restricted-sharepoint-search": {
+      "summary": "Temporary setting that lets SharePoint and Microsoft 365 administrators keep an allow list of sites that appear in organization-wide search and in Copilot chat and agentic responses while permissions are reviewed. It isn't a security boundary and doesn't change site permissions.",
+      "highlights": [
+        "The allow list holds up to 100 sites, and sites users frequently visit or can access still appear.",
+        "It is off by default, and the allow list starts empty.",
+        "Administrators are advised to disable it after validating permissions and governance controls."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/sharepoint/restricted-sharepoint-search",
+        "title": "Restricted SharePoint Search - SharePoint in Microsoft 365",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Restrict discovery of SharePoint sites and content",
+          "url": "https://learn.microsoft.com/en-us/sharepoint/restricted-content-discovery"
+        }
+      ],
+      "note": "Retiring: new enablement is blocked from July 31, 2026. Learn points to Restricted Content Discovery and other data controls instead.",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-site-access-reviews": {
+      "summary": "Feature in the SharePoint admin center that lets IT administrators delegate review of data access governance reports to the owners of overshared sites. Owners receive an email tailored to the issue and a page where they review and fix permissions.",
+      "highlights": [
+        "Reviews can start for up to 100 sites at once from a report; use PowerShell for more.",
+        "Supported reports are sharing links, Everyone except external users, and the oversharing baseline report.",
+        "Supports SharePoint sites only, not OneDrive accounts; track reviews on the My review requests tab."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/sharepoint/site-access-review",
+        "title": "Initiate site access reviews for Data access governance reports - SharePoint in Microsoft 365",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Data access governance reports for SharePoint sites",
+          "url": "https://learn.microsoft.com/en-us/sharepoint/data-access-governance-reports"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-site-lifecycle-management-content-management-assessment-and-microsoft-365-archive": {
+      "summary": "Tools that keep SharePoint content current and well governed for Copilot. Site lifecycle management policies automate ownership, inactivity and attestation checks, Content Management Assessment runs guided reports across sites, and Microsoft 365 Archive moves inactive sites to cost-effective storage.",
+      "highlights": [
+        "Lifecycle policies notify owners and take configured enforcement actions, but don't delete sites directly.",
+        "Content Management Assessment reports cover inactive sites, ownerless sites, broken inheritance and unrestricted sharing.",
+        "Archived sites keep content, permissions and metadata, and Copilot isn't trained on archived content."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/sharepoint/get-ready-copilot-sharepoint-advanced-management",
+        "title": "Get ready for Microsoft Copilot with SharePoint Advanced Management - SharePoint in Microsoft 365",
+        "match": "related"
+      },
+      "also": [
+        {
+          "label": "SharePoint site lifecycle management",
+          "url": "https://learn.microsoft.com/en-us/sharepoint/site-lifecycle-management"
+        },
+        {
+          "label": "Overview of Microsoft 365 Archive",
+          "url": "https://learn.microsoft.com/en-us/microsoft-365/archive/archive-overview?view=o365-worldwide"
+        }
+      ],
+      "note": "Closest single page: it walks through Content Management Assessment, site lifecycle management and Microsoft 365 Archive as Copilot readiness steps.",
+      "flag": "Bundled item; the Get ready article is the only page covering all three. Dedicated Content Management Assessment page: /sharepoint/content-management-assessment.",
+      "confidence": "medium"
+    }
+  }
+}

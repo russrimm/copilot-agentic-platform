@@ -1,0 +1,62 @@
+{
+  "items": {
+    "p-today": {
+      "verdict": "fix",
+      "reason": "Summary and first highlight match the Partner Center Ignite recap, still the only Learn page describing Today after more searches. Second highlight named Frontier enrollment (implies status) and applied the general Frontier license rule to Today, which the Frontier page never mentions; replaced with a point from the recap.",
+      "fixes": {
+        "highlights": [
+          "Proactively prepares next steps for the priorities it surfaces.",
+          "Part of the new Microsoft Copilot, which brings Chat, Cowork, Code and Autopilot into one home."
+        ],
+        "flag": "Re-checked with Learn search and Learn MCP search: no dedicated Today page; the Partner Center Ignite recap is still the only Learn page that describes it. The Frontier admin page does not mention Today, so the Frontier enrollment and license highlight was removed from user text."
+      }
+    },
+    "p-copilot-in-word": {
+      "verdict": "ok",
+      "reason": "Summary matches the Microsoft Copilot application card and the Word training module; Basic and Premium line matches What is Microsoft Copilot?; usage report line matches the Copilot usage report page. No product page for Copilot in Word exists on Learn, so the training module is the closest page."
+    },
+    "p-ai-video-creation-in-clipchamp-copilot-and-video-recap": {
+      "verdict": "ok",
+      "reason": "Meeting Recaps page supports video recap, the Copilot license and the 30-day limit; the usage-based billing page lists Clipchamp Copilot video creation. The Clipchamp docs on Learn do not cover Copilot video creation, so low confidence is honest."
+    },
+    "p-azure-document-intelligence": {
+      "verdict": "ok",
+      "reason": "Overview page supports the summary, Read and Layout models, the prebuilt list and the v2.1 and v3.0 retirement dates; the Content Understanding comparison page supports the third highlight."
+    },
+    "p-data-zone-deployments-and-data-residency-for-foundry-models": {
+      "verdict": "fix",
+      "reason": "Summary and highlights are supported by the deployment types page, but that page covers Data Zone only as one part of all deployment types, so dedicated overstated the match. Set match to related with a short note and medium confidence.",
+      "fixes": {
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "title": "Understanding deployment types in Microsoft Foundry Models - Microsoft Foundry",
+          "match": "related"
+        },
+        "note": "Covers Data Zone alongside global and geography-based deployment types, and data residency for all of them.",
+        "confidence": "medium"
+      }
+    },
+    "p-foundry-toolkit-for-vs-code": {
+      "verdict": "ok",
+      "reason": "Overview page matches the summary, all three highlights and the AI Toolkit rename note."
+    },
+    "f-cowork-code-autopilot-and-agentic-modes": {
+      "verdict": "fix",
+      "reason": "All claims are supported (Cowork, Code and Autopilot docs, Managed Runtime admin page, usage-based billing page). Only the maintainer flag changed, to record a status mismatch and a rename found on Learn.",
+      "fixes": {
+        "flag": "No page covers all six members together; the Copilot docs hub (Cowork, Code, Autopilot tiles) is the closest family-level page. Projects and Agent Mode are not on the hub. The hub labels Copilot Managed Runtime preview while the chart lists it as generally available. Learn release notes call Agent Mode in Excel 'Edit with Copilot in Excel (formerly Agent Mode)'; check the Agent Mode member item. Autopilot has its own docs set under /copilot/autopilot/."
+      }
+    },
+    "p-employee-self-service": {
+      "verdict": "fix",
+      "reason": "Summary and first two highlights match the declarative agent overview. The third highlight dropped the fair usage limits the page attaches to license-included usage, so it now includes them.",
+      "fixes": {
+        "highlights": [
+          "Starter templates cover HR, IT, and a Hub agent that unifies several agents in one experience.",
+          "Knowledge comes from SharePoint and ServiceNow; preconfigured scenarios cover Workday and ServiceNow HR and IT.",
+          "Usage is included with a Microsoft 365 Copilot license, within fair usage limits; otherwise Copilot Credits apply."
+        ]
+      }
+    }
+  }
+}

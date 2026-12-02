@@ -1,0 +1,629 @@
+{
+  "batch": "batch-03",
+  "items": {
+    "f-windows-and-copilot-pcs": {
+      "summary": "Windows 11 features that bring AI into everyday work. Click to Do, Recall, improved Windows search and the agent in Settings are unique to Copilot+ PCs, which have an NPU that performs more than 40 trillion operations per second. IT can manage them with policies.",
+      "highlights": [
+        "Click to Do, Recall and the Settings agent process content locally on the device.",
+        "Recall is disabled and removed by default on managed devices until IT allows it."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/windows/whats-new/whats-new-windows-11-version-25h2",
+        "title": "What's new in Windows 11, version 25H2 for IT pros",
+        "match": "related"
+      },
+      "also": [
+        {
+          "label": "Manage Click to Do for Windows clients",
+          "url": "https://learn.microsoft.com/en-us/windows/client-management/manage-click-to-do"
+        },
+        {
+          "label": "Manage Recall for Windows clients",
+          "url": "https://learn.microsoft.com/en-us/windows/client-management/manage-recall"
+        },
+        {
+          "label": "What's new in Windows 11, version 26H2 for IT pros",
+          "url": "https://learn.microsoft.com/en-us/windows/whats-new/whats-new-windows-11-version-26h2"
+        }
+      ],
+      "note": "The Windows 11 25H2 article lists the Copilot+ PC features together in one section.",
+      "flag": "No Learn hub for Copilot+ PCs found; used the Windows 11 25H2 what's new article, which has a section on features unique to Copilot+ PCs. AI actions in File Explorer and the Copilot app are not Copilot+ specific.",
+      "confidence": "medium"
+    },
+    "p-click-to-do": {
+      "summary": "On Copilot+ PCs, Click to Do analyzes what is on the screen and lets people choose text or an image to act on, such as summarizing text, searching the web, or removing an image background with Paint.",
+      "highlights": [
+        "Requires a Copilot+ PC or eligible Cloud PC with a 40 TOPS NPU.",
+        "Analysis stays local; content is shared only if a user completes an action like web search.",
+        "Admins can turn it off with the Disable Click to Do policy (CSP or Group Policy)."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/windows/client-management/manage-click-to-do",
+        "title": "Manage Click to Do for Windows clients",
+        "match": "dedicated"
+      },
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-recall": {
+      "summary": "Finds what people have seen on their PC when they describe it in natural language. Recall searches a timeline of screen snapshots that are saved and analyzed locally, and users must opt in before any snapshot is saved.",
+      "highlights": [
+        "Disabled and removed by default on managed devices; IT decides whether to allow it.",
+        "Needs a Secured-core Copilot+ PC, BitLocker or Device Encryption, and Windows Hello Enhanced Sign-in Security.",
+        "Snapshots stay on the device, and neither IT admins nor Microsoft can view them."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/windows/client-management/manage-recall",
+        "title": "Manage Recall for Windows clients",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Application card: Recall",
+          "url": "https://learn.microsoft.com/en-us/windows/ai/cards/recall-application-card"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-improved-windows-search": {
+      "summary": "On Copilot+ PCs, Windows search adds semantic indexing to traditional indexing, so searches also return items that are close to and related to the search terms.",
+      "highlights": [
+        "Continues to respect existing search policies, so current search settings keep applying.",
+        "The 26H2 article lists further Windows Search changes, such as result previews and app typo handling."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/windows/whats-new/whats-new-windows-11-version-25h2",
+        "title": "What's new in Windows 11, version 25H2 for IT pros",
+        "match": "related"
+      },
+      "also": [
+        {
+          "label": "What's new in Windows 11, version 26H2 for IT pros",
+          "url": "https://learn.microsoft.com/en-us/windows/whats-new/whats-new-windows-11-version-26h2"
+        },
+        {
+          "label": "Search Policy CSP",
+          "url": "https://learn.microsoft.com/en-us/windows/client-management/mdm/policy-csp-search"
+        }
+      ],
+      "note": "Described as improved Windows search in the 25H2 article's section on features unique to Copilot+ PCs.",
+      "flag": "No dedicated Learn page for Improved Windows Search; semantic indexing is described only in the 25H2 what's new article. The 26H2 article describes Windows Search improvements without mentioning Copilot+ PCs or semantic indexing.",
+      "confidence": "medium"
+    },
+    "p-agent-in-settings": {
+      "summary": "An on-device AI agent in Windows Settings that helps people find and change settings by using natural language. It can also recommend fixes for problems and, only when the user asks, change a setting, with an easy undo.",
+      "highlights": [
+        "Runs a lightweight local language model, Settings Mu; unclear queries fall back to standard search.",
+        "Requires a Copilot+ PC and supports ten languages, in all countries except China.",
+        "Admins can disable it with the Disable Settings Agent policy in Intune, CSP, or Group Policy."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/windows/configuration/settings/agent",
+        "title": "Configure the agent in Windows Settings",
+        "match": "dedicated"
+      },
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-ai-actions-in-file-explorer": {
+      "summary": "AI actions appear in the File Explorer context menu: right-click a file, or press Shift+F10, and select AI actions to edit images or summarize documents. The actions offered depend on the file type.",
+      "highlights": [
+        "Image files (.jpg, .jpeg, .png) offer Blur background, Erase objects, and Remove background.",
+        "The Summarize action in Copilot summarizes OneDrive and SharePoint files without opening them.",
+        "Microsoft 365 AI actions need an active Microsoft 365 subscription and a Copilot license."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/windows/whats-new/whats-new-windows-11-version-25h2",
+        "title": "What's new in Windows 11, version 25H2 for IT pros",
+        "match": "related"
+      },
+      "also": [
+        {
+          "label": "What's new in Windows 11, version 26H2 for IT pros",
+          "url": "https://learn.microsoft.com/en-us/windows/whats-new/whats-new-windows-11-version-26h2"
+        }
+      ],
+      "note": "Described under File Explorer improvements in the linked Windows 11 what's new article.",
+      "flag": "No dedicated Learn page for AI actions in File Explorer; described in the 25H2 and 26H2 what's new articles. Chart says Rolling out; Learn lists it among features no longer under temporary enterprise control.",
+      "confidence": "medium"
+    },
+    "p-microsoft-copilot-app-on-windows-work": {
+      "summary": "The Microsoft Copilot app on Windows supports work or school sign-in with Microsoft Entra ID, labeled Work in the app. Features depend on the Microsoft 365 licenses assigned to the user, and personal and work data stay separate.",
+      "highlights": [
+        "One app spans web, desktop, and mobile, with an account switcher for personal and work accounts.",
+        "Admins configure some work experiences in the Microsoft 365 admin center.",
+        "Deploy with Intune, Configuration Manager, or Group Policy; networks must allow Copilot endpoints."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/copilot/plan/copilot-app-overview",
+        "title": "Microsoft Copilot app",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Deploy the unified Microsoft Copilot application",
+          "url": "https://learn.microsoft.com/en-us/windows/client-management/deploy-unified-copilot-app"
+        }
+      ],
+      "note": "Formerly the Microsoft 365 Copilot app. Existing Microsoft Copilot and Microsoft 365 Copilot app installations update to this single unified app.",
+      "flag": "The deployment article says device unification could be deferred until Nov 30, 2026 and is enabled for all eligible devices from Dec 1, 2026. Removed from the note because it is date-sensitive.",
+      "confidence": "high"
+    },
+    "f-pro-code-sdks-and-frameworks": {
+      "summary": "Code-first SDKs, toolkits, and frameworks for developers who build agents and apps in languages such as TypeScript, C#, and Python. They cover Microsoft 365 and Teams channels, multi-agent workflows, Copilot-powered apps, and Visual Studio Code tooling for Foundry.",
+      "highlights": [
+        "Microsoft 365 Agents SDK publishes one agent to Teams, Microsoft Copilot, web, and other channels.",
+        "Microsoft Agent Framework builds single agents and graph-based multi-agent workflows.",
+        "Foundry Toolkit and Agents Toolkit support building, testing, and deploying from the editor."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/agents/",
+        "title": "Agents hub - Start here for agentic computing at Microsoft",
+        "match": "hub"
+      },
+      "also": [
+        {
+          "label": "Microsoft 365 developer documentation",
+          "url": "https://learn.microsoft.com/en-us/microsoft-365/developer/"
+        },
+        {
+          "label": "Agent Framework documentation",
+          "url": "https://learn.microsoft.com/en-us/agent-framework/"
+        },
+        {
+          "label": "Microsoft 365 Agents Toolkit overview",
+          "url": "https://learn.microsoft.com/en-us/previous-versions/microsoftteams/platform/toolkit/overview-agents-toolkit"
+        }
+      ],
+      "note": "Microsoft 365 Agents Toolkit is deprecated for Teams agent and app development; use Teams SDK and the Teams developer CLI for new Teams work.",
+      "flag": "No single Learn page covers all six members; the Agents hub (pro-code agents section) is the closest hub. Microsoft Copilot SDK 2.0 has no Learn page; the Copilot-powered apps wording comes from the GitHub Docs Copilot SDK pages. The Agents Toolkit overview lives under previous-versions and carries the deprecation notice used in the note.",
+      "confidence": "medium"
+    },
+    "p-microsoft-365-agents-toolkit": {
+      "summary": "A suite of tools for building enterprise-ready agents and apps that work across Microsoft 365 Copilot, Teams, Office, and the web. It provides project scaffolding, local testing, and deployment, with built-in support for the Microsoft 365 Agents SDK.",
+      "highlights": [
+        "Comes as a Visual Studio Code extension, a Visual Studio workload, and a command-line tool.",
+        "Agents Playground tests and debugs agents locally without a developer tenant or bot registration.",
+        "Evolved from Teams Toolkit; also works with Azure AI Foundry and TypeSpec for Copilot."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/previous-versions/microsoftteams/platform/toolkit/overview-agents-toolkit",
+        "title": "Microsoft 365 Agents Toolkit - Teams",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Create JavaScript agents in VS Code with the Agents Toolkit",
+          "url": "https://learn.microsoft.com/en-us/microsoft-365/agents-sdk/create-new-toolkit-project-vsc"
+        },
+        {
+          "label": "Microsoft Teams SDK overview",
+          "url": "https://learn.microsoft.com/en-us/microsoftteams/platform/teams-sdk-overview"
+        }
+      ],
+      "note": "Learn marks the toolkit deprecated for Teams agent and app development; new Teams work uses Teams SDK and the Teams developer CLI.",
+      "flag": "Learn overview sits under previous-versions and says the toolkit is deprecated for Teams agent and app development, while the chart says Generally available. No current, non-archived overview found. Current Learn guidance also recommends Work IQ Dev Tools first for pro-code declarative agent and plugin scenarios.",
+      "confidence": "medium"
+    },
+    "p-microsoft-365-agents-sdk": {
+      "summary": "A development framework for conversational agents, acting as the plumbing between a user's message in Teams, Microsoft Copilot, the web, or Slack and your agent logic. It handles channels, authentication, and conversation state, and it works with any AI service.",
+      "highlights": [
+        "Supports agents written in C#, JavaScript, or Python.",
+        "Normalizes each channel's messages into a common Activity format and routes them to your handlers.",
+        "It isn't a model, orchestrator, or no-code builder; your own logic decides what the agent says."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-365/agents-sdk/agents-sdk-overview",
+        "title": "What is the Microsoft 365 Agents SDK",
+        "match": "dedicated"
+      },
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-teams-sdk": {
+      "summary": "The developer toolkit for building conversational agents and other app experiences in Microsoft Teams, available for TypeScript, C#, and Python. One programming model covers bots, tabs, and message extensions, with authentication and Microsoft Graph integration built in.",
+      "highlights": [
+        "One of three Teams developer workflow components, alongside the developer CLI and Developer Portal.",
+        "Teams-native agent features include @mentions, reactions, threaded replies, citations, and feedback intake.",
+        "Handles request validation, user authentication, token management, and enterprise single sign-on."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoftteams/platform/teams-sdk-overview",
+        "title": "Microsoft Teams SDK overview - Teams",
+        "match": "dedicated"
+      },
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-microsoft-agent-framework": {
+      "summary": "A framework for building AI agents and multi-agent workflows in .NET, Python, and Go. Agents use LLMs to call tools and MCP servers, and graph-based workflows connect agents and functions through explicit execution paths.",
+      "highlights": [
+        "Supports Microsoft Foundry, Anthropic, Azure OpenAI, OpenAI, Ollama, and other model providers.",
+        "A harness agent handles long, multi-step tasks with planning, memory, file access, and tool approval.",
+        "Provides session state, middleware, and support for long-running and human-in-the-loop scenarios."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/agent-framework/overview/",
+        "title": "Microsoft Agent Framework Overview",
+        "match": "dedicated"
+      },
+      "note": "Direct successor to Semantic Kernel and AutoGen; Learn includes migration guides for both.",
+      "flag": "Learn labels Agent Framework for Go as public preview; chart says Generally available.",
+      "confidence": "high"
+    },
+    "p-microsoft-copilot-sdk-2-0": {
+      "summary": "Developer SDK for adding Copilot to your own apps and services. Your code sends prompts and receives streamed events, the Copilot CLI runs the agent loop, and you can supply custom tools. Available for TypeScript, Python, Go, .NET, Java, and Rust.",
+      "highlights": [
+        "Microsoft Agent Framework can use it as an agent backend through integration packages.",
+        "Authentication options include GitHub sign-in, OAuth, tokens, and bring-your-own-key (BYOK).",
+        "Setup guides range from personal projects to multi-tenant production platforms."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/agent-framework/integrations/by-component/agent-services/github-copilot",
+        "title": "GitHub Copilot",
+        "match": "related"
+      },
+      "also": [
+        {
+          "label": "Copilot SDK documentation (GitHub Docs)",
+          "url": "https://docs.github.com/en/copilot/how-tos/copilot-sdk"
+        },
+        {
+          "label": "Build your first Copilot-powered app (GitHub Docs)",
+          "url": "https://docs.github.com/en/copilot/get-started/sdk-quickstart"
+        }
+      ],
+      "note": "Linked Learn and GitHub Docs pages call this the GitHub Copilot SDK.",
+      "flag": "No Learn page under the name Microsoft Copilot SDK; Learn and docs.github.com document it as the GitHub Copilot SDK. A Microsoft announcement dated 2026-11-17 (not a Learn source) says Microsoft Copilot SDK 2.0 was previously named GitHub Copilot SDK, so confirm the name mapping and version.",
+      "confidence": "medium"
+    },
+    "p-foundry-toolkit-for-vs-code": {
+      "summary": "A Visual Studio Code extension for building, testing, deploying, evaluating, and monitoring AI apps and agents. It works locally or connected to Microsoft Foundry, so developers manage models, agents, and tools without leaving the editor.",
+      "highlights": [
+        "Supports prompt agents and code-based hosted agents, deployed to Foundry Agent Service.",
+        "Model Catalog and Playground compare Foundry, external, and local models (ONNX, Ollama, Foundry Local).",
+        "Agent Inspector debugs local agents, and tracing collects OpenTelemetry spans."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/how-to/develop/get-started-projects-visual-studio-code",
+        "title": "Microsoft Foundry Toolkit for Visual Studio Code overview - Microsoft Foundry",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Install Foundry Toolkit for Visual Studio Code",
+          "url": "https://learn.microsoft.com/en-us/azure/foundry/how-to/develop/install-foundry-toolkit-visual-studio-code"
+        },
+        {
+          "label": "Create a prompt agent with Foundry Toolkit",
+          "url": "https://learn.microsoft.com/en-us/azure/foundry/how-to/develop/create-prompt-agent-visual-studio-code"
+        }
+      ],
+      "note": "New name for AI Toolkit; also includes the capabilities of the separate Microsoft Foundry extension.",
+      "flag": "",
+      "confidence": "high"
+    },
+    "f-identity-and-admin-controls": {
+      "summary": "Admin controls for identity, access, and governance of Copilot and agents. They include agent identities in Microsoft Entra, an MCP server for natural-language admin tasks, Copilot and AI provider settings, and containment for agents that run on Windows.",
+      "highlights": [
+        "Entra Agent ID gives AI agents governed identities, with sign-in and activity logged for audit.",
+        "Copilot and AI provider settings sit in the Microsoft 365 and Power Platform admin centers.",
+        "Execution containers limit what agent workloads on Windows can reach in files, network, and UI."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/copilot/implement/copilot-controls-overview",
+        "title": "Copilot controls overview",
+        "match": "related"
+      },
+      "also": [
+        {
+          "label": "Microsoft Entra Agent ID documentation",
+          "url": "https://learn.microsoft.com/en-us/entra/agent-id/"
+        },
+        {
+          "label": "Overview of Microsoft MCP Server for IT Admins",
+          "url": "https://learn.microsoft.com/en-us/graph/mcp-server/overview"
+        },
+        {
+          "label": "Microsoft Execution Containers overview",
+          "url": "https://learn.microsoft.com/en-us/windows/apps/develop/mxc/"
+        }
+      ],
+      "note": "Copilot controls overview frames admin controls for Copilot and agents; the other links cover agent identity, the MCP server and execution containers.",
+      "flag": "No single Learn hub for this grouping; used the Copilot controls overview (also the page for the Copilot controls member). The Agents hub is an alternative.",
+      "confidence": "medium"
+    },
+    "p-microsoft-entra-agent-id": {
+      "summary": "An identity and security framework that extends Microsoft Entra to AI agents, which are nonhuman identities. It brings together identity management, access protection, governance, and compliance so organizations can authenticate, authorize, and audit agents at scale.",
+      "highlights": [
+        "Agent identity blueprints act as templates for creating agent identities with consistent security policies.",
+        "Works with Microsoft and non-Microsoft agent platforms, including AWS Bedrock and n8n.",
+        "Applying Entra security features to agents requires Microsoft Agent 365."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/entra/agent-id/what-is-microsoft-entra-agent-id",
+        "title": "What is Microsoft Entra Agent ID? - Microsoft Entra Agent ID",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Microsoft Entra Agent ID documentation",
+          "url": "https://learn.microsoft.com/en-us/entra/agent-id/"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-microsoft-mcp-server-for-it-admins": {
+      "summary": "A Model Context Protocol (MCP) server that lets AI agents read and manage data in a Microsoft Entra tenant, and read Microsoft Intune data, by using natural language. It turns requests into Microsoft Graph API calls.",
+      "highlights": [
+        "Write tools ask the user to confirm each change before calling Microsoft Graph.",
+        "Delegated permissions only: a request needs both MCP client consent and the signed-in user's roles.",
+        "Each MCP client needs an app registration and admin consent in your Microsoft Entra tenant."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/graph/mcp-server/overview",
+        "title": "Overview of Microsoft MCP Server for IT Admins - Microsoft Graph",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Get started with Microsoft MCP Server for IT Admins",
+          "url": "https://learn.microsoft.com/en-us/graph/mcp-server/get-started"
+        }
+      ],
+      "note": "Formerly Microsoft MCP Server for Enterprise, which is deprecated; migrate MCP clients to the new endpoint.",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-copilot-controls": {
+      "summary": "An integrated framework of controls to secure, manage, and measure Microsoft Copilot, Copilot Chat, Microsoft 365 prebuilt agents, and agents built in Copilot Studio and published to Microsoft 365 channels. It gives admins one governance structure across all of them.",
+      "highlights": [
+        "Three pillars: security and governance, management controls, and measurement and reporting.",
+        "Management controls cover licensing and metering, agent lifecycle, and customization.",
+        "Measurement and reporting come together mainly in Copilot Analytics."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/copilot/implement/copilot-controls-overview",
+        "title": "Copilot controls overview",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Copilot controls for management",
+          "url": "https://learn.microsoft.com/en-us/copilot/implement/copilot-controls-management"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-ai-provider-and-model-controls": {
+      "summary": "Admin settings that decide which AI providers operating as Microsoft subprocessors, such as Anthropic and OpenAI, can supply models to Copilot and Copilot Studio, and for which users. Set them in the Microsoft 365 admin center, with extra controls in the Power Platform admin center.",
+      "highlights": [
+        "Find it under Copilot, Settings, then AI providers operating as Microsoft subprocessors.",
+        "Requires the AI Administrator or Global Administrator role.",
+        "Access can be limited to specific users or Microsoft Entra security groups."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/copilot/implement/connect-to-ai-subprocessor",
+        "title": "Claude models from Anthropic in Microsoft Online Services",
+        "match": "related"
+      },
+      "also": [
+        {
+          "label": "OpenAI as a subprocessor in Microsoft Online Services",
+          "url": "https://learn.microsoft.com/en-us/copilot/implement/openai-subprocessor"
+        },
+        {
+          "label": "Select a primary AI model for your agent",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/authoring-select-agent-model"
+        }
+      ],
+      "note": "Learn documents this setting provider by provider; this article covers Anthropic, and a companion article covers OpenAI.",
+      "flag": "No single Learn overview for AI provider and model controls; used the Anthropic article (opt-in, user and group access, Power Platform admin center controls). Other provider articles exist and may be added.",
+      "confidence": "medium"
+    },
+    "p-windows-process-container-controls-for-agents": {
+      "summary": "Policy-driven containment for code that agents run, such as AI-generated commands and third-party tools. On Windows, a process sandbox called ProcessContainer enforces the policy, helping limit a workload to the file, network, and UI access its task needs.",
+      "highlights": [
+        "Policies describe readable files, writable output folders, network destinations, and UI access.",
+        "ProcessContainer is the default backend on Windows; other options include IsolationSession and WSLc.",
+        "Learning Mode helps create and refine permissions for Windows ProcessContainer workloads."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/windows/apps/develop/mxc/",
+        "title": "Microsoft Execution Containers overview - Windows apps",
+        "match": "related"
+      },
+      "also": [
+        {
+          "label": "Agent governance (Windows security)",
+          "url": "https://learn.microsoft.com/en-us/windows/security/application-security/agent-governance"
+        },
+        {
+          "label": "MXC containment options and platform support",
+          "url": "https://learn.microsoft.com/en-us/windows/apps/develop/mxc/platform-support"
+        }
+      ],
+      "note": "Learn describes it under Microsoft Execution Containers (MXC), which includes the ProcessContainer backend for Windows.",
+      "flag": "Chart name maps to the ProcessContainer backend of Microsoft Execution Containers (MXC); no Learn page uses the chart name. Confirm the mapping.",
+      "confidence": "medium"
+    },
+    "f-power-platform-and-copilot-studio-governance": {
+      "summary": "Governance controls, mostly in the Power Platform admin center, for Power Platform and Copilot Studio. They cover managed environments and environment groups, inventory of agents, apps, and flows, Copilot settings, security posture, tenant isolation, and customer-managed encryption keys.",
+      "highlights": [
+        "Environment groups apply rules to many managed environments at once.",
+        "Power Platform inventory lists agents, apps, flows, connectors, and environments in one view.",
+        "Tenant isolation and customer-managed keys control cross-tenant data flow and encryption keys."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/security-and-governance",
+        "title": "Security and governance - Microsoft Copilot Studio",
+        "match": "related"
+      },
+      "also": [
+        {
+          "label": "Power Platform admin center overview for administrators",
+          "url": "https://learn.microsoft.com/en-us/power-platform/admin/admin-documentation"
+        }
+      ],
+      "note": "Focuses on governing Copilot Studio agents with Power Platform controls; the admin center overview maps the feature areas.",
+      "flag": "No Learn hub covers both Power Platform and Copilot Studio governance; used the Copilot Studio security and governance article, which centers on Copilot Studio agents.",
+      "confidence": "medium"
+    },
+    "p-power-platform-managed-environments": {
+      "summary": "A suite of premium capabilities that lets admins manage Power Platform at scale with more control, less effort, and more insights. It works with any environment type and unlocks features such as sharing limits, data policies, and usage insights.",
+      "highlights": [
+        "Features include environment groups, pipelines, solution checker, IP firewall, and customer-managed key.",
+        "Included with standalone Power Apps, Power Automate, Copilot Studio, Power Pages, and Dynamics 365 licenses.",
+        "Enabling or editing needs the Power Platform Administrator or Dynamics 365 Administrator role."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/power-platform/admin/managed-environment-overview",
+        "title": "Managed environments overview - Power Platform",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Enable managed environments",
+          "url": "https://learn.microsoft.com/en-us/power-platform/admin/managed-environment-enable"
+        },
+        {
+          "label": "Licensing requirements for managed environments",
+          "url": "https://learn.microsoft.com/en-us/power-platform/admin/managed-environment-licensing"
+        }
+      ],
+      "note": "Unmanaged developer environments are deprecated. Enable Managed Environments on an existing developer environment before December 15, 2026 to keep it.",
+      "flag": "Note cites the December 15, 2026 deadline from the Learn overview; remove it after that date.",
+      "confidence": "high"
+    },
+    "p-copilot-hub-in-the-power-platform-admin-center": {
+      "summary": "The Copilot area of the Power Platform admin center gives tenant and environment admins one place for usage and cost insights, notices about upcoming AI capabilities, learning documents, and granular controls to scale Copilot and agent adoption.",
+      "highlights": [
+        "Pages include Get started, What's new, Settings, and product pages with usage and cost insights.",
+        "Settings are grouped by product and set per environment, mostly also through environment group rules.",
+        "Tenant and environment admins reach it by selecting Copilot in the navigation pane."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/power-platform/admin/copilot/copilot-hub",
+        "title": "Track, manage, and scale Copilot adoption in the Power Platform - Power Platform",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Power Platform admin center overview for administrators",
+          "url": "https://learn.microsoft.com/en-us/power-platform/admin/admin-documentation"
+        }
+      ],
+      "note": "Learn describes this as the Copilot area, opened by selecting Copilot in the admin center navigation pane.",
+      "flag": "Learn titles this page Track, manage, and scale Copilot adoption in the Power Platform and calls the feature the Copilot area; the Copilot Studio security and governance article uses the name Copilot Hub in the Power Platform admin center.",
+      "confidence": "high"
+    },
+    "p-power-platform-inventory": {
+      "summary": "A unified view for tenant admins of the agents, apps, flows, and sites built on Power Platform across the organization. Admins search, filter, sort, and export resources to map connector usage, find orphaned resources, and check for nonapproved regions.",
+      "highlights": [
+        "Created, updated, or deleted resources appear within 15 minutes.",
+        "Resource types include agents, apps, flows, connectors, environments, and environment groups.",
+        "Viewing requires a Microsoft Entra role such as Power Platform administrator or Global reader."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/power-platform/admin/power-platform-inventory",
+        "title": "Power Platform inventory - Power Platform",
+        "match": "dedicated"
+      },
+      "note": "",
+      "flag": "Learn does not label Power Platform inventory itself as preview (only Power Pages sites and a pac CLI query command are marked preview); chart says Preview.",
+      "confidence": "high"
+    },
+    "p-environment-groups-and-rules": {
+      "summary": "Environment groups organize managed environments into logical collections, like folders, so tenant admins can manage them together. Rules published at the group level apply standard security, sharing, AI, data retention, and lifecycle settings to every member environment.",
+      "highlights": [
+        "Groups can contain only managed environments, and each environment belongs to one group.",
+        "Published rules lock the matching settings so local admins can't override them.",
+        "Rules cover areas such as agent sharing, external models, knowledge sources, and solution checker enforcement."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/power-platform/admin/environment-groups",
+        "title": "Environment groups - Power Platform",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Rules for environment groups",
+          "url": "https://learn.microsoft.com/en-us/power-platform/admin/environment-groups-rules"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-power-platform-security-overview": {
+      "summary": "The Overview page under Security in the Power Platform admin center gives tenant admins one place to assess a security score, act on system-generated recommendations, and manage proactive policies for governance and security.",
+      "highlights": [
+        "The security score uses a qualitative scale of Low, Medium, or High.",
+        "Recommendations follow best practices and can be dismissed when mitigated another way.",
+        "Viewing the score needs tenant-wide analytics turned on and a role such as Power Platform administrator."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/power-platform/admin/security/security-overview",
+        "title": "Security overview - Power Platform",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Managed security",
+          "url": "https://learn.microsoft.com/en-us/power-platform/admin/security/managed-security"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-power-platform-tenant-isolation": {
+      "summary": "Power Platform admins use tenant isolation to govern how tenant data moves to and from other Microsoft Entra tenants through connectors. When it is on, inbound and outbound cross-tenant connections are blocked unless the tenant is on an allow list.",
+      "highlights": [
+        "Off by default, so cross-tenant connections work when users present valid Microsoft Entra credentials.",
+        "Applies to canvas apps and Power Automate flows that use connectors with Microsoft Entra authentication.",
+        "Differs from Microsoft Entra tenant restrictions; it doesn't affect Entra access outside Power Platform."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/power-platform/admin/cross-tenant-restrictions",
+        "title": "Restrict cross-tenant inbound and outbound access - Power Platform",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Create cross-tenant isolation reports",
+          "url": "https://learn.microsoft.com/en-us/power-platform/admin/programmability-tutorial-cross-tenant-reporting"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-customer-managed-key-cmk-for-dataverse-power-platform": {
+      "summary": "With customer-managed key (CMK), administrators supply their own encryption key from Azure Key Vault to encrypt the data in a Microsoft Dataverse environment, instead of the default Microsoft-managed key, and can rotate or swap it on demand.",
+      "highlights": [
+        "Uses an RSA-HSM key in Azure Key Vault, referenced by a Power Platform enterprise policy.",
+        "Applies only to managed environments, and users need qualifying Microsoft 365 or Office 365 licenses.",
+        "Admins can revert an environment to the Microsoft-managed key at any time."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/power-platform/admin/customer-managed-key",
+        "title": "Manage your customer-managed encryption key - Power Platform",
+        "match": "dedicated"
+      },
+      "note": "Environments left locked become inaccessible and data can be lost; Key Vault soft delete and purge protection help recovery.",
+      "flag": "",
+      "confidence": "high"
+    }
+  }
+}

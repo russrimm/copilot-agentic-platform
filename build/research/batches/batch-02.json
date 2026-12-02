@@ -1,0 +1,254 @@
+{
+  "batch": "batch-02",
+  "items": [
+    {
+      "id": "f-microsoft-viva",
+      "kind": "family",
+      "name": "Microsoft Viva",
+      "layer": "People and the flow of work",
+      "members": [
+        "Microsoft Copilot in Viva Insights",
+        "Microsoft Copilot Academy",
+        "Microsoft Copilot in Viva Glint",
+        "Microsoft Copilot in Viva Pulse",
+        "Microsoft Copilot in Viva Engage"
+      ]
+    },
+    {
+      "id": "p-microsoft-copilot-in-viva-insights",
+      "kind": "product",
+      "name": "Microsoft Copilot in Viva Insights",
+      "status": "Preview",
+      "layer": "People and the flow of work",
+      "family": "Microsoft Viva"
+    },
+    {
+      "id": "p-microsoft-copilot-academy",
+      "kind": "product",
+      "name": "Microsoft Copilot Academy",
+      "status": "Available",
+      "layer": "People and the flow of work",
+      "family": "Microsoft Viva"
+    },
+    {
+      "id": "p-microsoft-copilot-in-viva-glint",
+      "kind": "product",
+      "name": "Microsoft Copilot in Viva Glint",
+      "status": "Available",
+      "layer": "People and the flow of work",
+      "family": "Microsoft Viva"
+    },
+    {
+      "id": "p-microsoft-copilot-in-viva-pulse",
+      "kind": "product",
+      "name": "Microsoft Copilot in Viva Pulse",
+      "status": "Available",
+      "layer": "People and the flow of work",
+      "family": "Microsoft Viva"
+    },
+    {
+      "id": "p-microsoft-copilot-in-viva-engage",
+      "kind": "product",
+      "name": "Microsoft Copilot in Viva Engage",
+      "status": "Available",
+      "layer": "People and the flow of work",
+      "family": "Microsoft Viva"
+    },
+    {
+      "id": "f-foundry-tools",
+      "kind": "family",
+      "name": "Foundry Tools",
+      "layer": "Platform – models, data and compute",
+      "members": [
+        "Foundry Tools",
+        "Azure Speech",
+        "Azure Language",
+        "Azure Translator",
+        "Azure Vision",
+        "Azure Document Intelligence",
+        "Azure Content Understanding"
+      ]
+    },
+    {
+      "id": "p-foundry-tools",
+      "kind": "product",
+      "name": "Foundry Tools",
+      "status": "Generally available",
+      "layer": "Platform – models, data and compute",
+      "family": "Foundry Tools"
+    },
+    {
+      "id": "p-azure-speech",
+      "kind": "product",
+      "name": "Azure Speech",
+      "status": "Generally available",
+      "layer": "Platform – models, data and compute",
+      "family": "Foundry Tools"
+    },
+    {
+      "id": "p-azure-language",
+      "kind": "product",
+      "name": "Azure Language",
+      "status": "Generally available",
+      "layer": "Platform – models, data and compute",
+      "family": "Foundry Tools"
+    },
+    {
+      "id": "p-azure-translator",
+      "kind": "product",
+      "name": "Azure Translator",
+      "status": "Generally available",
+      "layer": "Platform – models, data and compute",
+      "family": "Foundry Tools"
+    },
+    {
+      "id": "p-azure-vision",
+      "kind": "product",
+      "name": "Azure Vision",
+      "status": "Generally available",
+      "layer": "Platform – models, data and compute",
+      "family": "Foundry Tools"
+    },
+    {
+      "id": "p-azure-document-intelligence",
+      "kind": "product",
+      "name": "Azure Document Intelligence",
+      "status": "Generally available",
+      "layer": "Platform – models, data and compute",
+      "family": "Foundry Tools"
+    },
+    {
+      "id": "p-azure-content-understanding",
+      "kind": "product",
+      "name": "Azure Content Understanding",
+      "status": "Generally available",
+      "layer": "Platform – models, data and compute",
+      "family": "Foundry Tools"
+    },
+    {
+      "id": "f-azure-ai-security",
+      "kind": "family",
+      "name": "Azure AI security",
+      "layer": "Defend",
+      "members": [
+        "Abuse monitoring and modified abuse monitoring",
+        "AI Red Teaming Agent",
+        "Azure AI Content Safety",
+        "Azure API Management AI gateway",
+        "Azure Key Vault connection for Foundry",
+        "Azure Policy built-in definitions for Foundry",
+        "Confidential computing for AI",
+        "Customer-managed keys for Microsoft Foundry",
+        "Data Zone deployments and data residency for Foundry Models",
+        "Foundry guardrails and controls",
+        "Foundry network isolation and Agent Service private networking",
+        "Foundry RBAC, Entra ID keyless authentication and managed identities",
+        "Prompt Shields and Foundry guardrails"
+      ]
+    },
+    {
+      "id": "p-abuse-monitoring-and-modified-abuse-monitoring",
+      "kind": "product",
+      "name": "Abuse monitoring and modified abuse monitoring",
+      "status": "Generally available",
+      "layer": "Defend",
+      "family": "Azure AI security"
+    },
+    {
+      "id": "p-ai-red-teaming-agent",
+      "kind": "product",
+      "name": "AI Red Teaming Agent",
+      "status": "Generally available",
+      "layer": "Defend",
+      "family": "Azure AI security"
+    },
+    {
+      "id": "p-azure-ai-content-safety",
+      "kind": "product",
+      "name": "Azure AI Content Safety",
+      "status": "Generally available",
+      "layer": "Defend",
+      "family": "Azure AI security"
+    },
+    {
+      "id": "p-azure-api-management-ai-gateway",
+      "kind": "product",
+      "name": "Azure API Management AI gateway",
+      "status": "Generally available",
+      "layer": "Defend",
+      "family": "Azure AI security"
+    },
+    {
+      "id": "p-azure-key-vault-connection-for-foundry",
+      "kind": "product",
+      "name": "Azure Key Vault connection for Foundry",
+      "status": "Generally available",
+      "layer": "Defend",
+      "family": "Azure AI security"
+    },
+    {
+      "id": "p-azure-policy-built-in-definitions-for-foundry",
+      "kind": "product",
+      "name": "Azure Policy built-in definitions for Foundry",
+      "status": "Preview",
+      "layer": "Defend",
+      "family": "Azure AI security"
+    },
+    {
+      "id": "p-confidential-computing-for-ai",
+      "kind": "product",
+      "name": "Confidential computing for AI",
+      "status": "Preview",
+      "layer": "Defend",
+      "family": "Azure AI security"
+    },
+    {
+      "id": "p-customer-managed-keys-for-microsoft-foundry",
+      "kind": "product",
+      "name": "Customer-managed keys for Microsoft Foundry",
+      "status": "Generally available",
+      "layer": "Defend",
+      "family": "Azure AI security"
+    },
+    {
+      "id": "p-data-zone-deployments-and-data-residency-for-foundry-models",
+      "kind": "product",
+      "name": "Data Zone deployments and data residency for Foundry Models",
+      "status": "Generally available",
+      "layer": "Defend",
+      "family": "Azure AI security"
+    },
+    {
+      "id": "p-foundry-guardrails-and-controls",
+      "kind": "product",
+      "name": "Foundry guardrails and controls",
+      "status": "Preview",
+      "layer": "Defend",
+      "family": "Azure AI security"
+    },
+    {
+      "id": "p-foundry-network-isolation-and-agent-service-private-networking",
+      "kind": "product",
+      "name": "Foundry network isolation and Agent Service private networking",
+      "status": "Generally available",
+      "layer": "Defend",
+      "family": "Azure AI security"
+    },
+    {
+      "id": "p-foundry-rbac-entra-id-keyless-authentication-and-managed-identities",
+      "kind": "product",
+      "name": "Foundry RBAC, Entra ID keyless authentication and managed identities",
+      "status": "Generally available",
+      "layer": "Defend",
+      "family": "Azure AI security"
+    },
+    {
+      "id": "p-prompt-shields-and-foundry-guardrails",
+      "kind": "product",
+      "name": "Prompt Shields and Foundry guardrails",
+      "status": "Generally available",
+      "layer": "Defend",
+      "family": "Azure AI security"
+    }
+  ]
+}

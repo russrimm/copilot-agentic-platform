@@ -1,0 +1,206 @@
+{
+  "items": {
+    "l4": {
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/agents/",
+        "title": "Agents hub - Start here for agentic computing at Microsoft",
+        "match": "hub"
+      },
+      "also": [
+        {
+          "label": "Copilot Studio overview",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio"
+        },
+        {
+          "label": "Choose between Agent Builder and Copilot Studio",
+          "url": "https://learn.microsoft.com/en-us/plugins/copilot-studio-experience"
+        }
+      ],
+      "note": "",
+      "flag": "Landing page chosen because it maps the no-code, low-code and pro-code build options across the layer; no dedicated overview covers every family.",
+      "confidence": "medium"
+    },
+    "f-no-code-agent-builders": {
+      "summary": "Guided, no-code ways to create and customize agents for Microsoft 365 Copilot. Members cover building agents from natural language or templates, moving SharePoint and OneDrive agents onto the same builder, and tuning template-based agents with organizational data.",
+      "highlights": [
+        "Agents that outgrow Agent Builder can be copied to Copilot Studio.",
+        "Copilot Tuning refines agents created from tunable templates in Agent Builder.",
+        "Agents built in Agent Builder don't consume the tenant's Dataverse storage entitlement."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/plugins/agent-builder",
+        "title": "Agent Builder overview",
+        "match": "related"
+      },
+      "also": [
+        {
+          "label": "Choose between Agent Builder and Copilot Studio",
+          "url": "https://learn.microsoft.com/en-us/plugins/copilot-studio-experience"
+        }
+      ],
+      "note": "",
+      "flag": "No Learn page covers all three members; the Agent Builder overview is used as the family anchor.",
+      "confidence": "medium"
+    },
+    "p-agent-builder": {
+      "summary": "A simple interface in Microsoft 365 Copilot for building declarative agents. Makers describe the agent in natural language, configure it manually or start from a template, then test it before they use, share or publish it.",
+      "highlights": [
+        "Knowledge sources include SharePoint, OneDrive, Teams, Outlook, public websites and Copilot connectors.",
+        "Can't author actions for external services; copy the agent to Copilot Studio for connectors and workflows.",
+        "Admins control agent access, org-wide sharing and catalog publishing, but can't disable creation separately."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/plugins/agent-builder",
+        "title": "Agent Builder overview",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Build agents in Agent Builder",
+          "url": "https://learn.microsoft.com/en-us/plugins/agent-builder-build-agents"
+        },
+        {
+          "label": "Choose between Agent Builder and Copilot Studio",
+          "url": "https://learn.microsoft.com/en-us/plugins/copilot-studio-experience"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-sharepoint-agents-move-to-agent-builder": {
+      "summary": "Agents saved as .agent files in SharePoint and OneDrive are being upgraded to the Microsoft Copilot plugins ecosystem. New agents for that content are built in Agent Builder, then edited, shared and monitored in the Copilot app and managed through Microsoft Agent 365.",
+      "highlights": [
+        "Creating an agent in Agent Builder no longer saves a .agent file in SharePoint or OneDrive.",
+        "Upgrade paths include Agent Builder, skills for repeatable site tasks, and Copilot in SharePoint.",
+        "Sharing is set in Agent Builder at the agent level, not through SharePoint site permissions."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/sharepoint/upgrade-sharepoint-agents",
+        "title": "Upgrade agents in SharePoint and OneDrive - SharePoint in Microsoft 365",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Agent Builder overview",
+          "url": "https://learn.microsoft.com/en-us/plugins/agent-builder"
+        }
+      ],
+      "note": "Only the .agent file format is retiring. Upgrade to Agent Builder, a skill or Copilot in SharePoint; .agent files stop responding after March 2027.",
+      "flag": "Learn says agents in SharePoint and OneDrive are not retired, only the .agent file format. The upgrade experience rolls out from mid-November 2026.",
+      "confidence": "high"
+    },
+    "p-microsoft-copilot-tuning-and-frontier-tuning": {
+      "summary": "Organizations can tune large language models with their own data to create task-specific agents, starting from templates in Agent Builder. Tuned agents reflect domain terminology, tone and quality standards, and tuning stays inside the Microsoft 365 trust boundary.",
+      "highlights": [
+        "Supports context tuning, tool tuning and model tuning; model tuning runs asynchronously.",
+        "Templates cover document writing, summarization, expert answers, validation, style editing and optimization.",
+        "AI admins set tuning access for all users, selected users or groups, or disable it."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/copilot/manage/copilot-tuning-overview",
+        "title": "Microsoft Copilot Tuning Overview (early access preview)",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Copilot Tuning admin guide",
+          "url": "https://learn.microsoft.com/en-us/copilot/manage/copilot-tuning-admin-guide"
+        },
+        {
+          "label": "Get started with the Microsoft Frontier Program",
+          "url": "https://learn.microsoft.com/en-us/microsoft-365/admin/manage/get-started-frontier"
+        }
+      ],
+      "note": "Learn documents this as Microsoft Copilot Tuning. The Frontier Program gives organizations opt-in preview access to emerging Microsoft 365 features.",
+      "flag": "No Learn page names 'Frontier Tuning'. The Copilot Tuning pages (updated April and June 2026) still say Frontier access is 'planned for April 2026'; confirm current availability.",
+      "confidence": "medium"
+    },
+    "t2": {
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/purview/ai-microsoft-purview",
+        "title": "Microsoft Purview data security and compliance protections for Microsoft 365 Copilot and other generative AI apps",
+        "match": "related"
+      },
+      "also": [
+        {
+          "label": "Protect sensitive data to get ready for AI",
+          "url": "https://learn.microsoft.com/en-us/purview/protect-sensitive-data-to-get-ready-for-ai"
+        },
+        {
+          "label": "Data, Privacy, and Security for Microsoft Copilot",
+          "url": "https://learn.microsoft.com/en-us/copilot/plan/microsoft-365-copilot-privacy"
+        }
+      ],
+      "note": "Focuses on Microsoft Purview protections for Copilot, agents and other AI apps.",
+      "flag": "Layer also covers SharePoint Advanced Management, Fabric and Power Platform data controls; no single Learn page spans all five families, so the Purview AI overview is used.",
+      "confidence": "medium"
+    },
+    "f-microsoft-purview": {
+      "summary": "Microsoft Purview brings data security, governance and compliance solutions together to help organizations govern, protect and manage data wherever it lives. The members here extend those controls to Copilot experiences, agents and other AI apps, from auditing and DLP to retention and regulatory assessments.",
+      "highlights": [
+        "AI apps are grouped as Copilot experiences and agents, enterprise AI apps, and other AI apps.",
+        "Data Security Posture Management is the front door for discovering and securing AI usage.",
+        "Managing interactions with non-Microsoft AI apps can require pay-as-you-go billing."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/purview/purview",
+        "title": "Learn about Microsoft Purview",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Purview protections for generative AI apps",
+          "url": "https://learn.microsoft.com/en-us/purview/ai-microsoft-purview"
+        }
+      ],
+      "note": "Microsoft Purview as a whole isn't retiring; only Unified Catalog and classic data governance capabilities are.",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-audit-for-copilot-and-agents": {
+      "summary": "Purview Audit records user interactions and admin activities with Microsoft Copilot, Cowork, agents and other AI applications. Each record shows who interacted, when and where, plus the files, sites or other resources accessed to generate a response.",
+      "highlights": [
+        "Captured automatically in Audit (Standard) once auditing is enabled.",
+        "An AgentId property identifies the agent, such as Copilot Studio declarative or custom engine agents.",
+        "Audit logs for non-Microsoft AI applications use pay-as-you-go billing and are retained for 180 days."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/purview/audit-copilot",
+        "title": "Audit logs for Copilot and AI applications",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Learn about auditing solutions in Microsoft Purview",
+          "url": "https://learn.microsoft.com/en-us/purview/audit-solutions-overview"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-communication-compliance-for-ai-interactions": {
+      "summary": "Communication Compliance policies analyze prompts and responses in generative AI apps to detect inappropriate or risky interactions and sharing of confidential information. Coverage includes Microsoft 365 Copilot, Copilot Studio agents, connected AI apps and other AI apps seen through browser and network activity.",
+      "highlights": [
+        "Policies can use sensitive information types, keywords and trainable classifiers.",
+        "Matching prompts and responses appear as separate entries on the Pending tab.",
+        "Detecting non-Microsoft 365 AI data requires pay-as-you-go billing; Microsoft 365 Copilot data doesn't."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/purview/communication-compliance-copilot",
+        "title": "Configure a Communication Compliance policy to detect generative AI interactions",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Learn about Communication Compliance",
+          "url": "https://learn.microsoft.com/en-us/purview/communication-compliance"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    }
+  }
+}

@@ -1,0 +1,247 @@
+{
+  "batch": "batch-06",
+  "items": [
+    {
+      "id": "f-dynamics-365-and-business-agents",
+      "kind": "family",
+      "name": "Dynamics 365 and business agents",
+      "layer": "Agents and plugins",
+      "members": [
+        "Finance and Legal plugins and skills",
+        "Salesforce in Copilot",
+        "Microsoft Contact Center Intelligence (CCI)",
+        "Sales Qualification Agent",
+        "Sales Development agent",
+        "Other Dynamics 365 Sales agents",
+        "Dynamics 365 Sales plugin for Copilot / Cowork",
+        "Case Management Agent",
+        "Customer Intent Agent",
+        "Customer Knowledge Management Agent",
+        "Quality Evaluation Agent",
+        "Dynamics 365 Contact Center – AI agents and Copilot",
+        "Dynamics 365 Customer Service plugin for Copilot Cowork",
+        "Scheduling Operations Agent",
+        "Field Service capabilities in Service Agent",
+        "Account Reconciliation Agent",
+        "Financial Reconciliation agent",
+        "Expense Agent / Time and Expense Agent",
+        "Procurement Agent – supplier communications",
+        "Dynamics 365 ERP apps plugin for Copilot Cowork",
+        "Sales Order Agent",
+        "Payables Agent",
+        "Customer Insights – Journeys agents and Copilot",
+        "Copilot in Customer Insights – Data",
+        "Copilot in Dynamics 365 Commerce",
+        "Dynamics 365 Activate"
+      ]
+    },
+    {
+      "id": "p-finance-and-legal-plugins-and-skills",
+      "kind": "product",
+      "name": "Finance and Legal plugins and skills",
+      "status": "Generally available",
+      "layer": "Agents and plugins",
+      "family": "Dynamics 365 and business agents"
+    },
+    {
+      "id": "p-salesforce-in-copilot",
+      "kind": "product",
+      "name": "Salesforce in Copilot",
+      "status": "Preview",
+      "layer": "Agents and plugins",
+      "family": "Dynamics 365 and business agents"
+    },
+    {
+      "id": "p-microsoft-contact-center-intelligence-cci",
+      "kind": "product",
+      "name": "Microsoft Contact Center Intelligence (CCI)",
+      "status": "Generally available",
+      "layer": "Agents and plugins",
+      "family": "Dynamics 365 and business agents"
+    },
+    {
+      "id": "p-sales-qualification-agent",
+      "kind": "product",
+      "name": "Sales Qualification Agent",
+      "status": "Generally available",
+      "layer": "Agents and plugins",
+      "family": "Dynamics 365 and business agents"
+    },
+    {
+      "id": "p-sales-development-agent",
+      "kind": "product",
+      "name": "Sales Development agent",
+      "status": "Frontier program",
+      "layer": "Agents and plugins",
+      "family": "Dynamics 365 and business agents"
+    },
+    {
+      "id": "p-other-dynamics-365-sales-agents",
+      "kind": "product",
+      "name": "Other Dynamics 365 Sales agents",
+      "status": "Preview",
+      "layer": "Agents and plugins",
+      "family": "Dynamics 365 and business agents"
+    },
+    {
+      "id": "p-dynamics-365-sales-plugin-for-copilot-cowork",
+      "kind": "product",
+      "name": "Dynamics 365 Sales plugin for Copilot / Cowork",
+      "status": "Generally available",
+      "layer": "Agents and plugins",
+      "family": "Dynamics 365 and business agents"
+    },
+    {
+      "id": "p-case-management-agent",
+      "kind": "product",
+      "name": "Case Management Agent",
+      "status": "Preview",
+      "layer": "Agents and plugins",
+      "family": "Dynamics 365 and business agents"
+    },
+    {
+      "id": "p-customer-intent-agent",
+      "kind": "product",
+      "name": "Customer Intent Agent",
+      "status": "Preview",
+      "layer": "Agents and plugins",
+      "family": "Dynamics 365 and business agents"
+    },
+    {
+      "id": "p-customer-knowledge-management-agent",
+      "kind": "product",
+      "name": "Customer Knowledge Management Agent",
+      "status": "Preview",
+      "layer": "Agents and plugins",
+      "family": "Dynamics 365 and business agents"
+    },
+    {
+      "id": "p-quality-evaluation-agent",
+      "kind": "product",
+      "name": "Quality Evaluation Agent",
+      "status": "Status not stated",
+      "layer": "Agents and plugins",
+      "family": "Dynamics 365 and business agents"
+    },
+    {
+      "id": "p-dynamics-365-contact-center-ai-agents-and-copilot",
+      "kind": "product",
+      "name": "Dynamics 365 Contact Center – AI agents and Copilot",
+      "status": "Available",
+      "layer": "Agents and plugins",
+      "family": "Dynamics 365 and business agents"
+    },
+    {
+      "id": "p-dynamics-365-customer-service-plugin-for-copilot-cowork",
+      "kind": "product",
+      "name": "Dynamics 365 Customer Service plugin for Copilot Cowork",
+      "status": "Status not stated",
+      "layer": "Agents and plugins",
+      "family": "Dynamics 365 and business agents"
+    },
+    {
+      "id": "p-scheduling-operations-agent",
+      "kind": "product",
+      "name": "Scheduling Operations Agent",
+      "status": "Preview",
+      "layer": "Agents and plugins",
+      "family": "Dynamics 365 and business agents"
+    },
+    {
+      "id": "p-field-service-capabilities-in-service-agent",
+      "kind": "product",
+      "name": "Field Service capabilities in Service Agent",
+      "status": "Preview",
+      "layer": "Agents and plugins",
+      "family": "Dynamics 365 and business agents"
+    },
+    {
+      "id": "p-account-reconciliation-agent",
+      "kind": "product",
+      "name": "Account Reconciliation Agent",
+      "status": "Preview",
+      "layer": "Agents and plugins",
+      "family": "Dynamics 365 and business agents"
+    },
+    {
+      "id": "p-financial-reconciliation-agent",
+      "kind": "product",
+      "name": "Financial Reconciliation agent",
+      "status": "Status not stated",
+      "layer": "Agents and plugins",
+      "family": "Dynamics 365 and business agents"
+    },
+    {
+      "id": "p-expense-agent-time-and-expense-agent",
+      "kind": "product",
+      "name": "Expense Agent / Time and Expense Agent",
+      "status": "Preview",
+      "layer": "Agents and plugins",
+      "family": "Dynamics 365 and business agents"
+    },
+    {
+      "id": "p-procurement-agent-supplier-communications",
+      "kind": "product",
+      "name": "Procurement Agent – supplier communications",
+      "status": "Preview",
+      "layer": "Agents and plugins",
+      "family": "Dynamics 365 and business agents"
+    },
+    {
+      "id": "p-dynamics-365-erp-apps-plugin-for-copilot-cowork",
+      "kind": "product",
+      "name": "Dynamics 365 ERP apps plugin for Copilot Cowork",
+      "status": "Generally available",
+      "layer": "Agents and plugins",
+      "family": "Dynamics 365 and business agents"
+    },
+    {
+      "id": "p-sales-order-agent",
+      "kind": "product",
+      "name": "Sales Order Agent",
+      "status": "Status not stated",
+      "layer": "Agents and plugins",
+      "family": "Dynamics 365 and business agents"
+    },
+    {
+      "id": "p-payables-agent",
+      "kind": "product",
+      "name": "Payables Agent",
+      "status": "Preview",
+      "layer": "Agents and plugins",
+      "family": "Dynamics 365 and business agents"
+    },
+    {
+      "id": "p-customer-insights-journeys-agents-and-copilot",
+      "kind": "product",
+      "name": "Customer Insights – Journeys agents and Copilot",
+      "status": "Preview",
+      "layer": "Agents and plugins",
+      "family": "Dynamics 365 and business agents"
+    },
+    {
+      "id": "p-copilot-in-customer-insights-data",
+      "kind": "product",
+      "name": "Copilot in Customer Insights – Data",
+      "status": "Available",
+      "layer": "Agents and plugins",
+      "family": "Dynamics 365 and business agents"
+    },
+    {
+      "id": "p-copilot-in-dynamics-365-commerce",
+      "kind": "product",
+      "name": "Copilot in Dynamics 365 Commerce",
+      "status": "Available",
+      "layer": "Agents and plugins",
+      "family": "Dynamics 365 and business agents"
+    },
+    {
+      "id": "p-dynamics-365-activate",
+      "kind": "product",
+      "name": "Dynamics 365 Activate",
+      "status": "Available",
+      "layer": "Agents and plugins",
+      "family": "Dynamics 365 and business agents"
+    }
+  ]
+}

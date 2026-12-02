@@ -1,0 +1,236 @@
+{
+  "batch": "batch-12",
+  "items": {
+    "f-work-iq": {
+      "summary": "Agents get live context on how employees work through Work IQ, a workplace intelligence layer spanning Microsoft 365 and connected systems. The Work IQ API lets developers build custom apps and agents on it while existing permissions and governance still apply.",
+      "highlights": [
+        "Part of Microsoft IQ, alongside Fabric IQ, Foundry IQ, and Web IQ.",
+        "Admins manage governance and cost controls in the Microsoft 365 admin center."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/work-iq/",
+        "title": "Work IQ overview",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Microsoft IQ documentation",
+          "url": "https://learn.microsoft.com/en-us/microsoft-iq/"
+        },
+        {
+          "label": "Microsoft Work IQ API",
+          "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/work-iq/api-overview"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-work-iq": {
+      "summary": "A workplace intelligence layer that lets agents access and reason over organizational and business data. It builds a semantic understanding across Microsoft 365 and external systems with permission-aware governance, so agents don't need custom retrieval pipelines.",
+      "highlights": [
+        "Context spans Microsoft 365 apps, Dynamics 365, Power Platform, and connected systems through Copilot Connectors.",
+        "Every request runs as a specific user, and every tool invocation is logged and evaluated.",
+        "Added by default to every new Copilot Studio agent that uses the Microsoft Copilot harness."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/work-iq/",
+        "title": "Work IQ overview",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Work IQ in Copilot Studio",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/add-work-iq"
+        },
+        {
+          "label": "Usage-based billing for Copilot Credits",
+          "url": "https://learn.microsoft.com/en-us/copilot/plan/usage-based-billing-overview-copilot-credits"
+        }
+      ],
+      "note": "Licensed Microsoft 365 Copilot users get Work IQ in Copilot experiences; custom and third-party agents and unlicensed users are billed by usage.",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-microsoft-work-iq-api": {
+      "summary": "Lets developers build agentic and AI-powered apps that reason over Microsoft 365 data while preserving existing permissions, compliance, and governance controls. Apps and agents connect through Agent-to-Agent (A2A), Model Context Protocol (MCP), or REST instead of building their own data pipelines.",
+      "highlights": [
+        "A2A suits agent delegation, REST suits apps and services, and MCP exposes tools to AI assistants.",
+        "Requests run as the signed-in user through Microsoft Entra ID; application-only authentication isn't supported.",
+        "Billed by usage with Copilot Credits; a Global Administrator completes one-time tenant setup."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/work-iq/api-overview",
+        "title": "Microsoft Work IQ API",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Enable your tenant for Work IQ",
+          "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/work-iq/enable-work-iq"
+        },
+        {
+          "label": "Work IQ MCP overview",
+          "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/work-iq/mcp/overview"
+        }
+      ],
+      "note": "",
+      "flag": "The Learn pages read (API overview, Work IQ overview, REST overview, tenant setup) do not label the API preview or GA; only the MCP retrieve tool is called public preview. Chart says Preview.",
+      "confidence": "high"
+    },
+    "f-windows-platform-for-agents": {
+      "summary": "Windows-based places for AI agents to work: Windows 365 for Agents offers governed Cloud PCs that agents check out for tasks, and Windows agentic features add tool discovery, identity, and governance for agents on Windows 11 devices.",
+      "highlights": [
+        "Both rely on Microsoft Entra for agent identity and Microsoft Intune for management.",
+        "Windows 365 for Agents serves as the execution layer for computer-using agents in Microsoft Agent 365."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/windows-365/agents/",
+        "title": "Windows 365 for Agents documentation",
+        "match": "hub"
+      },
+      "also": [
+        {
+          "label": "Windows AI: agents and platform integration",
+          "url": "https://learn.microsoft.com/en-us/windows/ai/"
+        },
+        {
+          "label": "Application and agent security in Windows 11",
+          "url": "https://learn.microsoft.com/en-us/windows/security/application-security/"
+        }
+      ],
+      "note": "The linked hub covers Windows 365 for Agents; on-device agent features are in the linked Windows AI and Windows security docs.",
+      "flag": "No single Learn page covers both members. Used the Windows 365 for Agents docs hub as learn, with the Windows AI hub and the Windows 11 application and agent security overview in also.",
+      "confidence": "medium"
+    },
+    "p-windows-365-for-agents": {
+      "summary": "Cloud PCs designed for agent workloads, built on the same platform as Windows 365 Enterprise and Business. Agents check out a Cloud PC from a shared pool through APIs, complete a task in a governed session, and return it.",
+      "highlights": [
+        "Pool-based management and consumption-based billing, unlike license-based Enterprise Cloud PCs.",
+        "Each Cloud PC is Microsoft Entra-joined and Intune-enrolled, and is reset after use.",
+        "Supports computer use in Copilot Studio, Project Opal, Researcher in Microsoft Copilot, and Agent 365 agents."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/windows-365/agents/introduction-windows-365-for-agents",
+        "title": "What is Windows 365 for Agents?",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Cloud PC agent pools",
+          "url": "https://learn.microsoft.com/en-us/windows-365/agents/cloud-pc-agent-pools"
+        },
+        {
+          "label": "Windows 365 for Agents in Agent 365",
+          "url": "https://learn.microsoft.com/en-us/windows-365/agents/w365a-availability-a365"
+        }
+      ],
+      "note": "",
+      "flag": "The overview labels some related integrations preview (Copilot Studio computer use) or Frontier (Project Opal). Chart says GA for Windows 365 for Agents itself.",
+      "confidence": "high"
+    },
+    "p-windows-agentic-features": {
+      "summary": "Windows 11 capabilities for running AI agents on a device. An on-device registry lets agents discover Model Context Protocol (MCP) servers, while identity, containment, and management controls let IT govern what agents can access and do.",
+      "highlights": [
+        "The Windows On-device Agent Registry lets agents discover MCP servers from local apps and remote servers.",
+        "Users and admins control each agent's MCP server access in Windows Settings and Intune.",
+        "Local agents include their identity in Microsoft Entra requests, so Conditional Access can apply."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/windows/ai/mcp/overview",
+        "title": "Model Context Protocol (MCP) on Windows overview",
+        "match": "related"
+      },
+      "also": [
+        {
+          "label": "Agent governance on Windows 11",
+          "url": "https://learn.microsoft.com/en-us/windows/security/application-security/agent-governance"
+        },
+        {
+          "label": "Agent identity on Windows 11",
+          "url": "https://learn.microsoft.com/en-us/windows/security/application-security/agent-identity"
+        }
+      ],
+      "note": "Closest match: this article covers MCP and the on-device agent registry. Agent governance and identity are in the linked Windows security pages.",
+      "flag": "No Learn page is titled Windows agentic features. Linked the MCP on Windows overview (carries a prerelease notice) plus the Windows 11 agent governance and identity pages. The Experimental agentic features article is on support.microsoft.com, which is not an allowed host.",
+      "confidence": "medium"
+    },
+    "f-security-copilot-and-microsoft-perception": {
+      "summary": "Security Copilot and Perception both bring AI agents into security work. Security Copilot pairs a natural-language assistant with agents across Microsoft security products, and Perception runs coordinated red, blue, and green team agents in the Microsoft Defender portal.",
+      "highlights": [
+        "Both surface agents in the Microsoft Defender portal.",
+        "Perception uses the same data geography as an existing Security Copilot workspace, where supported."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/copilot/security/",
+        "title": "Microsoft Security Copilot documentation",
+        "match": "hub"
+      },
+      "also": [
+        {
+          "label": "Perception documentation",
+          "url": "https://learn.microsoft.com/en-us/security/agentic-security/"
+        },
+        {
+          "label": "Security Copilot agents in Microsoft Defender",
+          "url": "https://learn.microsoft.com/en-us/defender-xdr/security-copilot-agents-defender"
+        }
+      ],
+      "note": "The linked hub covers Security Copilot; Perception has its own documentation set, linked here as well.",
+      "flag": "No single Learn page covers both members. Used the Security Copilot docs hub as learn with the Perception docs hub in also. The only explicit link between them found on Learn is that Perception data geography follows the Security Copilot workspace.",
+      "confidence": "medium"
+    },
+    "p-microsoft-perception": {
+      "summary": "A multi-agent security system in the Microsoft Defender portal. Specialized red, blue, and green team agents work together through playbooks to expose vulnerabilities, detect and investigate threats, and harden posture, while security teams stay in control of critical decisions.",
+      "highlights": [
+        "Start sessions from natural-language chat or reusable playbooks; some playbooks can run by automation rule.",
+        "Security teams approve or reject agent actions when input is requested, and can stop sessions.",
+        "Setup needs a Microsoft 365 E5 or E7 license and the Security Administrator role."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/security/agentic-security/agentic-security-overview",
+        "title": "What is Perception?",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Get started with Microsoft Perception",
+          "url": "https://learn.microsoft.com/en-us/security/agentic-security/agentic-security-get-started"
+        },
+        {
+          "label": "Key concepts in Perception",
+          "url": "https://learn.microsoft.com/en-us/security/agentic-security/agentic-security-concepts"
+        }
+      ],
+      "note": "Perception is billed pay as you go and is blocked in all its experiences until pay as you go is set up.",
+      "flag": "Learn mostly says Perception; the overview and concepts pages show Applies to: Project Perception. The application card says some capabilities may be in preview and the Web App Pen Test Agent is labeled preview. Chart says GA.",
+      "confidence": "high"
+    },
+    "p-microsoft-security-copilot-and-its-agents": {
+      "summary": "A generative AI security assistant that lets defenders use natural language for incident response, threat hunting, and posture management. Its agents automate repetitive security and IT tasks, and teams can use Microsoft-built, partner-built, or custom agents.",
+      "highlights": [
+        "Standalone experience plus embedded experiences in Defender XDR, Sentinel, Intune, Entra, and Purview.",
+        "Plugins bring in context from Microsoft and third-party security products, such as ServiceNow.",
+        "Agents run on a schedule or manually; Microsoft-built agents can use a Microsoft Entra agent identity."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/copilot/security/microsoft-security-copilot",
+        "title": "What is Microsoft Security Copilot?",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Microsoft Security Copilot agents overview",
+          "url": "https://learn.microsoft.com/en-us/copilot/security/agents-overview"
+        },
+        {
+          "label": "Security Copilot for Microsoft 365 E5 and E7 customers",
+          "url": "https://learn.microsoft.com/en-us/copilot/security/security-copilot-inclusion"
+        }
+      ],
+      "note": "Learn says Security Copilot isn't currently designed for US government clouds such as GCC, GCC High, DoD, and Azure Government.",
+      "flag": "The agents overview carries a prerelease notice; chart says GA. The government cloud statement comes from the overview page dated 2026-04-20, so confirm it is still current.",
+      "confidence": "high"
+    }
+  }
+}

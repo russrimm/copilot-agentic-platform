@@ -1,0 +1,224 @@
+{
+  "items": {
+    "f-power-platform": {
+      "summary": "Low-code platform for building apps, automations and websites that can share business data stored in Microsoft Dataverse. The Dataverse MCP server lets AI clients reach that same data, and admins manage environments, security and governance in the Power Platform admin center.",
+      "highlights": [
+        "Extend solutions with AI Builder, connectors, Copilot, Dataverse and the Power Fx language.",
+        "Guidance covers adoption, governance, the Center of Excellence Starter Kit and application lifecycle management.",
+        "Licensing includes user licenses, capacity-based licenses and consumption-based meters."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/power-platform/",
+        "title": "Official Microsoft Power Platform documentation - Power Platform",
+        "match": "hub"
+      },
+      "also": [
+        {
+          "label": "Licensing overview for Microsoft Power Platform",
+          "url": "https://learn.microsoft.com/en-us/power-platform/admin/pricing-billing-skus"
+        }
+      ],
+      "note": "",
+      "flag": "No single what-is page exists for the family; linked the Power Platform documentation hub.",
+      "confidence": "medium"
+    },
+    "p-power-apps": {
+      "summary": "Rapid development environment for custom business apps that connect to Microsoft Dataverse or sources such as SharePoint, Microsoft 365, Dynamics 365 and SQL Server. Makers can build without writing code, and the apps run in a browser or on phones and tablets.",
+      "highlights": [
+        "Build canvas apps or model-driven apps, or describe an app to Copilot in natural language.",
+        "Plans in Power Apps turns a described business scenario into Dataverse tables, apps, flows, sites and agents.",
+        "Admins create and manage environments in the Power Platform admin center."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/power-apps/powerapps-overview",
+        "title": "What is Power Apps? - Power Apps",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Start building apps in Power Apps",
+          "url": "https://learn.microsoft.com/en-us/power-apps/maker/"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-power-automate": {
+      "summary": "Automation service for building workflows between apps and services to sync files, send notifications and collect data, with little or no coding. It handles simple tasks and complex multi-app processes, and Copilot can help create flows from natural-language descriptions.",
+      "highlights": [
+        "Cloud flows start automatically, instantly or on a schedule.",
+        "Desktop flows automate repetitive web and desktop tasks, including legacy applications, through robotic process automation.",
+        "Admins manage environments and data loss prevention policies through the Power Platform admin center."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/power-automate/flow-types",
+        "title": "What is Power Automate? - Power Automate",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Copilot in Power Automate",
+          "url": "https://learn.microsoft.com/en-us/power-automate/copilot-overview"
+        },
+        {
+          "label": "Introduction to desktop flows",
+          "url": "https://learn.microsoft.com/en-us/power-automate/desktop-flows/introduction"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-power-pages": {
+      "summary": "Software as a service platform where low-code makers and professional developers create, host and administer external-facing business websites. Sites use the same Microsoft Dataverse data as other Power Platform components, and visitors can sign in with many identities or browse anonymously.",
+      "highlights": [
+        "Customizable templates and a visual design studio help makers build and publish sites quickly.",
+        "Copilot can generate pages, themes, forms and text, and agents can be added to sites.",
+        "Admins configure sites in the Power Platform admin center, including restarts, diagnostic logs and security."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/power-pages/introduction",
+        "title": "What is Power Pages?",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Copilot and AI features in Power Pages",
+          "url": "https://learn.microsoft.com/en-us/power-pages/copilot-ai"
+        },
+        {
+          "label": "Use the Power Pages admin center",
+          "url": "https://learn.microsoft.com/en-us/power-pages/admin/admin-overview"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-dataverse-mcp-server": {
+      "summary": "Microsoft Dataverse acts as a Model Context Protocol (MCP) server, giving clients such as Copilot Studio agents, GitHub Copilot and Claude access to tables and records. Admins enable the server and its allowed clients for each Power Platform environment.",
+      "highlights": [
+        "Tools search data, run SQL SELECT queries, change records and tables, transfer files and call Custom APIs.",
+        "Copilot Studio is enabled by default; admins must enable other clients, such as GitHub Copilot and Claude.",
+        "Advanced connector policies need a Managed Environment, and settings access needs the Power Platform administrator role."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/power-apps/maker/data-platform/data-platform-mcp",
+        "title": "Connect to Dataverse with model context protocol (MCP) - Power Apps",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Configure the Dataverse MCP server for an environment",
+          "url": "https://learn.microsoft.com/en-us/power-apps/maker/data-platform/data-platform-mcp-disable"
+        }
+      ],
+      "note": "Several tools were removed or renamed; review any MCP client allow or deny lists that reference tool names.",
+      "flag": "",
+      "confidence": "high"
+    },
+    "f-fabric-iq": {
+      "summary": "Set of related capabilities in Microsoft IQ that give people and AI agents live business context. Members cover ontology, graph, data agents and ways to use Power BI data in Microsoft Copilot, agents and MCP clients.",
+      "highlights": [
+        "Delivers three layers of context: unified data in OneLake, business intelligence and operational intelligence.",
+        "Works alongside Work IQ, Foundry IQ and Web IQ within Microsoft IQ.",
+        "Entry points cover ontology, Power BI semantic models, planning, graph, data agents and operations agents."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/fabric/iq/get-started-with-fabric-iq",
+        "title": "Get Started with Fabric IQ - Microsoft Fabric",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "What is Fabric IQ?",
+          "url": "https://learn.microsoft.com/en-us/fabric/iq/overview"
+        }
+      ],
+      "note": "",
+      "flag": "Get started article calls the IQ workload preview and the Fabric IQ docs hub still reads preview, while the chart shows Fabric IQ as generally available.",
+      "confidence": "high"
+    },
+    "p-fabric-iq": {
+      "summary": "Workload in Microsoft Fabric that provides context on business entities and data, so people and AI agents can reason in business terms such as Customer, Shipment and Asset. It builds on OneLake data, Power BI semantic models and ontologies.",
+      "highlights": [
+        "Ontologies can be generated from Power BI semantic models so terminology and KPIs stay consistent.",
+        "OneLake is the foundation, unifying data across clouds and on-premises into one governed source.",
+        "Agents can monitor live data, detect anomalies and take governed action using shared ontology context."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/fabric/iq/overview",
+        "title": "What is Fabric IQ? - Microsoft Fabric",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Get started with Fabric IQ",
+          "url": "https://learn.microsoft.com/en-us/fabric/iq/get-started-with-fabric-iq"
+        }
+      ],
+      "note": "",
+      "flag": "Get started article calls the IQ workload preview while the chart shows Generally available; the overview marks only ontology and semantic views as preview.",
+      "confidence": "high"
+    },
+    "p-fabric-data-agents": {
+      "summary": "Lets teams build conversational Q&A over organizational data in OneLake by using generative AI. People ask plain-English questions and get answers from lakehouses, warehouses, semantic models, KQL databases or ontologies, without writing queries.",
+      "highlights": [
+        "Requires a paid F2 or higher Fabric capacity, or Power BI Premium P1 or higher with Fabric enabled.",
+        "Runs read-only, uses the asker's credentials and respects Microsoft Purview data loss prevention and access policies.",
+        "Makers add instructions and examples to tune answers, and agents can be published to Microsoft Copilot."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/fabric/data-science/concept-data-agent",
+        "title": "Fabric data agent creation - Microsoft Fabric",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Create a Fabric data agent",
+          "url": "https://learn.microsoft.com/en-us/fabric/data-science/how-to-create-data-agent"
+        },
+        {
+          "label": "Consume a data agent from Microsoft Copilot",
+          "url": "https://learn.microsoft.com/en-us/fabric/data-science/data-agent-microsoft-365-copilot"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-fabric-iq-ontology": {
+      "summary": "Item in Fabric IQ that models the business as shared, machine-understandable concepts such as customers, products, assets and orders, with their properties, relationships, rules and metrics. Definitions bind to enterprise data so people, apps and AI agents use the same vocabulary.",
+      "highlights": [
+        "Generate it from Power BI semantic models to carry over calculated columns and DAX measures as metrics.",
+        "Binds to lakehouses, eventhouses, warehouses, SQL databases and semantic models while data stays in the source.",
+        "A built-in ontology agent generates definitions and bindings and proposes changes for review."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/fabric/iq/ontology/overview",
+        "title": "What Is Ontology (Preview)? - Microsoft Fabric",
+        "match": "dedicated"
+      },
+      "note": "The old ontology experience retires on January 31, 2027; the Learn page explains how to migrate to the new experience.",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-graph-in-microsoft-fabric": {
+      "summary": "Scalable graph capability in Fabric for modeling, visualizing and analyzing relationships in data. It builds a labeled property graph over structured data in OneLake, with no ETL or data replication, and queries it with the GQL standard or natural language.",
+      "highlights": [
+        "Supports GQL (ISO/IEC 39075) and natural-language-to-GQL, plus built-in graph analytics algorithms.",
+        "Uses existing Fabric capacity units, with no separate graph license or SKU to buy.",
+        "Business users explore relationships visually or in natural language, while data engineers model graphs with low-code tools."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/fabric/graph/overview",
+        "title": "What is graph in Microsoft Fabric? - Microsoft Fabric",
+        "match": "dedicated"
+      },
+      "note": "",
+      "flag": "Chart status is Available; the Fabric IQ overview labels the graph link preview, and the graph page marks only graph-powered AI reasoning with data agents as preview.",
+      "confidence": "high"
+    }
+  }
+}

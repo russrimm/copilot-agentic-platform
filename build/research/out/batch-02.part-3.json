@@ -1,0 +1,195 @@
+{
+  "items": {
+    "p-azure-api-management-ai-gateway": {
+      "summary": "A set of Azure API Management capabilities, the AI gateway helps secure, scale, monitor, and govern the AI models, agents, and tools behind intelligent apps. It manages language model APIs, remote MCP servers, and A2A agent APIs.",
+      "highlights": [
+        "Managed identities authenticate to AI services, so API keys aren't needed.",
+        "Policies can moderate LLM prompts by using Azure AI Content Safety.",
+        "Token limit policies enforce per-consumer tokens-per-minute limits or quotas on LLM APIs."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/api-management/genai-gateway-capabilities",
+        "title": "AI gateway capabilities in Azure API Management",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Configure Azure AI Gateway in your Foundry resources", "url": "https://learn.microsoft.com/en-us/azure/foundry/configuration/enable-ai-api-management-gateway-portal" }
+      ],
+      "note": "Part of Azure API Management, not a separate offering; capability availability varies by service tier.",
+      "flag": "The Foundry configuration page describes Azure AI Gateway and Azure API Management as distinct resource types, while the API Management page says the AI gateway extends API Management and is not a separate offering.",
+      "confidence": "high"
+    },
+    "p-azure-key-vault-connection-for-foundry": {
+      "summary": "Connecting your own Azure Key Vault to a Foundry resource lets you manage the secrets for connections that don't use Microsoft Entra ID. Without it, Foundry stores connection details in a Microsoft-managed Key Vault outside your subscription.",
+      "highlights": [
+        "Requires a Foundry resource with no existing connections at the resource or project level.",
+        "Needs a Key Vault Secrets Officer, Contributor, or Administrator role on the vault.",
+        "One connection per Foundry resource; deleting the underlying Key Vault breaks the Foundry resource."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/how-to/set-up-key-vault-connection",
+        "title": "Set up an Azure Key Vault Connection",
+        "match": "dedicated"
+      },
+      "also": [],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-azure-policy-built-in-definitions-for-foundry": {
+      "summary": "Organizations can audit or enforce governance rules on Foundry resources with Azure Policy built-in definitions, covering content filtering levels, approved tools, allowed agent kinds, hosted-agent egress, and container image sources.",
+      "highlights": [
+        "Definitions use Audit, Deny, or Disabled effects, depending on the policy.",
+        "Separate built-in policies control which models can be deployed, by approved list or eligibility.",
+        "Assigning policies requires Owner or Resource Policy Contributor at subscription or resource group scope."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/ai-services/policy-reference",
+        "title": "Built-in policy definitions for Foundry Tools",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Built-in policies for model deployment", "url": "https://learn.microsoft.com/en-us/azure/foundry/how-to/model-deployment-policy" }
+      ],
+      "note": "",
+      "flag": "The index is titled Built-in policy definitions for Foundry Tools and lists many definitions prefixed [Preview], which fits the chart status. The model deployment policies on the second page are labeled generally available.",
+      "confidence": "high"
+    },
+    "p-confidential-computing-for-ai": {
+      "summary": "Hardware-backed trusted execution environments on CPUs and GPUs protect data and model assets while AI workloads run, including prompts and responses during inferencing. Scenarios span confidential training, fine-tuning, multi-party training, federated learning, and inferencing.",
+      "highlights": [
+        "Remote attestation lets clients verify that inference services use requests only as declared.",
+        "Confidential VMs on SNP and TDX suit CPU-based AI workloads such as preprocessing and smaller-model inferencing.",
+        "Confidential Containers on ACI add protection from tenant admins and suit low-trust, multiparty collaboration."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/confidential-computing/confidential-ai",
+        "title": "Confidential AI",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Azure Confidential GPU options", "url": "https://learn.microsoft.com/en-us/azure/confidential-computing/gpu-options" }
+      ],
+      "note": "",
+      "flag": "The Confidential AI page says Azure Confidential GPU VMs based on AMD SEV-SNP and A100 GPUs are in limited preview, while the GPU options page lists NCCadsH100v5 (H100) sizes. Confirm GPU status. No Foundry-specific confidential computing page was found.",
+      "confidence": "medium"
+    },
+    "p-customer-managed-keys-for-microsoft-foundry": {
+      "summary": "Customer-managed keys add an encryption layer you control to data Foundry already encrypts, using keys in Azure Key Vault or Azure Managed HSM. You manage rotation, revocation, and auditing for eligible data such as project assets, uploaded files, and conversation history.",
+      "highlights": [
+        "Key store and Foundry resource must share a region, with soft delete and purge protection enabled.",
+        "Coverage varies by capability; prompt and hosted agents need bring-your-own resources for CMK.",
+        "The managed identity needs key access before you enable CMK."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/concepts/customer-managed-keys",
+        "title": "Customer-Managed Key Encryption in Microsoft Foundry",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Configure Customer-Managed Keys for Microsoft Foundry", "url": "https://learn.microsoft.com/en-us/azure/foundry/concepts/encryption-keys-portal" }
+      ],
+      "note": "CMK encryption is currently available only in select regions because of Foundry IQ capacity constraints.",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-data-zone-deployments-and-data-residency-for-foundry-models": {
+      "summary": "Data Zone deployment types for Foundry Models process prompts and responses only within a Microsoft-specified zone (US, EU, or Asia Pacific), while data at rest stays in the designated Azure geography. Standard, provisioned, and batch variants fit different billing and throughput needs.",
+      "highlights": [
+        "Start with Global Standard, and move to Data Zone types when residency requires it.",
+        "The EU Data Zone follows the Azure EU Data Boundary.",
+        "Not all models support every deployment type, so check availability by type and region."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+        "title": "Deployment types for Microsoft Foundry Models",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Data, privacy, and security for Foundry Models sold by Azure", "url": "https://learn.microsoft.com/en-us/azure/foundry/responsible-ai/openai/data-privacy" }
+      ],
+      "note": "",
+      "flag": "No page is dedicated only to Data Zone deployments; the deployment types page covers them with a Data Zone section and data residency guidance.",
+      "confidence": "high"
+    },
+    "p-foundry-guardrails-and-controls": {
+      "summary": "Foundry provides safety and security guardrails for core models and agents. A guardrail is a named collection of controls, each defining a risk to detect, where to scan for it, and the response action, backed by Azure AI Content Safety classification models.",
+      "highlights": [
+        "Intervention points are user input and output, plus tool calls and tool responses for agents.",
+        "Blocking levels range from Off to High; turning off harm controls for outputs needs approved access.",
+        "Applies to Foundry Models sold by Azure and to agents built in Foundry Agent Service."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/guardrails/guardrails-overview",
+        "title": "Guardrails and controls overview in Microsoft Foundry",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "How to configure guardrails and controls in Microsoft Foundry", "url": "https://learn.microsoft.com/en-us/azure/foundry/guardrails/how-to-create-guardrails" },
+        { "label": "Prompt Shields in Microsoft Foundry", "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/content-filter-prompt-shields" }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-foundry-network-isolation-and-agent-service-private-networking": {
+      "summary": "Private endpoints secure inbound access to Foundry accounts and projects, while Agent Service can run in a bring-your-own or Microsoft-managed virtual network so outbound traffic stays within defined network boundaries.",
+      "highlights": [
+        "Public network access can be disabled with a private endpoint or limited to selected networks.",
+        "Isolation applies at the account and project level, covering hosted agents and prompt agents.",
+        "Standard setups bring your own Azure Storage, Foundry IQ (Azure AI Search), and Cosmos DB."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/how-to/configure-private-link",
+        "title": "How to configure network isolation for Microsoft Foundry",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Networking options for Foundry Agent Service", "url": "https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/networking-options" }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-foundry-rbac-entra-id-keyless-authentication-and-managed-identities": {
+      "summary": "Foundry supports Microsoft Entra ID authentication with role-based access control, managed identities, and keyless access, alongside API keys that suit prototyping. Entra ID enables conditional access and least-privilege roles, while an API key grants full access without role restrictions.",
+      "highlights": [
+        "Built-in roles include Foundry User, Foundry Project Manager, Foundry Account Owner, and Foundry Owner.",
+        "Keyless inference needs the Cognitive Services User role at the Foundry resource scope.",
+        "Managed identities, system-assigned or user-assigned, give Azure resources credential-free access to services."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/concepts/authentication-authorization-foundry",
+        "title": "Authentication and authorization in Microsoft Foundry",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Role-based access control for Microsoft Foundry", "url": "https://learn.microsoft.com/en-us/azure/foundry/concepts/rbac-foundry" },
+        { "label": "Configure keyless authentication with Microsoft Entra ID", "url": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/how-to/configure-entra-id" }
+      ],
+      "note": "Foundry roles were renamed from the Azure AI User, Owner, Account Owner, and Project Manager names; role IDs and permissions are unchanged.",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-prompt-shields-and-foundry-guardrails": {
+      "summary": "Prompt Shields detect attempts to manipulate a model through adversarial inputs: user prompt attacks and document attacks hidden in files, emails, or web pages. In Foundry they are part of guardrails and controls, where enabled blocking stops flagged input before the model processes it.",
+      "highlights": [
+        "User prompt attack detection is on by default; document attack detection must be enabled.",
+        "Keep the system prompt out of the analyzed text to avoid false positives.",
+        "Primarily trained and evaluated on English; performance can vary for other languages."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/content-filter-prompt-shields",
+        "title": "Prompt Shields in Microsoft Foundry",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Prompt Shields in Azure AI Content Safety", "url": "https://learn.microsoft.com/en-us/azure/ai-services/content-safety/concepts/jailbreak-detection" },
+        { "label": "Guardrails and controls overview in Microsoft Foundry", "url": "https://learn.microsoft.com/en-us/azure/foundry/guardrails/guardrails-overview" }
+      ],
+      "note": "",
+      "flag": "Parts of Prompt Shields (spotlighting and tool-response document attack scanning for agents) are labeled preview on the page. Chart status is generally available.",
+      "confidence": "high"
+    }
+  }
+}

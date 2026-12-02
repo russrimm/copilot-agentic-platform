@@ -1,0 +1,177 @@
+{
+  "items": {
+    "p-microsoft-copilot-search": {
+      "summary": "An AI-powered universal search experience in the Microsoft Copilot app. It finds results across Microsoft 365 and connected non-Microsoft sources, understands natural language or keywords, and lets users continue in Chat for deeper follow-up.",
+      "highlights": [
+        "Appears as a Search tab for users with an eligible Copilot license.",
+        "Copilot connectors bring in data from systems such as Salesforce and ServiceNow.",
+        "Admins can curate answers for acronyms, bookmarks and people."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/copilot/manage/copilot-search-overview",
+        "title": "Microsoft Copilot Search",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Manage Microsoft Copilot Search", "url": "https://learn.microsoft.com/en-us/copilot/manage/copilot-search-manage" }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-copilot-memory-and-personalization": {
+      "summary": "Lets Microsoft Copilot remember saved memories, details inferred from chat history and custom instructions, so responses reflect each person's preferences. Memories are stored in a hidden folder of the user's Exchange mailbox, and admins can turn enhanced personalization off.",
+      "highlights": [
+        "Available to Copilot Chat users with or without a Copilot license.",
+        "Purview retention policies don't apply, but admins can find and delete memories with eDiscovery.",
+        "Users manage custom instructions, saved memories and chat history in Personalization settings."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/copilot/manage/copilot-personalization-memory",
+        "title": "Manage Copilot personalization and memory",
+        "match": "dedicated"
+      },
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-copilot-workspaces": {
+      "summary": "Brings people and their Autopilots together in Microsoft Teams to move shared projects forward. Autopilot is a constant, cloud-based agent in Microsoft Copilot that follows up on work and runs recurring tasks within boundaries the user sets.",
+      "highlights": [
+        "Each person can have one Autopilot, with its own memory, mailbox and calendar.",
+        "Autopilot also uses a private one-on-one Teams chat for updates, questions and approvals.",
+        "Before Autopilot sends, shares, deletes or changes something, an automated review checks the action."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-november",
+        "title": "November 2026 announcements - Partner Center announcements",
+        "match": "related"
+      },
+      "also": [
+        { "label": "Autopilot (Frontier) overview", "url": "https://learn.microsoft.com/en-us/copilot/autopilot/overview" }
+      ],
+      "note": "Learn describes Workspaces in the Ignite recap of the Partner Center announcements; Autopilot details come from its overview.",
+      "flag": "No Learn page uses the name Copilot Workspaces beyond the Partner Center Ignite recap. That recap links a support article titled copilot-notebooks-to-copilot-workspaces, which suggests Notebooks became Workspaces; unverified on Learn.",
+      "confidence": "low"
+    },
+    "f-copilot-in-the-microsoft-365-apps": {
+      "summary": "Copilot built into the Microsoft 365 apps and services people already use, including Teams, Word, Excel, PowerPoint, Outlook, OneNote, Loop, Forms, SharePoint and OneDrive. Each app gets task-specific help, and the experience depends on the person's Copilot license.",
+      "highlights": [
+        "Basic includes in-app Copilot in Word, Excel, PowerPoint, Outlook, OneNote, Teams and Forms.",
+        "Premium grounds in-app answers in work data through Microsoft Graph and Work IQ.",
+        "The Microsoft Copilot usage report shows adoption across apps such as Teams, Outlook and Word."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/copilot/plan/copilot-overview",
+        "title": "What is Microsoft Copilot?",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Application card: Microsoft Copilot (for organizations)", "url": "https://learn.microsoft.com/en-us/copilot/plan/microsoft-365-copilot-application-card" },
+        { "label": "Microsoft Copilot Usage Report", "url": "https://learn.microsoft.com/en-us/microsoft-365/admin/activity-reports/microsoft-365-copilot-usage" }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-copilot-in-teams": {
+      "summary": "Helps people catch up on meetings and chats: it answers questions such as who said what and where people disagree, and recommends follow-up tasks. Prompts are visible only to the person asking, and organizers can turn Copilot off per meeting.",
+      "highlights": [
+        "Organizers pick During and after the meeting, Only during the meeting, or Off.",
+        "Needs an add-on Microsoft Copilot license; the transcription policy affects how Copilot works.",
+        "Not available in end-to-end encrypted meetings."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoftteams/copilot-teams-transcription",
+        "title": "Manage Microsoft Copilot in Teams meetings and events",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Overview of AI in Microsoft Teams", "url": "https://learn.microsoft.com/en-us/microsoftteams/copilot-ai-agents-overview" },
+        { "label": "Manage Microsoft Copilot in Teams calls", "url": "https://learn.microsoft.com/en-us/microsoftteams/copilot-teams-calling-transcription" }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-cowork-in-microsoft-edge-for-business": {
+      "summary": "Lets Copilot Cowork complete browser tasks in a person's local Microsoft Edge, using the sites they're already signed in to and the organization's policies, while the user follows progress through chat updates and the side panel.",
+      "highlights": [
+        "Cowork works in a hidden Edge tab that uses the user's existing sign-ins and sessions.",
+        "Admins control it with the Cowork Browsing setting and the CopilotCoworkToolActionsEnabled Edge policy.",
+        "Sensitive steps such as signing in are handed back to the user in the browser."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/copilot/cowork/cowork-local-browser",
+        "title": "Use the local browser with Copilot Cowork",
+        "match": "related"
+      },
+      "also": [
+        { "label": "Edge policy: CopilotCoworkToolActionsEnabled", "url": "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-policies/copilotcoworktoolactionsenabled" },
+        { "label": "Configuring Copilot Features (Edge management service)", "url": "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-management-service-copilot-features" }
+      ],
+      "note": "Learn covers this as Cowork's local browser use in Microsoft Edge.",
+      "flag": "No Learn page is titled Cowork in Microsoft Edge for Business. Used the Cowork local browser article and the Edge policy page. Browser use is documented for Cowork on the web, not the desktop app.",
+      "confidence": "medium"
+    },
+    "p-copilot-in-microsoft-stream": {
+      "summary": "Helps people get information from any video that has a transcript: it can summarize the video, answer specific questions, jump to topics or discussion points, and identify calls to action.",
+      "highlights": [
+        "Works from a video's transcript, so a video needs one.",
+        "Video files are stored in OneDrive and SharePoint and managed like other files.",
+        "Copilot in Stream appears as a Copilot app in Purview audit logs."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/copilot/plan/microsoft-365-copilot-application-card",
+        "title": "Application card: Microsoft Copilot (for organizations)",
+        "match": "related"
+      },
+      "also": [
+        { "label": "Overview of Microsoft Clipchamp's video player and homepage", "url": "https://learn.microsoft.com/en-us/clipchamp/" },
+        { "label": "Audit logs for Copilot and AI applications", "url": "https://learn.microsoft.com/en-us/purview/audit-copilot" }
+      ],
+      "note": "Learn lists this feature as Copilot in the Microsoft Clipchamp video player.",
+      "flag": "No Stream-named Copilot page found. The Learn /stream/ path redirects to the Clipchamp docs, and the application card describes Copilot in the Clipchamp video player; the match to Copilot in Stream is inferred.",
+      "confidence": "low"
+    },
+    "p-copilot-in-whiteboard": {
+      "summary": "Helps kick-start ideation on the whiteboard canvas by generating, categorizing and summarizing ideas, for example suggesting ideas, clustering sticky notes or summarizing a board's content, in Teams or the Whiteboard app.",
+      "highlights": [
+        "Works during Whiteboard sessions in Teams or in the Whiteboard app.",
+        "Copilot in Whiteboard appears as its own Copilot app in Purview audit logs."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/copilot/plan/microsoft-365-copilot-application-card",
+        "title": "Application card: Microsoft Copilot (for organizations)",
+        "match": "related"
+      },
+      "also": [
+        { "label": "Introduction to Microsoft Whiteboard", "url": "https://learn.microsoft.com/en-us/microsoft-365/whiteboard/" },
+        { "label": "Audit logs for Copilot and AI applications", "url": "https://learn.microsoft.com/en-us/purview/audit-copilot" }
+      ],
+      "note": "Learn describes Copilot in Whiteboard in the Microsoft Copilot application card.",
+      "flag": "No Whiteboard-specific Copilot page on Learn; the application card and the audit article describe the feature. End-user guidance lives on support.microsoft.com.",
+      "confidence": "medium"
+    },
+    "p-copilot-in-sharepoint": {
+      "summary": "Adds agentic help to SharePoint: people use natural language to ask questions about their content, run workflows, and build sites, pages, interactive reports and Office files.",
+      "highlights": [
+        "Everyday capabilities come with the Microsoft 365 Copilot license, with no opt-in step.",
+        "Advanced work at greater scale uses usage-based billing and Copilot Credits.",
+        "Skills turn repeatable multistep workflows into reusable personal or site assets."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/sharepoint/copilot-in-sharepoint-get-started",
+        "title": "Get started with Copilot in SharePoint",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Extend Copilot in SharePoint with skills", "url": "https://learn.microsoft.com/en-us/sharepoint/copilot-in-sharepoint-skills" },
+        { "label": "Create sites with AI", "url": "https://learn.microsoft.com/en-us/sharepoint/create-sites-with-ai" }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    }
+  }
+}

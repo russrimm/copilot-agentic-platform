@@ -1,0 +1,254 @@
+{
+  "batch": "batch-09",
+  "items": [
+    {
+      "id": "f-power-platform",
+      "kind": "family",
+      "name": "Power Platform",
+      "layer": "Build – every maker",
+      "members": [
+        "Power Apps",
+        "Power Automate",
+        "Power Pages",
+        "Dataverse MCP server"
+      ]
+    },
+    {
+      "id": "p-power-apps",
+      "kind": "product",
+      "name": "Power Apps",
+      "status": "Generally available",
+      "layer": "Build – every maker",
+      "family": "Power Platform"
+    },
+    {
+      "id": "p-power-automate",
+      "kind": "product",
+      "name": "Power Automate",
+      "status": "Generally available",
+      "layer": "Build – every maker",
+      "family": "Power Platform"
+    },
+    {
+      "id": "p-power-pages",
+      "kind": "product",
+      "name": "Power Pages",
+      "status": "Generally available",
+      "layer": "Build – every maker",
+      "family": "Power Platform"
+    },
+    {
+      "id": "p-dataverse-mcp-server",
+      "kind": "product",
+      "name": "Dataverse MCP server",
+      "status": "Generally available",
+      "layer": "Build – every maker",
+      "family": "Power Platform"
+    },
+    {
+      "id": "f-fabric-iq",
+      "kind": "family",
+      "name": "Fabric IQ",
+      "subtitle": "the live state of the business",
+      "layer": "Microsoft IQ – intelligence",
+      "members": [
+        "Fabric IQ",
+        "Fabric data agents",
+        "Fabric IQ ontology",
+        "Graph in Microsoft Fabric",
+        "Fabric IQ MCP and Fabric IQ in Microsoft Copilot",
+        "Fabric IQ connectors for ChatGPT and Claude"
+      ]
+    },
+    {
+      "id": "p-fabric-iq",
+      "kind": "product",
+      "name": "Fabric IQ",
+      "status": "Generally available",
+      "layer": "Microsoft IQ – intelligence",
+      "family": "Fabric IQ"
+    },
+    {
+      "id": "p-fabric-data-agents",
+      "kind": "product",
+      "name": "Fabric data agents",
+      "status": "Generally available",
+      "layer": "Microsoft IQ – intelligence",
+      "family": "Fabric IQ"
+    },
+    {
+      "id": "p-fabric-iq-ontology",
+      "kind": "product",
+      "name": "Fabric IQ ontology",
+      "status": "Preview",
+      "layer": "Microsoft IQ – intelligence",
+      "family": "Fabric IQ"
+    },
+    {
+      "id": "p-graph-in-microsoft-fabric",
+      "kind": "product",
+      "name": "Graph in Microsoft Fabric",
+      "status": "Available",
+      "layer": "Microsoft IQ – intelligence",
+      "family": "Fabric IQ"
+    },
+    {
+      "id": "p-fabric-iq-mcp-and-fabric-iq-in-microsoft-copilot",
+      "kind": "product",
+      "name": "Fabric IQ MCP and Fabric IQ in Microsoft Copilot",
+      "status": "Available",
+      "layer": "Microsoft IQ – intelligence",
+      "family": "Fabric IQ"
+    },
+    {
+      "id": "p-fabric-iq-connectors-for-chatgpt-and-claude",
+      "kind": "product",
+      "name": "Fabric IQ connectors for ChatGPT and Claude",
+      "status": "Preview",
+      "layer": "Microsoft IQ – intelligence",
+      "family": "Fabric IQ"
+    },
+    {
+      "id": "f-web-iq",
+      "kind": "family",
+      "name": "Web IQ",
+      "subtitle": "real-world intelligence",
+      "layer": "Microsoft IQ – intelligence",
+      "members": [
+        "Web IQ"
+      ]
+    },
+    {
+      "id": "p-web-iq",
+      "kind": "product",
+      "name": "Web IQ",
+      "status": "Generally available",
+      "layer": "Microsoft IQ – intelligence",
+      "family": "Web IQ"
+    },
+    {
+      "id": "f-microsoft-365-copilot-data-controls",
+      "kind": "family",
+      "name": "Microsoft 365 Copilot data controls",
+      "layer": "Protect data",
+      "members": [
+        "Agent Registry and agent management in the Microsoft 365 admin center",
+        "Copilot memory and personalization controls",
+        "Data residency for Microsoft 365 Copilot",
+        "Enterprise Data Protection (EDP)",
+        "Secure & governed data foundation for Microsoft Copilot",
+        "Web search controls for Copilot"
+      ]
+    },
+    {
+      "id": "p-agent-registry-and-agent-management-in-the-microsoft-365-admin-center",
+      "kind": "product",
+      "name": "Agent Registry and agent management in the Microsoft 365 admin center",
+      "status": "Generally available",
+      "layer": "Protect data",
+      "family": "Microsoft 365 Copilot data controls"
+    },
+    {
+      "id": "p-copilot-memory-and-personalization-controls",
+      "kind": "product",
+      "name": "Copilot memory and personalization controls",
+      "status": "Preview",
+      "layer": "Protect data",
+      "family": "Microsoft 365 Copilot data controls"
+    },
+    {
+      "id": "p-data-residency-for-microsoft-365-copilot",
+      "kind": "product",
+      "name": "Data residency for Microsoft 365 Copilot",
+      "status": "Generally available",
+      "layer": "Protect data",
+      "family": "Microsoft 365 Copilot data controls"
+    },
+    {
+      "id": "p-enterprise-data-protection-edp",
+      "kind": "product",
+      "name": "Enterprise Data Protection (EDP)",
+      "status": "Generally available",
+      "layer": "Protect data",
+      "family": "Microsoft 365 Copilot data controls"
+    },
+    {
+      "id": "p-secure-and-governed-data-foundation-for-microsoft-copilot",
+      "kind": "product",
+      "name": "Secure & governed data foundation for Microsoft Copilot",
+      "status": "Generally available",
+      "layer": "Protect data",
+      "family": "Microsoft 365 Copilot data controls"
+    },
+    {
+      "id": "p-web-search-controls-for-copilot",
+      "kind": "product",
+      "name": "Web search controls for Copilot",
+      "status": "Generally available",
+      "layer": "Protect data",
+      "family": "Microsoft 365 Copilot data controls"
+    },
+    {
+      "id": "f-sharepoint-advanced-management",
+      "kind": "family",
+      "name": "SharePoint Advanced Management",
+      "layer": "Protect data",
+      "members": [
+        "Data access governance (DAG) reports, including the oversharing baseline report",
+        "Restricted Access Control",
+        "Restricted Content Discovery and oversharing controls",
+        "Restricted SharePoint Search",
+        "Site access reviews",
+        "Site lifecycle management, Content Management Assessment and Microsoft 365 Archive"
+      ]
+    },
+    {
+      "id": "p-data-access-governance-dag-reports-including-the-oversharing-baseline-report",
+      "kind": "product",
+      "name": "Data access governance (DAG) reports, including the oversharing baseline report",
+      "status": "Generally available",
+      "layer": "Protect data",
+      "family": "SharePoint Advanced Management"
+    },
+    {
+      "id": "p-restricted-access-control",
+      "kind": "product",
+      "name": "Restricted Access Control",
+      "status": "Generally available",
+      "layer": "Protect data",
+      "family": "SharePoint Advanced Management"
+    },
+    {
+      "id": "p-restricted-content-discovery-and-oversharing-controls",
+      "kind": "product",
+      "name": "Restricted Content Discovery and oversharing controls",
+      "status": "Generally available",
+      "layer": "Protect data",
+      "family": "SharePoint Advanced Management"
+    },
+    {
+      "id": "p-restricted-sharepoint-search",
+      "kind": "product",
+      "name": "Restricted SharePoint Search",
+      "status": "Retiring",
+      "layer": "Protect data",
+      "family": "SharePoint Advanced Management"
+    },
+    {
+      "id": "p-site-access-reviews",
+      "kind": "product",
+      "name": "Site access reviews",
+      "status": "Generally available",
+      "layer": "Protect data",
+      "family": "SharePoint Advanced Management"
+    },
+    {
+      "id": "p-site-lifecycle-management-content-management-assessment-and-microsoft-365-archive",
+      "kind": "product",
+      "name": "Site lifecycle management, Content Management Assessment and Microsoft 365 Archive",
+      "status": "Generally available",
+      "layer": "Protect data",
+      "family": "SharePoint Advanced Management"
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "items": {
+    "l3": {
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/copilot/manage/copilot-agent-store",
+        "title": "Understand Agents in Microsoft Copilot",
+        "match": "related"
+      },
+      "also": [
+        { "label": "Plugins hub: build and manage Copilot plugins", "url": "https://learn.microsoft.com/en-us/plugins/" }
+      ],
+      "note": "",
+      "flag": "No single page covers the whole layer. The linked page covers Microsoft-built agents and the Plugins page (agent store); Dynamics 365 business agents are not covered.",
+      "confidence": "medium"
+    },
+    "f-microsoft-prebuilt-agents": {
+      "summary": "Microsoft-built agents for specific kinds of work, such as research, data analysis, meetings, calls, project tracking, HR and IT help, and learning. They appear in Microsoft Copilot and Microsoft 365 apps such as Teams, Word, and Excel, and admin controls vary by agent.",
+      "highlights": [
+        "Researcher and Analyst are preinstalled and pinned for licensed Copilot users.",
+        "Agents beyond the preinstalled ones are added from the Plugins page in Microsoft Copilot.",
+        "Admins can install, block, or remove agents in the Microsoft 365 admin center."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/training/modules/explore-prebuilt-microsoft-365-copilot-agents/",
+        "title": "Explore Prebuilt Microsoft Copilot Agents - Training",
+        "match": "related"
+      },
+      "also": [
+        { "label": "Agent installation in Microsoft Copilot", "url": "https://learn.microsoft.com/en-us/copilot/manage/copilot-agent-install" }
+      ],
+      "note": "",
+      "flag": "No page covers all 18 members. The training module introduces five of them (Analyst, Researcher, Prompt Coach, Idea Coach, Writing Coach); the rest are documented in Teams, Planner, Viva and Copilot admin docs.",
+      "confidence": "medium"
+    },
+    "p-researcher-agent": {
+      "summary": "A Microsoft Copilot agent for complex, multi-step research that gathers insights from the web and from work content you can access, such as files, emails, meetings, and chats. It returns a structured report with cited sources and visuals.",
+      "highlights": [
+        "Reasons longer than standard Copilot chat, which is better for quick summaries and short replies.",
+        "Found under Agents in Chat; it may ask clarifying questions to steer the research.",
+        "Admins can block it, and the tenant web search setting controls whether it uses web data."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/copilot/manage/researcher-agent",
+        "title": "What is Researcher Agent in Microsoft Copilot?",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Microsoft Copilot Researcher agent FAQ", "url": "https://learn.microsoft.com/en-us/copilot/manage/faq-researcher" }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-analyst-agent": {
+      "summary": "A prebuilt agent in Microsoft Copilot Chat that explores, interprets, and summarizes business data from natural-language prompts. It returns summaries, comparisons, forecasts, and charts, and in supported experiences it runs Python code and shows its analysis steps.",
+      "highlights": [
+        "Works best with well-organized, structured data such as tables and spreadsheets.",
+        "Respects file permissions, so it only accesses data you're authorized to see.",
+        "Treat results for complex or critical decisions as a draft that a person reviews."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/training/modules/explore-prebuilt-microsoft-365-copilot-agents/2-examine-analyst-agent",
+        "title": "Examine the Analyst Agent - Training",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Agent installation in Microsoft Copilot", "url": "https://learn.microsoft.com/en-us/copilot/manage/copilot-agent-install" }
+      ],
+      "note": "",
+      "flag": "No reference doc page for Analyst on Learn; the training unit is the closest dedicated page. The product help article is on support.microsoft.com, which is not an allowed host.",
+      "confidence": "medium"
+    },
+    "p-facilitator-agent": {
+      "summary": "An AI-powered agent for Microsoft Teams meetings that keeps discussions focused by surfacing agendas, tracking progress, and capturing key highlights in real time. People can ask it questions or request follow-up documents by mentioning it in the meeting chat.",
+      "highlights": [
+        "Real-time notes that all participants can edit in the Notes tab.",
+        "Replies appear in the meeting conversation for everyone, unlike private Copilot in Teams chats.",
+        "Works in Teams meetings and Teams Rooms, and can create Word documents from a meeting."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoftteams/facilitator-teams",
+        "title": "Set up Facilitator in Microsoft Teams - Microsoft Teams",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Make your meetings more productive with AI (training)", "url": "https://learn.microsoft.com/en-us/training/modules/make-your-meetings-more-productive-ai/" }
+      ],
+      "note": "",
+      "flag": "Learn says some Facilitator capabilities (Planner task tracking, PowerPoint deck creation) are in public preview while the core features are generally available.",
+      "confidence": "high"
+    },
+    "p-interpreter-agent": {
+      "summary": "Interpreter agent translates speech in Microsoft Teams meetings and calls in real time so participants who speak different languages can understand each other. It offers simultaneous and consecutive interpretation, and admins control which modes the organization can use.",
+      "highlights": [
+        "Supports nine languages, including English, French, German, Japanese, and Spanish.",
+        "Admins manage it org-wide with PowerShell, using the AIInterpreter parameter in Teams policies.",
+        "Simultaneous interpretation is included with a Copilot license; consecutive interpretation consumes Copilot Credits."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoftteams/interpreter-agent-teams",
+        "title": "Manage Interpreter agent for your organization - Microsoft Teams",
+        "match": "dedicated"
+      },
+      "also": [],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-project-manager-agent": {
+      "summary": "An agent in Microsoft Planner that helps move work forward by creating plans from goals, executing tasks, and acting on feedback with less manual effort. Responses can include web-grounded source links, and a Planner button gives one-click access.",
+      "highlights": [
+        "Included in all premium Planner plans.",
+        "Web-grounded responses include source links so task updates and recommendations can be checked.",
+        "A floating Planner button opens the agent or a chat without leaving your plan."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/planner/turn-off-planner-agent",
+        "title": "Turn off or restrict access to Planner Agent and Planner Agent chat in Planner - Microsoft Planner",
+        "match": "related"
+      },
+      "also": [
+        { "label": "2025 Release Notes for Microsoft 365 Copilot", "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/previous-year-release-notes" },
+        { "label": "Microsoft Planner for admins", "url": "https://learn.microsoft.com/en-us/planner/planner-for-admins" }
+      ],
+      "note": "Current Planner documentation uses the name Planner Agent; 2025 release notes refer to a Project Manager agent in premium plans.",
+      "flag": "No Learn page is titled Project Manager agent. Only the 2025 release notes name it; current Planner docs describe Planner Agent (plan creation and task execution). Likely the same capability under a newer name, but Learn does not say so. The chart lists both items.",
+      "confidence": "low"
+    },
+    "p-workforce-insights-agent": {
+      "summary": "An agent that helps Copilot understand your organization, not just access its data. Admins define business-specific terms, org structures, and data definitions, then test and validate AI responses. Users ask natural-language questions about organization structure and workforce data, within the access rules that apply to them.",
+      "highlights": [
+        "Reads data from Microsoft 365 Profile, loaded through Microsoft Entra or Organizational Data Service.",
+        "Admins review current settings, draft updates, and preview changes; every change needs confirmation.",
+        "Can also use People Skills data when it is set up and licensed."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/copilot/manage/overview-wfi-agent",
+        "title": "Workforce Insights Agent overview",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Configure Workforce Insights Agent (Frontier)", "url": "https://learn.microsoft.com/en-us/copilot/manage/configure-workforce-insights-agent" },
+        { "label": "Manage access to Workforce Insights Agent", "url": "https://learn.microsoft.com/en-us/copilot/manage/manage-access-wfi-agent" }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-workflows-agent-and-people-agent": {
+      "summary": "Workflows agent is an AI assistant in Microsoft Copilot that creates, edits, and explains automation flows across Microsoft 365 apps such as Outlook, Teams, SharePoint, and Planner from a plain-language description. It is grouped here with People agent, another Microsoft prebuilt agent.",
+      "highlights": [
+        "Supports a limited set of Microsoft 365 connectors; custom and non-Microsoft connectors aren't supported.",
+        "Generated flows should be reviewed and tested in the visual designer before they're enabled.",
+        "Admins enable or disable it for all users or specific groups in the Microsoft 365 admin center."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/copilot/manage/flow-builder-responsible-ai-faq",
+        "title": "FAQ for Workflows agent",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Copilot workflows environment for Copilot workflows experiences", "url": "https://learn.microsoft.com/en-us/copilot/manage/workflows-environment-workflows-agents" }
+      ],
+      "note": "The linked page covers Workflows agent; no separate Learn page for People agent was found.",
+      "flag": "People agent: no Learn page found after several searches (Learn search, MCP search, release notes, TOC walks). Workflows half is well supported. The FAQ is the TOC's Overview of Workflows page.",
+      "confidence": "low"
+    },
+    "p-employee-self-service": {
+      "summary": "Employee Self-Service brings HR and IT self-service into Microsoft 365 Copilot through prebuilt declarative agent templates that organizations configure and extend. Employees find trusted answers and complete supported tasks through connected enterprise systems such as Workday and ServiceNow.",
+      "highlights": [
+        "Starter templates cover HR, IT, and a Hub agent that unifies several agents in one experience.",
+        "Knowledge comes from SharePoint and ServiceNow; preconfigured scenarios cover Workday and ServiceNow HR and IT.",
+        "Employee usage is included with a Microsoft 365 Copilot license; otherwise it consumes Copilot Credits."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/copilot/employee-self-service/declarative-agent-overview",
+        "title": "Introduction to Employee Self-Service Declarative Agents",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Deploy Employee Self-Service declarative agents", "url": "https://learn.microsoft.com/en-us/copilot/employee-self-service/maker-journey-declarative-agent" },
+        { "label": "Install an Employee Self-Service declarative agent", "url": "https://learn.microsoft.com/en-us/copilot/employee-self-service/install-declarative-agent" }
+      ],
+      "note": "",
+      "flag": "Learn also documents an older Employee Self-Service custom engine agent (see its Responsible AI FAQ); the linked page covers the declarative agent templates. Learn says access is rolling out in waves.",
+      "confidence": "high"
+    }
+  }
+}

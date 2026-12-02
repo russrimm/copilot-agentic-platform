@@ -1,0 +1,59 @@
+{
+  "items": {
+    "f-plugins-connectors-and-the-agent-store": {
+      "verdict": "fix",
+      "reason": "Summary and highlights are supported by the Plugins hub, the What is a plugin overview and the Agents in Microsoft Copilot page. That last page says the Agent Store in Microsoft Copilot now appears as the Plugins page, and the family and one member still use the Agent Store name, so a rename note was added.",
+      "fixes": {
+        "note": "The Agent Store in Microsoft Copilot now appears as the Plugins page."
+      }
+    },
+    "f-microsoft-fabric-and-onelake-governance": {
+      "verdict": "fix",
+      "reason": "Claims check out against the governance overview (OneLake catalog Govern section, Purview licensing) and the Get started page (sensitivity labels, protection policies and DLP need Purview licensing; protection policies restrict access by label). The OneLake security claim had no linked source, so the OneLake data security overview was added to also.",
+      "fixes": {
+        "also": [
+          {
+            "label": "Use Microsoft Purview with Microsoft Fabric",
+            "url": "https://learn.microsoft.com/en-us/fabric/governance/microsoft-purview-fabric"
+          },
+          {
+            "label": "Get started with data governance in Fabric",
+            "url": "https://learn.microsoft.com/en-us/fabric/governance/get-started-with-fabric-governance"
+          },
+          {
+            "label": "Data security overview (OneLake security)",
+            "url": "https://learn.microsoft.com/en-us/fabric/onelake/security/get-started-security"
+          }
+        ]
+      }
+    },
+    "p-edge-for-business-agent-controls": {
+      "verdict": "ok",
+      "reason": "Summary and all three highlights match the Cowork local browser page (inherits site restrictions, Conditional Access and Purview DLP; Cowork Browsing tenant setting, off by default) and the CopilotCoworkToolActionsEnabled, CopilotBrowserUseBlockList and CopilotBrowserUseAllowList policy pages. Two more searches found no better page, so related is honest. Researcher flag about preview labeling stays for the maintainer."
+    },
+    "p-dynamics-365-customer-service-plugin-for-copilot-cowork": {
+      "verdict": "ok",
+      "reason": "Summary and highlights match the Customer Service skills in Cowork page (environment selection in plugin settings, Service app, checkpoints, existing permissions). The note is supported by the Available plugins for Copilot Cowork page, which lists Service for Cowork as a separate role-based plugin next to the Dynamics 365 Customer Service plugin."
+    },
+    "p-microsoft-copilot-tuning-and-frontier-tuning": {
+      "verdict": "ok",
+      "reason": "Summary and highlights match the Copilot Tuning overview (context, tool and model tuning, asynchronous model tuning, templates) and the admin guide (enable for all users, for specific users or groups, or disable). Note is accurate: Learn only names Microsoft Copilot Tuning and the Frontier Program page describes opt-in preview access. Learn still says Frontier access is planned for April 2026, which is not repeated, so the researcher flag stays for the maintainer."
+    },
+    "p-microsoft-purview-data-map": {
+      "verdict": "ok",
+      "reason": "Summary and all three highlights match the Data Map overview (capacity units, 25 operations per second and 10 GB per unit, metrics and alerts in the Azure portal). The retirement note matches the banner on that page (data governance capabilities retiring, consolidation in Microsoft Fabric, maintenance mode through November 12, 2027) and names the replacement as the Retiring rule requires."
+    },
+    "p-knowledge-sources": {
+      "verdict": "ok",
+      "reason": "Summary and highlight 2 match the Knowledge sources summary page (user authentication for SharePoint, Dataverse and connector sources). Highlights 1 and 3 (featured sources, design-time knowledge) match the linked Available knowledge sources page for the Microsoft Copilot harness. The primary page is dedicated and nothing is unsupported."
+    },
+    "p-fabric-iq-ontology": {
+      "verdict": "ok",
+      "reason": "Summary, highlights and note match the ontology overview (generate from Power BI semantic models with calculated columns and DAX measures as metrics, supported data bindings, ontology agent proposals for review, old experience retiring January 31, 2027 with migration steps)."
+    },
+    "p-restricted-sharepoint-search": {
+      "verdict": "ok",
+      "reason": "Summary and highlights match the page (allow list, up to 100 sites, off by default with an empty list, not a security boundary, disable after validation). The Retiring note matches the page banner (new enablement blocked from July 31, 2026) and names Restricted Content Discovery as the replacement."
+    }
+  }
+}

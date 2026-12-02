@@ -1,0 +1,39 @@
+{
+  "items": {
+    "p-site-access-reviews": {
+      "verdict": "ok",
+      "reason": "Site access review page supports every claim: delegating to site owners, tailored email and review page, up to 100 sites from a report with PowerShell for more, the three supported reports, SharePoint sites only, and the My review requests tab."
+    },
+    "p-microsoft-ai-mai-models-in-foundry": {
+      "verdict": "ok",
+      "reason": "Models sold by Azure page lists MAI-Image, MAI-Thinking, MAI-Voice and MAI-Transcribe; the MAI-Thinking, MAI-Image, MAI-Voice and MAI-Transcribe pages support the reasoning, text-to-image and edit, and Azure Speech API claims. No MAI overview page exists on Learn, so related and medium confidence are honest. Preview labels on several models stay in the flag, not in the visible text."
+    },
+    "p-github-copilot-fusion": {
+      "verdict": "ok",
+      "reason": "docs.github.com Fusion page supports the router and orchestrator wording, the three execution patterns, the Standard, High and Max effort levels and the system health point. Learn has no Fusion page (searched Learn and the docs MCP); the Visual Studio model selection page is a weak but honest related link, as the note and low confidence say."
+    },
+    "p-github-advanced-security-with-copilot-autofix-and-secret-scanning": {
+      "verdict": "fix",
+      "reason": "Summary and the other highlights are supported by docs.github.com and the Azure Repos page. docs.github.com treats agentic autofix and Copilot Autofix as two separate experiences, but the first highlight presented agentic autofix as if it were Copilot Autofix, so it now says separate.",
+      "fixes": {
+        "highlights": [
+          "A separate agentic autofix explores the codebase, validates a fix and opens a draft pull request.",
+          "Secret scanning and push protection come with GitHub Secret Protection.",
+          "Private and internal repositories need a GitHub Code Security license for Copilot Autofix."
+        ]
+      }
+    },
+    "f-windows-platform-for-agents": {
+      "verdict": "ok",
+      "reason": "Windows 365 for Agents hub and overview support governed Cloud PCs with check-out and check-in; the Agent 365 page states it is the execution layer for computer-using agents and that Cloud PCs are Entra-backed and Intune-managed; MCP on Windows and the Windows agent identity and governance pages support tool discovery, Entra Agent ID and Intune control. Hub match and the note are honest."
+    },
+    "p-microsoft-agent-365": {
+      "verdict": "ok",
+      "reason": "Overview supports the observability platform wording, the four pillars, the agent registry showing owner, usage and risk, risk signals from Defender, Entra and Purview, and the E5 and license prerequisite."
+    },
+    "p-copilot-prompt-defense-in-depth-and-defender-xdr-prompt-injection-upia-xpia-detections": {
+      "verdict": "ok",
+      "reason": "Defense in depth page supports the layered protections, direct versus indirect attacks, jailbreak classifier signals in Defender and Purview audit logs, and the JailbreakDetected flag; the Defender page supports jailbreak and XPIA detection for Agent 365 managed agents. No Learn page uses UPIA. The Defender page is labeled Preview on Learn, which stays in the flag only."
+    }
+  }
+}

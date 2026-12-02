@@ -1,0 +1,167 @@
+{
+  "batch": "review-04",
+  "items": {
+    "p-microsoft-copilot-app-home": {
+      "verdict": "fix",
+      "reason": "The Home tab appears only in a note on What is Microsoft Copilot?; the Microsoft Copilot app article never mentions Home, so the old note was wrong. 'Chat for quick answers, summaries and drafts' is not stated for Chat on either page, so the summary now sticks to what Learn says (Home is the unified starting point for Chat and Cowork, switch via left navigation or prompt box, Cowork carries out tasks). Highlights verified on the app article and the overview.",
+      "fixes": {
+        "summary": "The Home tab is the unified starting point in the Microsoft Copilot app for Chat and Cowork. People switch between the two from the left navigation or the prompt box, and Cowork carries out tasks across Microsoft 365 on their behalf.",
+        "note": "The Home tab is described in What is Microsoft Copilot?; the Microsoft Copilot app article covers platforms and accounts.",
+        "flag": "No standalone Home article. Only a note in What is Microsoft Copilot? describes the Home tab; the Microsoft Copilot app article (primary link) covers platforms, accounts and admin controls but does not mention Home."
+      }
+    },
+    "p-cowork-in-microsoft-edge-for-business": {
+      "verdict": "fix",
+      "reason": "Summary and highlights match the Cowork local browser article and the CopilotCoworkToolActionsEnabled policy page (linked from that article). The second also link (Edge management service Copilot features) never mentions Cowork, so it was replaced with the Cowork admin governance page that documents the Cowork Browsing setting and browser controls.",
+      "fixes": {
+        "also": [
+          {
+            "label": "Edge policy: CopilotCoworkToolActionsEnabled",
+            "url": "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-policies/copilotcoworktoolactionsenabled"
+          },
+          {
+            "label": "Manage Copilot Cowork for your organization",
+            "url": "https://learn.microsoft.com/en-us/copilot/cowork/cowork-admin-governance"
+          }
+        ]
+      }
+    },
+    "p-copilot-in-onenote": {
+      "verdict": "fix",
+      "reason": "Summary matches the Copilot application card and the license highlight matches What is Microsoft Copilot?. The Active users metric highlight comes from the Microsoft Copilot usage report page, which was not linked, so it was added to also (using the canonical URL with the view parameter that Learn redirects to, as in the rest of the data).",
+      "fixes": {
+        "also": [
+          {
+            "label": "What is Microsoft Copilot?",
+            "url": "https://learn.microsoft.com/en-us/copilot/plan/copilot-overview"
+          },
+          {
+            "label": "Microsoft Copilot usage report",
+            "url": "https://learn.microsoft.com/en-us/microsoft-365/admin/activity-reports/microsoft-365-copilot-usage?view=o365-worldwide"
+          }
+        ]
+      }
+    },
+    "p-foundry-tools": {
+      "verdict": "ok",
+      "reason": "Summary and highlights match What are Foundry Tools?; 'formerly Azure AI services' is stated on the Foundry SDK page (also link); the retiring services match the list on the page."
+    },
+    "p-azure-ai-content-safety": {
+      "verdict": "ok",
+      "reason": "Summary, highlights and the note (preview capabilities retire April 30, 2027) match the Content Safety overview; both also links open and are relevant."
+    },
+    "p-microsoft-copilot-app-on-windows-work": {
+      "verdict": "fix",
+      "reason": "Summary and highlights verified against the app overview and the deployment article. The note carried date-sensitive deferral and unification dates that are not essential and go stale; replaced them with the durable fact from the deployment article that existing installations update to one app, and kept the supported rename.",
+      "fixes": {
+        "note": "Formerly the Microsoft 365 Copilot app. Existing Microsoft Copilot and Microsoft 365 Copilot app installations update to this single unified app.",
+        "flag": "The deployment article says device unification could be deferred until Nov 30, 2026 and is enabled for all eligible devices from Dec 1, 2026. Removed from the note because it is date-sensitive."
+      }
+    },
+    "f-power-platform-and-copilot-studio-governance": {
+      "verdict": "ok",
+      "reason": "Every claim checked against Learn pages for Managed Environments, environment groups, Power Platform inventory, tenant isolation, customer-managed key, Security overview and the Copilot hub; the related link and the note are honest about the Copilot Studio focus."
+    },
+    "p-facilitator-agent": {
+      "verdict": "ok",
+      "reason": "Summary and highlights match the Facilitator setup article; the partial preview status stays in the maintainer flag; the dedicated match is right."
+    },
+    "p-teams-phone-agent": {
+      "verdict": "ok",
+      "reason": "Summary matches the Teams Phone Agent section of the planning overview. Admin center plus PowerShell, spam detection, Microsoft Bookings, automatic recording and the Copilot Credit Estimator are in the setup article and the what's-new list; usage-based billing is listed for Teams Phone Agent on the Copilot Credits billing page. The related match is honest."
+    },
+    "p-microsoft-agent-factory": {
+      "verdict": "fix",
+      "reason": "Confirmed Microsoft Agent Factory appears on Learn only as a link under Resources on the Microsoft IQ documentation home (pointing to a microsoft.com page). Changed match to hub because that page is a documentation landing page, and reworded the summary to Learn's own description of Microsoft IQ (enterprise intelligence layer, shared understanding) and 'related to' instead of 'tied to'. Confidence stays low.",
+      "fixes": {
+        "summary": "A Microsoft resource related to Microsoft IQ, the enterprise intelligence layer that gives agents and Microsoft 365 Copilot a shared understanding of an organization. Microsoft Learn lists it under Resources on the Microsoft IQ documentation home.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/microsoft-iq/",
+          "title": "Microsoft IQ documentation",
+          "match": "hub"
+        }
+      }
+    },
+    "f-identity-endpoint-and-browser": {
+      "verdict": "fix",
+      "reason": "Summary verified: Entra Conditional Access, ID Protection and governance and Global Secure Access are on the Agent 365 security and Entra security for AI pages, Intune policies for local agents are in the Agent 365 service description, and the Edge browser policy page covers agent browsing. The licensing highlight overgeneralized: Entra Agent ID is a core capability, while Conditional Access and identity protection for agents are listed as Agent 365 capabilities, and Agent 365 is included in Microsoft 365 E7 (service description; the Conditional Access for agents article says the same).",
+      "fixes": {
+        "highlights": [
+          "Conditional Access and ID Protection for agents are Agent 365 capabilities, included in Microsoft 365 E7."
+        ]
+      }
+    },
+    "p-dynamics-365-contact-center-ai-agents-and-copilot": {
+      "verdict": "ok",
+      "reason": "Summary matches the Contact Center overview; the Copilot, rollout manager and experience profile highlights match the two also articles. The overview is the product page, so dedicated is acceptable."
+    },
+    "p-sharepoint-agents-move-to-agent-builder": {
+      "verdict": "ok",
+      "reason": "Summary, highlights and the retirement note (only the .agent file format retires; Agent Builder, a skill or Copilot in SharePoint replace it; .agent files stop responding after March 2027) match the upgrade article and are consistent with the Retiring chart status."
+    },
+    "p-information-barriers-with-copilot-and-agents": {
+      "verdict": "ok",
+      "reason": "Summary and highlights match the Information Barriers overview, the Tenant wide search and Copilot experience section of the SharePoint article, and the Channel Agent statement in the Purview considerations article; the related match and the note are honest."
+    },
+    "p-autonomous-agents-and-agent-accounts": {
+      "verdict": "ok",
+      "reason": "Summary and highlights match the triggers article (autonomous agents) and the agent account article (Entra ID, mailbox, Teams presence, both admin centers); the Frontier license note is in the account prerequisites. Bundled item: primary covers autonomous agents, also covers accounts."
+    },
+    "p-fabric-data-agents": {
+      "verdict": "ok",
+      "reason": "Summary and highlights match the Fabric data agent concepts article (prerequisites, read-only, user credentials, Purview, instructions and examples) and the Consume from Microsoft Copilot article (publish to Agent Store)."
+    },
+    "p-restricted-content-discovery-and-oversharing-controls": {
+      "verdict": "ok",
+      "reason": "Summary and highlights match the Restricted Content Discovery article (site-level, temporary, permissions unchanged, AI entry points removed, SharePoint only, Copilot license) and the SharePoint Advanced Management readiness and Copilot controls articles; the bundled-item note is honest."
+    },
+    "p-azure-openai-in-foundry-models": {
+      "verdict": "ok",
+      "reason": "Old Azure OpenAI overview URLs now redirect to Foundry Models sold by Azure, so related is honest. Summary and the region, cloud and Azure Government statement match that page; the Responses API and auto-update highlights match the two also articles."
+    },
+    "p-github-copilot-app-desktop": {
+      "verdict": "fix",
+      "reason": "The Learn training module has a unit titled 'The GitHub Copilot app' (page dated 2026-06-15, so it is current) that is specifically about the app: native desktop experience for macOS, Windows and Linux, built on Copilot CLI, parallel branch-based sessions, one place instead of terminal, IDE and browser. Linked that unit instead of the broader module and changed match to dedicated. The WSL 2 and policy highlights are on the linked GitHub Docs page.",
+      "fixes": {
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/training/modules/github-copilot-across-environments/5-1-github-copilot-app",
+          "title": "The GitHub Copilot app - Training",
+          "match": "dedicated"
+        },
+        "note": "The linked Learn page is a training unit on the GitHub Copilot app; GitHub Docs is the main reference.",
+        "flag": "Linked the 'The GitHub Copilot app' unit of a Learn training module (unit page dated 2026-06-15; the module landing page shows 2024). WSL 2 and policy highlights come from GitHub Docs.",
+        "confidence": "high"
+      }
+    },
+    "p-copilot-for-issues-and-pull-requests": {
+      "verdict": "fix",
+      "reason": "The Azure Boards article covers starting Copilot from Azure DevOps work items, a weak match for Copilot on GitHub issues and pull requests. Replaced it with the Learn training unit on Copilot on GitHub.com (pull request assistance and issue management sections) as a related page. The Azure Boards highlight then had no linked source, so it was replaced with a supported sub-issues fact from the issues docs page. Summary verified on GitHub Docs (create or update issues, PR summary, and 'assigning an issue always creates a pull request').",
+      "fixes": {
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/training/modules/github-copilot-across-environments/4-git-hub-copilot-github-web",
+          "title": "GitHub Copilot on GitHub.com - Training",
+          "match": "related"
+        },
+        "highlights": [
+          "Issues are drafted from natural language or images, using your repository's issue forms or templates.",
+          "Pull request summaries appear in the description field or as a comment.",
+          "Copilot can break a task into a parent issue with sub-issues."
+        ],
+        "note": "The linked Learn unit covers Copilot on GitHub.com in general; GitHub Docs covers issue and pull request tasks in detail.",
+        "flag": "docs.github.com labels Copilot issue creation (create or update issues) as public preview while the chart says Available. The assigned-issue-to-pull-request claim is verified on the GitHub Docs page 'Kick off a task with Copilot agents on GitHub' (not linked). Learn link changed from the Azure Boards article (Azure DevOps work items) to the Copilot on GitHub.com training unit, which is dated 2024."
+      }
+    },
+    "p-work-iq": {
+      "verdict": "ok",
+      "reason": "Summary, highlights and the licensing note match the Work IQ overview; the default-in-Copilot-Studio highlight is on the Work IQ in Copilot Studio article; the dedicated match is right."
+    },
+    "t1": {
+      "verdict": "ok",
+      "reason": "The Agent 365 overview (observability platform covering management, governance, security and business value) is the closest single page to 'sees, governs and measures'; related match and note are honest, the also links open, and the 'control plane' wording appears on the Agent 365 service description and Copilot Studio governance articles."
+    },
+    "t3": {
+      "verdict": "ok",
+      "reason": "The Security hub (Secure AI apps and agents plus Entra, Defender, Purview and Sentinel documentation) is the broadest single hub for the layer; the hub match is honest and both also pages open and cover Defender and Agent 365 security."
+    }
+  }
+}

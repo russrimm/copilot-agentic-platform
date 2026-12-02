@@ -1,0 +1,175 @@
+{
+  "items": {
+    "p-copilot-in-word": {
+      "summary": "Helps people create, summarize, refine and elevate documents in Word, including drafting from other referenced files, emails and meetings, and turning text into a table.",
+      "highlights": [
+        "A Writing Coach agent helps improve document quality.",
+        "Basic users can draft, rewrite and summarize; Premium adds the full experience.",
+        "Word usage is included in the Microsoft Copilot usage report."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/training/modules/draft-impactful-documents-using-ai/",
+        "title": "Draft impactful documents using AI - Training",
+        "match": "related"
+      },
+      "also": [
+        { "label": "Application card: Microsoft Copilot (for organizations)", "url": "https://learn.microsoft.com/en-us/copilot/plan/microsoft-365-copilot-application-card" },
+        { "label": "What is Microsoft Copilot?", "url": "https://learn.microsoft.com/en-us/copilot/plan/copilot-overview" }
+      ],
+      "note": "Learn covers this in a training module on Copilot in Word.",
+      "flag": "No product documentation page for Copilot in Word on Learn (end-user help is on support.microsoft.com). Linked the Learn training module.",
+      "confidence": "medium"
+    },
+    "p-copilot-in-excel": {
+      "summary": "Helps people analyze data, generate insights, and create formulas, charts and PivotTables in Excel, with advanced options such as Python-powered forecasting and an Analyst agent that explores patterns across files.",
+      "highlights": [
+        "Edit with Copilot builds and restructures workbooks in multiple steps.",
+        "Enriches workbooks with organizational and web data.",
+        "Excel usage is included in the Microsoft Copilot usage report."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/training/modules/uncover-new-data-insights-ai/",
+        "title": "Uncover new data insights with AI - Training",
+        "match": "related"
+      },
+      "also": [
+        { "label": "Application card: Microsoft Copilot (for organizations)", "url": "https://learn.microsoft.com/en-us/copilot/plan/microsoft-365-copilot-application-card" },
+        { "label": "What is Microsoft Copilot?", "url": "https://learn.microsoft.com/en-us/copilot/plan/copilot-overview" }
+      ],
+      "note": "Learn covers this in a training module on Copilot in Excel.",
+      "flag": "No product documentation page for Copilot in Excel on Learn (end-user help is on support.microsoft.com). Linked the Learn training module.",
+      "confidence": "medium"
+    },
+    "p-copilot-in-powerpoint": {
+      "summary": "Creates presentations from a prompt or a Word file using enterprise templates, then summarizes decks, answers questions, and adds slides, pictures or deck-wide formatting changes through light commanding.",
+      "highlights": [
+        "An Idea Coach agent helps plan and structure the presentation narrative.",
+        "Prompts can control tone, length, slide count and image style.",
+        "Speaker notes can be generated at scale to prepare delivery."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/training/modules/present-copilot-microsoft-powerpoint/",
+        "title": "Build effective presentations with AI - Training",
+        "match": "related"
+      },
+      "also": [
+        { "label": "Application card: Microsoft Copilot (for organizations)", "url": "https://learn.microsoft.com/en-us/copilot/plan/microsoft-365-copilot-application-card" },
+        { "label": "What is Microsoft Copilot?", "url": "https://learn.microsoft.com/en-us/copilot/plan/copilot-overview" }
+      ],
+      "note": "Learn covers this in a training module on Copilot in PowerPoint.",
+      "flag": "No product documentation page for Copilot in PowerPoint on Learn (end-user help is on support.microsoft.com). Linked the Learn training module.",
+      "confidence": "medium"
+    },
+    "p-copilot-in-outlook": {
+      "summary": "Helps manage the inbox and write clearer messages in Outlook: it summarizes email threads, suggests action items, replies and follow-up meetings, and adjusts length and tone when drafting.",
+      "highlights": [
+        "Coaching tips improve the clarity, sentiment and tone of drafts.",
+        "Copilot Chat in Outlook can use the email content a person has open.",
+        "The usage report tracks Outlook features such as summarize, draft with Copilot and coaching."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/copilot/plan/microsoft-365-copilot-application-card",
+        "title": "Application card: Microsoft Copilot (for organizations)",
+        "match": "related"
+      },
+      "also": [
+        { "label": "What is Microsoft Copilot?", "url": "https://learn.microsoft.com/en-us/copilot/plan/copilot-overview" },
+        { "label": "Microsoft Copilot Usage Report", "url": "https://learn.microsoft.com/en-us/microsoft-365/admin/activity-reports/microsoft-365-copilot-usage" }
+      ],
+      "note": "Learn describes Copilot in Outlook in the Microsoft Copilot application card.",
+      "flag": "No Outlook-specific Copilot page on Learn; end-user help is on support.microsoft.com. The Learn feature description comes from the application card.",
+      "confidence": "medium"
+    },
+    "p-copilot-in-onenote": {
+      "summary": "Helps people draft plans, generate ideas, create lists and organize information in their notes so they can find what they need in the OneNote app.",
+      "highlights": [
+        "Available to Microsoft 365 Copilot (Basic) users, with the full experience in Premium.",
+        "OneNote usage counts toward the Active users metric in the usage report."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/copilot/plan/microsoft-365-copilot-application-card",
+        "title": "Application card: Microsoft Copilot (for organizations)",
+        "match": "related"
+      },
+      "also": [
+        { "label": "What is Microsoft Copilot?", "url": "https://learn.microsoft.com/en-us/copilot/plan/copilot-overview" }
+      ],
+      "note": "Learn describes Copilot in OneNote in the Microsoft Copilot application card.",
+      "flag": "No OneNote-specific Copilot page on Learn; end-user help is on support.microsoft.com. The Learn feature description comes from the application card.",
+      "confidence": "medium"
+    },
+    "p-copilot-in-loop": {
+      "summary": "Lets people create content in Loop that the team can improve together, either by editing it directly or by asking Copilot to refine it. Copilot can also generate or summarize content in a Loop workspace.",
+      "highlights": [
+        "Copilot in Loop activity counts toward the Active users metric in the usage report.",
+        "Admins manage Loop components with both Cloud Policy and a SharePoint PowerShell setting."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/copilot/plan/microsoft-365-copilot-application-card",
+        "title": "Application card: Microsoft Copilot (for organizations)",
+        "match": "related"
+      },
+      "also": [
+        { "label": "Manage Loop in your organization", "url": "https://learn.microsoft.com/en-us/microsoft-365/loop/loop-admin-configuration" }
+      ],
+      "note": "Learn describes Copilot in Loop in the Microsoft Copilot application card.",
+      "flag": "No Loop-specific Copilot page on Learn; end-user help is on support.microsoft.com. The Learn feature description comes from the application card.",
+      "confidence": "medium"
+    },
+    "p-copilot-in-forms": {
+      "summary": "Provides AI-powered help with surveys, quizzes and polls in Microsoft Forms: Copilot can help people draft questions, review them, send the form, and analyze the results.",
+      "highlights": [
+        "Included in Microsoft 365 Copilot (Basic), where users can draft questions for surveys and polls.",
+        "A Copilot chat pane in Forms recommends improvements, drafts invitations and analyzes responses."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/copilot/plan/microsoft-365-copilot-application-card",
+        "title": "Application card: Microsoft Copilot (for organizations)",
+        "match": "related"
+      },
+      "also": [
+        { "label": "What is Microsoft Copilot?", "url": "https://learn.microsoft.com/en-us/copilot/plan/copilot-overview" }
+      ],
+      "note": "Learn describes Copilot in Forms in the Microsoft Copilot application card.",
+      "flag": "No Forms-specific Copilot page on Learn; end-user help is on support.microsoft.com. The chat pane detail comes from the Microsoft 365 Copilot release notes.",
+      "confidence": "medium"
+    },
+    "p-ai-video-creation-in-clipchamp-copilot-and-video-recap": {
+      "summary": "Two Copilot video capabilities: Copilot can create videos in Clipchamp, and video recap is one of the AI-generated recap formats for Teams meetings, alongside text and audio recaps.",
+      "highlights": [
+        "Video and audio recaps in Teams require a Microsoft Copilot license.",
+        "Only recorded or transcribed meetings from the previous 30 days appear in Meeting Recaps.",
+        "Clipchamp Copilot video creation is managed through usage-based billing."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoftteams/manage-meeting-recaps-app",
+        "title": "Manage the Meeting Recaps app for your organization in Microsoft Teams",
+        "match": "related"
+      },
+      "also": [
+        { "label": "Usage-Based Billing and Cost Management for Copilot Credits", "url": "https://learn.microsoft.com/en-us/copilot/plan/usage-based-billing-overview-copilot-credits" }
+      ],
+      "note": "Learn lists Clipchamp Copilot video creation as a usage-based billing service; video recap is documented in the Teams Meeting Recaps app.",
+      "flag": "No Learn page describes Clipchamp Copilot video creation beyond its listing in the usage-based billing article (its how-to link goes to support.microsoft.com). Video recap is covered by the Teams Meeting Recaps article.",
+      "confidence": "low"
+    },
+    "p-copilot-in-onedrive": {
+      "summary": "An AI assistant that helps people work with documents stored in OneDrive by extracting information, comparing key differences between files, summarizing files and generating insights.",
+      "highlights": [
+        "Advanced work in OneDrive requires a Copilot license and runs on usage-based billing.",
+        "Access stays scoped to the user's permissions, with security and compliance enforced."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/copilot/plan/microsoft-365-copilot-application-card",
+        "title": "Application card: Microsoft Copilot (for organizations)",
+        "match": "related"
+      },
+      "also": [
+        { "label": "Usage-Based Billing and Cost Management for Copilot Credits", "url": "https://learn.microsoft.com/en-us/copilot/plan/usage-based-billing-overview-copilot-credits" }
+      ],
+      "note": "Learn describes Copilot in OneDrive in the Microsoft Copilot application card.",
+      "flag": "No OneDrive-specific Copilot page on Learn; end-user help is on support.microsoft.com. The Learn feature description comes from the application card.",
+      "confidence": "medium"
+    }
+  }
+}

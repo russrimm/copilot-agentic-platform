@@ -1,0 +1,49 @@
+{
+  "items": {
+    "p-web-search-controls-for-copilot": {
+      "verdict": "ok",
+      "reason": "Summary and all three highlights match the web search data, privacy and security page (Bing grounding, Allow web search in Copilot policy in Cloud Policy service for users or groups, generated query rules, Web content toggle dimmed when admins disable). Dedicated link is correct."
+    },
+    "l6": {
+      "verdict": "fix",
+      "reason": "Foundry docs hub (models, agents, Foundry Tools) and Fabric hub (data) are valid. The layer also holds an Azure AI, data and compute family (compute, databases), so I added the Azure documentation hub (read, 200) as a second also link and updated the maintainer flag. Match stays hub, confidence medium.",
+      "fixes": {
+        "also": [
+          {
+            "label": "Microsoft Fabric documentation",
+            "url": "https://learn.microsoft.com/en-us/fabric/"
+          },
+          {
+            "label": "Azure documentation",
+            "url": "https://learn.microsoft.com/en-us/azure/"
+          }
+        ],
+        "flag": "No single Learn page spans models, data, compute and Windows for agents. Used the Foundry hub (models and agents) with the Fabric hub (data) and the Azure hub (compute and Azure AI services) as also; Windows platform for agents is not covered."
+      }
+    },
+    "p-github-copilot-cloud-agent": {
+      "verdict": "ok",
+      "reason": "Summary and the first two highlights match docs.github.com (research, plan and change code, background work, start from issues, Agents tab, GitHub Mobile, CLI, API, MCP; automations on a schedule, events or API). Third highlight and the note match the Azure MCP Server Learn article. Related match is honest and the required GitHub Docs link is present; naming question stays in the maintainer flag."
+    },
+    "p-copilot-code-review": {
+      "verdict": "ok",
+      "reason": "Summary and highlights match the GitHub Docs code review page (any language, multiple angles, one-click fixes, supported clients, Lite, Balanced and Max effort with AI credits) and the Azure Repos article (manual by default, automatic review policies). Related match and note are honest; GitHub Docs link is present."
+    },
+    "p-azure-container-apps-dynamic-sessions-and-sandboxes": {
+      "verdict": "ok",
+      "reason": "Summary, highlights and note match the Sandboxes overview (microVM, sub-second startup, suspend and resume with memory and disk, SandboxGroup Data Owner role, sandboxes preferred for new projects) and the Dynamic sessions page (prewarmed pools, milliseconds, Hyper-V isolation). Bundled item: page covering most of it is primary and the other is in also."
+    },
+    "p-foundry-iq": {
+      "verdict": "ok",
+      "reason": "Summary, highlights and note match What is Foundry IQ (knowledge base, agentic retrieval, sources, permissions, Purview labels, callers; Azure AI Search is now Foundry IQ). The Foundry IQ (Azure AI Search) naming is confirmed on the search docs home. Dedicated link is correct; GA versus preview split stays in the maintainer flag."
+    },
+    "p-connected-platforms": {
+      "verdict": "ok",
+      "reason": "Summary and highlights match Connected platforms in Microsoft Agent 365 (AI administrator and platform administrator roles, supported platforms table, read-only connections with optional delete permission, manual sync). Dedicated link is correct."
+    },
+    "p-security-dashboard-for-ai": {
+      "verdict": "ok",
+      "reason": "Summary and highlights match the Security Dashboard for AI page (aggregated Entra, Defender and Purview insights, AI inventory scope, Security Reader minimum role, Security Copilot suggested prompts, review and assign recommendations). Dedicated link is correct."
+    }
+  }
+}

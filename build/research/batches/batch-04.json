@@ -1,0 +1,259 @@
+{
+  "batch": "batch-04",
+  "items": [
+    {
+      "id": "l2",
+      "kind": "layer",
+      "name": "Agentic work",
+      "kicker": "Layer 2",
+      "description": "Ways to hand Copilot real work – delegate it, build an app, keep it moving, or let the agent do it inside Office.",
+      "families": [
+        "Cowork, Code, Autopilot and agentic modes"
+      ]
+    },
+    {
+      "id": "f-cowork-code-autopilot-and-agentic-modes",
+      "kind": "family",
+      "name": "Cowork, Code, Autopilot and agentic modes",
+      "layer": "Agentic work",
+      "members": [
+        "Microsoft Copilot Cowork",
+        "Microsoft Copilot Code",
+        "Autopilot",
+        "Copilot Managed Runtime",
+        "Projects",
+        "Agent Mode in Word, Excel and PowerPoint"
+      ]
+    },
+    {
+      "id": "p-microsoft-copilot-cowork",
+      "kind": "product",
+      "name": "Microsoft Copilot Cowork",
+      "status": "Generally available",
+      "layer": "Agentic work",
+      "family": "Cowork, Code, Autopilot and agentic modes"
+    },
+    {
+      "id": "p-microsoft-copilot-code",
+      "kind": "product",
+      "name": "Microsoft Copilot Code",
+      "status": "Frontier program",
+      "layer": "Agentic work",
+      "family": "Cowork, Code, Autopilot and agentic modes"
+    },
+    {
+      "id": "p-autopilot",
+      "kind": "product",
+      "name": "Autopilot",
+      "status": "Frontier program",
+      "layer": "Agentic work",
+      "family": "Cowork, Code, Autopilot and agentic modes"
+    },
+    {
+      "id": "p-copilot-managed-runtime",
+      "kind": "product",
+      "name": "Copilot Managed Runtime",
+      "status": "Generally available",
+      "layer": "Agentic work",
+      "family": "Cowork, Code, Autopilot and agentic modes"
+    },
+    {
+      "id": "p-projects",
+      "kind": "product",
+      "name": "Projects",
+      "status": "Available",
+      "layer": "Agentic work",
+      "family": "Cowork, Code, Autopilot and agentic modes"
+    },
+    {
+      "id": "p-agent-mode-in-word-excel-and-powerpoint",
+      "kind": "product",
+      "name": "Agent Mode in Word, Excel and PowerPoint",
+      "status": "Available",
+      "layer": "Agentic work",
+      "family": "Cowork, Code, Autopilot and agentic modes"
+    },
+    {
+      "id": "l3",
+      "kind": "layer",
+      "name": "Agents and plugins",
+      "kicker": "Layer 3",
+      "description": "Microsoft-built agents, Dynamics 365 business agents, and the plugins and store that bring partner and custom capability into the flow of work.",
+      "families": [
+        "Microsoft prebuilt agents",
+        "Plugins, connectors and the Agent Store",
+        "Dynamics 365 and business agents"
+      ]
+    },
+    {
+      "id": "f-microsoft-prebuilt-agents",
+      "kind": "family",
+      "name": "Microsoft prebuilt agents",
+      "layer": "Agents and plugins",
+      "members": [
+        "Researcher agent",
+        "Analyst agent",
+        "Facilitator agent",
+        "Interpreter agent",
+        "Project Manager agent",
+        "Workforce Insights agent",
+        "Workflows agent and People agent",
+        "Employee Self-Service",
+        "Insights Agent",
+        "Frontline Agent",
+        "Writing Coach",
+        "Prompt Coach",
+        "Idea Coach",
+        "Intelligent Call Delegation",
+        "Teams Phone Agent",
+        "Word, Excel and PowerPoint Agents in Microsoft Copilot",
+        "Planner Agent",
+        "Learning agent"
+      ]
+    },
+    {
+      "id": "p-researcher-agent",
+      "kind": "product",
+      "name": "Researcher agent",
+      "status": "Generally available",
+      "layer": "Agents and plugins",
+      "family": "Microsoft prebuilt agents"
+    },
+    {
+      "id": "p-analyst-agent",
+      "kind": "product",
+      "name": "Analyst agent",
+      "status": "Generally available",
+      "layer": "Agents and plugins",
+      "family": "Microsoft prebuilt agents"
+    },
+    {
+      "id": "p-facilitator-agent",
+      "kind": "product",
+      "name": "Facilitator agent",
+      "status": "Generally available",
+      "layer": "Agents and plugins",
+      "family": "Microsoft prebuilt agents"
+    },
+    {
+      "id": "p-interpreter-agent",
+      "kind": "product",
+      "name": "Interpreter agent",
+      "status": "Generally available",
+      "layer": "Agents and plugins",
+      "family": "Microsoft prebuilt agents"
+    },
+    {
+      "id": "p-project-manager-agent",
+      "kind": "product",
+      "name": "Project Manager agent",
+      "status": "Preview",
+      "layer": "Agents and plugins",
+      "family": "Microsoft prebuilt agents"
+    },
+    {
+      "id": "p-workforce-insights-agent",
+      "kind": "product",
+      "name": "Workforce Insights agent",
+      "status": "Frontier program",
+      "layer": "Agents and plugins",
+      "family": "Microsoft prebuilt agents"
+    },
+    {
+      "id": "p-workflows-agent-and-people-agent",
+      "kind": "product",
+      "name": "Workflows agent and People agent",
+      "status": "Available",
+      "layer": "Agents and plugins",
+      "family": "Microsoft prebuilt agents"
+    },
+    {
+      "id": "p-employee-self-service",
+      "kind": "product",
+      "name": "Employee Self-Service",
+      "status": "Rolling out",
+      "layer": "Agents and plugins",
+      "family": "Microsoft prebuilt agents"
+    },
+    {
+      "id": "p-insights-agent",
+      "kind": "product",
+      "name": "Insights Agent",
+      "status": "Frontier program",
+      "layer": "Agents and plugins",
+      "family": "Microsoft prebuilt agents"
+    },
+    {
+      "id": "p-frontline-agent",
+      "kind": "product",
+      "name": "Frontline Agent",
+      "status": "Available",
+      "layer": "Agents and plugins",
+      "family": "Microsoft prebuilt agents"
+    },
+    {
+      "id": "p-writing-coach",
+      "kind": "product",
+      "name": "Writing Coach",
+      "status": "Available",
+      "layer": "Agents and plugins",
+      "family": "Microsoft prebuilt agents"
+    },
+    {
+      "id": "p-prompt-coach",
+      "kind": "product",
+      "name": "Prompt Coach",
+      "status": "Available",
+      "layer": "Agents and plugins",
+      "family": "Microsoft prebuilt agents"
+    },
+    {
+      "id": "p-idea-coach",
+      "kind": "product",
+      "name": "Idea Coach",
+      "status": "Available",
+      "layer": "Agents and plugins",
+      "family": "Microsoft prebuilt agents"
+    },
+    {
+      "id": "p-intelligent-call-delegation",
+      "kind": "product",
+      "name": "Intelligent Call Delegation",
+      "status": "Frontier program",
+      "layer": "Agents and plugins",
+      "family": "Microsoft prebuilt agents"
+    },
+    {
+      "id": "p-teams-phone-agent",
+      "kind": "product",
+      "name": "Teams Phone Agent",
+      "status": "Generally available",
+      "layer": "Agents and plugins",
+      "family": "Microsoft prebuilt agents"
+    },
+    {
+      "id": "p-word-excel-and-powerpoint-agents-in-microsoft-copilot",
+      "kind": "product",
+      "name": "Word, Excel and PowerPoint Agents in Microsoft Copilot",
+      "status": "Generally available",
+      "layer": "Agents and plugins",
+      "family": "Microsoft prebuilt agents"
+    },
+    {
+      "id": "p-planner-agent",
+      "kind": "product",
+      "name": "Planner Agent",
+      "status": "Generally available",
+      "layer": "Agents and plugins",
+      "family": "Microsoft prebuilt agents"
+    },
+    {
+      "id": "p-learning-agent",
+      "kind": "product",
+      "name": "Learning agent",
+      "status": "Frontier program",
+      "layer": "Agents and plugins",
+      "family": "Microsoft prebuilt agents"
+    }
+  ]
+}

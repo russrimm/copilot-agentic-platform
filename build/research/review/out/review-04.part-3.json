@@ -1,0 +1,56 @@
+{
+  "items": {
+    "p-restricted-content-discovery-and-oversharing-controls": {
+      "verdict": "ok",
+      "reason": "Summary and highlights match the Restricted Content Discovery article (site-level, temporary, permissions unchanged, AI entry points removed, SharePoint only, Copilot license) and the SharePoint Advanced Management readiness and Copilot controls articles; the bundled-item note is honest."
+    },
+    "p-azure-openai-in-foundry-models": {
+      "verdict": "ok",
+      "reason": "Old Azure OpenAI overview URLs now redirect to Foundry Models sold by Azure, so related is honest. Summary and the region, cloud and Azure Government statement match that page; the Responses API and auto-update highlights match the two also articles."
+    },
+    "p-github-copilot-app-desktop": {
+      "verdict": "fix",
+      "reason": "The Learn training module has a unit titled 'The GitHub Copilot app' (page dated 2026-06-15, so it is current) that is specifically about the app: native desktop experience for macOS, Windows and Linux, built on Copilot CLI, parallel branch-based sessions, one place instead of terminal, IDE and browser. Linked that unit instead of the broader module and changed match to dedicated. The WSL 2 and policy highlights are on the linked GitHub Docs page.",
+      "fixes": {
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/training/modules/github-copilot-across-environments/5-1-github-copilot-app",
+          "title": "The GitHub Copilot app - Training",
+          "match": "dedicated"
+        },
+        "note": "The linked Learn page is a training unit on the GitHub Copilot app; GitHub Docs is the main reference.",
+        "flag": "Linked the 'The GitHub Copilot app' unit of a Learn training module (unit page dated 2026-06-15; the module landing page shows 2024). WSL 2 and policy highlights come from GitHub Docs.",
+        "confidence": "high"
+      }
+    },
+    "p-copilot-for-issues-and-pull-requests": {
+      "verdict": "fix",
+      "reason": "The Azure Boards article covers starting Copilot from Azure DevOps work items, a weak match for Copilot on GitHub issues and pull requests. Replaced it with the Learn training unit on Copilot on GitHub.com (pull request assistance and issue management sections) as a related page. The Azure Boards highlight then had no linked source, so it was replaced with a supported sub-issues fact from the issues docs page. Summary verified on GitHub Docs (create or update issues, PR summary, and 'assigning an issue always creates a pull request').",
+      "fixes": {
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/training/modules/github-copilot-across-environments/4-git-hub-copilot-github-web",
+          "title": "GitHub Copilot on GitHub.com - Training",
+          "match": "related"
+        },
+        "highlights": [
+          "Issues are drafted from natural language or images, using your repository's issue forms or templates.",
+          "Pull request summaries appear in the description field or as a comment.",
+          "Copilot can break a task into a parent issue with sub-issues."
+        ],
+        "note": "The linked Learn unit covers Copilot on GitHub.com in general; GitHub Docs covers issue and pull request tasks in detail.",
+        "flag": "docs.github.com labels Copilot issue creation (create or update issues) as public preview while the chart says Available. The assigned-issue-to-pull-request claim is verified on the GitHub Docs page 'Kick off a task with Copilot agents on GitHub' (not linked). Learn link changed from the Azure Boards article (Azure DevOps work items) to the Copilot on GitHub.com training unit, which is dated 2024."
+      }
+    },
+    "p-work-iq": {
+      "verdict": "ok",
+      "reason": "Summary, highlights and the licensing note match the Work IQ overview; the default-in-Copilot-Studio highlight is on the Work IQ in Copilot Studio article; the dedicated match is right."
+    },
+    "t1": {
+      "verdict": "ok",
+      "reason": "The Agent 365 overview (observability platform covering management, governance, security and business value) is the closest single page to 'sees, governs and measures'; related match and note are honest, the also links open, and the 'control plane' wording appears on the Agent 365 service description and Copilot Studio governance articles."
+    },
+    "t3": {
+      "verdict": "ok",
+      "reason": "The Security hub (Secure AI apps and agents plus Entra, Defender, Purview and Sentinel documentation) is the broadest single hub for the layer; the hub match is honest and both also pages open and cover Defender and Agent 365 security."
+    }
+  }
+}

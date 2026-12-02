@@ -1,0 +1,87 @@
+{
+  "items": {
+    "p-office-in-copilot": {
+      "verdict": "fix",
+      "reason": "Only the Partner Center Ignite recap names Office in Copilot. The highlights described the Word, Excel and PowerPoint Agents (a separate chart item) as if they were Office in Copilot, and the summary used marketing wording ('full power'). Scoped the text to what each page supports, added the Anthropic prerequisite, and clarified the note and flag.",
+      "fixes": {
+        "summary": "Brings Word, Excel, and PowerPoint into Copilot so people and agents can create and refine content together. The related Word, Excel, and PowerPoint Agents use advanced AI models to create files within Microsoft Copilot.",
+        "highlights": [
+          "The agents use Work IQ to retrieve files, emails and meetings the licensed user can access.",
+          "The agents need a paid Microsoft 365 Copilot license; Copilot Chat users without one can't use them.",
+          "The agents work only when admins enable Anthropic models; blocking the provider disables them."
+        ],
+        "note": "The Ignite recap in Partner Center names Office in Copilot; the linked article covers the related Word, Excel, and PowerPoint Agents.",
+        "flag": "No Learn page names Office in Copilot except the Partner Center Ignite recap. The linked agents article also fits the separate chart item for Word, Excel and PowerPoint Agents in Microsoft Copilot, so mapping this item to it is an inference. Article footer says last updated 2026-11-03."
+      }
+    },
+    "p-copilot-in-whiteboard": {
+      "verdict": "fix",
+      "reason": "Summary matches the application card and audit page. The audit highlight said Whiteboard appears as its own Copilot app, but the audit table lists Whiteboard as an AppHost value for Microsoft 365 Copilot, so it was reworded. Added the documented tenant prerequisite from the Copilot requirements page and swapped the generic Whiteboard intro link (no Copilot content) for that page.",
+      "fixes": {
+        "highlights": [
+          "Works during Whiteboard sessions in Teams or in the Whiteboard app.",
+          "Whiteboard must be enabled for your tenant before people can use Copilot with it.",
+          "Purview audit logs record Copilot use in Whiteboard with the AppHost value Whiteboard."
+        ],
+        "also": [
+          {
+            "label": "Microsoft Copilot requirements",
+            "url": "https://learn.microsoft.com/en-us/copilot/plan/microsoft-copilot-requirements"
+          },
+          {
+            "label": "Audit logs for Copilot and AI applications",
+            "url": "https://learn.microsoft.com/en-us/purview/audit-copilot"
+          }
+        ]
+      }
+    },
+    "p-copilot-in-forms": {
+      "verdict": "fix",
+      "reason": "Summary matches the application card and the overview (Basic drafts questions). The chat pane highlight sat next to the Basic claim, but the release notes limit the Forms chat pane to Microsoft 365 Copilot licensed users on the web, so that is now explicit. Added the release notes page that supports it.",
+      "fixes": {
+        "highlights": [
+          "Included in Microsoft 365 Copilot (Basic), where users can draft questions for surveys and polls.",
+          "With a Microsoft 365 Copilot license, a web chat pane recommends improvements, drafts invitations and analyzes responses."
+        ],
+        "also": [
+          {
+            "label": "What is Microsoft Copilot?",
+            "url": "https://learn.microsoft.com/en-us/copilot/plan/copilot-overview"
+          },
+          {
+            "label": "Microsoft 365 Copilot release notes",
+            "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes"
+          }
+        ]
+      }
+    },
+    "p-azure-vision": {
+      "verdict": "fix",
+      "reason": "Overview, Face, OCR and migration pages support the summary, Face access, Document Intelligence and retirement note. The image requirement highlight (JPEG, PNG, GIF or BMP, under 4 MB, over 50 x 50 pixels) is only the older v3.2 limit: the Image Analysis page says 4.0 accepts more formats up to 20 MB and Read has its own limits. Replaced it with a Face use-case highlight from the overview.",
+      "fixes": {
+        "highlights": [
+          "Face access is limited to Microsoft managed customers and partners; apply through an intake form.",
+          "The Document Intelligence Read model is the OCR option for text-heavy scanned and digital documents.",
+          "Face scenarios include identification, touchless access control and face blurring for privacy."
+        ],
+        "flag": "Overview labels Image Analysis and OCR legacy and says the Image Analysis 4.0 service retires September 25, 2028; Face has limited access. Chart says generally available, so verify the scope of that status. The overview's 4 MB image limit is the v3.2 limit (4.0 allows 20 MB), so it was dropped."
+      }
+    },
+    "p-customer-managed-keys-for-microsoft-foundry": {
+      "verdict": "ok",
+      "reason": "Concept page supports the summary, the per-capability coverage and the region note; the configure page supports same-region key store, soft delete and purge protection, and granting the managed identity key access first."
+    },
+    "p-microsoft-copilot-sdk-2-0": {
+      "verdict": "ok",
+      "reason": "Agent Framework page and docs.github.com SDK pages support every claim (CLI-run agent loop, six languages, auth options, setup paths, Agent Framework backend). The note is honest that Learn and GitHub Docs still say GitHub Copilot SDK; Learn's Copilot hub lists a Copilot SDK entry that links to docs.github.com, while the rename itself is only confirmed outside Learn."
+    },
+    "l2": {
+      "verdict": "ok",
+      "reason": "The Copilot hub lists Chat, Cowork, Code and Autopilot under Explore Copilot capabilities plus Copilot Managed Runtime; hub match is honest and no single better page spans the layer."
+    },
+    "p-workflows-agent-and-people-agent": {
+      "verdict": "ok",
+      "reason": "FAQ for Workflows agent supports every claim (limited connectors, review and test before enabling, admin center access for all users or groups). Searches on Learn and the docs MCP found no People agent page, so the note is honest and low confidence stays."
+    }
+  }
+}

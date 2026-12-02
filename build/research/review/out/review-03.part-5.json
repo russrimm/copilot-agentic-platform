@@ -1,0 +1,15 @@
+{
+  "items": {
+    "p-microsoft-copilot-in-viva-insights": {
+      "verdict": "fix",
+      "reason": "Summary, link (dedicated, matches Copilot for analysts in the Viva intro) and the other highlights verified on the copilot-query and privacy pages. Reworded the highlight that began with Currently limited so it states the scope without a time-bound qualifier that could imply a rollout stage.",
+      "fixes": {
+        "highlights": [
+          "Limited to choosing a Power BI template or query and building person queries.",
+          "On by default; admins can disable it in the Microsoft 365 admin center.",
+          "Uses existing Viva Insights data and prompts; it logs call metadata, not the prompts."
+        ]
+      }
+    }
+  }
+}

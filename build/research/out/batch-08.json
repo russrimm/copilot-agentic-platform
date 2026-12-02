@@ -1,0 +1,648 @@
+{
+  "batch": "batch-08",
+  "items": {
+    "f-microsoft-copilot-studio": {
+      "summary": "A low-code studio for building, publishing and managing AI agents, workflows and agent flows. Its members cover the three harnesses plus tools such as computer use and MCP, knowledge sources, voice, prompts, and evaluation and analytics.",
+      "highlights": [
+        "Choose a harness before building: Microsoft Copilot, Customer Conversation or standard.",
+        "Agents reach users in Microsoft Teams, Microsoft Copilot, websites, mobile apps and other channels.",
+        "Admins manage agents through an inventory, role-based access and cost management."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/",
+        "title": "Official Microsoft Copilot Studio documentation - Microsoft Copilot Studio",
+        "match": "hub"
+      },
+      "also": [
+        {
+          "label": "What is Microsoft Copilot Studio?",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio"
+        },
+        {
+          "label": "Harnesses in Copilot Studio",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/harnesses-overview"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-microsoft-copilot-studio": {
+      "summary": "Makers use Microsoft Copilot Studio to build and manage AI-powered agents and workflows in one place, connect them to organizational data and systems through connectors, and publish them to the channels where users already work.",
+      "highlights": [
+        "Describe an agent in plain language, then test it before publishing.",
+        "Workflows use a drag-and-drop designer, and a workflow can call an agent to complete a step.",
+        "Analytics monitor performance; evaluations validate quality with test sets before and after publishing."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio",
+        "title": "Overview - Microsoft Copilot Studio",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Agents overview",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-overview"
+        },
+        {
+          "label": "Security and governance in Copilot Studio",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/security-and-governance"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-microsoft-copilot-harness": {
+      "summary": "A redesigned authoring and runtime environment for reasoning-heavy, multistep agents. Makers describe an agent in natural language and configure instructions, knowledge, tools, skills, a model and connected agents on one Build tab instead of authoring topics and branching flows.",
+      "highlights": [
+        "Creates, edits and reasons over Word, Excel, PowerPoint and PDF files natively.",
+        "Supports skills and memory, and runs each task in a secure sandbox.",
+        "Agents and workflows on this harness consume Copilot Credits through usage-based billing."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/overview",
+        "title": "About agents powered by the Microsoft Copilot harness - Microsoft Copilot Studio",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Harnesses in Copilot Studio",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/harnesses-overview"
+        },
+        {
+          "label": "Upgrade agents to the Microsoft Copilot harness",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/upgrade-to-microsoft-copilot-from-standard-harness"
+        }
+      ],
+      "note": "Copilot Studio can upgrade a standard harness agent to this harness, but not back. Some Learn pages still say GitHub Copilot harness.",
+      "flag": "Learn text and some URLs still use the old name 'GitHub Copilot harness' (training module, skills article; the older upgrade URL redirects). The chart name Microsoft Copilot harness matches the current article titles.",
+      "confidence": "high"
+    },
+    "p-customer-conversation-harness": {
+      "summary": "Built for customer-facing scenarios over voice and chat, this harness runs a primary agent with specialized sub-agents in a multi-agent architecture. Each sub-agent can have its own escalation path to a human representative, as in a contact center.",
+      "highlights": [
+        "Agents built on this harness are called Customer Assist Agents.",
+        "Publish to a website for chat, or assign a phone number for calls.",
+        "Prebuilt contact-center tools cover escalation to Teams Phone, email or a live agent, plus caller authentication."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/overview-customer-conversation",
+        "title": "Agents powered by the Customer Conversation harness overview - Microsoft Copilot Studio",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Create a new agent (Customer Conversation)",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/build-new-agent-customer-conversation"
+        },
+        {
+          "label": "Voice agents with Teams Phone Agent (Customer Conversation)",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/voice-teams-phone-agent-customer-conversation"
+        }
+      ],
+      "note": "Connecting an agent to a live contact center is done in the Microsoft Contact Center Intelligence portal by an Omnichannel Admin.",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-standard-harness": {
+      "summary": "A harness for rule-based agents, agent flows and structured, repeatable conversations. Makers design topics with connected steps, questions and conditions, and the agent matches each request to the best topic, giving predictable answers to well-understood questions.",
+      "highlights": [
+        "Falls back to generative answers from connected knowledge sources when no topic fits.",
+        "Publishes to internal teams or external customers on channels such as Microsoft Teams and websites.",
+        "Can draw on an existing prompt library and enterprise knowledge."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/standard-harness-overview",
+        "title": "Standard harness overview - Microsoft Copilot Studio",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Harnesses in Copilot Studio",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/harnesses-overview"
+        },
+        {
+          "label": "Understand orchestration patterns",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/understand-harnesses"
+        }
+      ],
+      "note": "Earlier Learn content calls the standard harness the classic experience.",
+      "confidence": "high"
+    },
+    "p-computer-use": {
+      "summary": "A tool that lets an agent operate websites and desktop apps on a Windows computer by clicking buttons, choosing menus and entering text, so tasks can be automated even when no API exists. An AI model that combines vision and reasoning adapts to interface changes.",
+      "highlights": [
+        "Describe the task in natural language; typical uses are data entry, invoice processing and data extraction.",
+        "Needs generative orchestration turned on and a machine set up to run the task.",
+        "Access control can restrict it to approved websites and desktop apps."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/computer-use",
+        "title": "Automate web and desktop apps with computer use - Microsoft Copilot Studio",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Standalone computer use tools for agents and agent flows",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/computer-use-standalone"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-agent-flows-and-workflows": {
+      "summary": "Automations made of a trigger and one or more actions, which can run on demand, on a schedule or in response to events. Agent flows follow a deterministic, rule-based path; workflows use a redesigned visual canvas with native AI actions, agent handoffs and node-level testing.",
+      "highlights": [
+        "Actions can run AI prompts, request human review, use built-in tools and call connectors.",
+        "Agents can call flows and workflows as tools, and a flow can call an agent.",
+        "Each action consumes Copilot Studio capacity, and new runs are blocked when no Copilot Credits remain."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/flows-overview",
+        "title": "Agent flows overview - Microsoft Copilot Studio",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Workflows overview (Microsoft Copilot harness)",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/workflows-experience/flows-overview"
+        }
+      ],
+      "note": "Agent flows run on the standard harness; workflows run on the Microsoft Copilot harness.",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-autonomous-agents-and-agent-accounts": {
+      "summary": "Autonomous agents start work when an event occurs in a connected service, such as a new SharePoint item, an incoming email or a scheduled time. An agent account gives an agent its own Microsoft Entra ID, mailbox and presence in Microsoft Teams and the directory.",
+      "highlights": [
+        "Triggers send event details; the agent's instructions and tools decide what happens next.",
+        "Accounts let an agent respond to email, Teams messages and Office comments with its own identity.",
+        "Admins turn on agent accounts in both the Microsoft 365 and Power Platform admin centers."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/authoring-add-event-trigger",
+        "title": "Add triggers to an agent (Microsoft Copilot) (preview) - Microsoft Copilot Studio",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Give your agent an account (Frontier)",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/authoring-agent-account"
+        }
+      ],
+      "note": "Agent accounts are part of the Frontier program and need Microsoft 365 Frontier for AI Teammates licenses.",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-multi-agent-orchestration": {
+      "summary": "A primary agent can delegate work to domain-specific agents, so one front-door agent routes each request to the right expert. Connected agents can be built in Copilot Studio or Microsoft Foundry, use the Microsoft 365 Agents SDK, or run remotely over the Agent2Agent protocol.",
+      "highlights": [
+        "Each connected agent runs in its own orchestration context with its own configuration.",
+        "A connected agent can be published on its own channels and reused by several primary agents.",
+        "Delegation supports one level: a connected agent can't invoke another connected agent."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/authoring-add-other-agents",
+        "title": "Connected agents overview (Microsoft Copilot) - Microsoft Copilot Studio",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Customer Conversation harness: primary agent with sub-agents",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/overview-customer-conversation"
+        }
+      ],
+      "note": "Learn calls this capability connected agents. The Customer Conversation harness also supports sub-agents.",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-mcp": {
+      "summary": "Model Context Protocol (MCP) is an open standard for exposing tools and data to agents. In Copilot Studio, an agent connects to an MCP server and can use the tools and resources the server publishes, which update automatically when the server changes.",
+      "highlights": [
+        "An onboarding wizard adds a server with no authentication, an API key or OAuth 2.0.",
+        "Requires generative orchestration, and supports the Streamable transport but not SSE.",
+        "Microsoft Copilot harness agents can add servers from a gallery or by custom URL."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agent-extend-action-mcp",
+        "title": "Extend your agent with Model Context Protocol - Microsoft Copilot Studio",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Connect your agent to an existing MCP server",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/mcp-add-existing-server-to-agent"
+        },
+        {
+          "label": "Add an MCP server to your agent as a tool (Microsoft Copilot)",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/tools-add-mcp-server"
+        }
+      ],
+      "note": "Connect only to MCP servers you trust, and review the tools and resources a server exposes first.",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-knowledge-sources": {
+      "summary": "Knowledge sources ground an agent's answers in organizational content rather than only its general training. Makers attach websites, files, SharePoint and other enterprise data to an agent, and chat answers can include citations that link back to the source used.",
+      "highlights": [
+        "Featured sources include public websites, SharePoint, OneDrive for Business, Salesforce, ServiceNow and Azure SQL.",
+        "For SharePoint, Dataverse and connectors, answers surface only content the asking user can access.",
+        "Makers add knowledge at design time; files users bring to a chat are attachments, not knowledge."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/knowledge-copilot-studio",
+        "title": "Knowledge sources summary - Microsoft Copilot Studio",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Available knowledge sources for agents (Microsoft Copilot)",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/knowledge-sources-overview"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-voice-agents-and-teams-phone-integration": {
+      "summary": "Voice-enabled agents hold spoken conversations using speech and DTMF input and can transfer calls. Linked to Teams Phone Agent, a custom Copilot Studio voice agent handles specialized workflows such as billing, prescription refills or order status, with a handoff between the two.",
+      "highlights": [
+        "Basic voice agents rely on topics; real-time voice agents use generative orchestration.",
+        "On the standard harness, the Teams Phone channel supports only basic voice agents.",
+        "Admins can turn off the Teams Phone channel in the Power Platform admin center."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/voice-teams-phone-agent",
+        "title": "Integrate voice agents with Teams Phone Agent - Microsoft Copilot Studio",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Use interactive voice response in your agents",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/voice-overview"
+        },
+        {
+          "label": "Teams Phone Agent (Customer Conversation harness)",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/voice-teams-phone-agent-customer-conversation"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-agent-evaluations-and-analytics": {
+      "summary": "Evaluations run test sets against an agent to measure answer quality before and after publishing, while analytics show how it performs in use. Together they help makers track quality, satisfaction and usage and decide what to improve.",
+      "highlights": [
+        "Test sets group test cases that makers generate with AI, import or write by hand.",
+        "Test methods include general quality, content safety, compare meaning, keyword match and classification.",
+        "Monitor shows customer satisfaction, topic usage and performance for conversational and autonomous agents."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/analytics-agent-evaluation-intro",
+        "title": "About agent evaluation - Microsoft Copilot Studio",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Monitor agent performance in Copilot Studio",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/analytics-overview"
+        },
+        {
+          "label": "Evaluate an agent (Microsoft Copilot harness)",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/analytics-agent-evaluation-intro"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-prompt-builder-and-prompt-assistant": {
+      "summary": "Prompt builder lets makers write, test and save reusable natural-language prompts that tell a generative AI model what task to perform, with input variables and knowledge for dynamic context. Prompt assistant drafts a starting prompt from a described intent.",
+      "highlights": [
+        "Prompts can be used as agent tools or as workflow nodes.",
+        "Requires Copilot Credits and a Microsoft Dataverse environment in an available region.",
+        "Prompt assistant drafts new prompts only; it can't improve an existing prompt."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/prompts-overview",
+        "title": "Prompts overview - Microsoft Copilot Studio",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Prompt assistant",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/prompt-assistant"
+        }
+      ],
+      "note": "Prompt assistant was previously named Create a prompt with Copilot.",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-copilot-studio-mcp-server-for-vs-code-github-copilot-cli": {
+      "summary": "A Microsoft-published MCP server that brings Copilot Studio tools into MCP-compatible clients such as Visual Studio Code and GitHub Copilot CLI. Makers can create, test, publish and monitor agents and workflows without leaving the tool, with access tied to their identity and environment permissions.",
+      "highlights": [
+        "Clients launch the @microsoft/copilot-studio-mcp npm package with npx and communicate over stdio.",
+        "Requires Node.js with npx and a work account that can access the target environment.",
+        "Discoverable in the GitHub MCP Registry or a supported client's MCP gallery."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/copilot-studio-mcp",
+        "title": "Connect to Microsoft Copilot Studio with MCP - Microsoft Copilot Studio",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Connect with Visual Studio Code and GitHub Copilot CLI",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/copilot-studio-mcp-vscode-copilot-cli"
+        },
+        {
+          "label": "GitHub Docs: Adding MCP servers for GitHub Copilot CLI",
+          "url": "https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/add-mcp-servers"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "f-microsoft-fabric": {
+      "summary": "A unified, software-as-a-service analytics platform whose workloads, including data engineering, data science, databases, real-time intelligence and Power BI, share OneLake and one governance model. Members range from storage and databases to AI agents, MCP servers and app building.",
+      "highlights": [
+        "Workloads include Data Engineering, Data Factory, Data Science, Real-Time Intelligence, Data Warehouse and Databases.",
+        "All workloads share data in OneLake without data movement or duplication.",
+        "Fabric administrators oversee who can use Copilot in each workload and monitor its capacity impact."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/fabric/",
+        "title": "Microsoft Fabric documentation - Microsoft Fabric",
+        "match": "hub"
+      },
+      "also": [
+        {
+          "label": "What is Microsoft Fabric?",
+          "url": "https://learn.microsoft.com/en-us/fabric/fundamentals/microsoft-fabric-overview"
+        },
+        {
+          "label": "Overview of Copilot in Fabric",
+          "url": "https://learn.microsoft.com/en-us/fabric/fundamentals/copilot-fabric-overview"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-microsoft-fabric": {
+      "summary": "An all-in-one analytics platform that covers data movement, data engineering, data science, real-time analytics and business intelligence. Fabric is delivered as software as a service and uses OneLake as a central, logical data lake so workloads can share data without copying it.",
+      "highlights": [
+        "Role-specific workloads serve data engineers, data scientists, business analysts and database administrators.",
+        "Integrates with Microsoft 365 apps such as Excel and Teams, and with Microsoft Foundry.",
+        "Centralized discovery, access control and governance apply consistently across workloads."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/fabric/fundamentals/microsoft-fabric-overview",
+        "title": "What is Microsoft Fabric - Microsoft Fabric",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Understand Microsoft Fabric licenses and capacity",
+          "url": "https://learn.microsoft.com/en-us/fabric/enterprise/licenses"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-database-hub-in-fabric-and-database-agents": {
+      "summary": "Database Hub gives database teams one place to discover, prioritize, investigate and act on issues across their database estate, spanning Azure, Fabric, on-premises and supported multicloud environments. Agents and skills extend it with natural-language investigation while the operator stays in control.",
+      "highlights": [
+        "Uses your existing Microsoft Entra ID identity and Azure RBAC; discovery grants no extra access.",
+        "A Fabric Free license is enough to start; no capacity or separate license is needed.",
+        "A CLI skill answers natural-language questions from GitHub Copilot CLI, VS Code Copilot, Claude Code and Cursor."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/fabric/database/hub/overview",
+        "title": "Database Hub - Microsoft Fabric",
+        "match": "dedicated"
+      },
+      "also": [],
+      "note": "",
+      "flag": "Learn covers database agents as agent skills and chat experiences inside Database Hub; no separate 'database agents' article found.",
+      "confidence": "medium"
+    },
+    "p-microsoft-fabric-horizondb": {
+      "summary": "A managed PostgreSQL service in Microsoft Fabric where each database is a native Fabric item. Applications connect through the PostgreSQL protocol while Fabric manages compute, durable storage, maintenance and integration with analytical workloads.",
+      "highlights": [
+        "Federated Analytics combines database mirroring to OneLake, federated queries and Copy jobs for reverse ETL.",
+        "Supports Microsoft Entra authentication, with service-managed autoscaling instead of customer-selected compute sizes.",
+        "Extensions such as vector, pg_diskann and pg_textsearch support approved vector and text-search scenarios."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/fabric/database/horizondb/overview",
+        "title": "What is Microsoft Fabric HorizonDB (preview)? - Microsoft Fabric",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Federated Analytics in Microsoft Fabric HorizonDB",
+          "url": "https://learn.microsoft.com/en-us/fabric/database/horizondb/federated-analytics-overview"
+        },
+        {
+          "label": "Limitations for Microsoft Fabric HorizonDB",
+          "url": "https://learn.microsoft.com/en-us/fabric/database/horizondb/limitations"
+        }
+      ],
+      "note": "Currently, only the Microsoft Entra identity that created a database can connect; other users and service principals can't.",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-rayfin-and-fabric-apps": {
+      "summary": "Fabric Apps lets developers build data-driven applications on Microsoft Fabric. Built on the Rayfin SDK and CLI, it generates APIs from TypeScript data models, deploys a managed backend, and hosts the frontend.",
+      "highlights": [
+        "Backend services include GraphQL data APIs, server-side functions, OneLake-backed file storage and Fabric SSO authentication.",
+        "Connectors give typed access to a lakehouse, warehouse, SQL database in Fabric or semantic model.",
+        "A tenant admin enables the Fabric Apps workload; creating apps needs Power BI Pro or Fabric capacity."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/fabric/apps/overview",
+        "title": "What is Fabric Apps? - Microsoft Fabric",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Create your first Fabric apps project",
+          "url": "https://learn.microsoft.com/en-us/fabric/apps/create-app"
+        },
+        {
+          "label": "Choose a licensing option for Fabric Apps",
+          "url": "https://learn.microsoft.com/en-us/fabric/apps/licensing"
+        }
+      ],
+      "note": "Learn calls this Fabric Apps; Rayfin is the SDK and CLI behind it.",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-power-bi-data-apps": {
+      "summary": "Power BI Desktop for Apps lets people create custom Fabric apps from the business data and definitions in existing Power BI semantic models. Describe the app in chat, preview it, refine it through chat or manual edits, and publish it to a Fabric workspace.",
+      "highlights": [
+        "Connects one or more existing semantic models hosted in the Power BI service.",
+        "Requires both Power BI and GitHub sign-in, and a GitHub Copilot license.",
+        "Doesn't create or modify semantic models, and connecting one needs Build permission on it."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/desktop-for-apps/overview",
+        "title": "What is Power BI Desktop for Apps (preview)? - Power BI",
+        "match": "related"
+      },
+      "also": [
+        {
+          "label": "Create a Fabric app connected to a semantic model",
+          "url": "https://learn.microsoft.com/en-us/fabric/apps/data-apps-template"
+        },
+        {
+          "label": "Choose a licensing option for Fabric Apps",
+          "url": "https://learn.microsoft.com/en-us/fabric/apps/licensing"
+        }
+      ],
+      "note": "Closest Learn coverage: Power BI Desktop for Apps and the Fabric data app template for semantic models.",
+      "flag": "No Learn page titled 'Power BI data apps'. Mapped to Power BI Desktop for Apps (preview) and the Fabric data app template; please confirm this is what the chart item means.",
+      "confidence": "medium"
+    },
+    "p-copilot-in-power-bi-power-bi-semantic-models-in-copilot": {
+      "summary": "Copilot in Power BI uses generative AI to analyze data and create reports, with chat for business users, report-authoring help and DAX generation for creators. Microsoft 365 Copilot Chat can also answer data questions from Power BI reports and semantic models.",
+      "highlights": [
+        "The report Copilot pane answers questions about an open report and summarizes key insights.",
+        "Needs paid Fabric capacity or Power BI Premium; trial and free capacities aren't supported.",
+        "Answers in Microsoft 365 Copilot Chat respect existing permissions, including row-level and object-level security."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/copilot-introduction",
+        "title": "Copilot for Power BI overview - Power BI",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Fabric IQ in Microsoft 365 Copilot Chat",
+          "url": "https://learn.microsoft.com/en-us/fabric/iq/connectors/microsoft-365-copilot-overview"
+        },
+        {
+          "label": "Enable Fabric Copilot for Power BI",
+          "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/copilot-enable-power-bi"
+        }
+      ],
+      "note": "Standalone Copilot in Power BI and app-scoped Copilot in workspace apps are retiring; Copilot within reports isn't affected.",
+      "flag": "Learn says standalone Copilot in Power BI and app-scoped Copilot are retiring (no replacement named) while the chart says Available. The second half of the item name is mapped to Fabric IQ in Microsoft 365 Copilot Chat (Power BI data answers); please confirm.",
+      "confidence": "medium"
+    },
+    "p-fabric-data-engineering-data-engineering-agent": {
+      "summary": "An autonomous data engineering capability that plans, executes and validates work against lakehouse resources the user is authorized to access. A user describes the outcome from a command-line client, and the task keeps running in Fabric after the client disconnects.",
+      "highlights": [
+        "Can inspect data, create and test Spark notebooks, transform data and write Delta tables.",
+        "Starts from a skill installed in GitHub Copilot CLI, Claude Code or Codex.",
+        "Before execution, users review settings for permissions, write safety, rerun behavior and schema evolution."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/fabric/data-engineering/data-engineering-agent-overview",
+        "title": "What is Fabric data engineering agent (Project Osmos)? Preview - Microsoft Fabric",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Get started with the data engineering agent (Project Osmos)",
+          "url": "https://learn.microsoft.com/en-us/fabric/data-engineering/data-engineering-agent-get-started"
+        }
+      ],
+      "note": "Learn also refers to it as Project Osmos.",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-fabric-data-science": {
+      "summary": "End-to-end data science workflows in Fabric run directly on governed data in OneLake, from exploration and preparation through experimentation, modeling and scoring to predictive insights in BI reports, without moving data between systems.",
+      "highlights": [
+        "Notebooks use PySpark, Python and R, and a built-in MLflow experience tracks experiments and models.",
+        "Semantic link connects Power BI semantic models to notebooks, so data scientists reuse business measures.",
+        "Batch scoring with PREDICT can write results to OneLake for Power BI Direct Lake reports."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/fabric/data-science/data-science-overview",
+        "title": "Explore Data Science in Microsoft Fabric - Microsoft Fabric",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Fabric data agent concepts",
+          "url": "https://learn.microsoft.com/en-us/fabric/data-science/concept-data-agent"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-fabric-mcp-servers": {
+      "summary": "Microsoft Fabric provides Model Context Protocol servers that let AI agents work with Fabric resources and data. Hosted remote servers cover areas such as workspace management, Data Warehouse T-SQL, Eventhouse KQL, Activator rules and Power BI semantic models, while local servers support development.",
+      "highlights": [
+        "Microsoft hosts remote servers; clients add the server URL and sign in with Microsoft Entra ID.",
+        "Fabric Core MCP Server manages workspaces, items and permissions with nothing to install.",
+        "Local and self-hosted servers cover offline API documentation, OneLake files and Real-Time Intelligence resources."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/rest/api/fabric/articles/mcp-servers/fabric-mcp-servers-list",
+        "title": "List of Microsoft Fabric MCP servers - Microsoft Fabric REST APIs",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Get started with Fabric Core MCP Server",
+          "url": "https://learn.microsoft.com/en-us/rest/api/fabric/articles/mcp-servers/core-remote/get-started-core"
+        },
+        {
+          "label": "Get started with the Fabric IQ MCP server",
+          "url": "https://learn.microsoft.com/en-us/fabric/iq/connectors/fabric-iq-mcp"
+        }
+      ],
+      "note": "",
+      "flag": "Chart status is 'Status not stated'. The list page does not label each server as preview or generally available (Fabric IQ MCP is labeled generally available on its own page).",
+      "confidence": "high"
+    },
+    "p-onelake": {
+      "summary": "Included with every Microsoft Fabric tenant, OneLake is a unified data lake for the whole organization, built on Azure Data Lake Storage. It stores tables in open Delta Parquet or Iceberg formats, so multiple analytical engines can use one copy of data without duplication.",
+      "highlights": [
+        "Each tenant has exactly one OneLake, with no infrastructure to provision or manage.",
+        "Security roles can limit access to folders, tables, rows and columns, enforced across analytics experiences.",
+        "Connect through file explorer, ADLS Gen2 APIs and Azure service integrations."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/fabric/onelake/onelake-overview",
+        "title": "OneLake, the unified data lake - Microsoft Fabric",
+        "match": "dedicated"
+      },
+      "also": [],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-fabric-real-time-intelligence-operations-agents": {
+      "summary": "Operations agents in Real-Time Intelligence monitor real-time data against instructions and rules, surface insights and recommend targeted actions. Each agent is a dedicated Fabric item built for a specific business process, and by default it can message people in Microsoft Teams.",
+      "highlights": [
+        "Needs a workspace on Fabric capacity (trial capacities aren't supported) and an eventhouse or ontology.",
+        "Makers set instructions and a data source, then generate a playbook of goals, rules and actions.",
+        "Fabric admin settings must be enabled for operations agents, Microsoft Copilot and Azure OpenAI."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/fabric/real-time-intelligence/operations-agent",
+        "title": "Create and Configure Operations Agents - Microsoft Fabric",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "What is Real-Time Intelligence?",
+          "url": "https://learn.microsoft.com/en-us/fabric/real-time-intelligence/overview"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    }
+  }
+}

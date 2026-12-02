@@ -1,0 +1,12 @@
+{
+  "rule": "Pre-release (Preview, Frontier, Rolling out or no stated status) items that no public Microsoft Learn, GitHub Docs or other public Microsoft page names or covers, based on the research and independent review of 1 December 2026. They are left out of the PUBLIC site build only; the standalone local page still contains every item. Remove an entry (or run without --site) to include it again.",
+  "omit": [
+    { "name": "Dynamic Agent Risk", "evidence": "No Learn page uses the label; closest are Agent 365 risk pages that name other features." },
+    { "name": "Action center", "evidence": "No Learn page is named Action center; only an indirect mention in a service description." },
+    { "name": "Edge for Business agent controls", "evidence": "No page names it; the capability appears only as individual Edge policies." },
+    { "name": "Data security for local AI agents on Windows", "evidence": "No Purview or Learn page covers it after repeated searches." },
+    { "name": "Fabric IQ connectors for ChatGPT and Claude", "evidence": "No Learn page names these connectors; ChatGPT and Claude appear only on the Power BI MCP page." },
+    { "name": "Microsoft Foundry on AKS", "evidence": "No page named Microsoft Foundry on AKS found after repeated Learn, MCP and Azure updates searches." },
+    { "name": "Power BI data apps", "evidence": "No page with that name; the research could only map it to different Power BI and Fabric pages." }
+  ]
+}

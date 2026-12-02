@@ -1,0 +1,251 @@
+{
+  "batch": "batch-10",
+  "items": [
+    {
+      "id": "f-extend-microsoft-365-copilot",
+      "kind": "family",
+      "name": "Extend Microsoft 365 Copilot",
+      "layer": "Build – every maker",
+      "members": [
+        "Declarative agents for Microsoft 365 Copilot",
+        "Custom engine agents for Microsoft 365",
+        "Microsoft 365 Copilot connectors",
+        "Microsoft 365 Copilot APIs",
+        "API plugins and MCP actions for declarative agents",
+        "MCP servers in declarative agents and plugins",
+        "Skills (SKILL.md) in Copilot Chat, declarative agents and Cowork plugins"
+      ]
+    },
+    {
+      "id": "p-declarative-agents-for-microsoft-365-copilot",
+      "kind": "product",
+      "name": "Declarative agents for Microsoft 365 Copilot",
+      "status": "Generally available",
+      "layer": "Build – every maker",
+      "family": "Extend Microsoft 365 Copilot"
+    },
+    {
+      "id": "p-custom-engine-agents-for-microsoft-365",
+      "kind": "product",
+      "name": "Custom engine agents for Microsoft 365",
+      "status": "Preview",
+      "layer": "Build – every maker",
+      "family": "Extend Microsoft 365 Copilot"
+    },
+    {
+      "id": "p-microsoft-365-copilot-connectors",
+      "kind": "product",
+      "name": "Microsoft 365 Copilot connectors",
+      "status": "Available",
+      "layer": "Build – every maker",
+      "family": "Extend Microsoft 365 Copilot"
+    },
+    {
+      "id": "p-microsoft-365-copilot-apis",
+      "kind": "product",
+      "name": "Microsoft 365 Copilot APIs",
+      "status": "Available",
+      "layer": "Build – every maker",
+      "family": "Extend Microsoft 365 Copilot"
+    },
+    {
+      "id": "p-api-plugins-and-mcp-actions-for-declarative-agents",
+      "kind": "product",
+      "name": "API plugins and MCP actions for declarative agents",
+      "status": "Preview",
+      "layer": "Build – every maker",
+      "family": "Extend Microsoft 365 Copilot"
+    },
+    {
+      "id": "p-mcp-servers-in-declarative-agents-and-plugins",
+      "kind": "product",
+      "name": "MCP servers in declarative agents and plugins",
+      "status": "Available",
+      "layer": "Build – every maker",
+      "family": "Extend Microsoft 365 Copilot"
+    },
+    {
+      "id": "p-skills-skill-md-in-copilot-chat-declarative-agents-and-cowork-plugins",
+      "kind": "product",
+      "name": "Skills (SKILL.md) in Copilot Chat, declarative agents and Cowork plugins",
+      "status": "Available",
+      "layer": "Build – every maker",
+      "family": "Extend Microsoft 365 Copilot"
+    },
+    {
+      "id": "l6",
+      "kind": "layer",
+      "name": "Platform – models, data and compute",
+      "kicker": "Layer 6",
+      "description": "The AI, data and compute foundation agents run on.",
+      "families": [
+        "Microsoft Foundry",
+        "Foundry Tools",
+        "Microsoft Fabric",
+        "Azure AI, data and compute",
+        "Windows platform for agents"
+      ]
+    },
+    {
+      "id": "f-microsoft-foundry",
+      "kind": "family",
+      "name": "Microsoft Foundry",
+      "layer": "Platform – models, data and compute",
+      "members": [
+        "Microsoft Foundry",
+        "Foundry Models",
+        "Microsoft Foundry on Windows and Foundry Local",
+        "Azure OpenAI in Foundry Models",
+        "Model router in Foundry Models",
+        "Microsoft AI (MAI) models in Foundry",
+        "Foundry Agent Service",
+        "Foundry Agent Service – prompt agents",
+        "Foundry Agent Service – hosted agents",
+        "Foundry Agent Service – memory",
+        "Foundry tool catalog and Toolboxes",
+        "Microsoft Foundry governance",
+        "Foundry observability and evaluations",
+        "Foundry Local on Azure Local",
+        "Microsoft Foundry on AKS",
+        "Agent Grid",
+        "Agent Sandbox extension for AKS"
+      ]
+    },
+    {
+      "id": "p-microsoft-foundry",
+      "kind": "product",
+      "name": "Microsoft Foundry",
+      "status": "Generally available",
+      "layer": "Platform – models, data and compute",
+      "family": "Microsoft Foundry"
+    },
+    {
+      "id": "p-foundry-models",
+      "kind": "product",
+      "name": "Foundry Models",
+      "status": "Generally available",
+      "layer": "Platform – models, data and compute",
+      "family": "Microsoft Foundry"
+    },
+    {
+      "id": "p-microsoft-foundry-on-windows-and-foundry-local",
+      "kind": "product",
+      "name": "Microsoft Foundry on Windows and Foundry Local",
+      "status": "Generally available",
+      "layer": "Platform – models, data and compute",
+      "family": "Microsoft Foundry"
+    },
+    {
+      "id": "p-azure-openai-in-foundry-models",
+      "kind": "product",
+      "name": "Azure OpenAI in Foundry Models",
+      "status": "Generally available",
+      "layer": "Platform – models, data and compute",
+      "family": "Microsoft Foundry"
+    },
+    {
+      "id": "p-model-router-in-foundry-models",
+      "kind": "product",
+      "name": "Model router in Foundry Models",
+      "status": "Generally available",
+      "layer": "Platform – models, data and compute",
+      "family": "Microsoft Foundry"
+    },
+    {
+      "id": "p-microsoft-ai-mai-models-in-foundry",
+      "kind": "product",
+      "name": "Microsoft AI (MAI) models in Foundry",
+      "status": "Available",
+      "layer": "Platform – models, data and compute",
+      "family": "Microsoft Foundry"
+    },
+    {
+      "id": "p-foundry-agent-service",
+      "kind": "product",
+      "name": "Foundry Agent Service",
+      "status": "Generally available",
+      "layer": "Platform – models, data and compute",
+      "family": "Microsoft Foundry"
+    },
+    {
+      "id": "p-foundry-agent-service-prompt-agents",
+      "kind": "product",
+      "name": "Foundry Agent Service – prompt agents",
+      "status": "Generally available",
+      "layer": "Platform – models, data and compute",
+      "family": "Microsoft Foundry"
+    },
+    {
+      "id": "p-foundry-agent-service-hosted-agents",
+      "kind": "product",
+      "name": "Foundry Agent Service – hosted agents",
+      "status": "Generally available",
+      "layer": "Platform – models, data and compute",
+      "family": "Microsoft Foundry"
+    },
+    {
+      "id": "p-foundry-agent-service-memory",
+      "kind": "product",
+      "name": "Foundry Agent Service – memory",
+      "status": "Preview",
+      "layer": "Platform – models, data and compute",
+      "family": "Microsoft Foundry"
+    },
+    {
+      "id": "p-foundry-tool-catalog-and-toolboxes",
+      "kind": "product",
+      "name": "Foundry tool catalog and Toolboxes",
+      "status": "Preview",
+      "layer": "Platform – models, data and compute",
+      "family": "Microsoft Foundry"
+    },
+    {
+      "id": "p-microsoft-foundry-governance",
+      "kind": "product",
+      "name": "Microsoft Foundry governance",
+      "status": "Generally available",
+      "layer": "Platform – models, data and compute",
+      "family": "Microsoft Foundry"
+    },
+    {
+      "id": "p-foundry-observability-and-evaluations",
+      "kind": "product",
+      "name": "Foundry observability and evaluations",
+      "status": "Available",
+      "layer": "Platform – models, data and compute",
+      "family": "Microsoft Foundry"
+    },
+    {
+      "id": "p-foundry-local-on-azure-local",
+      "kind": "product",
+      "name": "Foundry Local on Azure Local",
+      "status": "Status not stated",
+      "layer": "Platform – models, data and compute",
+      "family": "Microsoft Foundry"
+    },
+    {
+      "id": "p-microsoft-foundry-on-aks",
+      "kind": "product",
+      "name": "Microsoft Foundry on AKS",
+      "status": "Preview",
+      "layer": "Platform – models, data and compute",
+      "family": "Microsoft Foundry"
+    },
+    {
+      "id": "p-agent-grid",
+      "kind": "product",
+      "name": "Agent Grid",
+      "status": "Preview",
+      "layer": "Platform – models, data and compute",
+      "family": "Microsoft Foundry"
+    },
+    {
+      "id": "p-agent-sandbox-extension-for-aks",
+      "kind": "product",
+      "name": "Agent Sandbox extension for AKS",
+      "status": "Preview",
+      "layer": "Platform – models, data and compute",
+      "family": "Microsoft Foundry"
+    }
+  ]
+}

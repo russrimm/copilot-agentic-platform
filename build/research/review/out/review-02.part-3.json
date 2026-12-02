@@ -1,0 +1,68 @@
+{
+  "items": {
+    "f-microsoft-365-copilot-data-controls": {
+      "verdict": "fix",
+      "reason": "The researcher's own flag says no single page covers the family, so dedicated was overstated and is now related. The linked pages did not back the enterprise data protection, deployment blueprint, label, retention and audit statements; added Security for Microsoft Copilot and Data protection and auditing for Microsoft Copilot.",
+      "fixes": {
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/copilot/plan/microsoft-365-copilot-privacy",
+          "title": "Data, Privacy, and Security for Microsoft Copilot",
+          "match": "related"
+        },
+        "also": [
+          {
+            "label": "Security for Microsoft Copilot",
+            "url": "https://learn.microsoft.com/en-us/copilot/plan/security-microsoft-copilot"
+          },
+          {
+            "label": "Data protection and auditing for Microsoft Copilot",
+            "url": "https://learn.microsoft.com/en-us/copilot/plan/architecture-data-protection-auditing"
+          },
+          {
+            "label": "Copilot controls overview",
+            "url": "https://learn.microsoft.com/en-us/copilot/implement/copilot-controls-overview"
+          }
+        ],
+        "note": "Learn refers to Microsoft Copilot and Copilot Chat; no single article covers every control, so the linked page covers data use, protection and residency.",
+        "flag": "No single page covers the family. The privacy article stays as the overview but is relabeled related. Added Security for Microsoft Copilot and Data protection and auditing to back enterprise data protection, residency, the deployment blueprint, labels, retention and audit. Memory and web search controls have their own Learn pages that are not linked."
+      }
+    },
+    "p-skills-skill-md-in-copilot-chat-declarative-agents-and-cowork-plugins": {
+      "verdict": "ok",
+      "reason": "Summary and highlights match the declarative agent skills page; the Premium-only Chat limit and Cowork plugin skills are confirmed on the linked Chat and Cowork pages; the bundled item is covered through the also links."
+    },
+    "p-github-copilot": {
+      "verdict": "ok",
+      "reason": "Summary and highlights match the About GitHub Copilot page on GitHub Docs (linked in also); the Visual Studio article is an honest related Learn page and no better general Learn overview was found."
+    },
+    "p-copilot-chat-copilot-in-the-cloud": {
+      "verdict": "ok",
+      "reason": "IDE chat modes and the organization chat policy match the GitHub Docs IDE chat page; cloud sessions across clients match the GitHub Docs surfaces page; the Visual Studio chat article is an honest related Learn page."
+    },
+    "f-azure-ai-data-and-compute": {
+      "verdict": "ok",
+      "reason": "Highlights verified on the Azure Copilot agents, SRE Agent, Catalyst, Container Apps sessions and sandboxes, HorizonDB and Cosmos DB pages; the Azure docs hub is the honest hub link for a mixed family."
+    },
+    "p-microsoft-security-copilot-and-its-agents": {
+      "verdict": "ok",
+      "reason": "Summary and highlights match the overview, the agents overview and the E5 and E7 inclusion page (which confirms the Purview embedded experience); the government cloud note matches the overview text and no newer statement was found."
+    },
+    "p-action-center": {
+      "verdict": "fix",
+      "reason": "No Learn page defines an action center, so the first summary sentence was an inference from the name. Summary now rests on the one Learn mention (Agent 365 Cost Management in the service description) plus the Top actions for you cards; the cost highlight moved into the summary and a registry view highlight was added.",
+      "fixes": {
+        "summary": "Agent 365 includes an action center where administrators can project spend and plan cost-saving measures. Related governance cards on the Agent overview page flag pending agent requests, agents without owners, agents at risk and agents with exceptions.",
+        "highlights": [
+          "Governance cards are driven by pending approvals, ownership gaps and identified risks.",
+          "Approving requests or assigning owners needs the AI Administrator or Global Administrator role.",
+          "Each card opens a filtered Agent Registry view where administrators can take corrective action."
+        ],
+        "flag": "No Learn page is named Action center; the only mention is a Cost Management row in the Agent 365 service description. The summary relies on that row and the Top actions for you cards on the Agent overview page. Verify what the chart item means; Learn gives no status for it."
+      }
+    },
+    "p-real-time-protection-for-ai-agents": {
+      "verdict": "ok",
+      "reason": "Summary, highlights and the December 23 onboarding retirement note match the real-time protection page; the chart status is not Retiring so no replacement statement is required; the status disagreement is already in the flag."
+    }
+  }
+}

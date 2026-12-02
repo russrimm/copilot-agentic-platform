@@ -1,0 +1,603 @@
+{
+  "batch": "batch-10",
+  "items": {
+    "f-extend-microsoft-365-copilot": {
+      "summary": "The routes for bringing your own agents, data, tools and skills into Microsoft 365 Copilot. Builders can extend supported Copilot experiences with a plugin, or build Copilot capabilities into an app they own.",
+      "highlights": [
+        "Plugins bundle skills, tools (MCP servers, connectors) and agents into one installable package.",
+        "Admins manage plugin availability and access centrally; people find enabled plugins where they work.",
+        "Apps you own can use Copilot APIs, Microsoft Graph and Work IQ APIs without becoming plugins."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/overview",
+        "title": "Ways to extend Microsoft 365 Copilot",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "What is a Microsoft 365 Copilot plugin?",
+          "url": "https://learn.microsoft.com/en-us/plugins/overview"
+        },
+        {
+          "label": "Build Copilot-powered apps",
+          "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/apps-agents-overview"
+        }
+      ],
+      "note": "",
+      "flag": "Learn now frames extensibility guidance around plugins (hub titled Extend Microsoft 365 Copilot with Plugins, plus a /plugins/ doc set); chart member names still use older terms such as API plugins and declarative agents.",
+      "confidence": "high"
+    },
+    "p-declarative-agents-for-microsoft-365-copilot": {
+      "summary": "A goal-directed conversational experience that runs on Microsoft 365 Copilot's orchestrator and models. Makers define the agent's purpose, instructions, knowledge sources and supported actions to address a specific business scenario.",
+      "highlights": [
+        "Users engage with them in Microsoft 365 Copilot and supported Microsoft 365 apps.",
+        "Build quickly in Agent Builder, or use pro-code tools such as Microsoft 365 Agents Toolkit.",
+        "Compare custom engine agents when you need full control of orchestration, model, hosting or user interface."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/plugins/overview-declarative-agent",
+        "title": "Declarative agents for Microsoft 365 Copilot",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Agent Builder overview",
+          "url": "https://learn.microsoft.com/en-us/plugins/agent-builder"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-custom-engine-agents-for-microsoft-365": {
+      "summary": "Specialized chat experiences built on any large language model, with full control over orchestration, AI models and data integrations. They can be created low-code in Copilot Studio or pro-code with SDKs and Microsoft Foundry.",
+      "highlights": [
+        "Microsoft 365 Agents SDK: multi-channel agents with your own orchestration, such as Semantic Kernel or LangChain.",
+        "Teams SDK includes a built-in action planner and suits collaborative agents in Teams channels and meetings.",
+        "Foundry agents integrate with Microsoft 365 Copilot and Teams via the Foundry portal or Agents Toolkit."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/overview-custom-engine-agent",
+        "title": "Custom Engine Agents for Microsoft 365",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Build Copilot-powered apps",
+          "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/apps-agents-overview"
+        }
+      ],
+      "note": "",
+      "flag": "Chart status is Preview; the Learn overview page (updated 9 Nov 2026) carries no preview or GA label. The page also says Work IQ Dev Tools does not target custom engine agents.",
+      "confidence": "high"
+    },
+    "p-microsoft-365-copilot-connectors": {
+      "summary": "Connectors link Copilot and Microsoft Search to data beyond Microsoft 365. Synced connectors index external content into Microsoft Graph, while federated connectors fetch data in real time through Model Context Protocol (MCP).",
+      "highlights": [
+        "Microsoft offers over 100 prebuilt connectors, including Salesforce, ServiceNow, SAP and Confluence.",
+        "Admins configure and manage connections in the Microsoft 365 admin center.",
+        "Results respect source permissions, so users see only content they can already access."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/overview",
+        "title": "Copilot connectors overview - Microsoft 365 Copilot connectors",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Federated connectors overview",
+          "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview"
+        },
+        {
+          "label": "Copilot connectors as plugin capabilities",
+          "url": "https://learn.microsoft.com/en-us/plugins/plugin-type-connectors"
+        }
+      ],
+      "note": "",
+      "flag": "The overview page still says federated connectors are read-only and write actions start early October 2026; the federated overview (updated 30 Nov 2026) says create, update and delete are supported where a connector provides tools. Summary avoids the read-only claim.",
+      "confidence": "high"
+    },
+    "p-microsoft-365-copilot-apis": {
+      "summary": "APIs that let your own apps and custom engine agents use Microsoft 365 Copilot capabilities, such as retrieval, meeting insights, interaction export and usage reporting, while respecting permissions, sensitivity labels and compliance controls.",
+      "highlights": [
+        "The Retrieval API connects your own AI models to Microsoft 365 content without data extraction.",
+        "Each user who accesses Copilot functionality through the APIs needs a Microsoft 365 Copilot license.",
+        "REST APIs in the Microsoft Graph namespace, using the same authentication as other Graph APIs."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/copilot-apis-overview",
+        "title": "Microsoft 365 Copilot APIs Overview",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Build Copilot-powered apps",
+          "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/apps-agents-overview"
+        }
+      ],
+      "note": "",
+      "flag": "Chart says Available for the whole box, but Learn labels several individual APIs preview (Search, Chat, change notifications, Cost Management) and links Terms of Use (preview). Summary names only APIs without a preview tag.",
+      "confidence": "high"
+    },
+    "p-api-plugins-and-mcp-actions-for-declarative-agents": {
+      "summary": "Custom actions that let a declarative agent in Microsoft 365 Copilot call Model Context Protocol (MCP) servers or REST APIs described by OpenAPI. Users can query the service and, where supported, create, update or delete data through natural language prompts.",
+      "highlights": [
+        "A plugin manifest describes the API or MCP server so Copilot can decide when to use it.",
+        "Only the containing agent can use these actions; they aren't standalone installable plugin packages.",
+        "By default, Copilot asks before first sending data to a plugin and before data-modifying actions."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/plugins/overview-plugins",
+        "title": "MCP and API plugins for declarative agents",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "What is a Microsoft 365 Copilot plugin?",
+          "url": "https://learn.microsoft.com/en-us/plugins/overview"
+        }
+      ],
+      "note": "",
+      "flag": "Chart status is Preview; the Learn page carries no preview label. It says Work IQ Dev Tools is generally available, while the federated connectors page calls the same tools experimental preview, so WIQD is not recommended in the text.",
+      "confidence": "high"
+    },
+    "p-mcp-servers-in-declarative-agents-and-plugins": {
+      "summary": "An MCP server is an external service that exposes tools and resources through the Model Context Protocol. Plugins and declarative agents can use it, but the server is hosted and operated separately from the package that references it.",
+      "highlights": [
+        "A plugin registers a remote server in the agentConnectors array of the Microsoft 365 app manifest.",
+        "Declarative agents use an MCP plugin manifest and discover tools at runtime by default.",
+        "Support for MCP discovery, authentication and protocol features varies by product."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/plugins/plugin-type-mcp-servers",
+        "title": "MCP servers as plugin capabilities",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Configure remote MCP servers for Microsoft 365 Copilot plugins",
+          "url": "https://learn.microsoft.com/en-us/plugins/configure-plugin-mcp-servers"
+        },
+        {
+          "label": "Build a plugin for a declarative agent from an MCP server",
+          "url": "https://learn.microsoft.com/en-us/plugins/build-mcp-plugins"
+        }
+      ],
+      "note": "",
+      "flag": "Learn does not label this capability's status; the page lists Microsoft MCP server certification as preview.",
+      "confidence": "high"
+    },
+    "p-skills-skill-md-in-copilot-chat-declarative-agents-and-cowork-plugins": {
+      "summary": "A skill is a directory with a required SKILL.md file of instructions, plus optional resources and scripts, that helps Copilot perform a specific task reliably and repeatably. Skills work directly in Copilot Chat, in declarative agents and in Cowork plugins.",
+      "highlights": [
+        "The model loads a skill's instructions only when a task requires them, keeping context focused.",
+        "A declarative agent can have up to 8 skills, and skill scripts run in a secure sandbox.",
+        "In Copilot Chat, skills are limited to users with Microsoft Copilot (Premium), not Copilot Chat (Basic)."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/plugins/declarative-agent-skills",
+        "title": "Skills in declarative agents",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Build skills for Microsoft 365 Copilot Chat",
+          "url": "https://learn.microsoft.com/en-us/plugins/build-copilot-chat-skills"
+        },
+        {
+          "label": "Use plugins with Copilot Cowork",
+          "url": "https://learn.microsoft.com/en-us/copilot/cowork/cowork-plugins"
+        }
+      ],
+      "note": "",
+      "flag": "Bundled item: main link covers declarative agents; Chat and Cowork are linked via also. Chat page says Copilot Chat skills are generally available and need Microsoft Copilot (Premium).",
+      "confidence": "high"
+    },
+    "l6": {
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/",
+        "title": "Microsoft Foundry documentation",
+        "match": "hub"
+      },
+      "also": [
+        {
+          "label": "Microsoft Fabric documentation",
+          "url": "https://learn.microsoft.com/en-us/fabric/"
+        },
+        {
+          "label": "Azure documentation",
+          "url": "https://learn.microsoft.com/en-us/azure/"
+        }
+      ],
+      "note": "",
+      "flag": "No single Learn page spans models, data, compute and Windows for agents. Used the Foundry hub (models and agents) with the Fabric hub (data) and the Azure hub (compute and Azure AI services) as also; Windows platform for agents is not covered.",
+      "confidence": "medium"
+    },
+    "f-microsoft-foundry": {
+      "summary": "The platform for building, deploying and governing AI apps and agents on Azure. Members cover the model catalog and model router, Agent Service with tools and memory, governance, observability and evaluations, and ways to run models locally, on Windows or on Kubernetes.",
+      "highlights": [
+        "A top-level Foundry resource handles governance, and projects isolate development work for each team.",
+        "Choose prompt agents for the least to manage, or hosted agents for full control of code."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/concepts/capabilities",
+        "title": "Microsoft Foundry product and capability map - Microsoft Foundry",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "What is Microsoft Foundry?",
+          "url": "https://learn.microsoft.com/en-us/azure/foundry/what-is-foundry"
+        },
+        {
+          "label": "Microsoft Foundry documentation",
+          "url": "https://learn.microsoft.com/en-us/azure/foundry/"
+        }
+      ],
+      "note": "Formerly Azure AI Studio and Azure AI Foundry.",
+      "flag": "Family summary also mentions Windows and Kubernetes options; these rest on the Windows AI overview and Foundry Local on Azure Local pages. The GA overview page (30 Nov 2026) lists several Foundry capabilities as preview even though the portal is GA.",
+      "confidence": "high"
+    },
+    "p-microsoft-foundry": {
+      "summary": "A platform for building AI agents, models and apps. Foundry unifies agents, models and tools under one Azure resource with shared role-based access control, networking and policies, plus built-in tracing, monitoring and evaluations.",
+      "highlights": [
+        "Access more than 10,000 models from Microsoft, OpenAI, Anthropic, Meta and others.",
+        "Build prompt agents in the portal or SDK, or deploy hosted agents that run your own code.",
+        "Work from the Foundry portal, SDKs, the Azure Developer CLI or Visual Studio Code."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/what-is-foundry",
+        "title": "What is Microsoft Foundry? - Microsoft Foundry",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Microsoft Foundry architecture",
+          "url": "https://learn.microsoft.com/en-us/azure/foundry/concepts/architecture"
+        },
+        {
+          "label": "Microsoft Foundry portal general availability overview",
+          "url": "https://learn.microsoft.com/en-us/azure/foundry/concepts/general-availability"
+        }
+      ],
+      "note": "Formerly Azure AI Studio and Azure AI Foundry. Azure AI Services is now Foundry Tools.",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-foundry-models": {
+      "summary": "The model catalog in Foundry for discovering, comparing and deploying more than 10,000 models from Microsoft, OpenAI, Anthropic, Meta and others. Models sold by Azure are hosted and supported by Microsoft, while partner and community models cover specialized needs.",
+      "highlights": [
+        "Models sold by Azure are billed through your Azure subscription and covered by Azure service-level agreements.",
+        "Deploy models to managed compute or as serverless APIs; both support keys and Microsoft Entra authentication.",
+        "Filter the catalog by region, deployment option, lifecycle stage, supported features and inference task."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/concepts/foundry-models-overview",
+        "title": "Microsoft Foundry Models overview - Microsoft Foundry",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Foundry Models sold by Azure",
+          "url": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-microsoft-foundry-on-windows-and-foundry-local": {
+      "summary": "Local AI for Windows apps: Microsoft Foundry on Windows combines Windows AI APIs, Foundry Local and Windows ML. Foundry Local ships inside an app and runs models entirely on the device, with automatic hardware acceleration and no Azure subscription.",
+      "highlights": [
+        "Windows AI APIs offer built-in features such as Phi Silica and OCR, mostly on Copilot+ PCs.",
+        "Windows ML runs custom ONNX models locally, using ONNX Runtime with CPU, GPU and NPU execution providers.",
+        "Foundry Local provides an SDK for C#, C++, JavaScript, Rust and Python, plus an OpenAI-compatible API."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/windows/ai/overview",
+        "title": "Use local AI with Microsoft Foundry on Windows",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "What is Foundry Local?",
+          "url": "https://learn.microsoft.com/en-us/azure/foundry-local/what-is-foundry-local"
+        }
+      ],
+      "note": "Earlier documentation called this umbrella Windows AI Foundry; it isn't a separate runtime or SDK.",
+      "flag": "Bundled item: main link covers Microsoft Foundry on Windows, which includes Foundry Local; the cross-platform Foundry Local overview is linked via also.",
+      "confidence": "high"
+    },
+    "p-azure-openai-in-foundry-models": {
+      "summary": "OpenAI models, including the GPT series, reasoning models, embeddings, and image, video and audio models, hosted and operated by Azure within Foundry Models. They are billed through your Azure subscription, covered by Azure SLAs and supported by Microsoft.",
+      "highlights": [
+        "Model availability varies by region and cloud, with a separate list for Azure Government.",
+        "The Responses API generates stateful, multi-turn responses and combines chat completions with Assistants API capabilities.",
+        "Deployments can auto-update to new default model versions or stay pinned to a specific version."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
+        "title": "Foundry Models sold by Azure - Microsoft Foundry",
+        "match": "related"
+      },
+      "also": [
+        {
+          "label": "Use the Azure OpenAI Responses API",
+          "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/responses"
+        },
+        {
+          "label": "Azure OpenAI in Foundry Models: working with models",
+          "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/working-with-models"
+        }
+      ],
+      "note": "Learn covers Azure OpenAI models in the Azure OpenAI section of Foundry Models sold by Azure.",
+      "flag": "No standalone Azure OpenAI overview page found; older Azure OpenAI overview URLs (ai-services and ai-foundry paths) now redirect to Foundry Models sold by Azure, so it is linked as related.",
+      "confidence": "medium"
+    },
+    "p-model-router-in-foundry-models": {
+      "summary": "A routing model, trained by Microsoft, that judges how demanding each request is and sends it to the best-suited model. You call one model name, and the router chooses from a pool of models from OpenAI, Anthropic, Microsoft AI, xAI, DeepSeek, Meta and others.",
+      "highlights": [
+        "Routing modes shift the tradeoff between quality and cost; Balanced is the default.",
+        "Works with the Responses and Chat Completions APIs from existing SDKs, agent frameworks and coding tools.",
+        "A dedicated deployment adds its own rate limits, routing mode, model subset and content filter."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-router",
+        "title": "What is model router in Microsoft Foundry? - Microsoft Foundry",
+        "match": "dedicated"
+      },
+      "also": [],
+      "note": "",
+      "flag": "Learn marks several model router sub-features preview (Auto, Messages API, session affinity); chart says Generally available for the item. Text avoids them.",
+      "confidence": "high"
+    },
+    "p-microsoft-ai-mai-models-in-foundry": {
+      "summary": "Models built by Microsoft AI and offered in Foundry. They include MAI-Thinking for reasoning, MAI-Image for text-to-image generation and editing, and the MAI-Voice and MAI-Transcribe speech models.",
+      "highlights": [
+        "MAI-Image models generate images from text prompts and, for some models, edit existing images.",
+        "MAI-Thinking targets multi-step reasoning workloads such as math, coding and enterprise scenarios.",
+        "MAI-Voice (text to speech) and MAI-Transcribe (speech to text) are called through the Azure Speech API."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
+        "title": "Foundry Models sold by Azure - Microsoft Foundry",
+        "match": "related"
+      },
+      "also": [
+        {
+          "label": "Deploy and use MAI image models in Microsoft Foundry",
+          "url": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/how-to/use-foundry-models-mai-image"
+        },
+        {
+          "label": "Deploy and use MAI-Thinking-1 in Microsoft Foundry",
+          "url": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/how-to/use-foundry-models-mai-thinking"
+        }
+      ],
+      "note": "MAI models are documented per model family; this page lists them under Microsoft models sold by Azure.",
+      "flag": "No single MAI overview page. Chart says Available, but Learn labels MAI-Thinking-1, several MAI-Image versions and MAI-Voice-2.1 as preview while MAI-Transcribe-2 carries no preview label.",
+      "confidence": "medium"
+    },
+    "p-foundry-agent-service": {
+      "summary": "A managed platform for building, deploying and scaling AI agents. Teams can define prompt agents that Foundry runs, package their own code as hosted agents, or call the Responses API from agents they already run elsewhere.",
+      "highlights": [
+        "Works with any framework and any supported model from the Foundry model catalog.",
+        "Security includes Microsoft Entra identity, RBAC, content filters and virtual network isolation.",
+        "Version agents, create stable endpoints and share them through Teams, Microsoft Copilot and the Entra Agent Registry."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/agents/overview",
+        "title": "What is Microsoft Foundry Agent Service? - Microsoft Foundry",
+        "match": "dedicated"
+      },
+      "also": [],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-foundry-agent-service-prompt-agents": {
+      "summary": "Agents that you define entirely through configuration: instructions, a model and tools. Foundry runs the agent, so there's no application code, container or infrastructure to maintain.",
+      "highlights": [
+        "Author in the Foundry portal, or define agents with the SDKs, REST API or Azure Developer CLI.",
+        "Best for getting started fast, internal tools and production agents that need no custom orchestration.",
+        "Voice-based prompt agents add real-time spoken conversations with Foundry-managed voice orchestration."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/agents/quickstarts/prompt-agent",
+        "title": "Quickstart: Create a prompt agent - Microsoft Foundry",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "What is Microsoft Foundry Agent Service?",
+          "url": "https://learn.microsoft.com/en-us/azure/foundry/agents/overview"
+        }
+      ],
+      "note": "",
+      "flag": "No standalone prompt agents concept page; linked the main quickstart plus the Agent Service overview (prompt agents section).",
+      "confidence": "high"
+    },
+    "p-foundry-agent-service-hosted-agents": {
+      "summary": "Containerized, code-based agents that run on Foundry Agent Service. You bring your own code or framework and handle orchestration, while Foundry provides the managed endpoint, scaling, dedicated Microsoft Entra identity, session state and observability.",
+      "highlights": [
+        "Works with Microsoft Agent Framework, LangGraph, Semantic Kernel or custom code.",
+        "Agents run in per-session VM-isolated sandboxes, with state that persists across turns.",
+        "Agents can expose the Responses protocol or the Invocations protocol for webhooks and non-OpenAI payloads."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/hosted-agents",
+        "title": "Hosted agents in Foundry Agent Service - Microsoft Foundry",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Quickstart: Deploy your first hosted agent",
+          "url": "https://learn.microsoft.com/en-us/azure/foundry/agents/quickstarts/quickstart-hosted-agent"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-foundry-agent-service-memory": {
+      "summary": "A managed, long-term memory solution that lets agents keep continuity across sessions, devices and workflows. Memory stores extract key information from conversations, consolidate it and retrieve it later, so agents can retain user preferences and personalize responses.",
+      "highlights": [
+        "Three long-term memory types: user profile, chat summary and procedural memory.",
+        "Attach the memory search tool to a prompt agent, or call the memory store APIs directly.",
+        "Requires compatible Azure OpenAI chat and embedding model deployments; virtual network integration isn't supported."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/what-is-memory",
+        "title": "What is Memory? - Microsoft Foundry",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Create and use memory in Foundry Agent Service",
+          "url": "https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/memory-usage"
+        }
+      ],
+      "note": "",
+      "flag": "Concept page was last updated 2 Jun 2026, so limits and requirements (model deployments, no virtual network support) might have changed; Learn labels memory preview, consistent with the chart.",
+      "confidence": "high"
+    },
+    "p-foundry-tool-catalog-and-toolboxes": {
+      "summary": "A centralized way to manage and share agent tools in Foundry. Teams define a curated set of tools once and expose them through a single MCP-compatible endpoint that agents use across frameworks, with centralized authentication and governance.",
+      "highlights": [
+        "Supported tools include MCP servers, web search, file search, code interpreter, OpenAPI and agent-to-agent (A2A).",
+        "Any MCP-compatible runtime or client can use a toolbox, not only Foundry agents.",
+        "Entra ID and OAuth identity passthrough handle credentials, so agents don't manage per-tool secrets."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/toolbox-overview",
+        "title": "What is Toolbox in Microsoft Foundry? - Microsoft Foundry",
+        "match": "dedicated"
+      },
+      "also": [],
+      "note": "",
+      "flag": "Chart status is Preview, but the Foundry GA overview (30 Nov 2026) lists Toolboxes as GA; the Toolbox page labels only its Skills feature preview. Learn's Tool catalog URL redirects to this Toolbox overview, so no separate catalog page exists.",
+      "confidence": "high"
+    },
+    "p-microsoft-foundry-governance": {
+      "summary": "The centralized management experience for enterprise AI fleets in Foundry. Built-in controls cover agent identity, agent access policies, cost management and safety guardrails, with optional extensions through AI Gateway, Microsoft Agent 365, Microsoft Purview and Microsoft Defender.",
+      "highlights": [
+        "Use Manage in the Foundry (new) portal, from fleet-wide insights to project-level investigation.",
+        "Policies cover model deployments, agent kinds and hosted-agent container images, approved tools and network egress.",
+        "Needs an Azure subscription, a Foundry project and Azure RBAC permissions for the scope you review."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/control-plane/overview",
+        "title": "Microsoft Foundry governance - Microsoft Foundry",
+        "match": "dedicated"
+      },
+      "also": [],
+      "note": "Previously known as Foundry Control Plane.",
+      "flag": "Chart says Generally available; the governance page labels cost controls preview and the Foundry GA overview lists Fleet, Cost, Operations, Compliance and AI Gateway as preview.",
+      "confidence": "high"
+    },
+    "p-foundry-observability-and-evaluations": {
+      "summary": "Tools to monitor, understand and troubleshoot AI systems across their lifecycle. Foundry combines evaluation of quality and safety, production monitoring with Azure Monitor Application Insights, and OpenTelemetry-based tracing.",
+      "highlights": [
+        "Built-in evaluators score quality, groundedness, safety and agent behavior, and you can add custom evaluators.",
+        "Tracing builds on OpenTelemetry and supports LangChain, LangGraph, the OpenAI Agents SDK and Microsoft Agent Framework.",
+        "Evaluation spans model selection, pre-production testing and post-production monitoring, with Azure Monitor alerts."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/concepts/observability",
+        "title": "Observability in Generative AI - Microsoft Foundry",
+        "match": "dedicated"
+      },
+      "also": [],
+      "note": "",
+      "flag": "Chart says Available; the Foundry GA overview lists tracing and evaluations as GA (some evaluators preview) but monitoring as preview.",
+      "confidence": "high"
+    },
+    "p-foundry-local-on-azure-local": {
+      "summary": "Brings AI inference to an Azure Local environment by running models on an Arc-enabled Kubernetes cluster with Kubernetes-native operations. Data processing stays on-premises, and the deployment can run in disconnected environments.",
+      "highlights": [
+        "Models are deployed and managed through Kubernetes custom resources rather than manual service wiring.",
+        "Eligible models can be discovered and deployed from the Microsoft Foundry portal to connected clusters.",
+        "Endpoints are secured with API keys, Microsoft Entra ID, Kubernetes service account tokens and TLS."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/azure-sovereign-clouds/private/foundry-local/overview",
+        "title": "What is Foundry Local on Azure Local?",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "What is Foundry Local?",
+          "url": "https://learn.microsoft.com/en-us/azure/foundry-local/what-is-foundry-local"
+        }
+      ],
+      "note": "",
+      "flag": "Chart status is not stated; the Learn page has no overall status label (two sub-features, content safety guardrails and ARM64 support, are marked preview). Page sits under Azure sovereign clouds private docs.",
+      "confidence": "high"
+    },
+    "p-microsoft-foundry-on-aks": {
+      "summary": "Runs Foundry capabilities on Azure Kubernetes Service clusters. The closest documented path is the Agents and Tools with Foundry Local extension, which adds agent creation and versioning, agentic retrieval and a chat UI to a Kubernetes cluster.",
+      "highlights": [
+        "The AKS quickstart deploys the extension without local hardware such as Azure Local.",
+        "The extension includes Agent Service, Agentic Retrieval and a local chat UI.",
+        "Prerequisites include a Microsoft Entra app registration and a language model endpoint."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/azure-arc/agents-tools-foundry-local/quickstart-edge-rag",
+        "title": "Quickstart: Deploy Agents and Tools with Foundry Local - Azure Arc",
+        "match": "related"
+      },
+      "also": [
+        {
+          "label": "What is Agents and Tools with Foundry Local?",
+          "url": "https://learn.microsoft.com/en-us/azure/azure-arc/agents-tools-foundry-local/overview"
+        }
+      ],
+      "note": "Learn has no page titled Microsoft Foundry on AKS; this quickstart deploys the Agents and Tools with Foundry Local extension on AKS.",
+      "flag": "No Learn page named Microsoft Foundry on AKS found after repeated Learn search, MCP search and Azure updates checks. Linked the AKS quickstart for Agents and Tools with Foundry Local (Azure Arc docs, preview) as the closest related page. The mapping to the chart item is a best guess, please verify.",
+      "confidence": "low"
+    },
+    "p-agent-grid": {
+      "summary": "A network security capability that protects AI agents, and the models, tools and services they connect to, from within the Azure network platform. Each enrolled workload gets a verifiable identity, mTLS-protected traffic and identity-based policies enforced outside the agent's sandbox.",
+      "highlights": [
+        "Policies cover FQDN and URL filtering, MCP tool calls, TLS inspection and prompt injection protection.",
+        "Enforcement happens outside the sandbox, so agents need no code changes, SDK or sidecars.",
+        "Covers AI sandboxes in Azure Container Instances and workloads on AKS, with flow logs in Azure Monitor."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/agent-grid/overview",
+        "title": "What is Azure Agent Grid? (limited preview)",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Configure Azure Agent Grid (limited preview)",
+          "url": "https://learn.microsoft.com/en-us/azure/agent-grid/configure-agent-grid"
+        }
+      ],
+      "note": "Access is by request (limited preview). Agent Grid was internally named Agent Fabric, a name that CLI and API properties might still use.",
+      "flag": "Learn labels it limited preview with an access request form; chart says Preview. Learn lists region limits and says Foundry hosted agents, Container Apps and Copilot Studio are not supported in the preview.",
+      "confidence": "high"
+    },
+    "p-agent-sandbox-extension-for-aks": {
+      "summary": "A cluster extension that uses the open-source Kubernetes Agent Sandbox project to run isolated AI agent workloads on AKS. A declarative Sandbox resource describes each environment, such as a coding agent's code-execution space, and the chosen runtime isolates it.",
+      "highlights": [
+        "Two runtimes: Pod sandboxing with Kata VM isolation v2, or a serverless runtime powered by Azure Container Instances.",
+        "Used with the Pod snapshot extension, a Sandbox can be suspended and resumed.",
+        "The Kata runtime requires a managed-identity AKS cluster with Pod sandboxing enabled; AKS Automatic isn't yet supported."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/aks/agent-sandbox-cluster-extension",
+        "title": "Agent Sandbox cluster extension (preview) - Azure Kubernetes Service",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "What is Azure Agent Grid? (limited preview)",
+          "url": "https://learn.microsoft.com/en-us/azure/agent-grid/overview"
+        }
+      ],
+      "note": "",
+      "flag": "Learn page was found through the Learn MCP search (the Learn search script did not return it). Page and Azure update (17 Nov 2026) both label the extension public preview, consistent with the chart.",
+      "confidence": "high"
+    }
+  }
+}

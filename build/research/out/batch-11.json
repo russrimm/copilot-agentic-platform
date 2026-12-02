@@ -1,0 +1,641 @@
+{
+  "batch": "batch-11",
+  "items": {
+    "f-github-copilot": {
+      "summary": "GitHub's AI assistant for software development. The family spans assistive features such as suggestions and chat, agentic tools that plan and change code, customization with tools and context, and the administration, security and model controls around them.",
+      "highlights": [
+        "Runs in IDEs, the command line, the desktop app, GitHub.com and GitHub Mobile.",
+        "Available capabilities depend on the Copilot plan, the client and organization policies.",
+        "Third-party coding agents and MCP servers from other providers work alongside Copilot."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/training/modules/github-copilot-across-environments/",
+        "title": "GitHub Copilot Across Environments: IDE, Chat, GitHub.com, Command Line Techniques, and the GitHub Copilot App - Training",
+        "match": "related"
+      },
+      "also": [
+        {
+          "label": "About GitHub Copilot (GitHub Docs)",
+          "url": "https://docs.github.com/en/copilot/get-started/about-github-copilot"
+        },
+        {
+          "label": "GitHub Copilot surfaces (GitHub Docs)",
+          "url": "https://docs.github.com/en/copilot/concepts/copilot-surfaces"
+        },
+        {
+          "label": "Get started with GitHub Copilot in Visual Studio",
+          "url": "https://learn.microsoft.com/en-us/visualstudio/ide/visual-studio-github-copilot-get-started?view=visualstudio"
+        }
+      ],
+      "note": "GitHub Docs is the primary reference; the linked Learn module covers Copilot across IDEs, chat, GitHub.com, the command line and the Copilot app.",
+      "flag": "No Learn documentation hub for GitHub Copilot found; used a training module that spans IDE, chat, GitHub.com, CLI and the Copilot app. Its ms.date reads 2024 although the title mentions the app.",
+      "confidence": "medium"
+    },
+    "p-github-copilot": {
+      "summary": "An AI assistant that helps write, understand and ship software. It suggests code as you type, answers questions about a codebase, reviews changes and works on assigned tasks, inside the repositories, issues and pull requests teams already use.",
+      "highlights": [
+        "Copilot Free covers core features; paid plans add premium features, more model access and more AI credits.",
+        "Responses can be customized with instructions, reusable prompts, repository context, skills and custom agents.",
+        "Administrators set access and feature policies, exclude files and review usage data and audit logs."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/visualstudio/ide/visual-studio-github-copilot-get-started?view=visualstudio",
+        "title": "Get Started with GitHub Copilot in Visual Studio - Visual Studio (Windows)",
+        "match": "related"
+      },
+      "also": [
+        {
+          "label": "About GitHub Copilot (GitHub Docs)",
+          "url": "https://docs.github.com/en/copilot/get-started/about-github-copilot"
+        }
+      ],
+      "note": "The linked Learn article covers getting started with Copilot in Visual Studio; GitHub Docs is the main reference for all Copilot features.",
+      "flag": "No dedicated Learn overview of GitHub Copilot found; used the Visual Studio getting-started article as a related page.",
+      "confidence": "medium"
+    },
+    "p-github-copilot-cloud-agent": {
+      "summary": "A background agent that researches a repository, plans and makes code changes, and opens pull requests for review. Developers can start work from issues, the Agents tab or GitHub Mobile, then steer the session until the change is ready.",
+      "highlights": [
+        "Start sessions from issues, the Agents tab, GitHub Mobile, the GitHub CLI, the API or MCP.",
+        "Automations run the agent on a schedule, on repository events or through the API.",
+        "Reaches Azure resources through the Azure MCP Server, which the azd coding-agent extension helps configure."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/developer/azure-mcp-server/how-to/github-copilot-cloud-agent",
+        "title": "Connect GitHub Copilot Cloud Agent to the Azure MCP Server - Azure MCP Server",
+        "match": "related"
+      },
+      "also": [
+        {
+          "label": "GitHub Copilot cloud agent (GitHub Docs)",
+          "url": "https://docs.github.com/en/copilot/how-tos/use-copilot-agents/cloud-agent"
+        },
+        {
+          "label": "Use GitHub Copilot agents in Visual Studio",
+          "url": "https://learn.microsoft.com/en-us/visualstudio/ide/copilot-specialized-agents?view=visualstudio"
+        }
+      ],
+      "note": "The linked Learn article covers connecting the cloud agent to Azure through the Azure MCP Server; GitHub Docs covers the agent itself.",
+      "flag": "No Learn overview of the cloud agent. GitHub Docs describes both Copilot cloud agent and a newer Copilot in the cloud experience; confirm naming.",
+      "confidence": "medium"
+    },
+    "p-github-copilot-app-desktop": {
+      "summary": "A desktop application for agent-driven development built on GitHub Copilot CLI. It lets developers direct agents across parallel workstreams and manage issues, pull requests and the full development lifecycle in one place instead of switching between terminal, IDE and browser.",
+      "highlights": [
+        "Runs multiple agent sessions at once, each on its own branch.",
+        "Runs on macOS, Linux and Windows, with optional WSL 2 sessions on Windows.",
+        "Copilot Business and Enterprise users need the GitHub Copilot app policy enabled."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/training/modules/github-copilot-across-environments/5-1-github-copilot-app",
+        "title": "The GitHub Copilot app - Training",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "GitHub Copilot app (GitHub Docs)",
+          "url": "https://docs.github.com/en/copilot/concepts/copilot-surfaces/github-copilot-app"
+        }
+      ],
+      "note": "The linked Learn page is a training unit on the GitHub Copilot app; GitHub Docs is the main reference.",
+      "flag": "Linked the 'The GitHub Copilot app' unit of a Learn training module (unit page dated 2026-06-15; the module landing page shows 2024). WSL 2 and policy highlights come from GitHub Docs.",
+      "confidence": "high"
+    },
+    "p-copilot-projects": {
+      "summary": "Projects in the GitHub Copilot app give Copilot an ongoing goal and let it coordinate related work across repositories, sessions and recurring tasks, so progress and results stay together as the work evolves.",
+      "highlights": [
+        "A project can span one or more repositories or need no repository at all.",
+        "Depending on the task, Copilot starts sessions, sets up recurring automations or creates artifacts.",
+        "For a task in one repository, start a session there instead; use projects for broader goals."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/training/modules/github-copilot-across-environments/5-1-github-copilot-app",
+        "title": "The GitHub Copilot app - Training",
+        "match": "related"
+      },
+      "also": [
+        {
+          "label": "Working with projects in the GitHub Copilot app",
+          "url": "https://docs.github.com/en/copilot/how-tos/github-copilot-app/working-with-projects"
+        }
+      ],
+      "note": "Projects are part of the GitHub Copilot app; the linked Learn unit covers the app, while GitHub Docs describes projects.",
+      "flag": "No Learn page covers Copilot projects. The linked Learn unit describes the GitHub Copilot app (agent sessions, session modes) but does not mention projects. Summary and highlights come from GitHub Docs, which says projects in the app are in public preview.",
+      "confidence": "low"
+    },
+    "p-github-copilot-fusion": {
+      "summary": "An intelligent runtime model router and orchestrator. Selected from the model picker, it chooses the models and execution pattern for each task, then returns a single response, so users do not have to switch models during the work.",
+      "highlights": [
+        "Picks one of three execution patterns per prompt: single, cascade or critique.",
+        "Effort levels such as Standard, High and Max balance cost, quality and capability.",
+        "Considers real-time system health and model availability when routing."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/visualstudio/ide/copilot-usage-and-models?view=visualstudio",
+        "title": "GitHub Copilot usage and models - Visual Studio (Windows)",
+        "match": "related"
+      },
+      "also": [
+        {
+          "label": "About GitHub Copilot Fusion (GitHub Docs)",
+          "url": "https://docs.github.com/en/copilot/concepts/models/copilot-fusion"
+        }
+      ],
+      "note": "Learn has no Fusion article; the linked page covers model selection, including Auto, and usage in Copilot for Visual Studio.",
+      "flag": "No Learn page for Copilot Fusion found; linked the Visual Studio model selection and usage page. Omitted a time-limited discount mentioned in GitHub Docs.",
+      "confidence": "low"
+    },
+    "p-third-party-coding-agents-on-github-agent-hq": {
+      "summary": "Third-party coding agents, such as Anthropic Claude and OpenAI Codex, work asynchronously alongside Copilot on GitHub. Assign an issue or give a prompt, and the agent makes the changes and opens a pull request for review.",
+      "highlights": [
+        "Start tasks from the Agents tab, issues, pull request comments, GitHub Mobile or VS Code.",
+        "Agents must be enabled in account settings, organization policies or enterprise AI controls.",
+        "Subject to the same security protections as Copilot; can use an existing Copilot subscription."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/visualstudio/ide/copilot-specialized-agents?view=visualstudio",
+        "title": "Use GitHub Copilot agents in Visual Studio - Visual Studio (Windows)",
+        "match": "related"
+      },
+      "also": [
+        {
+          "label": "Third-party coding agents (GitHub Docs)",
+          "url": "https://docs.github.com/en/copilot/concepts/agent-capabilities/about-agents/about-third-party-coding-agents"
+        }
+      ],
+      "note": "The linked Learn article covers GitHub cloud agent sessions and custom agents in Visual Studio; GitHub Docs covers third-party agents.",
+      "flag": "No Learn page covers third-party coding agents or Agent HQ; GitHub Docs does not use the name Agent HQ on the page read. Linked the closest Visual Studio agents article.",
+      "confidence": "low"
+    },
+    "p-agent-mode-in-ides": {
+      "summary": "In agent mode, Copilot takes a high-level task, decides which files to change, edits them and runs commands, iterating on errors until the task is done. Developers review the changes and, by default, approve commands before they run.",
+      "highlights": [
+        "Available in Visual Studio Code, Visual Studio, JetBrains IDEs, Xcode and Eclipse.",
+        "MCP servers and other tools can extend what the agent can do.",
+        "Administrators can turn off agent mode, for example with Visual Studio administrative templates."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/visualstudio/ide/copilot-agent-mode?view=visualstudio",
+        "title": "Use Agent Mode - Visual Studio (Windows)",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Using agent mode in your IDE (GitHub Docs)",
+          "url": "https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/use-copilot-agents/use-agent-mode"
+        }
+      ],
+      "note": "The linked Learn article covers agent mode in Visual Studio; GitHub Docs covers all supported IDEs.",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-github-copilot-cli": {
+      "summary": "A command-line interface that brings Copilot's AI agent to the terminal. Developers can ask questions, write and debug code, work with GitHub.com and have Copilot change a project and create a pull request, interactively or from a single prompt.",
+      "highlights": [
+        "Interactive sessions include a plan mode that builds a structured plan before any code changes.",
+        "Runs on Linux, macOS and Windows, using PowerShell or WSL.",
+        "Organization members need the Copilot CLI policy enabled in organization settings."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/work-iq/mcp/quickstart/github-copilot-cli",
+        "title": "Connect GitHub Copilot CLI to the Work IQ MCP server",
+        "match": "related"
+      },
+      "also": [
+        {
+          "label": "GitHub Copilot CLI (GitHub Docs)",
+          "url": "https://docs.github.com/en/copilot/concepts/copilot-surfaces/copilot-cli"
+        }
+      ],
+      "note": "The linked Learn quickstart shows Copilot CLI connecting to Work IQ over MCP; GitHub Docs covers the CLI itself.",
+      "flag": "No Learn overview of Copilot CLI found; linked the Work IQ quickstart that uses it. Summary relies on GitHub Docs.",
+      "confidence": "medium"
+    },
+    "p-code-completions-and-next-edit-suggestions": {
+      "summary": "Inline suggestions in the editor. Completions show context-aware ghost text as you type, and next edit suggestions use your recent edits to predict where the next change belongs and what it should be.",
+      "highlights": [
+        "A natural-language comment can prompt code, unit tests, SQL queries and more.",
+        "Press Tab to accept suggestions, which can span a symbol, a line or several lines.",
+        "Content exclusion rules block completions in excluded files and keep their content out of suggestions elsewhere."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/visualstudio/ide/visual-studio-github-copilot-extension?view=visualstudio",
+        "title": "Copilot Completions - Visual Studio (Windows)",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Copilot next edit suggestions in Visual Studio",
+          "url": "https://learn.microsoft.com/en-us/visualstudio/ide/copilot-next-edit-suggestions?view=visualstudio"
+        },
+        {
+          "label": "Getting code suggestions in your IDE (GitHub Docs)",
+          "url": "https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/copilot-for-common-tasks/get-ide-code-suggestions"
+        }
+      ],
+      "note": "The Learn articles cover Visual Studio; GitHub Docs covers other IDEs.",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-copilot-chat-copilot-in-the-cloud": {
+      "summary": "Copilot Chat answers questions about code, explains and fixes it, and helps with tests in IDEs. On GitHub.com and GitHub Mobile, Copilot in the cloud carries a conversation from repository questions to planned changes and review, and across clients.",
+      "highlights": [
+        "IDE chat offers ask, agent and plan modes for questions, autonomous tasks and implementation plans.",
+        "Cloud sessions can continue in the Copilot app, an IDE, GitHub Mobile or the CLI.",
+        "Organization owners can disable Copilot Chat for members through policy."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/visualstudio/ide/visual-studio-github-copilot-chat?view=visualstudio",
+        "title": "About GitHub Copilot Chat in Visual Studio - Visual Studio (Windows)",
+        "match": "related"
+      },
+      "also": [
+        {
+          "label": "GitHub Copilot on GitHub.com and GitHub Mobile (GitHub Docs)",
+          "url": "https://docs.github.com/en/copilot/concepts/copilot-surfaces/copilot-on-github"
+        },
+        {
+          "label": "Asking Copilot questions in your IDE (GitHub Docs)",
+          "url": "https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/chat-with-copilot/chat-in-ide"
+        }
+      ],
+      "note": "The linked Learn article covers Copilot Chat in Visual Studio; GitHub Docs covers Copilot in the cloud on GitHub.com and GitHub Mobile.",
+      "flag": "Learn covers only Copilot Chat in Visual Studio. GitHub Docs describes a newer Copilot in the cloud experience alongside the older Chat experience.",
+      "confidence": "medium"
+    },
+    "p-copilot-code-review": {
+      "summary": "Copilot reviews pull requests written in any language, examines the changes from multiple angles to flag issues, and suggests fixes that can be applied with a couple of clicks.",
+      "highlights": [
+        "Supported on GitHub.com, GitHub CLI, GitHub Mobile, several IDEs and Azure DevOps.",
+        "Effort levels such as Lite and Balanced trade analysis depth against AI credit use.",
+        "Reviews are manual by default; owners can configure automatic reviews for pull requests."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/devops/repos/git/copilot-code-reviews?view=azure-devops",
+        "title": "Get started with Copilot code review for pull requests - Azure Repos",
+        "match": "related"
+      },
+      "also": [
+        {
+          "label": "GitHub Copilot code review (GitHub Docs)",
+          "url": "https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review"
+        }
+      ],
+      "note": "The linked Learn article covers Copilot code review in Azure Repos; GitHub Docs covers GitHub.com and the other supported clients.",
+      "flag": "Learn page is for Azure Repos (Azure DevOps), not GitHub.com; no Learn page for GitHub-hosted code review found.",
+      "confidence": "medium"
+    },
+    "p-copilot-for-issues-and-pull-requests": {
+      "summary": "Copilot supports the issue and pull request workflow on GitHub. It can draft or update issues from a prompt or screenshot, summarize pull request changes for reviewers, and take an assigned issue through to a pull request.",
+      "highlights": [
+        "Issues are drafted from natural language or images, using your repository's issue forms or templates.",
+        "Pull request summaries appear in the description field or as a comment.",
+        "Copilot can break a task into a parent issue with sub-issues."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/training/modules/github-copilot-across-environments/4-git-hub-copilot-github-web",
+        "title": "GitHub Copilot on GitHub.com - Training",
+        "match": "related"
+      },
+      "also": [
+        {
+          "label": "Using Copilot to create or update issues (GitHub Docs)",
+          "url": "https://docs.github.com/en/copilot/how-tos/copilot-on-github/copilot-for-github-tasks/use-copilot-to-create-or-update-issues"
+        },
+        {
+          "label": "Creating a pull request summary (GitHub Docs)",
+          "url": "https://docs.github.com/en/copilot/how-tos/copilot-on-github/copilot-for-github-tasks/create-a-pr-summary"
+        }
+      ],
+      "note": "The linked Learn unit covers Copilot on GitHub.com in general; GitHub Docs covers issue and pull request tasks in detail.",
+      "flag": "docs.github.com labels Copilot issue creation (create or update issues) as public preview while the chart says Available. The assigned-issue-to-pull-request claim is verified on the GitHub Docs page 'Kick off a task with Copilot agents on GitHub' (not linked). Learn link changed from the Azure Boards article (Azure DevOps work items) to the Copilot on GitHub.com training unit, which is dated 2024.",
+      "confidence": "medium"
+    },
+    "p-copilot-spaces": {
+      "summary": "Spaces organize the context Copilot uses to answer questions, including repositories, code, pull requests, issues, notes, images and uploaded files. Teams can ask grounded questions and share a space with collaborators.",
+      "highlights": [
+        "GitHub-based sources in a space update automatically as they change.",
+        "Organization-owned spaces can be shared with members as admin, editor or viewer.",
+        "Anyone with a Copilot license, including Copilot Free, can create and use spaces."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/training/modules/introduction-copilot-spaces/",
+        "title": "Introduction to Copilot Spaces - Training",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "About GitHub Copilot Spaces (GitHub Docs)",
+          "url": "https://docs.github.com/en/copilot/concepts/prompting-and-context/spaces"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-mcp-connectors-and-plugins-in-github-copilot": {
+      "summary": "Model Context Protocol (MCP) servers connect Copilot to external tools and data. Connectors are GitHub-verified MCP servers set up once, and plugins package related customizations such as agents, skills, hooks and MCP servers for reuse.",
+      "highlights": [
+        "MCP works across IDEs, Copilot CLI, the Copilot app and agents on GitHub.com.",
+        "Enterprises and organizations control MCP use with the MCP servers in Copilot policy.",
+        "Organization administrators set MCP server allow list policies through GitHub that Visual Studio respects."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/visualstudio/ide/mcp-servers?view=visualstudio",
+        "title": "Use MCP Servers to Extend GitHub Copilot - Visual Studio (Windows)",
+        "match": "related"
+      },
+      "also": [
+        {
+          "label": "Model Context Protocol (MCP) in Copilot (GitHub Docs)",
+          "url": "https://docs.github.com/en/copilot/concepts/customizations/mcp"
+        },
+        {
+          "label": "Plugins for GitHub Copilot (GitHub Docs)",
+          "url": "https://docs.github.com/en/copilot/concepts/customizations/plugins"
+        }
+      ],
+      "note": "The linked Learn article covers MCP servers in Visual Studio; GitHub Docs also covers connectors and plugins.",
+      "flag": "Bundled item: Learn covers MCP only. Connectors and plugins are documented on GitHub Docs (the separate connectors page is not linked).",
+      "confidence": "medium"
+    },
+    "p-github-copilot-modernization": {
+      "summary": "An agentic, end-to-end solution that analyzes and upgrades Java, .NET and C++ applications and helps migrate supported apps to Azure. A modernization agent plans work across applications, and IDE tools carry out the changes with humans in the loop.",
+      "highlights": [
+        "Analyzes code, configuration and dependencies, then generates modernization plans.",
+        "Upgrades runtimes, frameworks and toolsets, using tools such as OpenRewrite.",
+        "Validates builds and tests and scans for CVEs after upgrades."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/developer/github-copilot-app-modernization/overview",
+        "title": "Analyze Applications and Migrate to Azure by Using GitHub Copilot Modernization - Azure",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Using GitHub Copilot to reduce technical debt (GitHub Docs)",
+          "url": "https://docs.github.com/en/copilot/tutorials/reduce-technical-debt"
+        },
+        {
+          "label": "GitHub Copilot upgrade overview (.NET docs)",
+          "url": "https://learn.microsoft.com/en-us/dotnet/core/porting/github-copilot-upgrade/overview"
+        }
+      ],
+      "note": "",
+      "flag": "Chart says Preview; the Learn page lists the IDE experience and the modernization agent CLI as generally available. No GitHub Docs page for modernization; the technical debt tutorial is the closest. Learn also has a GitHub Copilot upgrade agent page; confirm naming.",
+      "confidence": "high"
+    },
+    "p-github-advanced-security-with-copilot-autofix-and-secret-scanning": {
+      "summary": "GitHub Advanced Security adds code scanning, secret scanning with push protection and dependency security features to repositories. Copilot Autofix proposes fixes for code scanning alerts that developers review and apply themselves.",
+      "highlights": [
+        "A separate agentic autofix explores the codebase, validates a fix and opens a draft pull request.",
+        "Secret scanning and push protection come with GitHub Secret Protection.",
+        "Private and internal repositories need a GitHub Code Security license for Copilot Autofix."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/devops/repos/security/configure-github-advanced-security-features?view=azure-devops",
+        "title": "Configure GitHub Advanced Security for Azure DevOps features - Azure Repos",
+        "match": "related"
+      },
+      "also": [
+        {
+          "label": "About GitHub Advanced Security (GitHub Docs)",
+          "url": "https://docs.github.com/en/get-started/learning-about-github/about-github-advanced-security"
+        },
+        {
+          "label": "About autofix for code scanning (GitHub Docs)",
+          "url": "https://docs.github.com/en/code-security/concepts/code-scanning/autofix-for-code-scanning"
+        }
+      ],
+      "note": "The linked Learn article covers GitHub Advanced Security for Azure DevOps (Azure Repos); GitHub Docs covers it for GitHub repositories.",
+      "flag": "Learn labels Copilot Autofix for Azure DevOps as preview, consistent with the chart. GitHub Docs shows no preview label for Copilot Autofix on GitHub. Learn link covers Azure Repos, not GitHub repositories.",
+      "confidence": "medium"
+    },
+    "p-model-choice-in-github-copilot": {
+      "summary": "GitHub Copilot supports a range of AI models with different strengths, such as low latency or complex reasoning. Depending on the surface, plan and policies, users can pick a model for a request or let auto model selection choose.",
+      "highlights": [
+        "Available models depend on the plan, the Copilot client and administrator policies.",
+        "Bring your own key connects a custom or provider-hosted model to Copilot.",
+        "In Visual Studio, a model management view compares cost, capabilities and context-window size."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/visualstudio/ide/copilot-select-add-models?view=visualstudio",
+        "title": "Using AI models in Copilot Chat - Visual Studio (Windows)",
+        "match": "related"
+      },
+      "also": [
+        {
+          "label": "Models in GitHub Copilot (GitHub Docs)",
+          "url": "https://docs.github.com/en/copilot/concepts/models/overview"
+        }
+      ],
+      "note": "The linked Learn article covers choosing models and bring your own key in Visual Studio; GitHub Docs covers all Copilot surfaces.",
+      "flag": "Learn page is specific to Visual Studio; its model list may lag the models GitHub Docs currently documents.",
+      "confidence": "medium"
+    },
+    "p-github-copilot-governance": {
+      "summary": "Governance of GitHub Copilot combines seat assignment, network settings, policies, model and client settings, rulesets and audit logs. Together they let enterprises and organizations control who uses Copilot, where it is available and what it can do.",
+      "highlights": [
+        "Policies enable clients such as VS Code, Copilot CLI or the Copilot app separately.",
+        "A managed settings file gives granular control over what users and agents can do.",
+        "Audit logs record settings changes to prevent unintended configuration drift."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/visualstudio/ide/visual-studio-github-copilot-admin?view=visualstudio",
+        "title": "Admin controls for GitHub Copilot in Visual Studio - Visual Studio (Windows)",
+        "match": "related"
+      },
+      "also": [
+        {
+          "label": "Governance controls for GitHub Copilot (GitHub Docs)",
+          "url": "https://docs.github.com/en/copilot/concepts/enterprise/governance-controls"
+        }
+      ],
+      "note": "The linked Learn article covers Copilot admin controls in Visual Studio, such as group policy and content exclusion; GitHub Docs covers governance overall.",
+      "flag": "Learn has no GitHub-wide Copilot governance article; linked the Visual Studio admin controls article as related.",
+      "confidence": "medium"
+    },
+    "f-azure-ai-data-and-compute": {
+      "summary": "Azure services for AI, data and compute. They range from agents that troubleshoot, migrate and operate cloud workloads, through isolated compute, machine learning and research platforms, to PostgreSQL-compatible and NoSQL databases.",
+      "highlights": [
+        "Azure Copilot agents, Azure SRE Agent and Azure Catalyst help operate and migrate workloads.",
+        "Container Apps dynamic sessions and sandboxes run untrusted or AI-generated code in isolation.",
+        "Azure HorizonDB and Azure Cosmos DB provide PostgreSQL-based and NoSQL databases with vector support."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/",
+        "title": "Azure documentation",
+        "match": "hub"
+      },
+      "also": [],
+      "note": "",
+      "flag": "Family spans several different Azure services and no single Learn page covers them, so linked the Azure documentation hub. Highlights summarize the member pages read for this batch.",
+      "confidence": "medium"
+    },
+    "p-azure-copilot-agents": {
+      "summary": "Agents in Azure Copilot extend Azure Copilot into an agentic, multimodal cloud experience. They help teams modernize, deploy, operate, troubleshoot and optimize workloads, and they act on a user's behalf only after the user approves.",
+      "highlights": [
+        "Agents include Troubleshooting, Deployment, Catalyst, Observability, Optimization and Resiliency.",
+        "Administrators manage access at the tenant level and can enable or disable each agent.",
+        "Agents can produce artifacts such as scripts that you deploy to your Azure environment."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/copilot/agents",
+        "title": "Agents in Azure Copilot",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Azure Copilot overview",
+          "url": "https://learn.microsoft.com/en-us/azure/copilot/overview"
+        },
+        {
+          "label": "Manage access to Azure Copilot",
+          "url": "https://learn.microsoft.com/en-us/azure/copilot/manage-access"
+        }
+      ],
+      "note": "",
+      "flag": "Chart says Generally available; the Learn page lists the Optimization and Resiliency agents as preview and says access is rolling out gradually.",
+      "confidence": "high"
+    },
+    "p-azure-sre-agent": {
+      "summary": "An agent that connects to Azure resources, observability tools, incident platforms and source repositories so teams can investigate incidents with more operational context. It identifies probable causes and suggests or, when configured, runs mitigations within set permissions and policies.",
+      "highlights": [
+        "Integrates with PagerDuty, ServiceNow, GitHub, Azure DevOps, Azure Monitor and Application Insights.",
+        "Scheduled workflows run proactive health checks, compliance sweeps and routine operational tasks.",
+        "Uses managed identity under Azure RBAC, with tool-level allow, ask or deny controls."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/sre-agent/overview",
+        "title": "Overview of Azure SRE Agent",
+        "match": "dedicated"
+      },
+      "also": [],
+      "note": "",
+      "flag": "Chart says Preview; the Learn overview shows no preview or GA label in the text read.",
+      "confidence": "high"
+    },
+    "p-azure-catalyst": {
+      "summary": "A service that helps teams decide on, plan and carry out migration to Azure. It finds the best migration path, assesses Azure readiness and hosting cost, and supports servers, databases, web apps, virtual desktops and large-scale offline migration with Azure Data Box.",
+      "highlights": [
+        "A single portal covers discovery, assessment and migration of servers, databases and web apps.",
+        "Discover workloads with a lightweight appliance (recommended), a collector or imported inventory data.",
+        "Includes the Azure Catalyst agent, a conversational planning experience over discovered inventory and assessments."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/migrate/migrate-services-overview?view=migrate",
+        "title": "About Azure Catalyst - Azure Catalyst",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Azure Catalyst documentation",
+          "url": "https://learn.microsoft.com/en-us/azure/migrate/?view=migrate"
+        }
+      ],
+      "note": "Formerly Azure Migrate. The Azure Catalyst agent was formerly the Azure Copilot Migration Agent.",
+      "flag": "Chart says Generally available; Learn labels the Azure Catalyst agent as preview. Learn URLs still use the azure/migrate path.",
+      "confidence": "high"
+    },
+    "p-azure-container-apps-dynamic-sessions-and-sandboxes": {
+      "summary": "Isolated, ephemeral compute in Azure Container Apps for running untrusted or AI-generated code. Dynamic sessions offer prewarmed, pool-managed environments, while sandboxes give programmable microVMs with suspend, resume and snapshots.",
+      "highlights": [
+        "Dynamic sessions allocate from prewarmed session pools in milliseconds with Hyper-V isolation.",
+        "Sandboxes boot in under a second and can suspend and resume with memory and disk state.",
+        "Creating and managing sandboxes requires the Container Apps SandboxGroup Data Owner role."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/container-apps/sandboxes-overview",
+        "title": "Azure Container Apps Sandboxes overview",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Dynamic sessions in Azure Container Apps",
+          "url": "https://learn.microsoft.com/en-us/azure/container-apps/sessions"
+        }
+      ],
+      "note": "For new projects, Learn suggests sandboxes over dynamic sessions when persistent state or programmable control is needed.",
+      "flag": "Chart says Preview; neither Learn page read shows a preview or GA label.",
+      "confidence": "high"
+    },
+    "p-azure-machine-learning": {
+      "summary": "A cloud service that accelerates and manages the machine learning project lifecycle. Data scientists, ML engineers and developers use it to train and deploy models, manage MLOps, and work with large language models.",
+      "highlights": [
+        "Works with models built in PyTorch, TensorFlow or scikit-learn, or created in the service.",
+        "The model catalog offers hundreds of models from providers such as Mistral, Meta, Cohere and NVIDIA.",
+        "Integrates with Azure virtual networks, Key Vault and role-based access control for secure workspaces."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/machine-learning/overview-what-is-azure-machine-learning?view=azureml-api-2",
+        "title": "What is Azure Machine Learning? - Azure Machine Learning",
+        "match": "dedicated"
+      },
+      "also": [],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-microsoft-discovery": {
+      "summary": "An extensible platform in Azure for scientific research and development that combines agentic orchestration, advanced reasoning, a graph-based knowledge foundation and high-performance computing. Specialized agents reason over research data and literature, generate hypotheses and validate them.",
+      "highlights": [
+        "Agents can use HPC clusters and specialized models, and connect to physical labs under human oversight.",
+        "Results are explainable and stored in a long-term knowledge graph for reuse across the organization.",
+        "Built-in governance controls provide centralized management, audit trails and checkpoints."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/microsoft-discovery/overview-what-is-microsoft-discovery",
+        "title": "What is Microsoft Discovery?",
+        "match": "dedicated"
+      },
+      "also": [],
+      "note": "",
+      "flag": "Chart says Generally available; Learn pages for the Discovery Studio preview experience and GitHub Copilot in Microsoft Discovery carry preview labels. The overview page itself shows none.",
+      "confidence": "high"
+    },
+    "p-azure-horizondb": {
+      "summary": "A cloud-native, fully managed database service built on PostgreSQL and designed for AI-ready, mission-critical workloads. It separates compute from storage, keeps full PostgreSQL compatibility, and supports vector embeddings and integration with Microsoft Foundry.",
+      "highlights": [
+        "Compute is stateless and scales independently of storage; reader nodes scale out reads.",
+        "All storage is zone-resilient by default and grows automatically with data.",
+        "Transactional data can be mirrored to Microsoft Fabric OneLake for analytics."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/horizondb/overview/overview",
+        "title": "What Is Azure HorizonDB? - Azure HorizonDB",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Azure HorizonDB documentation",
+          "url": "https://learn.microsoft.com/en-us/azure/horizondb/"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-azure-cosmos-db": {
+      "summary": "A fully managed NoSQL and vector database for operational data. It offers single-digit millisecond response times and automatic, instant scalability, and serves as the data layer for applications such as AI agents, digital commerce and IoT.",
+      "highlights": [
+        "Supports document, vector, key-value, graph and table data models.",
+        "Integrated vector and hybrid search stores embeddings alongside operational data for RAG and AI agents.",
+        "Agent Kit helps coding agents work with Azure Cosmos DB using recommended practices."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/cosmos-db/overview",
+        "title": "Unified AI Database - Azure Cosmos DB",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Azure Cosmos DB documentation",
+          "url": "https://learn.microsoft.com/en-us/azure/cosmos-db/"
+        }
+      ],
+      "note": "",
+      "flag": "Chart says Preview; the Learn overview describes Azure Cosmos DB as an established fully managed service with no preview label, so the chart status may refer to a specific capability.",
+      "confidence": "high"
+    }
+  }
+}

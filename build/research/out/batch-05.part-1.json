@@ -1,0 +1,160 @@
+{
+  "items": {
+    "f-plugins-connectors-and-the-agent-store": {
+      "summary": "Packaged ways to extend Microsoft Copilot and the places people find them. Plugins bundle agents, skills, MCP servers and connectors, while the catalog, registry and Agent Store handle discovery, availability and admin approval.",
+      "highlights": [
+        "Admins control plugin and agent availability from the Agents area of the Microsoft 365 admin center.",
+        "Microsoft Copilot lists agents alongside skills and connectors on its Plugins page."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/plugins/",
+        "title": "Plugins hub - Build and manage Microsoft Copilot plugins",
+        "match": "hub"
+      },
+      "also": [
+        { "label": "What Is a Microsoft 365 Copilot Plugin?", "url": "https://learn.microsoft.com/en-us/plugins/overview" },
+        { "label": "Understand Agents in Microsoft Copilot", "url": "https://learn.microsoft.com/en-us/copilot/manage/copilot-agent-store" }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-workforce-intelligence-and-hr-documents-and-policies-plugins": {
+      "summary": "Plugins that add people-focused skills to Copilot Cowork. Workforce Intelligence lets leaders and managers ask everyday-language questions about structure, headcount and recorded skills; HR Documents & Policies helps understand, draft and check HR documents and find policy conflicts.",
+      "highlights": [
+        "Workforce Intelligence needs a Copilot license, Cowork access and Workforce Insights set up by an AI administrator.",
+        "Installing the plugin grants no extra workforce data access; results follow existing permissions and labels.",
+        "Workforce Intelligence isn't designed for monitoring behavior, managing performance, ranking employees or making employment decisions."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/copilot/cowork/workforce-intelligence-plugin",
+        "title": "Use the Workforce Intelligence plugin in Cowork",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Available plugins for Cowork (HR Documents & Policies)", "url": "https://learn.microsoft.com/en-us/copilot/cowork/cowork-available-plugins" }
+      ],
+      "note": "",
+      "flag": "Learn pages for both plugins do not mention Frontier; chart status is Frontier program. Only Workforce Intelligence has its own Learn page; HR Documents & Policies is described on the Available plugins for Cowork page.",
+      "confidence": "high"
+    },
+    "p-plugin-catalog-and-unified-plugin-registry": {
+      "summary": "Public catalog for discovering Copilot plugins, alongside a shared registry that lets a plugin be published once, made available to supported Copilot experiences and centrally governed by admins.",
+      "highlights": [
+        "A plugin can bundle skills, MCP servers, connectors and optional agents in one installable package.",
+        "Admins view plugins, skills, MCP servers and connectors on the Tools page of the Microsoft 365 admin center.",
+        "Admins set plugin availability by publisher category and for specific users or groups."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/plugins/overview",
+        "title": "What Is a Microsoft 365 Copilot Plugin?",
+        "match": "related"
+      },
+      "also": [
+        { "label": "Overview of the Tools page in Microsoft 365 admin center", "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/agent-tools-overview" },
+        { "label": "Make plugins and agents available and govern access", "url": "https://learn.microsoft.com/en-us/plugins/govern-plugins" }
+      ],
+      "note": "Defined in the plugin overview's Key terms. A Plugin Catalog listing doesn't mean your organization approved the plugin; admins control availability.",
+      "flag": "No Learn page is solely about the Plugin Catalog or unified registry. Terms come from the plugin overview Key terms and the Use plugins with Copilot Cowork page (shared plugin registry). The public catalog itself lives at aka.ms/CopilotPluginCatalog.",
+      "confidence": "medium"
+    },
+    "p-agent-store-in-microsoft-copilot": {
+      "summary": "Place in Microsoft Copilot where people find and add agents from Microsoft, trusted partners and their own organization. Admins review submitted agents and control which ones become available.",
+      "highlights": [
+        "Categories include Built by Microsoft, Built by your org, Agents for your team and Featured.",
+        "Agents built with Agent Builder or Copilot Studio need admin approval before users see them.",
+        "Two tabs: Chat for Copilot Chat agents and plugins, Cowork for Copilot Cowork plugins."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/copilot/manage/copilot-agent-store",
+        "title": "Understand Agents in Microsoft Copilot",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Manage agents in the Microsoft 365 admin center", "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/manage-copilot-agents-integrated-apps" }
+      ],
+      "note": "Formerly shown as Agent Store or Agents & Skills, it now appears as the Plugins page, with agents listed alongside skills and connectors.",
+      "flag": "Learn now describes the Agent Store as the Plugins page in Microsoft Copilot; the chart still uses the Agent Store name. The page was previously titled Set up Agent Store in Microsoft Copilot.",
+      "confidence": "high"
+    },
+    "l5": {
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-iq/",
+        "title": "Microsoft IQ documentation",
+        "match": "hub"
+      },
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "f-microsoft-iq": {
+      "summary": "Microsoft IQ is the enterprise intelligence layer of the Microsoft stack. It connects how people work, how the business operates and how agents unlock knowledge, so agents and Microsoft 365 Copilot share one continuously updated understanding of the organization.",
+      "highlights": [
+        "Work IQ covers how employees work; Fabric IQ covers the live state of the business.",
+        "Foundry IQ covers curated institutional knowledge; Web IQ covers fresh intelligence from the web."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-iq/",
+        "title": "Microsoft IQ documentation",
+        "match": "hub"
+      },
+      "note": "",
+      "flag": "No standalone What is Microsoft IQ article found; the Microsoft IQ documentation home is the best Learn page.",
+      "confidence": "high"
+    },
+    "p-microsoft-iq": {
+      "summary": "Unified intelligence layer in which every agent and Copilot interaction is grounded in a shared, evolving understanding of the organization. Four capabilities supply that context: Work IQ, Fabric IQ, Foundry IQ and Web IQ.",
+      "highlights": [
+        "Related links are grouped by capability, including quickstarts, MCP servers, sample code and learning paths.",
+        "Training, community and skilling resources include the Microsoft IQ Series and an agent league."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-iq/",
+        "title": "Microsoft IQ documentation",
+        "match": "hub"
+      },
+      "note": "",
+      "flag": "No standalone What is Microsoft IQ article found; the Microsoft IQ documentation home is the best Learn page.",
+      "confidence": "high"
+    },
+    "f-measurement-and-adoption-programs": {
+      "summary": "Tools and programs for measuring how Copilot and agents are used and for trying new capabilities. Copilot Analytics reports on usage and impact, the Frontier program lets admins opt users into early features, and Microsoft Agent Factory is listed among Microsoft IQ resources.",
+      "highlights": [
+        "Copilot Analytics reporting spans the Microsoft 365 admin center and Viva Insights.",
+        "Frontier access is managed by IT admins at the tenant level."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/copilot/",
+        "title": "Microsoft Copilot hub",
+        "match": "hub"
+      },
+      "also": [
+        { "label": "Copilot Analytics introduction", "url": "https://learn.microsoft.com/en-us/viva/insights/copilot-analytics-introduction" },
+        { "label": "Get started with the Microsoft Frontier Program", "url": "https://learn.microsoft.com/en-us/microsoft-365/admin/manage/get-started-frontier" }
+      ],
+      "note": "",
+      "flag": "No single Learn page covers all three programs, so the Microsoft Copilot hub is used. Microsoft Agent Factory has no Learn article; it is only listed under Resources on the Microsoft IQ docs home, linking to microsoft.com.",
+      "confidence": "medium"
+    },
+    "p-copilot-analytics": {
+      "summary": "Insights into how employees use Copilot and agents, so leaders can decide how to deploy Copilot and measure adoption and business impact. It spans dashboards, out-of-the-box reports and Advanced Reporting with Power BI templates.",
+      "highlights": [
+        "The readiness and adoption report in the Microsoft 365 admin center helps plan license rollout.",
+        "Copilot Dashboard and Agent Dashboard in Viva Insights serve leaders, managers and analysts.",
+        "Users with Copilot licenses automatically join the measured population through a Viva Insights service plan."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/viva/insights/copilot-analytics-introduction",
+        "title": "Copilot Analytics introduction",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Ready-to-use Copilot Analytics reports", "url": "https://learn.microsoft.com/en-us/viva/insights/org-team-insights/copilot-analytics-reports" },
+        { "label": "Microsoft Copilot reports for IT admins", "url": "https://learn.microsoft.com/en-us/copilot/manage/copilot-admin-reports" }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    }
+  }
+}

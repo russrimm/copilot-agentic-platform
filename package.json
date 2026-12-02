@@ -1,0 +1,22 @@
+{
+  "name": "copilot-agentic-platform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Interactive HTML version of the Microsoft Copilot and Agentic Platform architecture chart, with Microsoft Learn links.",
+  "scripts": {
+    "build": "node build.js",
+    "build:site": "node build.js --site",
+    "lint": "eslint . && html-validate copilot-agentic-platform-interactive.html",
+    "qa": "node tools/qa.js",
+    "verify:links": "node tools/validate-enrichment.js data/enrichment.json --items build/research/items.json",
+    "check": "npm run build && npm run lint && npm run qa"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.0.0",
+    "axe-core": "^4.14.1",
+    "eslint": "^9.0.0",
+    "globals": "^15.0.0",
+    "html-validate": "^9.0.0",
+    "playwright-core": "^1.65.1"
+  }
+}

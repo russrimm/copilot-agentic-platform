@@ -1,0 +1,190 @@
+{
+  "items": {
+    "p-web-search-controls-for-copilot": {
+      "summary": "Controls that decide whether Microsoft Copilot and Copilot Chat can reference web content to ground responses in the latest information from the Bing search service. IT admins set a tenant policy, and users get a Web content toggle.",
+      "highlights": [
+        "The Allow web search in Copilot policy in Cloud Policy service can target users or groups.",
+        "Generated queries are a few words long and exclude entire files and Microsoft Entra identifying details.",
+        "Users can turn off the Web content toggle, but admins who disable web search lock it off."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/copilot/plan/manage-public-web-access",
+        "title": "Data, privacy, and security for web search in Microsoft Copilot and Microsoft Copilot Chat",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Enterprise data protection in Microsoft Copilot",
+          "url": "https://learn.microsoft.com/en-us/copilot/plan/enterprise-data-protection"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "f-sharepoint-advanced-management": {
+      "summary": "Governance controls for SharePoint and OneDrive that help administrators manage content sprawl, manage the content lifecycle and prevent oversharing, mainly from the SharePoint admin center. Members here cover reports, access restrictions, reviews and lifecycle policies that prepare content for Copilot.",
+      "highlights": [
+        "Access requires at least one assigned Microsoft Copilot license, the Plan 1 add-on or Microsoft 365 E7.",
+        "Administrators primarily manage it in the SharePoint admin center.",
+        "A SharePoint Advanced Management Administrator role adds governance capabilities beyond the SharePoint Administrator role."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/sharepoint/advanced-management",
+        "title": "SharePoint Advanced Management overview - SharePoint in Microsoft 365",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Prerequisites for SharePoint Advanced Management",
+          "url": "https://learn.microsoft.com/en-us/sharepoint/sharepoint-advanced-management-prerequisites"
+        },
+        {
+          "label": "Get ready for Microsoft Copilot with SharePoint Advanced Management",
+          "url": "https://learn.microsoft.com/en-us/sharepoint/get-ready-copilot-sharepoint-advanced-management"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-data-access-governance-dag-reports-including-the-oversharing-baseline-report": {
+      "summary": "Reports in the SharePoint admin center that help administrators find SharePoint and OneDrive sites with potentially overshared or sensitive content. Snapshot reports, including the site permissions baseline, show current exposure, while activity reports track sharing from the last 28 days.",
+      "highlights": [
+        "Snapshot reports cover site permissions, permissions for users or groups, and sensitivity labels on files.",
+        "Activity reports cover sharing links and content shared with Everyone except external users.",
+        "Guidance is to run snapshot reports quarterly and activity reports monthly."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/sharepoint/data-access-governance-reports",
+        "title": "Data access governance reports for SharePoint sites - SharePoint in Microsoft 365",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Initiate site access reviews for data access governance reports",
+          "url": "https://learn.microsoft.com/en-us/sharepoint/site-access-review"
+        },
+        {
+          "label": "Get ready for Microsoft Copilot with SharePoint Advanced Management",
+          "url": "https://learn.microsoft.com/en-us/sharepoint/get-ready-copilot-sharepoint-advanced-management"
+        }
+      ],
+      "note": "",
+      "flag": "Learn uses site permissions baseline report in the Get ready article and oversharing baseline report using permissions in the site access review article; no standalone oversharing baseline page found.",
+      "confidence": "high"
+    },
+    "p-restricted-access-control": {
+      "summary": "Restricts access to a SharePoint or OneDrive site to members of designated Microsoft 365 groups or Microsoft Entra security groups. Users outside the group can't open the site or its content, even with earlier permissions or a link, and Copilot and search honor the policy.",
+      "highlights": [
+        "A site can have up to 10 control groups.",
+        "Administrators enable it for the organization and can delegate management to site admins.",
+        "Adding someone to the control group doesn't grant site permissions by itself."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/sharepoint/restricted-access-control",
+        "title": "Restrict SharePoint site access with Microsoft 365 groups and Microsoft Entra security groups - SharePoint in Microsoft 365",
+        "match": "dedicated"
+      },
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-restricted-content-discovery-and-oversharing-controls": {
+      "summary": "Site-level setting that limits discovery of content from chosen SharePoint sites in organization-wide search and Microsoft Copilot while permissions are reviewed. It is a temporary control that complements the wider set of SharePoint Advanced Management oversharing controls.",
+      "highlights": [
+        "It doesn't change permissions: people with existing access can still open the content directly.",
+        "Restricted sites also lose AI entry points such as the Copilot button and Create pages with AI.",
+        "It applies only to SharePoint sites, not OneDrive, and requires a Microsoft Copilot license."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/sharepoint/restricted-content-discovery",
+        "title": "Restrict discovery of SharePoint sites and content - SharePoint in Microsoft 365",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Get ready for Microsoft Copilot with SharePoint Advanced Management",
+          "url": "https://learn.microsoft.com/en-us/sharepoint/get-ready-copilot-sharepoint-advanced-management"
+        },
+        {
+          "label": "Copilot controls security and governance",
+          "url": "https://learn.microsoft.com/en-us/copilot/implement/copilot-controls-security-governance"
+        }
+      ],
+      "note": "Combined box: the main page covers Restricted Content Discovery; the linked pages cover the wider oversharing controls.",
+      "flag": "Bundled item; no single Learn page covers Restricted Content Discovery plus all oversharing controls.",
+      "confidence": "medium"
+    },
+    "p-restricted-sharepoint-search": {
+      "summary": "Temporary setting that lets SharePoint and Microsoft 365 administrators keep an allow list of sites that appear in organization-wide search and in Copilot chat and agentic responses while permissions are reviewed. It isn't a security boundary and doesn't change site permissions.",
+      "highlights": [
+        "The allow list holds up to 100 sites, and sites users frequently visit or can access still appear.",
+        "It is off by default, and the allow list starts empty.",
+        "Administrators are advised to disable it after validating permissions and governance controls."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/sharepoint/restricted-sharepoint-search",
+        "title": "Restricted SharePoint Search - SharePoint in Microsoft 365",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Restrict discovery of SharePoint sites and content",
+          "url": "https://learn.microsoft.com/en-us/sharepoint/restricted-content-discovery"
+        }
+      ],
+      "note": "Retiring: new enablement is blocked from July 31, 2026. Learn points to Restricted Content Discovery and other data controls instead.",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-site-access-reviews": {
+      "summary": "Feature in the SharePoint admin center that lets IT administrators delegate review of data access governance reports to the owners of overshared sites. Owners receive an email tailored to the issue and a page where they review and fix permissions.",
+      "highlights": [
+        "Reviews can start for up to 100 sites at once from a report; use PowerShell for more.",
+        "Supported reports are sharing links, Everyone except external users, and the oversharing baseline report.",
+        "Supports SharePoint sites only, not OneDrive accounts; track reviews on the My review requests tab."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/sharepoint/site-access-review",
+        "title": "Initiate site access reviews for Data access governance reports - SharePoint in Microsoft 365",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Data access governance reports for SharePoint sites",
+          "url": "https://learn.microsoft.com/en-us/sharepoint/data-access-governance-reports"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-site-lifecycle-management-content-management-assessment-and-microsoft-365-archive": {
+      "summary": "Tools that keep SharePoint content current and well governed for Copilot. Site lifecycle management policies automate ownership, inactivity and attestation checks, Content Management Assessment runs guided reports across sites, and Microsoft 365 Archive moves inactive sites to cost-effective storage.",
+      "highlights": [
+        "Lifecycle policies notify owners and take configured enforcement actions, but don't delete sites directly.",
+        "Content Management Assessment reports cover inactive sites, ownerless sites, broken inheritance and unrestricted sharing.",
+        "Archived sites keep content, permissions and metadata, and Copilot isn't trained on archived content."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/sharepoint/get-ready-copilot-sharepoint-advanced-management",
+        "title": "Get ready for Microsoft Copilot with SharePoint Advanced Management - SharePoint in Microsoft 365",
+        "match": "related"
+      },
+      "also": [
+        {
+          "label": "SharePoint site lifecycle management",
+          "url": "https://learn.microsoft.com/en-us/sharepoint/site-lifecycle-management"
+        },
+        {
+          "label": "Overview of Microsoft 365 Archive",
+          "url": "https://learn.microsoft.com/en-us/microsoft-365/archive/archive-overview?view=o365-worldwide"
+        }
+      ],
+      "note": "Closest single page: it walks through Content Management Assessment, site lifecycle management and Microsoft 365 Archive as Copilot readiness steps.",
+      "flag": "Bundled item; the Get ready article is the only page covering all three. Dedicated Content Management Assessment page: /sharepoint/content-management-assessment.",
+      "confidence": "medium"
+    }
+  }
+}

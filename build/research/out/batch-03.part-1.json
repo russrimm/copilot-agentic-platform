@@ -1,0 +1,212 @@
+{
+  "items": {
+    "f-windows-and-copilot-pcs": {
+      "summary": "Windows 11 features that bring AI into everyday work. Click to Do, Recall, improved Windows search and the agent in Settings are unique to Copilot+ PCs, which have an NPU that performs more than 40 trillion operations per second. IT can manage them with policies.",
+      "highlights": [
+        "Click to Do, Recall and the Settings agent process content locally on the device.",
+        "Recall is disabled and removed by default on managed devices until IT allows it."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/windows/whats-new/whats-new-windows-11-version-25h2",
+        "title": "What's new in Windows 11, version 25H2 for IT pros",
+        "match": "related"
+      },
+      "also": [
+        {
+          "label": "What's new in Windows 11, version 26H2 for IT pros",
+          "url": "https://learn.microsoft.com/en-us/windows/whats-new/whats-new-windows-11-version-26h2"
+        }
+      ],
+      "note": "The Windows 11 25H2 article lists the Copilot+ PC features together in one section.",
+      "flag": "No Learn hub for Copilot+ PCs found; used the Windows 11 25H2 what's new article, which has a section on features unique to Copilot+ PCs. AI actions in File Explorer and the Copilot app are not Copilot+ specific.",
+      "confidence": "medium"
+    },
+    "p-click-to-do": {
+      "summary": "On Copilot+ PCs, Click to Do analyzes what is on the screen and lets people choose text or an image to act on, such as summarizing text, searching the web, or removing an image background with Paint.",
+      "highlights": [
+        "Requires a Copilot+ PC or eligible Cloud PC with a 40 TOPS NPU.",
+        "Screenshots are analyzed locally; content is shared only if a user completes an action like Search the web.",
+        "Admins can turn it off with the Disable Click to Do policy (CSP or Group Policy)."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/windows/client-management/manage-click-to-do",
+        "title": "Manage Click to Do for Windows clients",
+        "match": "dedicated"
+      },
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-recall": {
+      "summary": "Finds what people have seen on their PC when they describe it in natural language. Recall searches a timeline of screen snapshots that are saved and analyzed locally, and users must opt in before any snapshot is saved.",
+      "highlights": [
+        "Disabled and removed by default on managed devices; IT decides whether to allow it.",
+        "Needs a Secured-core Copilot+ PC, BitLocker or Device Encryption, and Windows Hello Enhanced Sign-in Security.",
+        "Snapshots stay on the device, and neither IT admins nor Microsoft can view them."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/windows/client-management/manage-recall",
+        "title": "Manage Recall for Windows clients",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Application card: Recall",
+          "url": "https://learn.microsoft.com/en-us/windows/ai/cards/recall-application-card"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-improved-windows-search": {
+      "summary": "On Copilot+ PCs, Windows search adds semantic indexing to traditional indexing, so searches also return items that are close to and related to the search terms.",
+      "highlights": [
+        "Continues to respect existing search policies, so current search settings keep applying.",
+        "Version 26H2 adds result previews, better typo handling in app search, and automatic indexing of frequently used folders."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/windows/whats-new/whats-new-windows-11-version-25h2",
+        "title": "What's new in Windows 11, version 25H2 for IT pros",
+        "match": "related"
+      },
+      "also": [
+        {
+          "label": "What's new in Windows 11, version 26H2 for IT pros",
+          "url": "https://learn.microsoft.com/en-us/windows/whats-new/whats-new-windows-11-version-26h2"
+        }
+      ],
+      "note": "Described as improved Windows search in the 25H2 article's section on features unique to Copilot+ PCs.",
+      "flag": "No dedicated Learn page found for Improved Windows Search; semantic indexing is described only in the what's new articles. The 26H2 Windows Search improvements may be a broader set than the Copilot+ semantic feature.",
+      "confidence": "medium"
+    },
+    "p-agent-in-settings": {
+      "summary": "An on-device AI agent in Windows Settings that helps people find and change settings by using natural language. It can also recommend fixes for problems and, only when the user asks, change a setting, with an easy undo.",
+      "highlights": [
+        "Runs a lightweight local language model, Settings Mu; unclear queries fall back to standard search.",
+        "Requires a Copilot+ PC and supports ten languages, in all countries except China.",
+        "Admins can disable it with the Disable Settings Agent policy in Intune, CSP, or Group Policy."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/windows/configuration/settings/agent",
+        "title": "Configure the agent in Windows Settings",
+        "match": "dedicated"
+      },
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-ai-actions-in-file-explorer": {
+      "summary": "AI actions appear in the File Explorer context menu: right-click a file, or press Shift+F10, and select AI actions to edit images or summarize documents. The actions offered depend on the file type.",
+      "highlights": [
+        "Image files (.jpg, .jpeg, .png) offer Blur background, Erase objects, and Remove background.",
+        "The Summarize action in Copilot summarizes OneDrive and SharePoint files without opening them.",
+        "Microsoft 365 AI actions need an active Microsoft 365 subscription and a Copilot license."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/windows/whats-new/whats-new-windows-11-version-25h2",
+        "title": "What's new in Windows 11, version 25H2 for IT pros",
+        "match": "related"
+      },
+      "also": [
+        {
+          "label": "What's new in Windows 11, version 26H2 for IT pros",
+          "url": "https://learn.microsoft.com/en-us/windows/whats-new/whats-new-windows-11-version-26h2"
+        }
+      ],
+      "note": "Described under File Explorer improvements in the Windows 11 25H2 article.",
+      "flag": "No dedicated Learn page for AI actions in File Explorer; described in the 25H2 and 26H2 what's new articles. Chart says Rolling out; Learn lists it among features no longer under temporary enterprise control.",
+      "confidence": "medium"
+    },
+    "p-microsoft-copilot-app-on-windows-work": {
+      "summary": "The Microsoft Copilot app on Windows supports work or school sign-in with Microsoft Entra ID, labeled Work in the app. Features depend on the Microsoft 365 licenses assigned to the user, and personal and work data stay separate.",
+      "highlights": [
+        "One app spans web, desktop, and mobile, with an account switcher for personal and work accounts.",
+        "Admins configure some work experiences in the Microsoft 365 admin center.",
+        "Deploy with Intune, Configuration Manager, or Group Policy; networks must allow Copilot endpoints."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/copilot/plan/copilot-app-overview",
+        "title": "Microsoft Copilot app",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Deploy the unified Microsoft Copilot application",
+          "url": "https://learn.microsoft.com/en-us/windows/client-management/deploy-unified-copilot-app"
+        }
+      ],
+      "note": "Formerly the Microsoft 365 Copilot app. Deferral of device unification ends November 30, 2026; eligible devices unify from December 1.",
+      "flag": "Note cites the November 30, 2026 deferral cutoff and December 1, 2026 unification from the Learn deployment article; refresh or remove the date-sensitive text later.",
+      "confidence": "high"
+    },
+    "f-pro-code-sdks-and-frameworks": {
+      "summary": "Code-first SDKs, toolkits, and frameworks for developers who build agents and apps in languages such as TypeScript, C#, and Python. They cover Microsoft 365 and Teams channels, multi-agent workflows, Copilot-powered apps, and Visual Studio Code tooling for Foundry.",
+      "highlights": [
+        "Microsoft 365 Agents SDK publishes one agent to Teams, Microsoft Copilot, web, and other channels.",
+        "Microsoft Agent Framework builds single agents and graph-based multi-agent workflows.",
+        "Foundry Toolkit and Agents Toolkit support building, testing, and deploying from the editor."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/agents/",
+        "title": "Agents hub - Start here for agentic computing at Microsoft",
+        "match": "hub"
+      },
+      "also": [
+        {
+          "label": "Microsoft 365 developer documentation",
+          "url": "https://learn.microsoft.com/en-us/microsoft-365/developer/"
+        },
+        {
+          "label": "Agent Framework documentation",
+          "url": "https://learn.microsoft.com/en-us/agent-framework/"
+        }
+      ],
+      "note": "",
+      "flag": "No single Learn page covers all six members; used the Agents hub (pro-code agents section) as the closest hub.",
+      "confidence": "medium"
+    },
+    "p-microsoft-365-agents-toolkit": {
+      "summary": "A suite of tools for building enterprise-ready agents and apps that work across Microsoft 365 Copilot, Teams, Office, and the web. It provides project scaffolding, local testing, and deployment, with built-in support for the Microsoft 365 Agents SDK.",
+      "highlights": [
+        "Comes as a Visual Studio Code extension, a Visual Studio workload, and a command-line tool.",
+        "Agents Playground tests and debugs agents locally without a developer tenant or bot registration.",
+        "Evolved from Teams Toolkit; also works with Azure AI Foundry and TypeSpec for Copilot."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/previous-versions/microsoftteams/platform/toolkit/overview-agents-toolkit",
+        "title": "Microsoft 365 Agents Toolkit - Teams",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Create JavaScript agents in VS Code with the Agents Toolkit",
+          "url": "https://learn.microsoft.com/en-us/microsoft-365/agents-sdk/create-new-toolkit-project-vsc"
+        },
+        {
+          "label": "Microsoft Teams SDK overview",
+          "url": "https://learn.microsoft.com/en-us/microsoftteams/platform/teams-sdk-overview"
+        }
+      ],
+      "note": "Learn marks the toolkit deprecated for Teams agent and app development; new Teams work uses Teams SDK and the Teams developer CLI.",
+      "flag": "Learn overview sits under previous-versions and says the toolkit is deprecated for Teams agent and app development, while the chart says Generally available. No current, non-archived overview found. Current Learn guidance also recommends Work IQ Dev Tools first for pro-code declarative agent and plugin scenarios.",
+      "confidence": "medium"
+    },
+    "p-microsoft-365-agents-sdk": {
+      "summary": "A development framework for conversational agents, acting as the plumbing between a user's message in Teams, Microsoft Copilot, the web, or Slack and your agent logic. It handles channels, authentication, and conversation state, and it works with any AI service.",
+      "highlights": [
+        "Supports agents written in C#, JavaScript, or Python.",
+        "Normalizes each channel's messages into a common Activity format and routes them to your handlers.",
+        "It isn't a model, orchestrator, or no-code builder; your own logic decides what the agent says."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-365/agents-sdk/agents-sdk-overview",
+        "title": "What is the Microsoft 365 Agents SDK",
+        "match": "dedicated"
+      },
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    }
+  }
+}

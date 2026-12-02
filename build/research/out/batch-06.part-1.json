@@ -1,0 +1,179 @@
+{
+  "items": {
+    "f-dynamics-365-and-business-agents": {
+      "summary": "AI agents, plugins and Copilot experiences for business applications. Members cover Dynamics 365 sales, service, finance, supply chain, marketing and commerce scenarios, plus Salesforce, contact center and migration offerings.",
+      "highlights": [
+        "Dynamics 365 combines AI agents, Copilot experiences and built-in AI across ERP and CRM apps.",
+        "Sales, Customer Service and Customer Insights inherit Copilot features from model-driven apps on Dataverse.",
+        "Dynamics 365 plugins for Cowork connect to a Power Platform environment that users select."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/dynamics365/copilot/ai-get-started",
+        "title": "Agents, Copilot, and AI capabilities in Dynamics 365 apps - Dynamics 365",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Available plugins for Copilot Cowork", "url": "https://learn.microsoft.com/en-us/copilot/cowork/cowork-available-plugins" },
+        { "label": "Business Applications in Work IQ", "url": "https://learn.microsoft.com/en-us/power-apps/maker/data-platform/business-applications-work-iq" }
+      ],
+      "note": "",
+      "flag": "Learn page covers the Dynamics 365 members; Salesforce, Finance and Legal plugins, Contact Center Intelligence and Activate are documented on separate pages.",
+      "confidence": "medium"
+    },
+    "p-finance-and-legal-plugins-and-skills": {
+      "summary": "Role-based plugins that add finance and legal skills to Copilot Cowork. Finance for Cowork supports close and planning cycles, audit evidence and financial models, while Legal for Cowork helps understand, summarize, draft, redline and review legal documents.",
+      "highlights": [
+        "Users add each plugin from the Plugins page in Cowork, and its skills then become available.",
+        "Admins manage plugin availability in the Microsoft 365 admin center on the Agent Tools page.",
+        "A legal plugin for Copilot in Word is managed separately through a Microsoft 365 Apps policy."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/copilot/cowork/cowork-available-plugins",
+        "title": "Available plugins for Copilot Cowork",
+        "match": "related"
+      },
+      "also": [
+        { "label": "Manage Copilot for legal (Microsoft 365 admin)", "url": "https://learn.microsoft.com/en-us/microsoft-365/admin/manage/manage-copilot-for-legal" }
+      ],
+      "note": "Finance for Cowork is separate from the Dynamics 365 ERP plugin and doesn't itself connect Cowork to an ERP system.",
+      "flag": "Interpreted as the Finance for Cowork and Legal for Cowork role-based plugins. No standalone Learn page exists, so the Cowork plugin catalog is linked as related.",
+      "confidence": "medium"
+    },
+    "p-salesforce-in-copilot": {
+      "summary": "A Microsoft and Salesforce integration that brings live Salesforce CRM data and Salesforce-built skills into Microsoft 365 Copilot. Users work with accounts, deals and pipelines in natural language, and Salesforce permissions continue to govern what each person can see.",
+      "highlights": [
+        "Works in Copilot Chat and Cowork, retrieving Salesforce data at query time without indexing it.",
+        "Skills cover account planning, pipeline reviews, renewal analysis and outreach drafts.",
+        "Admins create the connector in the Microsoft 365 admin center using a Salesforce External Client App."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/salesforce-admin-published-federated-connector",
+        "title": "Salesforce connector (preview) - Copilotforce - Microsoft 365 Copilot connectors",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Federated connectors overview", "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview" }
+      ],
+      "note": "Learn documents this as the Salesforce connector, also known as Copilotforce.",
+      "flag": "Chart name maps to the Salesforce federated connector (Copilotforce) and its skills. The name 'Salesforce in Copilot' appears in the Partner Center November 2026 announcement, not on this Learn page.",
+      "confidence": "high"
+    },
+    "p-microsoft-contact-center-intelligence-cci": {
+      "summary": "An intelligent layer for contact centers that adds purpose-built AI agents, quality assurance, authentication and operational insights. It works with Dynamics 365 Contact Center and non-Microsoft contact center as a service platforms, complementing existing telephony, routing and queues.",
+      "highlights": [
+        "Self-service agents such as Customer Assist Agent handle interactions across voice and digital channels.",
+        "Biometric authentication combines identity evidence, voice biometrics, fraud signals and multifactor authentication.",
+        "AI-assisted quality assurance evaluates interactions, flags compliance risk and surfaces coaching opportunities."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/contact-center-intelligence/implement/overview-contact-center-intelligence",
+        "title": "Overview of Microsoft Contact Center Intelligence",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Microsoft Contact Center Intelligence documentation", "url": "https://learn.microsoft.com/en-us/contact-center-intelligence/" }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-sales-qualification-agent": {
+      "summary": "An AI agent in Dynamics 365 Sales that automates lead qualification. It researches inbound leads, checks fit against a target customer profile, drafts or sends outreach emails, and hands promising leads to sellers while supervisors monitor its work.",
+      "highlights": [
+        "Research-only mode drafts outreach for sellers; Research and engage mode also sends emails and follows up.",
+        "Engage mode applies BANT criteria and purchase intent to decide which leads reach sellers.",
+        "Uses tenant capacity that can be prepaid or pay-as-you-go."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/dynamics365/sales/sales-qualification-agent",
+        "title": "Sales Qualification Agent overview",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Set up and configure the Sales Qualification Agent", "url": "https://learn.microsoft.com/en-us/dynamics365/sales/configure-sales-qualification-agent" }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-sales-development-agent": {
+      "summary": "AI agent that automates sales outreach and prospect management within Microsoft Teams. It helps sales teams scale prospecting while keeping communication personalized, and it runs as a template agent in Microsoft Agent 365.",
+      "highlights": [
+        "Generates outreach and replies in 22 languages and can follow a prospect who switches languages.",
+        "Users share prospect lists as CSV or Excel files in a one-on-one Teams chat.",
+        "Simulation-based conversation testing validates behavior before live deployment."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/dynamics365/sales/sales-dev-agent/sales-development-agent-overview",
+        "title": "Sales Development agent overview (preview)",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Use and collaborate with agents in Agent 365", "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/use" }
+      ],
+      "note": "",
+      "flag": "The Agent 365 page says the agent is part of the Frontier program, while the Sales Development agent overview says Targeted release. The Sales Close Agent page directs customers to this agent.",
+      "confidence": "high"
+    },
+    "p-other-dynamics-365-sales-agents": {
+      "summary": "Additional AI agents in Dynamics 365 Sales that help sellers work opportunities and answer data questions. They include Sales Opportunity Agent, Sales Close Agent, Sales Research Agent and Recommended Actions Agent, plus AI-powered data enrichment.",
+      "highlights": [
+        "Sales Opportunity Agent combines CRM, email, meeting and web research to flag deal risks.",
+        "Sales Research Agent answers questions across Sales data, Fabric Lakehouse and uploaded files.",
+        "Recommended Actions Agent ranks actions from several agents into one prioritized list for sellers."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/dynamics365/sales/ai-agent-overview",
+        "title": "AI agents in Dynamics 365 Sales",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Sales Opportunity Agent overview", "url": "https://learn.microsoft.com/en-us/dynamics365/sales/sales-opportunity-agent" },
+        { "label": "Sales Research Agent overview", "url": "https://learn.microsoft.com/en-us/dynamics365/sales/sales-research-agent" }
+      ],
+      "note": "Sales Close Agent can't be created from September 30, 2026; existing instances are removed October 30, 2026. Learn points to Sales Development agent.",
+      "flag": "Sales Close Agent page announces the end of creation and removal dates, yet the Sales AI agents overview still lists it. Confirm which agents the chart means by 'Other'.",
+      "confidence": "medium"
+    },
+    "p-dynamics-365-sales-plugin-for-copilot-cowork": {
+      "summary": "Plugin that connects Copilot Cowork to Dynamics 365 Sales data. Cowork plans multistep sales tasks, such as meeting preparation, deal catch-up and pipeline review, by combining CRM records with Microsoft 365 context like email, meetings and collaboration activity.",
+      "highlights": [
+        "Cowork asks for confirmation before updating records, sending emails or creating tasks.",
+        "Users need a Sales Enterprise or Sales Premium license; admins enable the Dataverse MCP server.",
+        "Skills include forecast rollup, deal desk, stage advance readiness and CRM data hygiene."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/dynamics365/sales/use-copilot-cowork-sales-skills",
+        "title": "Use sales skills in Copilot Cowork",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Available plugins for Copilot Cowork", "url": "https://learn.microsoft.com/en-us/copilot/cowork/cowork-available-plugins" },
+        { "label": "Dynamics 365 Sales Model Context Protocol overview", "url": "https://learn.microsoft.com/en-us/dynamics365/sales/model-context-protocol-sales-overview" }
+      ],
+      "note": "Sales for Cowork is a separate plugin that offers CRM-agnostic sales skills.",
+      "flag": "Learn documents the plugin for Copilot Cowork; the chart's 'Copilot / Cowork' wording is not mirrored on Learn.",
+      "confidence": "high"
+    },
+    "p-case-management-agent": {
+      "summary": "Automation for the case lifecycle in Dynamics 365 Customer Service. The agent creates cases from conversations, updates case fields, drafts or sends resolution emails, and can follow up and close cases, depending on the automation level that admins configure.",
+      "highlights": [
+        "Autonomous case creation works from chat, digital messaging and incoming voice conversations.",
+        "Resolution runs semi-autonomously with human review or fully autonomously, based on configuration.",
+        "Users with permission can open audit history to review fields the agent updated."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/case-management-global-settings",
+        "title": "Configure global settings for Case Management Agent",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Use Case Management Agent to create and update cases", "url": "https://learn.microsoft.com/en-us/dynamics365/customer-service/use/use-case-creation-agent" },
+        { "label": "Create rollout plans to manage AI agents", "url": "https://learn.microsoft.com/en-us/dynamics365/contact-center/administer/create-rollout-plans" }
+      ],
+      "note": "",
+      "flag": "Learn has no single overview page for this agent; the admin configuration page is used because it summarizes all capabilities.",
+      "confidence": "high"
+    }
+  }
+}

@@ -1,0 +1,235 @@
+{
+  "batch": "review-02",
+  "items": {
+    "p-microsoft-365-copilot-basic": {
+      "verdict": "fix",
+      "reason": "The overview covers the Basic experience only as one section of a broader page, so match changed to related; the Teams 30-day figure is ambiguous in the source and was removed.",
+      "fixes": {
+        "highlights": [
+          "Word drafts and summarizes, Excel analyzes data, PowerPoint builds decks from prompts.",
+          "Teams summarizes and transcribes meetings and captures action items.",
+          "Pay-as-you-go agents can use work data; some features have fair use limits."
+        ],
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/copilot/plan/copilot-overview",
+          "title": "What is Microsoft Copilot?",
+          "match": "related"
+        },
+        "note": "Learn describes this experience in the Microsoft 365 Copilot (Basic) section of the Microsoft Copilot overview.",
+        "flag": "Learn text reads Summarize (up to 30 days) for Teams meetings; the 30-day figure was dropped because the wording is ambiguous. No page dedicated to the Basic experience was found in three searches.",
+        "confidence": "medium"
+      }
+    },
+    "p-copilot-workspaces": {
+      "verdict": "fix",
+      "reason": "All three highlights described Autopilot only; replaced one with a Workspaces statement from the Partner Center recap. Evidence is still thin, so confidence stays low.",
+      "fixes": {
+        "highlights": [
+          "Workspaces, part of Microsoft Copilot, are where people and agents work together.",
+          "Each person can have one Autopilot, with its own memory, mailbox and calendar.",
+          "Autopilot also uses a private one-on-one Teams chat for updates, questions and approvals."
+        ],
+        "flag": "Only one Learn page names Copilot Workspaces: the Partner Center Ignite recap, which labels it Frontier while the chart says Rolling out. Autopilot facts come from the Autopilot overview. A support article title suggests Notebooks became Workspaces; unverified on Learn."
+      }
+    },
+    "p-copilot-in-powerpoint": {
+      "verdict": "ok",
+      "reason": "Summary matches the Copilot in PowerPoint paragraph of the application card; highlights match the training module objectives; related match is honest."
+    },
+    "f-microsoft-viva": {
+      "verdict": "ok",
+      "reason": "Summary and highlights match the Viva overview, the Copilot in Viva introduction and the access management page; chart members are Copilot experiences inside Viva apps."
+    },
+    "f-azure-ai-security": {
+      "verdict": "fix",
+      "reason": "The confidential computing claim in the summary was not supported by any linked page, so the Azure Confidential AI page was added; other claims match the Cloud Adoption Framework, capability reference and governance pages.",
+      "fixes": {
+        "also": [
+          {
+            "label": "Microsoft Foundry capability reference",
+            "url": "https://learn.microsoft.com/en-us/azure/foundry/concepts/capability-reference"
+          },
+          {
+            "label": "Microsoft Foundry governance",
+            "url": "https://learn.microsoft.com/en-us/azure/foundry/control-plane/overview"
+          },
+          {
+            "label": "Confidential AI (Azure confidential computing)",
+            "url": "https://learn.microsoft.com/en-us/azure/confidential-computing/confidential-ai"
+          }
+        ],
+        "flag": "No page named Azure AI security exists on Learn, so Cloud Adoption Framework guidance is used as the related page. Content Safety and the API Management AI gateway are documented outside the Foundry docs and are not linked."
+      }
+    },
+    "p-improved-windows-search": {
+      "verdict": "fix",
+      "reason": "The 26H2 changes are general Windows Search improvements that the article does not tie to Copilot+ PCs or semantic indexing, so that highlight was reworded neutrally; added the Search policy reference that backs the policies highlight.",
+      "fixes": {
+        "highlights": [
+          "Continues to respect existing search policies, so current search settings keep applying.",
+          "The 26H2 article lists further Windows Search changes, such as result previews and app typo handling."
+        ],
+        "also": [
+          {
+            "label": "What's new in Windows 11, version 26H2 for IT pros",
+            "url": "https://learn.microsoft.com/en-us/windows/whats-new/whats-new-windows-11-version-26h2"
+          },
+          {
+            "label": "Search Policy CSP",
+            "url": "https://learn.microsoft.com/en-us/windows/client-management/mdm/policy-csp-search"
+          }
+        ],
+        "flag": "No dedicated Learn page for Improved Windows Search; semantic indexing is described only in the 25H2 what's new article. The 26H2 article describes Windows Search improvements without mentioning Copilot+ PCs or semantic indexing."
+      }
+    },
+    "p-ai-provider-and-model-controls": {
+      "verdict": "ok",
+      "reason": "Summary and highlights match the Anthropic and OpenAI subprocessor articles (setting path, AI Administrator or Global Administrator role, user and group access, Power Platform admin center controls); related match and note are honest."
+    },
+    "l3": {
+      "verdict": "fix",
+      "reason": "Primary page is a good overview of Microsoft, partner and custom agents in the Plugins page, but Dynamics 365 business agents were not covered; added the Dynamics 365 agents overview as an also link.",
+      "fixes": {
+        "also": [
+          {
+            "label": "Plugins hub: build and manage Copilot plugins",
+            "url": "https://learn.microsoft.com/en-us/plugins/"
+          },
+          {
+            "label": "Agents, Copilot, and AI capabilities in Dynamics 365 apps",
+            "url": "https://learn.microsoft.com/en-us/dynamics365/copilot/ai-get-started"
+          }
+        ],
+        "flag": "No single page covers the whole layer. The primary page covers Microsoft-built, partner and custom agents and the Plugins page (agent store); Dynamics 365 business agents are covered only through the added overview."
+      }
+    },
+    "p-frontline-agent": {
+      "verdict": "fix",
+      "reason": "The note named the wrong section: the agent is described under Simplify frontline work with an AI Agent, while the AI-powered productivity table only links back to the same page. Chart status disagreement added to the flag.",
+      "fixes": {
+        "note": "The linked article covers Microsoft 365 for frontline workers; Frontline Agent appears in its Simplify frontline work with an AI Agent section.",
+        "flag": "Learn says Frontline Agent is rolling out in Microsoft Copilot while the chart says Available. The Set up and Prerequisites links in the AI-powered productivity table point back to the same page, so setup details could not be verified. No dedicated page found."
+      }
+    },
+    "p-microsoft-iq": {
+      "verdict": "ok",
+      "reason": "Summary matches the Microsoft IQ docs home; highlights match its Resources and Related links sections; hub match is honest because no standalone overview page exists (searched)."
+    },
+    "f-security-operations": {
+      "verdict": "fix",
+      "reason": "Summary called Sentinel the SIEM and said it is available in the Defender portal; Learn calls it a cloud-native SIEM and security platform and describes the ISOC bringing XDR, SIEM, threat intelligence, automation and AI together in the portal. Wording aligned and availability phrasing removed.",
+      "fixes": {
+        "summary": "Security operations capabilities for detecting, investigating and responding to threats. Microsoft Sentinel is a cloud-native SIEM and security platform for agentic defense, brought together with XDR, threat intelligence, automation and AI in the Microsoft Defender portal."
+      }
+    },
+    "p-customer-knowledge-management-agent": {
+      "verdict": "ok",
+      "reason": "Summary and all three highlights (including the 15-minute first-time indexing and the prerequisites) match the setup page; the classic page is a valid also link; no separate overview page exists."
+    },
+    "l4": {
+      "verdict": "ok",
+      "reason": "The Agents hub lays out no-code, low-code and pro-code build paths for the layer; both also links verified; hub match is honest."
+    },
+    "p-customer-key-and-double-key-encryption-dke-with-copilot": {
+      "verdict": "fix",
+      "reason": "The claim that Copilot can return Customer Key or BYOK content comes from the Purview Copilot article, which was not linked; added it and dropped the DKE overview (the primary page already covers DKE with Copilot). Note updated to match.",
+      "fixes": {
+        "also": [
+          {
+            "label": "Microsoft Purview for Microsoft 365 Copilot",
+            "url": "https://learn.microsoft.com/en-us/purview/ai-m365-copilot"
+          },
+          {
+            "label": "Overview of Customer Key",
+            "url": "https://learn.microsoft.com/en-us/purview/customer-key-overview"
+          }
+        ],
+        "note": "The considerations article covers DKE behavior with Copilot; Customer Key behavior is covered in the Purview for Microsoft 365 Copilot article."
+      }
+    },
+    "p-customer-conversation-harness": {
+      "verdict": "ok",
+      "reason": "Summary, highlights and the Omnichannel Admin note match the overview and Create a new agent pages; dedicated match is honest."
+    },
+    "f-power-platform": {
+      "verdict": "fix",
+      "reason": "The Dataverse MCP server claim in the summary is supported only by a page that was not linked, so it was added; other claims match the Power Platform docs hub and the licensing overview.",
+      "fixes": {
+        "also": [
+          {
+            "label": "Licensing overview for Microsoft Power Platform",
+            "url": "https://learn.microsoft.com/en-us/power-platform/admin/pricing-billing-skus"
+          },
+          {
+            "label": "Connect to Dataverse with Model Context Protocol",
+            "url": "https://learn.microsoft.com/en-us/power-apps/maker/data-platform/data-platform-mcp"
+          }
+        ]
+      }
+    },
+    "f-microsoft-365-copilot-data-controls": {
+      "verdict": "fix",
+      "reason": "The researcher's own flag says no single page covers the family, so dedicated was overstated and is now related. The linked pages did not back the enterprise data protection, deployment blueprint, label, retention and audit statements; added Security for Microsoft Copilot and Data protection and auditing for Microsoft Copilot.",
+      "fixes": {
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/copilot/plan/microsoft-365-copilot-privacy",
+          "title": "Data, Privacy, and Security for Microsoft Copilot",
+          "match": "related"
+        },
+        "also": [
+          {
+            "label": "Security for Microsoft Copilot",
+            "url": "https://learn.microsoft.com/en-us/copilot/plan/security-microsoft-copilot"
+          },
+          {
+            "label": "Data protection and auditing for Microsoft Copilot",
+            "url": "https://learn.microsoft.com/en-us/copilot/plan/architecture-data-protection-auditing"
+          },
+          {
+            "label": "Copilot controls overview",
+            "url": "https://learn.microsoft.com/en-us/copilot/implement/copilot-controls-overview"
+          }
+        ],
+        "note": "Learn refers to Microsoft Copilot and Copilot Chat; no single article covers every control, so the linked page covers data use, protection and residency.",
+        "flag": "No single page covers the family. The privacy article stays as the overview but is relabeled related. Added Security for Microsoft Copilot and Data protection and auditing to back enterprise data protection, residency, the deployment blueprint, labels, retention and audit. Memory and web search controls have their own Learn pages that are not linked."
+      }
+    },
+    "p-skills-skill-md-in-copilot-chat-declarative-agents-and-cowork-plugins": {
+      "verdict": "ok",
+      "reason": "Summary and highlights match the declarative agent skills page; the Premium-only Chat limit and Cowork plugin skills are confirmed on the linked Chat and Cowork pages; the bundled item is covered through the also links."
+    },
+    "p-github-copilot": {
+      "verdict": "ok",
+      "reason": "Summary and highlights match the About GitHub Copilot page on GitHub Docs (linked in also); the Visual Studio article is an honest related Learn page and no better general Learn overview was found."
+    },
+    "p-copilot-chat-copilot-in-the-cloud": {
+      "verdict": "ok",
+      "reason": "IDE chat modes and the organization chat policy match the GitHub Docs IDE chat page; cloud sessions across clients match the GitHub Docs surfaces page; the Visual Studio chat article is an honest related Learn page."
+    },
+    "f-azure-ai-data-and-compute": {
+      "verdict": "ok",
+      "reason": "Highlights verified on the Azure Copilot agents, SRE Agent, Catalyst, Container Apps sessions and sandboxes, HorizonDB and Cosmos DB pages; the Azure docs hub is the honest hub link for a mixed family."
+    },
+    "p-microsoft-security-copilot-and-its-agents": {
+      "verdict": "ok",
+      "reason": "Summary and highlights match the overview, the agents overview and the E5 and E7 inclusion page (which confirms the Purview embedded experience); the government cloud note matches the overview text and no newer statement was found."
+    },
+    "p-action-center": {
+      "verdict": "fix",
+      "reason": "No Learn page defines an action center, so the first summary sentence was an inference from the name. Summary now rests on the one Learn mention (Agent 365 Cost Management in the service description) plus the Top actions for you cards; the cost highlight moved into the summary and a registry view highlight was added.",
+      "fixes": {
+        "summary": "Agent 365 includes an action center where administrators can project spend and plan cost-saving measures. Related governance cards on the Agent overview page flag pending agent requests, agents without owners, agents at risk and agents with exceptions.",
+        "highlights": [
+          "Governance cards are driven by pending approvals, ownership gaps and identified risks.",
+          "Approving requests or assigning owners needs the AI Administrator or Global Administrator role.",
+          "Each card opens a filtered Agent Registry view where administrators can take corrective action."
+        ],
+        "flag": "No Learn page is named Action center; the only mention is a Cost Management row in the Agent 365 service description. The summary relies on that row and the Top actions for you cards on the Agent overview page. Verify what the chart item means; Learn gives no status for it."
+      }
+    },
+    "p-real-time-protection-for-ai-agents": {
+      "verdict": "ok",
+      "reason": "Summary, highlights and the December 23 onboarding retirement note match the real-time protection page; the chart status is not Retiring so no replacement statement is required; the status disagreement is already in the flag."
+    }
+  }
+}

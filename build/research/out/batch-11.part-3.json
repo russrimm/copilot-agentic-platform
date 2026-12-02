@@ -1,0 +1,168 @@
+{
+  "items": {
+    "f-azure-ai-data-and-compute": {
+      "summary": "Azure services for AI, data and compute. They range from agents that troubleshoot, migrate and operate cloud workloads, through isolated compute, machine learning and research platforms, to PostgreSQL-compatible and NoSQL databases.",
+      "highlights": [
+        "Azure Copilot agents, Azure SRE Agent and Azure Catalyst help operate and migrate workloads.",
+        "Container Apps dynamic sessions and sandboxes run untrusted or AI-generated code in isolation.",
+        "Azure HorizonDB and Azure Cosmos DB provide PostgreSQL-based and NoSQL databases with vector support."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/",
+        "title": "Azure documentation",
+        "match": "hub"
+      },
+      "also": [],
+      "note": "",
+      "flag": "Family spans several different Azure services and no single Learn page covers them, so linked the Azure documentation hub. Highlights summarize the member pages read for this batch.",
+      "confidence": "medium"
+    },
+    "p-azure-copilot-agents": {
+      "summary": "Agents in Azure Copilot extend Azure Copilot into an agentic, multimodal cloud experience. They help teams modernize, deploy, operate, troubleshoot and optimize workloads, and they act on a user's behalf only after the user approves.",
+      "highlights": [
+        "Agents include Troubleshooting, Deployment, Catalyst, Observability, Optimization and Resiliency.",
+        "Administrators manage access at the tenant level and can enable or disable each agent.",
+        "Agents can produce artifacts such as scripts that you deploy to your Azure environment."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/copilot/agents",
+        "title": "Agents in Azure Copilot",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Azure Copilot overview", "url": "https://learn.microsoft.com/en-us/azure/copilot/overview" },
+        { "label": "Manage access to Azure Copilot", "url": "https://learn.microsoft.com/en-us/azure/copilot/manage-access" }
+      ],
+      "note": "",
+      "flag": "Chart says Generally available; the Learn page lists the Optimization and Resiliency agents as preview and says access is rolling out gradually.",
+      "confidence": "high"
+    },
+    "p-azure-sre-agent": {
+      "summary": "An agent that connects to Azure resources, observability tools, incident platforms and source repositories so teams can investigate incidents with more operational context. It identifies probable causes and suggests or, when configured, runs mitigations within set permissions and policies.",
+      "highlights": [
+        "Integrates with PagerDuty, ServiceNow, GitHub, Azure DevOps, Azure Monitor and Application Insights.",
+        "Scheduled workflows run proactive health checks, compliance sweeps and routine operational tasks.",
+        "Uses managed identity under Azure RBAC, with tool-level allow, ask or deny controls."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/sre-agent/overview",
+        "title": "Overview of Azure SRE Agent",
+        "match": "dedicated"
+      },
+      "also": [],
+      "note": "",
+      "flag": "Chart says Preview; the Learn overview shows no preview or GA label in the text read.",
+      "confidence": "high"
+    },
+    "p-azure-catalyst": {
+      "summary": "A service that helps teams decide on, plan and carry out migration to Azure. It finds the best migration path, assesses Azure readiness and hosting cost, and supports servers, databases, web apps, virtual desktops and large-scale offline migration with Azure Data Box.",
+      "highlights": [
+        "A single portal covers discovery, assessment and migration of servers, databases and web apps.",
+        "Discover workloads with a lightweight appliance (recommended), a collector or imported inventory data.",
+        "Includes the Azure Catalyst agent, a conversational planning experience over discovered inventory and assessments."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/migrate/migrate-services-overview?view=migrate",
+        "title": "About Azure Catalyst - Azure Catalyst",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Azure Catalyst documentation", "url": "https://learn.microsoft.com/en-us/azure/migrate/?view=migrate" }
+      ],
+      "note": "Formerly Azure Migrate. The Azure Catalyst agent was formerly the Azure Copilot Migration Agent.",
+      "flag": "Chart says Generally available; Learn labels the Azure Catalyst agent as preview. Learn URLs still use the azure/migrate path.",
+      "confidence": "high"
+    },
+    "p-azure-container-apps-dynamic-sessions-and-sandboxes": {
+      "summary": "Isolated, ephemeral compute in Azure Container Apps for running untrusted or AI-generated code. Dynamic sessions offer prewarmed, pool-managed environments, while sandboxes give programmable microVMs with suspend, resume and snapshots.",
+      "highlights": [
+        "Dynamic sessions allocate from prewarmed session pools in milliseconds with Hyper-V isolation.",
+        "Sandboxes boot in under a second and can suspend and resume with memory and disk state.",
+        "Creating and managing sandboxes requires the Container Apps SandboxGroup Data Owner role."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/container-apps/sandboxes-overview",
+        "title": "Azure Container Apps Sandboxes overview",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Dynamic sessions in Azure Container Apps", "url": "https://learn.microsoft.com/en-us/azure/container-apps/sessions" }
+      ],
+      "note": "For new projects, Learn suggests sandboxes over dynamic sessions when persistent state or programmable control is needed.",
+      "flag": "Chart says Preview; neither Learn page read shows a preview or GA label.",
+      "confidence": "high"
+    },
+    "p-azure-machine-learning": {
+      "summary": "A cloud service that accelerates and manages the machine learning project lifecycle. Data scientists, ML engineers and developers use it to train and deploy models, manage MLOps, and work with large language models.",
+      "highlights": [
+        "Works with models built in PyTorch, TensorFlow or scikit-learn, or created in the service.",
+        "The model catalog offers hundreds of models from providers such as Mistral, Meta, Cohere and NVIDIA.",
+        "Integrates with Azure virtual networks, Key Vault and role-based access control for secure workspaces."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/machine-learning/overview-what-is-azure-machine-learning?view=azureml-api-2",
+        "title": "What is Azure Machine Learning? - Azure Machine Learning",
+        "match": "dedicated"
+      },
+      "also": [],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-microsoft-discovery": {
+      "summary": "An extensible platform in Azure for scientific research and development that combines agentic orchestration, advanced reasoning, a graph-based knowledge foundation and high-performance computing. Specialized agents reason over research data and literature, generate hypotheses and validate them.",
+      "highlights": [
+        "Agents can use HPC clusters and specialized models, and connect to physical labs under human oversight.",
+        "Results are explainable and stored in a long-term knowledge graph for reuse across the organization.",
+        "Built-in governance controls provide centralized management, audit trails and checkpoints."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/microsoft-discovery/overview-what-is-microsoft-discovery",
+        "title": "What is Microsoft Discovery?",
+        "match": "dedicated"
+      },
+      "also": [],
+      "note": "",
+      "flag": "Chart says Generally available; Learn pages for the Discovery Studio preview experience and GitHub Copilot in Microsoft Discovery carry preview labels. The overview page itself shows none.",
+      "confidence": "high"
+    },
+    "p-azure-horizondb": {
+      "summary": "A cloud-native, fully managed database service built on PostgreSQL and designed for AI-ready, mission-critical workloads. It separates compute from storage, keeps full PostgreSQL compatibility, and supports vector embeddings and integration with Microsoft Foundry.",
+      "highlights": [
+        "Compute is stateless and scales independently of storage; reader nodes scale out reads.",
+        "All storage is zone-resilient by default and grows automatically with data.",
+        "Transactional data can be mirrored to Microsoft Fabric OneLake for analytics."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/horizondb/overview/overview",
+        "title": "What Is Azure HorizonDB? - Azure HorizonDB",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Azure HorizonDB documentation", "url": "https://learn.microsoft.com/en-us/azure/horizondb/" }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-azure-cosmos-db": {
+      "summary": "A fully managed NoSQL and vector database for operational data. It offers single-digit millisecond response times and automatic, instant scalability, and serves as the data layer for applications such as AI agents, digital commerce and IoT.",
+      "highlights": [
+        "Supports document, vector, key-value, graph and table data models.",
+        "Integrated vector and hybrid search stores embeddings alongside operational data for RAG and AI agents.",
+        "Agent Kit helps coding agents work with Azure Cosmos DB using recommended practices."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/cosmos-db/overview",
+        "title": "Unified AI Database - Azure Cosmos DB",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Azure Cosmos DB documentation", "url": "https://learn.microsoft.com/en-us/azure/cosmos-db/" }
+      ],
+      "note": "",
+      "flag": "Chart says Preview; the Learn overview describes Azure Cosmos DB as an established fully managed service with no preview label, so the chart status may refer to a specific capability.",
+      "confidence": "high"
+    }
+  }
+}

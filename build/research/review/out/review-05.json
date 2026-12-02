@@ -1,0 +1,203 @@
+{
+  "batch": "review-05",
+  "items": {
+    "p-auto": {
+      "verdict": "ok",
+      "reason": "Summary and highlights match the Model selection section of What is Microsoft Copilot? (Auto, Quick response, Think deeper, real-time router, options update as models arrive) and the Cowork models page (Auto chooses from models the organization leaves enabled). No dedicated Auto page found in two more searches, so related is honest."
+    },
+    "p-copilot-in-microsoft-stream": {
+      "verdict": "fix",
+      "reason": "Summary and highlights are supported (application card, Clipchamp overview, Purview audit page), but the note implied Learn names this feature as the Clipchamp player. Learn only describes Copilot in the Clipchamp video player in the application card, while Purview audit logs list Copilot in Microsoft Stream. Note now states both names. Also corrected the Clipchamp link label to the actual page title.",
+      "fixes": {
+        "note": "The application card names this Copilot in the Microsoft Clipchamp video player; Purview audit logs use the name Copilot in Microsoft Stream.",
+        "also": [
+          {
+            "label": "Overview of Microsoft Clipchamp's video player, camera and homepage",
+            "url": "https://learn.microsoft.com/en-us/clipchamp/"
+          },
+          {
+            "label": "Audit logs for Copilot and AI applications",
+            "url": "https://learn.microsoft.com/en-us/purview/audit-copilot"
+          }
+        ],
+        "flag": "No Stream-named Copilot page found on Learn. The Learn /stream/ path redirects to the Clipchamp docs, the application card describes Copilot in the Clipchamp video player, and the Purview audit page separately lists Copilot in Microsoft Stream. The match between the two names is inferred, not stated by Learn."
+      }
+    },
+    "p-copilot-in-loop": {
+      "verdict": "fix",
+      "reason": "Summary and highlights are supported by the application card, the Loop admin page and the Purview audit page. The Active users highlight rests on the Microsoft Copilot usage report page (Loop section), which was not linked, so it was added to also (using the URL Learn redirects to).",
+      "fixes": {
+        "also": [
+          {
+            "label": "Manage Loop in your organization",
+            "url": "https://learn.microsoft.com/en-us/microsoft-365/loop/loop-admin-configuration?view=o365-worldwide"
+          },
+          {
+            "label": "Microsoft Copilot usage report",
+            "url": "https://learn.microsoft.com/en-us/microsoft-365/admin/activity-reports/microsoft-365-copilot-usage?view=o365-worldwide"
+          }
+        ]
+      }
+    },
+    "p-azure-language": {
+      "verdict": "fix",
+      "reason": "Summary and highlights match the overview page. The note only said legacy features are supported for existing workloads, but the Foundry SDKs and endpoints page lists sentiment analysis, key phrase extraction, summarization, entity linking, CLU and CQA as retiring March 31, 2029. Note now states that and the page is linked in also.",
+      "fixes": {
+        "note": "Several legacy features, including sentiment analysis and key phrase extraction, are listed as retiring March 31, 2029. Core capabilities are recommended for new development.",
+        "also": [
+          {
+            "label": "Foundry SDKs and endpoints (lists retiring Language features)",
+            "url": "https://learn.microsoft.com/en-us/azure/foundry/how-to/develop/sdk-overview"
+          }
+        ],
+        "flag": "The Language overview labels sentiment analysis, key phrase extraction, summarization, CLU, question answering and others legacy (supported for existing implementations). The Foundry SDKs and endpoints page says sentiment analysis, key phrase extraction, summarization, entity linking, CLU and CQA retire March 31, 2029. Re-check the date before publishing."
+      }
+    },
+    "p-confidential-computing-for-ai": {
+      "verdict": "ok",
+      "reason": "Summary and all three highlights match the Confidential AI page (TEEs on CPUs and GPUs, scenarios, remote attestation, confidential VMs on SNP and TDX, confidential containers on ACI). Page is dedicated; GPU options page opens fine. Researcher flag about A100 limited preview versus H100 sizes stays for the maintainer."
+    },
+    "f-pro-code-sdks-and-frameworks": {
+      "verdict": "fix",
+      "reason": "Claims check out against the Agents SDK, Teams SDK, Agent Framework, Foundry Toolkit and Agents Toolkit pages, and hub is an honest match. But the Agents Toolkit overview says the toolkit is deprecated for Teams agent and app development in favor of Teams SDK and the Teams developer CLI, which a reader of highlight 3 would want to know. Added a note and linked the overview.",
+      "fixes": {
+        "note": "Microsoft 365 Agents Toolkit is deprecated for Teams agent and app development; use Teams SDK and the Teams developer CLI for new Teams work.",
+        "also": [
+          {
+            "label": "Microsoft 365 developer documentation",
+            "url": "https://learn.microsoft.com/en-us/microsoft-365/developer/"
+          },
+          {
+            "label": "Agent Framework documentation",
+            "url": "https://learn.microsoft.com/en-us/agent-framework/"
+          },
+          {
+            "label": "Microsoft 365 Agents Toolkit overview",
+            "url": "https://learn.microsoft.com/en-us/previous-versions/microsoftteams/platform/toolkit/overview-agents-toolkit"
+          }
+        ],
+        "flag": "No single Learn page covers all six members; the Agents hub (pro-code agents section) is the closest hub. Microsoft Copilot SDK 2.0 has no Learn page; the Copilot-powered apps wording comes from the GitHub Docs Copilot SDK pages. The Agents Toolkit overview lives under previous-versions and carries the deprecation notice used in the note."
+      }
+    },
+    "p-power-platform-managed-environments": {
+      "verdict": "ok",
+      "reason": "Summary, all three highlights and the note (unmanaged developer environments deprecated, enable Managed Environments before December 15, 2026) match the Managed environments overview; the roles claim matches the Enable managed environments page and the license claim matches the licensing page. Remove the dated note after December 15, 2026."
+    },
+    "p-project-manager-agent": {
+      "verdict": "fix",
+      "reason": "The 2025 release notes (the only Learn page naming a Project Manager agent) support the summary and the web-grounding and Planner button highlights. The highlight 'Included in all premium Planner plans' is outdated: current docs and 2026 release notes say Planner Agent is available in basic and premium group-based plans for users with a Microsoft Copilot license. Replaced it with the current license and admin-control facts from the Planner Agent admin page, trimmed the summary so it no longer repeats the highlights, and dropped the premium plans wording from the note.",
+      "fixes": {
+        "summary": "An agent in Microsoft Planner that helps move work forward by creating plans from goals, executing tasks, and acting on feedback with less manual effort.",
+        "highlights": [
+          "Responses are web-grounded and include source links for task updates and recommendations.",
+          "A floating Planner button opens the agent or a chat without leaving your plan.",
+          "Needs a Microsoft Copilot license; admins can limit access to a security group with PowerShell."
+        ],
+        "note": "Current Planner documentation uses the name Planner Agent; the 2025 release notes refer to a Project Manager agent.",
+        "flag": "Chart lists both Project Manager agent (Preview) and Planner Agent (GA). Only the 2025 release notes name the Project Manager agent, and they list its features as generally available. Current Planner docs and 2026 release notes use the name Planner Agent. Likely the same capability under a newer name, but Learn does not say so. The license and admin-control highlight comes from the Planner Agent admin page."
+      }
+    },
+    "f-plugins-connectors-and-the-agent-store": {
+      "verdict": "fix",
+      "reason": "Summary and highlights are supported by the Plugins hub, the What is a plugin overview and the Agents in Microsoft Copilot page. That last page says the Agent Store in Microsoft Copilot now appears as the Plugins page, and the family and one member still use the Agent Store name, so a rename note was added.",
+      "fixes": {
+        "note": "The Agent Store in Microsoft Copilot now appears as the Plugins page."
+      }
+    },
+    "f-microsoft-fabric-and-onelake-governance": {
+      "verdict": "fix",
+      "reason": "Claims check out against the governance overview (OneLake catalog Govern section, Purview licensing) and the Get started page (sensitivity labels, protection policies and DLP need Purview licensing; protection policies restrict access by label). The OneLake security claim had no linked source, so the OneLake data security overview was added to also.",
+      "fixes": {
+        "also": [
+          {
+            "label": "Use Microsoft Purview with Microsoft Fabric",
+            "url": "https://learn.microsoft.com/en-us/fabric/governance/microsoft-purview-fabric"
+          },
+          {
+            "label": "Get started with data governance in Fabric",
+            "url": "https://learn.microsoft.com/en-us/fabric/governance/get-started-with-fabric-governance"
+          },
+          {
+            "label": "Data security overview (OneLake security)",
+            "url": "https://learn.microsoft.com/en-us/fabric/onelake/security/get-started-security"
+          }
+        ]
+      }
+    },
+    "p-edge-for-business-agent-controls": {
+      "verdict": "ok",
+      "reason": "Summary and all three highlights match the Cowork local browser page (inherits site restrictions, Conditional Access and Purview DLP; Cowork Browsing tenant setting, off by default) and the CopilotCoworkToolActionsEnabled, CopilotBrowserUseBlockList and CopilotBrowserUseAllowList policy pages. Two more searches found no better page, so related is honest. Researcher flag about preview labeling stays for the maintainer."
+    },
+    "p-dynamics-365-customer-service-plugin-for-copilot-cowork": {
+      "verdict": "ok",
+      "reason": "Summary and highlights match the Customer Service skills in Cowork page (environment selection in plugin settings, Service app, checkpoints, existing permissions). The note is supported by the Available plugins for Copilot Cowork page, which lists Service for Cowork as a separate role-based plugin next to the Dynamics 365 Customer Service plugin."
+    },
+    "p-microsoft-copilot-tuning-and-frontier-tuning": {
+      "verdict": "ok",
+      "reason": "Summary and highlights match the Copilot Tuning overview (context, tool and model tuning, asynchronous model tuning, templates) and the admin guide (enable for all users, for specific users or groups, or disable). Note is accurate: Learn only names Microsoft Copilot Tuning and the Frontier Program page describes opt-in preview access. Learn still says Frontier access is planned for April 2026, which is not repeated, so the researcher flag stays for the maintainer."
+    },
+    "p-microsoft-purview-data-map": {
+      "verdict": "ok",
+      "reason": "Summary and all three highlights match the Data Map overview (capacity units, 25 operations per second and 10 GB per unit, metrics and alerts in the Azure portal). The retirement note matches the banner on that page (data governance capabilities retiring, consolidation in Microsoft Fabric, maintenance mode through November 12, 2027) and names the replacement as the Retiring rule requires."
+    },
+    "p-knowledge-sources": {
+      "verdict": "fix",
+      "reason": "Summary and highlights 1 and 2 are supported (Knowledge sources summary page for user authentication; linked Available knowledge sources page for the featured list). Highlight 3 said every user gets the same grounding, which reads as contradicting highlight 2 (answers only surface content the asking user can access). The source page only contrasts design-time knowledge with files a user brings to one conversation, so the highlight now says that.",
+      "fixes": {
+        "highlights": [
+          "Featured sources include public websites, SharePoint, OneDrive for Business, Salesforce, ServiceNow and Azure SQL.",
+          "For SharePoint, Dataverse and connectors, answers surface only content the asking user can access.",
+          "Makers add knowledge at design time; files users bring to a chat are attachments, not knowledge."
+        ]
+      }
+    },
+    "p-fabric-iq-ontology": {
+      "verdict": "ok",
+      "reason": "Summary, highlights and note match the ontology overview (generate from Power BI semantic models with calculated columns and DAX measures as metrics, supported data bindings, ontology agent proposals for review, old experience retiring January 31, 2027 with migration steps)."
+    },
+    "p-restricted-sharepoint-search": {
+      "verdict": "ok",
+      "reason": "Summary and highlights match the page (allow list, up to 100 sites, off by default with an empty list, not a security boundary, disable after validation). The Retiring note matches the page banner (new enablement blocked from July 31, 2026) and names Restricted Content Discovery as the replacement."
+    },
+    "p-model-router-in-foundry-models": {
+      "verdict": "ok",
+      "reason": "Summary and highlights match the model router concept page (routing model trained by Microsoft, pool of models from several providers, routing modes with Balanced as default, Responses and Chat Completions APIs, dedicated deployment rate limits, routing mode, model subset and content filter). The text avoids the preview-labeled features, as the researcher flagged."
+    },
+    "p-copilot-projects": {
+      "verdict": "fix",
+      "reason": "Summary and highlights match the GitHub Docs page on projects in the GitHub Copilot app. The linked training module landing page is only a loose match, so the link now points to its unit on the GitHub Copilot app, which is the closest Learn page (it does not mention projects). Note and flag updated to say so.",
+      "fixes": {
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/training/modules/github-copilot-across-environments/5-1-github-copilot-app",
+          "title": "The GitHub Copilot app - Training",
+          "match": "related"
+        },
+        "note": "Projects are part of the GitHub Copilot app; the linked Learn unit covers the app, while GitHub Docs describes projects.",
+        "flag": "No Learn page covers Copilot projects. The linked Learn unit describes the GitHub Copilot app (agent sessions, session modes) but does not mention projects. Summary and highlights come from GitHub Docs, which says projects in the app are in public preview."
+      }
+    },
+    "p-mcp-connectors-and-plugins-in-github-copilot": {
+      "verdict": "fix",
+      "reason": "Summary and highlights 1 and 2 are supported by the GitHub Docs MCP and plugins pages, and the Visual Studio page supports the MCP part. Highlight 3 named Visual Studio administrators, but the page says the allow list policies are set by organization administrators through GitHub, so it was reworded.",
+      "fixes": {
+        "highlights": [
+          "MCP works across IDEs, Copilot CLI, the Copilot app and agents on GitHub.com.",
+          "Enterprises and organizations control MCP use with the MCP servers in Copilot policy.",
+          "Organization administrators set MCP server allow list policies through GitHub that Visual Studio respects."
+        ]
+      }
+    },
+    "p-microsoft-work-iq-api": {
+      "verdict": "ok",
+      "reason": "Summary and highlights match the Work IQ API overview (A2A, MCP and REST protocols and when to use each, Entra delegated authentication with no application-only support, usage-based billing with Copilot Credits) and the Enable your tenant page (Global Administrator for one-time setup). Researcher flag about preview labeling stays for the maintainer."
+    },
+    "f-microsoft-agent-365": {
+      "verdict": "ok",
+      "reason": "Summary matches the Agent 365 service description (centralized control plane for agents from Microsoft platforms and third parties) and the overview (four pillars). Highlights match the overview (Entra, Purview and Defender roles; per-user licensing and the qualifying license prerequisite). Hub match is honest for a 13-member family."
+    },
+    "p-ai-security-posture-management-ai-spm": {
+      "verdict": "ok",
+      "reason": "Summary, highlights and note match the AI security posture management overview (Defender CSPM plan, AI bill of materials, supported AI services, vulnerable libraries in code and container images, agent-level discovery now requiring an Agent 365 license)."
+    }
+  }
+}

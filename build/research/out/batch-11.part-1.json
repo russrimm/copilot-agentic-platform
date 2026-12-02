@@ -1,0 +1,177 @@
+{
+  "items": {
+    "f-github-copilot": {
+      "summary": "GitHub's AI assistant for software development. The family spans assistive features such as suggestions and chat, agentic tools that plan and change code, customization with tools and context, and the administration, security and model controls around them.",
+      "highlights": [
+        "Runs in IDEs, the command line, the desktop app, GitHub.com and GitHub Mobile.",
+        "Available capabilities depend on the Copilot plan, the client and organization policies.",
+        "Third-party coding agents and MCP servers from other providers work alongside Copilot."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/training/modules/github-copilot-across-environments/",
+        "title": "GitHub Copilot Across Environments: IDE, Chat, GitHub.com, Command Line Techniques, and the GitHub Copilot App - Training",
+        "match": "related"
+      },
+      "also": [
+        { "label": "About GitHub Copilot (GitHub Docs)", "url": "https://docs.github.com/en/copilot/get-started/about-github-copilot" },
+        { "label": "Get started with GitHub Copilot in Visual Studio", "url": "https://learn.microsoft.com/en-us/visualstudio/ide/visual-studio-github-copilot-get-started?view=visualstudio" }
+      ],
+      "note": "GitHub Docs is the primary reference; the linked Learn module covers Copilot across IDEs, chat, GitHub.com, the command line and the Copilot app.",
+      "flag": "No Learn documentation hub for GitHub Copilot found; used a training module that spans IDE, chat, GitHub.com, CLI and the Copilot app. Its ms.date reads 2024 although the title mentions the app.",
+      "confidence": "medium"
+    },
+    "p-github-copilot": {
+      "summary": "An AI assistant that helps write, understand and ship software. It suggests code as you type, answers questions about a codebase, reviews changes and works on assigned tasks, inside the repositories, issues and pull requests teams already use.",
+      "highlights": [
+        "Copilot Free covers core features; paid plans add premium features, more models and more AI credits.",
+        "Responses can be customized with instructions, reusable prompts, repository context, skills and custom agents.",
+        "Administrators set access and feature policies, exclude files and review usage data and audit logs."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/visualstudio/ide/visual-studio-github-copilot-get-started?view=visualstudio",
+        "title": "Get Started with GitHub Copilot in Visual Studio - Visual Studio (Windows)",
+        "match": "related"
+      },
+      "also": [
+        { "label": "About GitHub Copilot (GitHub Docs)", "url": "https://docs.github.com/en/copilot/get-started/about-github-copilot" }
+      ],
+      "note": "The linked Learn article covers getting started with Copilot in Visual Studio; GitHub Docs is the main reference for all Copilot features.",
+      "flag": "No dedicated Learn overview of GitHub Copilot found; used the Visual Studio getting-started article as a related page.",
+      "confidence": "medium"
+    },
+    "p-github-copilot-cloud-agent": {
+      "summary": "A background agent that researches a repository, plans and makes code changes, and opens pull requests for review. Developers can start work from issues, the Agents tab or GitHub Mobile, then steer the session until the change is ready.",
+      "highlights": [
+        "Start sessions from issues, the Agents tab, GitHub Mobile, the GitHub CLI, the API or MCP.",
+        "Automations run the agent on a schedule, on repository events or through the API.",
+        "Reaches Azure resources through the Azure MCP Server, which the azd coding-agent extension helps configure."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/developer/azure-mcp-server/how-to/github-copilot-cloud-agent",
+        "title": "Connect GitHub Copilot Cloud Agent to the Azure MCP Server - Azure MCP Server",
+        "match": "related"
+      },
+      "also": [
+        { "label": "GitHub Copilot cloud agent (GitHub Docs)", "url": "https://docs.github.com/en/copilot/how-tos/use-copilot-agents/cloud-agent" },
+        { "label": "Use GitHub Copilot agents in Visual Studio", "url": "https://learn.microsoft.com/en-us/visualstudio/ide/copilot-specialized-agents?view=visualstudio" }
+      ],
+      "note": "The linked Learn article covers connecting the cloud agent to Azure through the Azure MCP Server; GitHub Docs covers the agent itself.",
+      "flag": "No Learn overview of the cloud agent; GitHub Docs also calls the same experience Copilot in the cloud.",
+      "confidence": "medium"
+    },
+    "p-github-copilot-app-desktop": {
+      "summary": "A desktop application for agent-driven development built on GitHub Copilot CLI. It lets developers direct agents across parallel workstreams and manage issues, pull requests and the full development lifecycle in one place instead of switching between terminal, IDE and browser.",
+      "highlights": [
+        "Runs multiple agent sessions at once, each on its own branch.",
+        "Runs on macOS, Linux and Windows, with optional WSL 2 sessions on Windows.",
+        "Copilot Business and Enterprise users need the GitHub Copilot app policy enabled."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/training/modules/github-copilot-across-environments/",
+        "title": "GitHub Copilot Across Environments: IDE, Chat, GitHub.com, Command Line Techniques, and the GitHub Copilot App - Training",
+        "match": "related"
+      },
+      "also": [
+        { "label": "GitHub Copilot app (GitHub Docs)", "url": "https://docs.github.com/en/copilot/concepts/copilot-surfaces/github-copilot-app" }
+      ],
+      "note": "The linked Learn module includes a unit on the GitHub Copilot app; GitHub Docs is the main reference.",
+      "flag": "No dedicated Learn page for the Copilot app; the training module ms.date reads 2024, so confirm its app unit is current. Summary relies on GitHub Docs.",
+      "confidence": "medium"
+    },
+    "p-copilot-projects": {
+      "summary": "Projects in the GitHub Copilot app give Copilot an ongoing goal and let it coordinate related work across repositories, sessions and recurring tasks, so progress and results stay together as the work evolves.",
+      "highlights": [
+        "A project can span one or more repositories or need no repository at all.",
+        "Depending on the task, Copilot starts sessions, sets up recurring automations or creates artifacts.",
+        "For a task in one repository, start a session there instead; use projects for broader goals."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/training/modules/github-copilot-across-environments/",
+        "title": "GitHub Copilot Across Environments: IDE, Chat, GitHub.com, Command Line Techniques, and the GitHub Copilot App - Training",
+        "match": "related"
+      },
+      "also": [
+        { "label": "Working with projects in the GitHub Copilot app", "url": "https://docs.github.com/en/copilot/how-tos/github-copilot-app/working-with-projects" }
+      ],
+      "note": "Projects live in the GitHub Copilot app; the linked Learn module covers that app, while GitHub Docs describes projects.",
+      "flag": "No Learn page covers Copilot projects; linked the Learn training module on the Copilot app. Summary and highlights rely on GitHub Docs.",
+      "confidence": "low"
+    },
+    "p-github-copilot-fusion": {
+      "summary": "An intelligent runtime model router and orchestrator. Selected from the model picker, it chooses the models and execution pattern for each task, then returns a single response, so users do not have to switch models during the work.",
+      "highlights": [
+        "Picks one of three execution patterns per prompt: single, cascade or critique.",
+        "Effort levels such as Standard, High and Max balance cost, quality and capability.",
+        "Considers real-time system health and model availability when routing."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/visualstudio/ide/copilot-usage-and-models?view=visualstudio",
+        "title": "GitHub Copilot usage and models - Visual Studio (Windows)",
+        "match": "related"
+      },
+      "also": [
+        { "label": "About GitHub Copilot Fusion (GitHub Docs)", "url": "https://docs.github.com/en/copilot/concepts/models/copilot-fusion" }
+      ],
+      "note": "Learn has no Fusion article; the linked page covers model selection, including Auto, and usage in Copilot for Visual Studio.",
+      "flag": "No Learn page for Copilot Fusion found; linked the Visual Studio model selection and usage page. Omitted a time-limited discount mentioned in GitHub Docs.",
+      "confidence": "low"
+    },
+    "p-third-party-coding-agents-on-github-agent-hq": {
+      "summary": "Third-party coding agents, such as Anthropic Claude and OpenAI Codex, work asynchronously alongside Copilot on GitHub. Assign an issue or give a prompt, and the agent makes the changes and opens a pull request for review.",
+      "highlights": [
+        "Start tasks from the Agents tab, issues, pull request comments, GitHub Mobile or VS Code.",
+        "Agents must be enabled in account settings, organization policies or enterprise AI controls.",
+        "Subject to the same security protections as Copilot; can use an existing Copilot subscription."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/visualstudio/ide/copilot-specialized-agents?view=visualstudio",
+        "title": "Use GitHub Copilot agents in Visual Studio - Visual Studio (Windows)",
+        "match": "related"
+      },
+      "also": [
+        { "label": "Third-party coding agents (GitHub Docs)", "url": "https://docs.github.com/en/copilot/concepts/agent-capabilities/about-agents/about-third-party-coding-agents" }
+      ],
+      "note": "The linked Learn article covers GitHub cloud agent sessions and custom agents in Visual Studio; GitHub Docs covers third-party agents.",
+      "flag": "No Learn page covers third-party coding agents or Agent HQ; GitHub Docs does not use the name Agent HQ on the page read. Linked the closest Visual Studio agents article.",
+      "confidence": "low"
+    },
+    "p-agent-mode-in-ides": {
+      "summary": "In agent mode, Copilot takes a high-level task, decides which files to change, edits them and runs commands, iterating on errors until the task is done. Developers review the changes and, by default, approve commands before they run.",
+      "highlights": [
+        "Available in Visual Studio Code, Visual Studio, JetBrains IDEs, Xcode and Eclipse.",
+        "MCP servers and other tools can extend what the agent can do.",
+        "Administrators can turn off agent mode, for example with Visual Studio administrative templates."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/visualstudio/ide/copilot-agent-mode?view=visualstudio",
+        "title": "Use Agent Mode - Visual Studio (Windows)",
+        "match": "dedicated"
+      },
+      "also": [
+        { "label": "Using agent mode in your IDE (GitHub Docs)", "url": "https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/use-copilot-agents/use-agent-mode" }
+      ],
+      "note": "The linked Learn article covers agent mode in Visual Studio; GitHub Docs covers all supported IDEs.",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-github-copilot-cli": {
+      "summary": "A command-line interface that brings Copilot's AI agent to the terminal. Developers can ask questions, write and debug code, work with GitHub.com and have Copilot change a project and create a pull request, interactively or from a single prompt.",
+      "highlights": [
+        "Interactive sessions include a plan mode that builds a structured plan before any code changes.",
+        "Runs on Linux, macOS and Windows, using PowerShell or WSL.",
+        "Organization members need the Copilot CLI policy enabled in organization settings."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/work-iq/mcp/quickstart/github-copilot-cli",
+        "title": "Connect GitHub Copilot CLI to the Work IQ MCP server",
+        "match": "related"
+      },
+      "also": [
+        { "label": "GitHub Copilot CLI (GitHub Docs)", "url": "https://docs.github.com/en/copilot/concepts/copilot-surfaces/copilot-cli" }
+      ],
+      "note": "The linked Learn quickstart shows Copilot CLI connecting to Work IQ over MCP; GitHub Docs covers the CLI itself.",
+      "flag": "No Learn overview of Copilot CLI found; linked the Work IQ quickstart that uses it. Summary relies on GitHub Docs.",
+      "confidence": "medium"
+    }
+  }
+}

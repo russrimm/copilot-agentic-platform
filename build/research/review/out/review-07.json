@@ -1,0 +1,143 @@
+{
+  "batch": "review-07",
+  "items": {
+    "p-today": {
+      "verdict": "fix",
+      "reason": "Summary and first highlight match the Partner Center Ignite recap, still the only Learn page describing Today after more searches. Second highlight named Frontier enrollment (implies status) and applied the general Frontier license rule to Today, which the Frontier page never mentions; replaced with a point from the recap.",
+      "fixes": {
+        "highlights": [
+          "Proactively prepares next steps for the priorities it surfaces.",
+          "Part of the new Microsoft Copilot, which brings Chat, Cowork, Code and Autopilot into one home."
+        ],
+        "flag": "Re-checked with Learn search and Learn MCP search: no dedicated Today page; the Partner Center Ignite recap is still the only Learn page that describes it. The Frontier admin page does not mention Today, so the Frontier enrollment and license highlight was removed from user text."
+      }
+    },
+    "p-copilot-in-word": {
+      "verdict": "ok",
+      "reason": "Summary matches the Microsoft Copilot application card and the Word training module; Basic and Premium line matches What is Microsoft Copilot?; usage report line matches the Copilot usage report page. No product page for Copilot in Word exists on Learn, so the training module is the closest page."
+    },
+    "p-ai-video-creation-in-clipchamp-copilot-and-video-recap": {
+      "verdict": "ok",
+      "reason": "Meeting Recaps page supports video recap, the Copilot license and the 30-day limit; the usage-based billing page lists Clipchamp Copilot video creation. The Clipchamp docs on Learn do not cover Copilot video creation, so low confidence is honest."
+    },
+    "p-azure-document-intelligence": {
+      "verdict": "ok",
+      "reason": "Overview page supports the summary, Read and Layout models, the prebuilt list and the v2.1 and v3.0 retirement dates; the Content Understanding comparison page supports the third highlight."
+    },
+    "p-data-zone-deployments-and-data-residency-for-foundry-models": {
+      "verdict": "fix",
+      "reason": "Summary and highlights are supported by the deployment types page, but that page covers Data Zone only as one part of all deployment types, so dedicated overstated the match. Set match to related with a short note and medium confidence.",
+      "fixes": {
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types",
+          "title": "Understanding deployment types in Microsoft Foundry Models - Microsoft Foundry",
+          "match": "related"
+        },
+        "note": "Covers Data Zone alongside global and geography-based deployment types, and data residency for all of them.",
+        "confidence": "medium"
+      }
+    },
+    "p-foundry-toolkit-for-vs-code": {
+      "verdict": "ok",
+      "reason": "Overview page matches the summary, all three highlights and the AI Toolkit rename note."
+    },
+    "f-cowork-code-autopilot-and-agentic-modes": {
+      "verdict": "fix",
+      "reason": "All claims are supported (Cowork, Code and Autopilot docs, Managed Runtime admin page, usage-based billing page). Only the maintainer flag changed, to record a status mismatch and a rename found on Learn.",
+      "fixes": {
+        "flag": "No page covers all six members together; the Copilot docs hub (Cowork, Code, Autopilot tiles) is the closest family-level page. Projects and Agent Mode are not on the hub. The hub labels Copilot Managed Runtime preview while the chart lists it as generally available. Learn release notes call Agent Mode in Excel 'Edit with Copilot in Excel (formerly Agent Mode)'; check the Agent Mode member item. Autopilot has its own docs set under /copilot/autopilot/."
+      }
+    },
+    "p-employee-self-service": {
+      "verdict": "fix",
+      "reason": "Summary and first two highlights match the declarative agent overview. The third highlight dropped the fair usage limits the page attaches to license-included usage, so it now includes them.",
+      "fixes": {
+        "highlights": [
+          "Starter templates cover HR, IT, and a Hub agent that unifies several agents in one experience.",
+          "Knowledge comes from SharePoint and ServiceNow; preconfigured scenarios cover Workday and ServiceNow HR and IT.",
+          "Usage is included with a Microsoft 365 Copilot license, within fair usage limits; otherwise Copilot Credits apply."
+        ]
+      }
+    },
+    "l5": {
+      "verdict": "ok",
+      "reason": "Microsoft IQ documentation is the hub for the layer (Work IQ, Fabric IQ, Foundry IQ, Web IQ); no better overview page exists."
+    },
+    "p-copilot-studio-maker-restrictions-and-zoned-governance": {
+      "verdict": "ok",
+      "reason": "Zoned governance page defines the three zones and lists the tenant and environment maker access controls exactly as summarized; also link covers authoring restrictions."
+    },
+    "p-finance-and-legal-plugins-and-skills": {
+      "verdict": "ok",
+      "reason": "Cowork plugin catalog describes Finance for Cowork and Legal for Cowork, the Plugins page install flow, Agents > Tools admin control and the ERP note; Manage Copilot for legal supports the Word policy point."
+    },
+    "p-copilot-in-dynamics-365-commerce": {
+      "verdict": "ok",
+      "reason": "Commerce section of the Dynamics 365 AI overview lists these Copilot features; the customer insights and site builder pages support the highlights and the Commerce headquarters enablement point."
+    },
+    "p-audit-for-copilot-and-agents": {
+      "verdict": "ok",
+      "reason": "Audit logs page supports automatic logging in Audit (Standard), AgentId examples, pay-as-you-go billing and 180-day retention for non-Microsoft AI apps."
+    },
+    "p-sensitivity-labels-and-information-protection-with-copilot": {
+      "verdict": "fix",
+      "reason": "All claims are supported, but the SharePoint and OneDrive enablement point appears only on the Purview Copilot management page, which was not linked. Swapped the generic Information Protection hub link (backs no highlight) for that page.",
+      "fixes": {
+        "also": [
+          {
+            "label": "Purview considerations for Microsoft 365 Copilot and Channel Agent",
+            "url": "https://learn.microsoft.com/en-us/purview/ai-m365-copilot-considerations"
+          },
+          {
+            "label": "Use Purview to manage data security and compliance for Copilot",
+            "url": "https://learn.microsoft.com/en-us/purview/ai-m365-copilot"
+          }
+        ]
+      }
+    },
+    "f-microsoft-fabric": {
+      "verdict": "ok",
+      "reason": "What is Microsoft Fabric? supports the SaaS description, workload list and shared OneLake point; Overview of Copilot in Fabric supports the administrator highlight. Docs hub is an acceptable family-level link."
+    },
+    "p-fabric-iq-connectors-for-chatgpt-and-claude": {
+      "verdict": "fix",
+      "reason": "First highlight relied on the Power BI MCP page, which covers different (Power BI) MCP servers; rewrote it to what the Fabric IQ MCP page says, made the note explain where ChatGPT and Claude are named, and flagged that Learn calls the Fabric IQ MCP server generally available.",
+      "fixes": {
+        "highlights": [
+          "Clients without a preregistered Microsoft Entra app need your own single-tenant app registration.",
+          "Sign-in uses delegated Item.Read.All and Item.Execute.All permissions from the Power BI Service API."
+        ],
+        "note": "Closest Learn page. It doesn't name ChatGPT or Claude; the linked Power BI MCP page covers registering them for Power BI MCP servers.",
+        "flag": "No Learn page names the Fabric IQ connectors for ChatGPT and Claude. Claude Desktop and ChatGPT appear only on the Power BI MCP registration page, which covers the hosted Power BI MCP servers (labeled preview). Learn labels the Fabric IQ MCP server generally available while the chart says Preview."
+      }
+    },
+    "p-site-lifecycle-management-content-management-assessment-and-microsoft-365-archive": {
+      "verdict": "ok",
+      "reason": "Get ready page covers all three tools and the archive highlight; site lifecycle page supports the no-delete point; Content Management Assessment page supports the report list; archive overview supports cost-effective storage."
+    },
+    "p-microsoft-foundry-on-aks": {
+      "verdict": "ok",
+      "reason": "Extra Learn, MCP and Azure updates searches found no Foundry on AKS page. The AKS quickstart and overview support every claim, and the note, flag and low confidence already say the mapping is a best guess."
+    },
+    "p-third-party-coding-agents-on-github-agent-hq": {
+      "verdict": "ok",
+      "reason": "GitHub Docs third-party agents page supports the summary and all highlights. Learn has no page on these agents, and the note and low confidence already say the Visual Studio article is only loosely related."
+    },
+    "p-model-choice-in-github-copilot": {
+      "verdict": "ok",
+      "reason": "GitHub Docs models overview supports the summary and the first two highlights; the Visual Studio page supports the model management and bring-your-own-key points; the note is honest about scope."
+    },
+    "p-windows-agentic-features": {
+      "verdict": "ok",
+      "reason": "MCP on Windows overview, Agent governance and Agent identity pages support every claim; no Learn page is titled Windows agentic features, and the note says so."
+    },
+    "p-agent-registry-and-agent-map": {
+      "verdict": "ok",
+      "reason": "Registry page supports the filters and ownerless agents; Agent Map page supports grouping by platform, the E7 license, roles and the assign-owner action; Agent 365 overview matches the summary wording."
+    },
+    "p-defender-for-cloud-apps-generative-ai-discovery-and-control": {
+      "verdict": "ok",
+      "reason": "Manage generative AI apps page has a Defender for Cloud Apps section that supports every claim; no more specific Defender page was found, and the note explains the broader page."
+    }
+  }
+}

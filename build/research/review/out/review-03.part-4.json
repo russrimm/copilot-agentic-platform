@@ -1,0 +1,44 @@
+{
+  "items": {
+    "p-sentinel-for-agentic-security": {
+      "verdict": "fix",
+      "reason": "Summary, note, link and the other highlights match the Sentinel overview and Sentinel MCP overview (related match is honest). First highlight was 18 words, over the 16-word guideline; shortened without changing the meaning.",
+      "fixes": {
+        "highlights": [
+          "Sentinel data lake supports Kusto, graph, Security Copilot agents and notebooks on one copy of data.",
+          "The Sentinel MCP server is hosted, uses Microsoft Entra for identity and needs no infrastructure deployment.",
+          "Partners can publish Sentinel connectors, notebook jobs and agents through the Security Store or Content Hub."
+        ]
+      }
+    },
+    "p-quality-evaluation-agent": {
+      "verdict": "fix",
+      "reason": "Summary, highlights and link match Manage quality evaluation and Overview of Quality Management. Learn's setup article calls the capability quality evaluation while the chart name is Quality Evaluation Agent, so the note now says so (naming rule); the employment-decision caution is kept.",
+      "fixes": {
+        "note": "Learn's setup article calls the capability quality evaluation. Evaluations aren't intended for decisions that affect employment, such as compensation, rewards or seniority."
+      }
+    },
+    "p-power-apps": {
+      "verdict": "fix",
+      "reason": "Summary, highlights and link match What is Power Apps? and Start building apps (Plans generates Dataverse tables, apps, Power Pages sites, flows and Copilot Studio agents). Shortened the Plans highlight from 17 to 16 words (guideline 5 to 16).",
+      "fixes": {
+        "highlights": [
+          "Build canvas apps or model-driven apps, or describe an app to Copilot in natural language.",
+          "Plans in Power Apps generates Dataverse tables, apps, flows, sites and agents from a business scenario.",
+          "Admins create and manage environments in the Power Platform admin center."
+        ]
+      }
+    },
+    "p-web-search-controls-for-copilot": {
+      "verdict": "fix",
+      "reason": "Summary, highlights and dedicated link match the web search data, privacy and security page. Shortened the third highlight from 17 to 16 words (guideline 5 to 16) without changing the meaning.",
+      "fixes": {
+        "highlights": [
+          "The Allow web search in Copilot policy in Cloud Policy service can target users or groups.",
+          "Generated queries are a few words long and exclude entire files and Microsoft Entra identifying details.",
+          "Users can turn off the Web content toggle; admins who disable web search lock it off."
+        ]
+      }
+    }
+  }
+}

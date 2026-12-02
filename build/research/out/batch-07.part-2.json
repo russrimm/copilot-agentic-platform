@@ -1,0 +1,215 @@
+{
+  "items": {
+    "p-compliance-manager-ai-regulation-assessments": {
+      "summary": "Compliance Manager offers premium regulatory templates for AI regulations, including the EU Artificial Intelligence Act, ISO/IEC 23894, ISO/IEC 42001 and the NIST AI Risk Management Framework. They help assess, implement and strengthen compliance across the generative AI apps that Purview supports.",
+      "highlights": [
+        "AI regulation templates sit under Premium AI templates and count toward purchased premium licenses.",
+        "Automatic assessments sync Foundry evaluation results into Compliance Manager for AI models and agents.",
+        "A baseline assessment for Microsoft 365 Copilot and Copilot Chat is provisioned automatically."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/purview/compliance-manager-assessments",
+        "title": "Build and manage assessments in Microsoft Purview Compliance Manager",
+        "match": "related"
+      },
+      "also": [
+        {
+          "label": "Compliance Manager regulations list",
+          "url": "https://learn.microsoft.com/en-us/purview/compliance-manager-regulations-list"
+        },
+        {
+          "label": "Microsoft Purview Compliance Manager",
+          "url": "https://learn.microsoft.com/en-us/purview/compliance-manager"
+        }
+      ],
+      "note": "AI regulation templates are covered in the Assessments for AI regulations section of this page.",
+      "flag": "No dedicated AI regulation page exists; the Assessments for AI regulations section sits on the general assessments page. Learn calls the Foundry product Azure AI Foundry there.",
+      "confidence": "medium"
+    },
+    "p-customer-key-and-double-key-encryption-dke-with-copilot": {
+      "summary": "Customer Key and Double Key Encryption let organizations control the keys that protect their data. Copilot can return content encrypted with Customer Key, but it can't access content protected by Double Key Encryption.",
+      "highlights": [
+        "Copilot and agents can't access content protected by Double Key Encryption.",
+        "Content encrypted with Customer Key or your own root key (BYOK) can be returned by Copilot.",
+        "A data encryption policy for multiple Microsoft 365 workloads can cover Microsoft 365 Copilot interactions."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/purview/ai-m365-copilot-considerations",
+        "title": "Considerations for Microsoft Purview to manage Microsoft 365 Copilot and Channel Agent in Teams for security and compliance",
+        "match": "related"
+      },
+      "also": [
+        {
+          "label": "Overview of Customer Key",
+          "url": "https://learn.microsoft.com/en-us/purview/customer-key-overview"
+        },
+        {
+          "label": "Double Key Encryption (DKE)",
+          "url": "https://learn.microsoft.com/en-us/purview/double-key-encryption"
+        }
+      ],
+      "note": "The considerations article covers DKE behavior with Copilot; key setup is in the Customer Key and DKE articles.",
+      "flag": "No single Learn page covers both topics with Copilot. DKE facts come from the considerations article; Customer Key facts come from the Customer Key overview and the Purview AI protections overview.",
+      "confidence": "medium"
+    },
+    "p-data-loss-prevention-for-microsoft-365-copilot-copilot-chat-and-cowork": {
+      "summary": "Purview Data Loss Prevention policies can restrict how Microsoft 365 Copilot, Copilot Chat and Cowork handle sensitive content. Policies block sensitive prompts, stop sensitive data from reaching web search, and keep labeled files and emails from being processed.",
+      "highlights": [
+        "Create policies in the Purview portal using the Microsoft Copilot, Copilot Chat, and Copilot Cowork location.",
+        "One rule can't combine sensitive info type and sensitivity label conditions; use separate rules.",
+        "Roles such as Purview Data Security AI Admin can create or edit these policies."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/purview/dlp-microsoft365-copilot-location-learn-about",
+        "title": "Microsoft Purview DLP for Microsoft 365 Copilot and Cowork",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Learn about data loss prevention",
+          "url": "https://learn.microsoft.com/en-us/purview/dlp-learn-about-dlp"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-data-security-for-local-ai-agents-on-windows": {
+      "summary": "Local AI agents run on a device with user-level permissions and can access files, tools and services there. Microsoft Purview data security for local agents on Windows focuses on the sensitive data those agents can reach on the endpoint.",
+      "highlights": [
+        "Endpoint DLP monitors and protects sensitive items on onboarded Windows devices.",
+        "Defender for Endpoint can discover local AI agents and their configured MCP servers on onboarded devices."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/defender-endpoint/local-agent-discovery-overview",
+        "title": "Local AI agent discovery with Microsoft Defender for Endpoint - Microsoft Defender for Endpoint",
+        "match": "related"
+      },
+      "also": [
+        {
+          "label": "Learn about Endpoint data loss prevention",
+          "url": "https://learn.microsoft.com/en-us/purview/endpoint-dlp-learn-about"
+        },
+        {
+          "label": "Purview data security and compliance for AI agents",
+          "url": "https://learn.microsoft.com/en-us/purview/ai-agents"
+        }
+      ],
+      "note": "Closest Learn page on local AI agents is from Defender for Endpoint; Purview endpoint protection is in the Endpoint DLP article.",
+      "flag": "No Learn page found for Purview data security of local AI agents on Windows after several searches (Purview, Defender, Windows 365 for Agents, What's new). Summary uses the Defender local agent page, the Endpoint DLP article and the item name.",
+      "confidence": "low"
+    },
+    "p-data-security-investigations": {
+      "summary": "Data Security Investigations helps cybersecurity teams use generative AI to analyze and respond to data security incidents, risky insiders and data breaches. Analysts search for impacted data, examine it for risks such as compromised credentials, and collaborate with stakeholders on remediation.",
+      "highlights": [
+        "AI capabilities include vector search, categorization and examination of impacted data.",
+        "Investigations can start from Defender XDR incidents and Insider Risk Management cases.",
+        "Analysts can also proactively assess high-value data sources for risk."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/purview/data-security-investigations",
+        "title": "Learn about Data Security Investigations",
+        "match": "dedicated"
+      },
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-data-security-posture-management-dspm": {
+      "summary": "Data Security Posture Management helps organizations discover, protect and investigate sensitive data risks across their digital estate, for both traditional apps and AI apps and agents. It consolidates insights from DLP, Insider Risk Management, information protection and Data Security Investigations.",
+      "highlights": [
+        "Security objective cards, such as preventing data exposure in Copilot interactions, guide end-to-end workflows.",
+        "Coverage extends to third-party platforms such as Google Cloud Platform, Snowflake and Databricks.",
+        "AI observability tracks agent activity such as oversharing, exfiltration and unusual access patterns."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/purview/data-security-posture-management-learn-about",
+        "title": "Learn about Microsoft Purview Data Security Posture Management (DSPM)",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Data Security Posture Management for AI (classic)",
+          "url": "https://learn.microsoft.com/en-us/purview/dspm-for-ai"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-ediscovery-and-data-lifecycle-management-for-ai": {
+      "summary": "Retention policies in Data Lifecycle Management can retain or delete prompts and responses from Microsoft 365 Copilot, Copilot Studio and other AI apps, and eDiscovery can search and, when needed, delete that AI activity data.",
+      "highlights": [
+        "Retention locations include Microsoft Copilot experiences, enterprise AI apps and other AI apps.",
+        "A Litigation Hold, another retention policy or an eDiscovery hold suspends permanent deletion of AI messages.",
+        "Search-and-delete needs the Search And Purge role and removes at most 10 items per mailbox at once."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/purview/retention-policies-copilot",
+        "title": "Learn about retention for Copilot and AI apps",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Search for and delete AI application data in eDiscovery",
+          "url": "https://learn.microsoft.com/en-us/purview/edisc-search-copilot-data"
+        }
+      ],
+      "note": "Retention is covered on the main page; eDiscovery search and deletion is in the linked article.",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-endpoint-and-network-dlp-for-third-party-ai": {
+      "summary": "Purview Data Loss Prevention can warn or block users from sharing sensitive information with third-party generative AI sites such as ChatGPT, Google Gemini and DeepSeek. Endpoint DLP applies on onboarded Windows devices, while network data security detects sensitive data at the network layer.",
+      "highlights": [
+        "Most capabilities need the Purview browser extension and devices onboarded to Microsoft Purview.",
+        "Network data security integrates with Microsoft Entra Global Secure Access and non-Microsoft SASE or secure browser solutions.",
+        "Managing these AI interactions with Purview requires pay-as-you-go billing."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/purview/ai-other-apps",
+        "title": "Use Microsoft Purview to manage data security & compliance for other AI apps",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Learn about Microsoft Purview Network Data Security",
+          "url": "https://learn.microsoft.com/en-us/purview/dlp-network-data-security-learn"
+        },
+        {
+          "label": "Learn about Endpoint data loss prevention",
+          "url": "https://learn.microsoft.com/en-us/purview/endpoint-dlp-learn-about"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-information-barriers-with-copilot-and-agents": {
+      "summary": "Information Barriers policies restrict two-way communication and collaboration between groups of users in Teams, SharePoint and OneDrive to avoid conflicts of interest. SharePoint guidance describes how tenant-wide search and Copilot results behave under site segments and Information Barriers modes.",
+      "highlights": [
+        "Only two-way restrictions are supported; one-way scenarios aren't.",
+        "Content users could already access can still appear in Copilot results, but opening it can be denied.",
+        "Information Barriers aren't supported for Channel Agent in Teams, which can return content that crosses barriers."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/purview/information-barriers",
+        "title": "Learn about Information Barriers",
+        "match": "related"
+      },
+      "also": [
+        {
+          "label": "Use Information Barriers with SharePoint",
+          "url": "https://learn.microsoft.com/en-us/purview/information-barriers-sharepoint"
+        },
+        {
+          "label": "Purview considerations for Microsoft 365 Copilot and Channel Agent",
+          "url": "https://learn.microsoft.com/en-us/purview/ai-m365-copilot-considerations"
+        }
+      ],
+      "note": "Copilot behavior is described in Use Information Barriers with SharePoint; Channel Agent limits are in the Copilot considerations article.",
+      "flag": "No Learn page covers Information Barriers with Copilot and agents as a topic; assembled from the IB overview, the SharePoint IB page (Copilot experience section) and the Copilot considerations article.",
+      "confidence": "medium"
+    }
+  }
+}

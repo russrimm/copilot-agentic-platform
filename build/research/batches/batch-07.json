@@ -1,0 +1,266 @@
+{
+  "batch": "batch-07",
+  "items": [
+    {
+      "id": "l4",
+      "kind": "layer",
+      "name": "Build – every maker",
+      "kicker": "Layer 4",
+      "description": "The tools makers and developers use to build agents, apps and automations, and to extend Microsoft 365 Copilot.",
+      "families": [
+        "No-code agent builders",
+        "Microsoft Copilot Studio",
+        "Power Platform",
+        "Extend Microsoft 365 Copilot",
+        "Pro-code SDKs and frameworks",
+        "GitHub Copilot"
+      ]
+    },
+    {
+      "id": "f-no-code-agent-builders",
+      "kind": "family",
+      "name": "No-code agent builders",
+      "layer": "Build – every maker",
+      "members": [
+        "Agent Builder",
+        "SharePoint agents move to Agent Builder",
+        "Microsoft Copilot Tuning and Frontier Tuning"
+      ]
+    },
+    {
+      "id": "p-agent-builder",
+      "kind": "product",
+      "name": "Agent Builder",
+      "status": "Generally available",
+      "layer": "Build – every maker",
+      "family": "No-code agent builders"
+    },
+    {
+      "id": "p-sharepoint-agents-move-to-agent-builder",
+      "kind": "product",
+      "name": "SharePoint agents move to Agent Builder",
+      "status": "Retiring",
+      "layer": "Build – every maker",
+      "family": "No-code agent builders"
+    },
+    {
+      "id": "p-microsoft-copilot-tuning-and-frontier-tuning",
+      "kind": "product",
+      "name": "Microsoft Copilot Tuning and Frontier Tuning",
+      "status": "Preview",
+      "layer": "Build – every maker",
+      "family": "No-code agent builders"
+    },
+    {
+      "id": "t2",
+      "kind": "layer",
+      "name": "Protect data",
+      "kicker": "Trust rail",
+      "description": "How Microsoft Purview, Microsoft 365 Copilot's own controls, SharePoint Advanced Management, Fabric and Power Platform keep sensitive information protected and visible as it flows through Copilot and agents.",
+      "families": [
+        "Microsoft Purview",
+        "Microsoft 365 Copilot data controls",
+        "SharePoint Advanced Management",
+        "Microsoft Fabric and OneLake governance",
+        "Power Platform and Copilot Studio data controls"
+      ]
+    },
+    {
+      "id": "f-microsoft-purview",
+      "kind": "family",
+      "name": "Microsoft Purview",
+      "layer": "Protect data",
+      "members": [
+        "Audit for Copilot and agents",
+        "Communication Compliance for AI interactions",
+        "Compliance Manager AI regulation assessments",
+        "Customer Key and Double Key Encryption (DKE) with Copilot",
+        "Data Loss Prevention for Microsoft 365 Copilot, Copilot Chat and Cowork",
+        "Data security for local AI agents on Windows",
+        "Data Security Investigations",
+        "Data Security Posture Management (DSPM)",
+        "eDiscovery and Data Lifecycle Management for AI",
+        "Endpoint and network DLP for third-party AI",
+        "Information Barriers with Copilot and agents",
+        "Insider Risk Management for AI and agents",
+        "Microsoft Purview Data Map",
+        "Microsoft Purview DLP policies for Fabric and Power BI",
+        "Microsoft Purview for Copilot Studio agents",
+        "Microsoft Purview for Microsoft Agent 365",
+        "Microsoft Purview for Microsoft Foundry",
+        "Microsoft Purview Unified Catalog",
+        "Purview APIs and SDK for custom agents",
+        "Security Copilot agents in Purview",
+        "Sensitivity labels and Information Protection with Copilot"
+      ]
+    },
+    {
+      "id": "p-audit-for-copilot-and-agents",
+      "kind": "product",
+      "name": "Audit for Copilot and agents",
+      "status": "Generally available",
+      "layer": "Protect data",
+      "family": "Microsoft Purview"
+    },
+    {
+      "id": "p-communication-compliance-for-ai-interactions",
+      "kind": "product",
+      "name": "Communication Compliance for AI interactions",
+      "status": "Available",
+      "layer": "Protect data",
+      "family": "Microsoft Purview"
+    },
+    {
+      "id": "p-compliance-manager-ai-regulation-assessments",
+      "kind": "product",
+      "name": "Compliance Manager AI regulation assessments",
+      "status": "Generally available",
+      "layer": "Protect data",
+      "family": "Microsoft Purview"
+    },
+    {
+      "id": "p-customer-key-and-double-key-encryption-dke-with-copilot",
+      "kind": "product",
+      "name": "Customer Key and Double Key Encryption (DKE) with Copilot",
+      "status": "Generally available",
+      "layer": "Protect data",
+      "family": "Microsoft Purview"
+    },
+    {
+      "id": "p-data-loss-prevention-for-microsoft-365-copilot-copilot-chat-and-cowork",
+      "kind": "product",
+      "name": "Data Loss Prevention for Microsoft 365 Copilot, Copilot Chat and Cowork",
+      "status": "Generally available",
+      "layer": "Protect data",
+      "family": "Microsoft Purview"
+    },
+    {
+      "id": "p-data-security-for-local-ai-agents-on-windows",
+      "kind": "product",
+      "name": "Data security for local AI agents on Windows",
+      "status": "Preview",
+      "layer": "Protect data",
+      "family": "Microsoft Purview"
+    },
+    {
+      "id": "p-data-security-investigations",
+      "kind": "product",
+      "name": "Data Security Investigations",
+      "status": "Preview",
+      "layer": "Protect data",
+      "family": "Microsoft Purview"
+    },
+    {
+      "id": "p-data-security-posture-management-dspm",
+      "kind": "product",
+      "name": "Data Security Posture Management (DSPM)",
+      "status": "Preview",
+      "layer": "Protect data",
+      "family": "Microsoft Purview"
+    },
+    {
+      "id": "p-ediscovery-and-data-lifecycle-management-for-ai",
+      "kind": "product",
+      "name": "eDiscovery and Data Lifecycle Management for AI",
+      "status": "Generally available",
+      "layer": "Protect data",
+      "family": "Microsoft Purview"
+    },
+    {
+      "id": "p-endpoint-and-network-dlp-for-third-party-ai",
+      "kind": "product",
+      "name": "Endpoint and network DLP for third-party AI",
+      "status": "Generally available",
+      "layer": "Protect data",
+      "family": "Microsoft Purview"
+    },
+    {
+      "id": "p-information-barriers-with-copilot-and-agents",
+      "kind": "product",
+      "name": "Information Barriers with Copilot and agents",
+      "status": "Generally available",
+      "layer": "Protect data",
+      "family": "Microsoft Purview"
+    },
+    {
+      "id": "p-insider-risk-management-for-ai-and-agents",
+      "kind": "product",
+      "name": "Insider Risk Management for AI and agents",
+      "status": "Preview",
+      "layer": "Protect data",
+      "family": "Microsoft Purview"
+    },
+    {
+      "id": "p-microsoft-purview-data-map",
+      "kind": "product",
+      "name": "Microsoft Purview Data Map",
+      "status": "Retiring",
+      "layer": "Protect data",
+      "family": "Microsoft Purview"
+    },
+    {
+      "id": "p-microsoft-purview-dlp-policies-for-fabric-and-power-bi",
+      "kind": "product",
+      "name": "Microsoft Purview DLP policies for Fabric and Power BI",
+      "status": "Generally available",
+      "layer": "Protect data",
+      "family": "Microsoft Purview"
+    },
+    {
+      "id": "p-microsoft-purview-for-copilot-studio-agents",
+      "kind": "product",
+      "name": "Microsoft Purview for Copilot Studio agents",
+      "status": "Generally available",
+      "layer": "Protect data",
+      "family": "Microsoft Purview"
+    },
+    {
+      "id": "p-microsoft-purview-for-microsoft-agent-365",
+      "kind": "product",
+      "name": "Microsoft Purview for Microsoft Agent 365",
+      "status": "Generally available",
+      "layer": "Protect data",
+      "family": "Microsoft Purview"
+    },
+    {
+      "id": "p-microsoft-purview-for-microsoft-foundry",
+      "kind": "product",
+      "name": "Microsoft Purview for Microsoft Foundry",
+      "status": "Generally available",
+      "layer": "Protect data",
+      "family": "Microsoft Purview"
+    },
+    {
+      "id": "p-microsoft-purview-unified-catalog",
+      "kind": "product",
+      "name": "Microsoft Purview Unified Catalog",
+      "status": "Retiring",
+      "layer": "Protect data",
+      "family": "Microsoft Purview"
+    },
+    {
+      "id": "p-purview-apis-and-sdk-for-custom-agents",
+      "kind": "product",
+      "name": "Purview APIs and SDK for custom agents",
+      "status": "Available",
+      "layer": "Protect data",
+      "family": "Microsoft Purview"
+    },
+    {
+      "id": "p-security-copilot-agents-in-purview",
+      "kind": "product",
+      "name": "Security Copilot agents in Purview",
+      "status": "Preview",
+      "layer": "Protect data",
+      "family": "Microsoft Purview"
+    },
+    {
+      "id": "p-sensitivity-labels-and-information-protection-with-copilot",
+      "kind": "product",
+      "name": "Sensitivity labels and Information Protection with Copilot",
+      "status": "Generally available",
+      "layer": "Protect data",
+      "family": "Microsoft Purview"
+    }
+  ]
+}

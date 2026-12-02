@@ -1,0 +1,625 @@
+{
+  "batch": "batch-05",
+  "items": {
+    "f-plugins-connectors-and-the-agent-store": {
+      "summary": "Packaged ways to extend Microsoft Copilot and the places people find them. Plugins bundle agents, skills, MCP servers and connectors, while the catalog, registry and Agent Store handle discovery, availability and admin approval.",
+      "highlights": [
+        "Admins control plugin and agent availability from the Agents area of the Microsoft 365 admin center.",
+        "Microsoft Copilot lists agents alongside skills and connectors on its Plugins page."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/plugins/",
+        "title": "Plugins hub - Build and manage Microsoft Copilot plugins",
+        "match": "hub"
+      },
+      "also": [
+        {
+          "label": "What Is a Microsoft 365 Copilot Plugin?",
+          "url": "https://learn.microsoft.com/en-us/plugins/overview"
+        },
+        {
+          "label": "Understand Agents in Microsoft Copilot",
+          "url": "https://learn.microsoft.com/en-us/copilot/manage/copilot-agent-store"
+        }
+      ],
+      "note": "The Agent Store in Microsoft Copilot now appears as the Plugins page.",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-workforce-intelligence-and-hr-documents-and-policies-plugins": {
+      "summary": "Plugins that add people-focused skills to Copilot Cowork. Workforce Intelligence lets leaders and managers ask everyday-language questions about structure, headcount and recorded skills; HR Documents & Policies helps understand, draft and check HR documents and find policy conflicts.",
+      "highlights": [
+        "Workforce Intelligence needs a Copilot license, Cowork access and Workforce Insights set up by an AI administrator.",
+        "Installing the plugin grants no extra workforce data access; results follow existing permissions and labels.",
+        "Workforce Intelligence isn't designed for monitoring behavior, managing performance, ranking employees or making employment decisions."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/copilot/cowork/workforce-intelligence-plugin",
+        "title": "Use the Workforce Intelligence plugin in Cowork",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Available plugins for Cowork (HR Documents & Policies)",
+          "url": "https://learn.microsoft.com/en-us/copilot/cowork/cowork-available-plugins"
+        }
+      ],
+      "note": "",
+      "flag": "Learn pages for both plugins do not mention Frontier; chart status is Frontier program. Only Workforce Intelligence has its own Learn page; HR Documents & Policies is described on the Available plugins for Cowork page.",
+      "confidence": "high"
+    },
+    "p-plugin-catalog-and-unified-plugin-registry": {
+      "summary": "Public catalog for discovering Copilot plugins, alongside a shared registry that lets a plugin be published once, made available to supported Copilot experiences and centrally governed by admins.",
+      "highlights": [
+        "A plugin can bundle skills, MCP servers, connectors and optional agents in one installable package.",
+        "Admins view plugins, skills, MCP servers and connectors on the Tools page of the Microsoft 365 admin center.",
+        "Admins set plugin availability by publisher category and for specific users or groups."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/plugins/overview",
+        "title": "What Is a Microsoft 365 Copilot Plugin?",
+        "match": "related"
+      },
+      "also": [
+        {
+          "label": "Use plugins with Copilot Cowork",
+          "url": "https://learn.microsoft.com/en-us/copilot/cowork/cowork-plugins"
+        },
+        {
+          "label": "Manage plugins, skills, and MCP servers",
+          "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/manage-plugins-skills-mcp-servers"
+        }
+      ],
+      "note": "Defined in the plugin overview's Key terms. A Plugin Catalog listing doesn't mean your organization approved the plugin; admins control availability.",
+      "flag": "No Learn page is solely about the Plugin Catalog or unified registry. Terms come from the plugin overview Key terms and the Use plugins with Copilot Cowork page (shared plugin registry). The public catalog itself lives at aka.ms/CopilotPluginCatalog.",
+      "confidence": "medium"
+    },
+    "p-agent-store-in-microsoft-copilot": {
+      "summary": "Place in Microsoft Copilot where people find and add agents from Microsoft, trusted partners and their own organization. Admins review submitted agents and control which ones become available.",
+      "highlights": [
+        "Categories include Built by Microsoft, Built by your org, Agents for your team and Featured.",
+        "Agents built with Agent Builder or Copilot Studio need admin approval before users see them.",
+        "Two tabs: Chat for Copilot Chat agents and plugins, Cowork for Copilot Cowork plugins."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/copilot/manage/copilot-agent-store",
+        "title": "Understand Agents in Microsoft Copilot",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Manage agents in the Microsoft 365 admin center",
+          "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/manage-copilot-agents-integrated-apps"
+        }
+      ],
+      "note": "Formerly shown as Agent Store or Agents & Skills, it now appears as the Plugins page, with agents listed alongside skills and connectors.",
+      "flag": "Learn now describes the Agent Store as the Plugins page in Microsoft Copilot; the chart still uses the Agent Store name. The page was previously titled Set up Agent Store in Microsoft Copilot.",
+      "confidence": "high"
+    },
+    "l5": {
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-iq/",
+        "title": "Microsoft IQ documentation",
+        "match": "hub"
+      },
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "f-microsoft-iq": {
+      "summary": "Microsoft IQ is the enterprise intelligence layer of the Microsoft stack. It connects how people work, how the business operates and how agents unlock knowledge, so agents and Microsoft 365 Copilot share one continuously updated understanding of the organization.",
+      "highlights": [
+        "Work IQ covers how employees work; Fabric IQ covers the live state of the business.",
+        "Foundry IQ covers curated institutional knowledge; Web IQ covers fresh intelligence from the web."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-iq/",
+        "title": "Microsoft IQ documentation",
+        "match": "hub"
+      },
+      "note": "",
+      "flag": "No standalone What is Microsoft IQ article found; the Microsoft IQ documentation home is the best Learn page.",
+      "confidence": "high"
+    },
+    "p-microsoft-iq": {
+      "summary": "Unified intelligence layer in which every agent and Copilot interaction is grounded in a shared, evolving understanding of the organization. Four capabilities supply that context: Work IQ, Fabric IQ, Foundry IQ and Web IQ.",
+      "highlights": [
+        "Related links are grouped by capability, including quickstarts, MCP servers, sample code and learning paths.",
+        "Training, community and skilling resources include the Microsoft IQ Series and an agent league."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-iq/",
+        "title": "Microsoft IQ documentation",
+        "match": "hub"
+      },
+      "note": "",
+      "flag": "No standalone What is Microsoft IQ article found; the Microsoft IQ documentation home is the best Learn page.",
+      "confidence": "high"
+    },
+    "f-measurement-and-adoption-programs": {
+      "summary": "Tools and programs for measuring how Copilot and agents are used and for trying new capabilities. Copilot Analytics reports on usage and impact, the Frontier program lets admins opt users into early features, and Microsoft Agent Factory is listed among Microsoft IQ resources.",
+      "highlights": [
+        "Copilot Analytics reporting spans the Microsoft 365 admin center and Viva Insights.",
+        "Frontier access is managed by IT admins at the tenant level."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/copilot/",
+        "title": "Microsoft Copilot hub",
+        "match": "hub"
+      },
+      "also": [
+        {
+          "label": "Copilot Analytics introduction",
+          "url": "https://learn.microsoft.com/en-us/viva/insights/copilot-analytics-introduction"
+        },
+        {
+          "label": "Get started with the Microsoft Frontier Program",
+          "url": "https://learn.microsoft.com/en-us/microsoft-365/admin/manage/get-started-frontier?view=o365-worldwide"
+        },
+        {
+          "label": "Microsoft IQ documentation (lists Microsoft Agent Factory)",
+          "url": "https://learn.microsoft.com/en-us/microsoft-iq/"
+        }
+      ],
+      "note": "",
+      "flag": "No single Learn page covers all three programs, so the Microsoft Copilot hub is used. Microsoft Agent Factory has no Learn article; it is only listed under Resources on the Microsoft IQ docs home, linking to microsoft.com.",
+      "confidence": "medium"
+    },
+    "p-copilot-analytics": {
+      "summary": "Insights into how employees use Copilot and agents, so leaders can decide how to deploy Copilot and measure adoption and business impact. It spans dashboards, out-of-the-box reports and Advanced Reporting with Power BI templates.",
+      "highlights": [
+        "The readiness and adoption report in the Microsoft 365 admin center helps plan license rollout.",
+        "Copilot Dashboard and Agent Dashboard in Viva Insights serve leaders, managers and analysts.",
+        "Users with Copilot licenses automatically join the measured population through a Viva Insights service plan."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/viva/insights/copilot-analytics-introduction",
+        "title": "Copilot Analytics introduction",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Ready-to-use Copilot Analytics reports",
+          "url": "https://learn.microsoft.com/en-us/viva/insights/org-team-insights/copilot-analytics-reports"
+        },
+        {
+          "label": "Microsoft Copilot reports for IT admins",
+          "url": "https://learn.microsoft.com/en-us/copilot/manage/copilot-admin-reports"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-frontier-program": {
+      "summary": "Opt-in program through which IT admins give selected users early access to innovative and emerging Microsoft 365 capabilities and Copilot agents, evaluate readiness for broader rollout and provide feedback to Microsoft.",
+      "highlights": [
+        "Admins turn Frontier on for all users or for specific users and groups.",
+        "Enrolling users needs an AI, Security or Office Apps Administrator role; Copilot features need a Copilot license.",
+        "Frontier agents appear in the Agent Store for enrolled users, subject to the admin center's agent settings."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-365/admin/manage/get-started-frontier?view=o365-worldwide",
+        "title": "Get started with the Microsoft Frontier Program - Microsoft 365 admin",
+        "match": "dedicated"
+      },
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-microsoft-agent-factory": {
+      "summary": "A Microsoft resource related to Microsoft IQ, the enterprise intelligence layer that gives agents and Microsoft 365 Copilot a shared understanding of an organization. Microsoft Learn lists it under Resources on the Microsoft IQ documentation home.",
+      "highlights": [
+        "Resources next to it include the Microsoft IQ Series training and Microsoft IQ on Discord.",
+        "Skilling options listed alongside it include an agent league for Microsoft IQ."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-iq/",
+        "title": "Microsoft IQ documentation",
+        "match": "hub"
+      },
+      "note": "No dedicated Learn article found. The Microsoft IQ documentation lists Microsoft Agent Factory under Resources and links to a Microsoft website.",
+      "flag": "Low confidence. Microsoft Agent Factory appears on Learn only as a link in the Resources card of the Microsoft IQ docs home (it points to microsoft.com/ai/agent-factory, outside the allowed hosts). Summary kept to what that page supports. Do not confuse with the agent factory articles in the Teams developer docs, which are a different concept. Please verify what the program is.",
+      "confidence": "low"
+    },
+    "f-microsoft-fabric-and-onelake-governance": {
+      "summary": "Controls for protecting and governing data in Fabric and OneLake. Sensitivity labels and protection policies from Microsoft Purview classify data and restrict access, the OneLake catalog centralizes governance, and OneLake security sets role-based access to the data itself.",
+      "highlights": [
+        "Governance starts in the OneLake catalog, where insights, recommended actions and admin controls come together.",
+        "Sensitivity labels, protection policies and DLP need extra Microsoft Purview licensing; other capabilities use the Fabric license."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/fabric/governance/governance-compliance-overview",
+        "title": "Governance and compliance in Microsoft Fabric - Microsoft Fabric",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Use Microsoft Purview with Microsoft Fabric",
+          "url": "https://learn.microsoft.com/en-us/fabric/governance/microsoft-purview-fabric"
+        },
+        {
+          "label": "Get started with data governance in Fabric",
+          "url": "https://learn.microsoft.com/en-us/fabric/governance/get-started-with-fabric-governance"
+        },
+        {
+          "label": "Data security overview (OneLake security)",
+          "url": "https://learn.microsoft.com/en-us/fabric/onelake/security/get-started-security"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-information-protection-in-fabric-sensitivity-label-inheritance": {
+      "summary": "Sensitivity labels from Microsoft Purview Information Protection travel with data in Fabric. Labels can propagate to dependent items, pass to new items created from a labeled one, come from labeled data sources and update when item relationships change.",
+      "highlights": [
+        "Downstream inheritance is on by default and never overwrites a manually applied label.",
+        "Inheritance from data sources currently covers Power BI semantic models only.",
+        "Requires Microsoft Purview Information Protection licensing and published sensitivity labels."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/fabric/governance/information-protection",
+        "title": "Information protection in Fabric - Microsoft Fabric",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Sensitivity label downstream inheritance in Power BI",
+          "url": "https://learn.microsoft.com/en-us/fabric/governance/service-security-sensitivity-label-downstream-inheritance"
+        },
+        {
+          "label": "Sensitivity label inheritance from data sources",
+          "url": "https://learn.microsoft.com/en-us/fabric/governance/service-security-sensitivity-label-inheritance-from-data-sources"
+        }
+      ],
+      "note": "",
+      "flag": "Inheritance is described within the Information protection in Fabric page and in separate Power BI inheritance articles; no single page is titled sensitivity label inheritance for Fabric.",
+      "confidence": "high"
+    },
+    "p-microsoft-purview-protection-policies-for-fabric": {
+      "summary": "Access control for labeled Fabric items. Each Microsoft Purview protection policy is tied to a sensitivity label, lets specified users and groups keep their permissions and blocks everyone else.",
+      "highlights": [
+        "Supported for native Fabric items and Power BI semantic models; reports and dashboards aren't supported.",
+        "Requires a sensitivity label scoped to Files & other data assets with Control access protection.",
+        "Created by Purview security and compliance teams with the Information Protection Admin role or higher."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/fabric/governance/protection-policies-overview",
+        "title": "Protection policies in Microsoft Fabric - Microsoft Fabric",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Create and manage protection policies for Fabric",
+          "url": "https://learn.microsoft.com/en-us/fabric/governance/protection-policies-create"
+        }
+      ],
+      "note": "",
+      "flag": "The Fabric protection policies pages do not label the feature preview while the chart says Preview. Purview Data Map protection policy pages marked preview describe a different feature.",
+      "confidence": "high"
+    },
+    "p-onelake-catalog-governance-with-microsoft-purview-integration": {
+      "summary": "The OneLake catalog is the primary place to discover and govern Fabric data, with insights, recommended actions and admin controls in its Govern section. Microsoft Purview works alongside it to protect sensitive data and support audit and compliance.",
+      "highlights": [
+        "Govern has an All data estate view for admins and a My items view for data owners.",
+        "Domains, tags, endorsement, metadata scanning and policies are reached from the Govern section.",
+        "Purview integrations cover information protection, DLP, audit, insider risk and governance for Fabric Copilots and agents."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/fabric/governance/onelake-catalog-govern",
+        "title": "Govern and manage your Fabric data with the OneLake catalog - Microsoft Fabric",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Use Microsoft Purview with Microsoft Fabric",
+          "url": "https://learn.microsoft.com/en-us/fabric/governance/microsoft-purview-fabric"
+        }
+      ],
+      "note": "OneLake catalog and Govern roll out by region; where unavailable, use the Admin portal for existing admin capabilities.",
+      "flag": "No single Learn page is titled OneLake catalog governance with Purview integration. The Govern page covers the catalog side and Use Microsoft Purview with Microsoft Fabric covers the Purview side.",
+      "confidence": "medium"
+    },
+    "p-onelake-security": {
+      "summary": "Role-based, data-plane security for data stored in OneLake. Roles defined on an item can be scoped to folders, tables, schemas, rows and columns, and the access rules are enforced consistently across all compute engines in Fabric.",
+      "highlights": [
+        "Uses a deny-by-default model; roles only grant access and Deny roles aren't supported.",
+        "Roles hold Microsoft Entra users, groups or nonuser identities with Read or ReadWrite permissions.",
+        "Complements workspace roles: the control plane governs item actions, OneLake security governs data access."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/fabric/onelake/security/get-started-security",
+        "title": "Data security overview - Microsoft Fabric",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "OneLake security roles, permissions, and scopes",
+          "url": "https://learn.microsoft.com/en-us/fabric/onelake/security/data-access-control-model"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "f-power-platform-and-copilot-studio-data-controls": {
+      "summary": "Admin and maker controls that protect data in Copilot Studio agents: Power Platform data policies limit connectors and capabilities, customer-managed keys encrypt data at rest, zoned governance and maker restrictions shape who builds, and memory controls manage what agents remember.",
+      "highlights": [
+        "Admins configure data policies in the Power Platform admin center for the environments in scope.",
+        "Agents are always created and managed inside Power Platform environments, which define data boundaries and roles.",
+        "Microsoft Agent 365 adds central observability and policy enforcement alongside Power Platform governance."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/security-and-governance",
+        "title": "Security and governance - Microsoft Copilot Studio",
+        "match": "dedicated"
+      },
+      "note": "",
+      "flag": "The Security and governance page covers data policies and customer-managed keys directly; memory controls and zoned governance are documented on separate Copilot Studio pages.",
+      "confidence": "high",
+      "also": [
+        {
+          "label": "Implement a zoned governance strategy",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/sec-gov-phase2"
+        },
+        {
+          "label": "Memory management and privacy (Microsoft Copilot)",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/memory-manage-privacy"
+        }
+      ]
+    },
+    "p-copilot-studio-agent-memory-controls": {
+      "summary": "Controls over what a Copilot Studio agent remembers. Makers turn Memory on or off for an agent, and both makers and users can review, search and delete stored memories in a memory portal.",
+      "highlights": [
+        "Personal memories are visible only to the user, in Microsoft-managed storage separated by tenant, environment, agent and user.",
+        "Turning Memory off stops saving and using memories but doesn't delete stored ones right away.",
+        "Memories are deleted after 28 days of inactivity, and the retention period can't be extended."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/memory-manage-privacy",
+        "title": "Memory management and privacy (Microsoft Copilot) - Microsoft Copilot Studio",
+        "match": "dedicated"
+      },
+      "note": "",
+      "flag": "Page covers agents powered by the Microsoft Copilot harness; Customer Conversation agents have a separate Memory article. Learn says Memory might still be in preview in some regions.",
+      "confidence": "high"
+    },
+    "p-copilot-studio-maker-restrictions-and-zoned-governance": {
+      "summary": "Governance approach that segments environments into three zones by agent purpose and risk, with maker access controls that limit who can build agents at the tenant and environment levels.",
+      "highlights": [
+        "Zone 1 is citizen development, Zone 2 partnered development, Zone 3 professional development.",
+        "Tenant maker controls cover licensing, Copilot Author settings, self-service trials and the Copilot Studio Teams app.",
+        "Environment controls allow or block security groups and security roles that create, read, update or delete agents."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/sec-gov-phase2",
+        "title": "Implement a zoned governance strategy - Microsoft Copilot Studio",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Restrict who can author agents in Copilot Studio",
+          "url": "https://learn.microsoft.com/en-us/troubleshoot/power-platform/copilot-studio/licensing/authors-access"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-customer-managed-keys-for-copilot-studio": {
+      "summary": "Lets organizations encrypt Copilot Studio data at rest with a key they manage instead of the default Microsoft-managed key. Keys can be rotated or swapped, and revoking key access prevents Microsoft from accessing the customer data.",
+      "highlights": [
+        "Uses the standard Power Platform implementation, which supports Managed Environments only.",
+        "Covers agent definitions, published snapshots, agent telemetry and user conversations.",
+        "Doesn't apply to agents built in Microsoft Copilot, because they aren't tied to an environment."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/admin-customer-managed-keys",
+        "title": "Configure customer-managed encryption keys - Microsoft Copilot Studio",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Manage your customer-managed encryption key (Power Platform)",
+          "url": "https://learn.microsoft.com/en-us/power-platform/admin/customer-managed-key"
+        }
+      ],
+      "note": "Microsoft recommends testing CMK in a new test environment first; first activation can take up to 48 hours.",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-power-platform-data-policies-for-copilot-studio-agents": {
+      "summary": "Power Platform data policies let admins govern how Copilot Studio agents connect to data and services, within and outside the organization. Connectors are classified as Business, Non-business or Blocked, and policies apply to agents in the environments in scope.",
+      "highlights": [
+        "Common uses: require authentication, block HTTP requests, block event triggers and restrict publishing channels.",
+        "Enforcement is real time; makers and users see error messages for policy violations.",
+        "Configured in the Power Platform admin center by a tenant admin or Environment Admin."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/admin-data-loss-prevention",
+        "title": "Configure data policies for agents - Microsoft Copilot Studio",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Manage data policies (Power Platform)",
+          "url": "https://learn.microsoft.com/en-us/power-platform/admin/prevent-data-loss"
+        }
+      ],
+      "note": "Enforcement applies to all tenants; agent data policy enforcement exemptions are no longer supported.",
+      "flag": "",
+      "confidence": "high"
+    },
+    "f-security-operations": {
+      "summary": "Security operations capabilities for detecting, investigating and responding to threats. Microsoft Sentinel is a cloud-native SIEM and security platform for agentic defense, brought together with XDR, threat intelligence, automation and AI in the Microsoft Defender portal.",
+      "highlights": [
+        "Sentinel SIEM runs in the Microsoft Defender portal, with or without Defender XDR or an E5 license."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/defender-xdr/isoc-overview",
+        "title": "Integrated Security Operations Center (ISOC) in Microsoft Defender - Microsoft Defender XDR",
+        "match": "related"
+      },
+      "also": [
+        {
+          "label": "What is Microsoft Sentinel?",
+          "url": "https://learn.microsoft.com/en-us/azure/sentinel/sentinel-overview"
+        }
+      ],
+      "note": "",
+      "flag": "The family has one member and no Learn page describes it as a family. The ISOC in Microsoft Defender overview is the closest security operations overview; that page refers to a preview phase.",
+      "confidence": "medium"
+    },
+    "p-sentinel-for-agentic-security": {
+      "summary": "Sentinel serves as a SIEM and unified security platform for agentic defense. A security data lake and graph analytics let defenders and AI agents reason over connected data, and a hosted MCP server lets teams build security agents that query it in natural language.",
+      "highlights": [
+        "Sentinel data lake supports Kusto, graph, Security Copilot agents and notebooks on one copy of data.",
+        "The Sentinel MCP server is hosted, uses Microsoft Entra for identity and needs no infrastructure deployment.",
+        "Partners can publish Sentinel connectors, notebook jobs and agents through the Security Store or Content Hub."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/azure/sentinel/sentinel-overview",
+        "title": "What is Microsoft Sentinel?",
+        "match": "related"
+      },
+      "also": [
+        {
+          "label": "What is Microsoft Sentinel's support for MCP?",
+          "url": "https://learn.microsoft.com/en-us/azure/sentinel/datalake/sentinel-mcp-overview"
+        }
+      ],
+      "note": "Closest match: Learn describes Microsoft Sentinel as a SIEM and unified security platform for agentic defense.",
+      "flag": "No Learn page is titled Sentinel for agentic security. The Sentinel overview is the closest. Some Sentinel MCP and graph pages are labeled preview, while the overview carries no preview label.",
+      "confidence": "medium"
+    },
+    "f-identity-endpoint-and-browser": {
+      "summary": "Controls that govern how AI agents are identified, connected and run. Microsoft Entra applies Conditional Access, ID Protection and governance to agent identities, Global Secure Access filters agent traffic, Intune limits local agents on devices, and Edge policies govern agent browsing.",
+      "highlights": [
+        "Conditional Access and ID Protection for agents are Agent 365 capabilities, included in Microsoft 365 E7."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/security/security-for-ai/agent-365-security",
+        "title": "Secure AI agents at scale using Microsoft Agent 365",
+        "match": "related"
+      },
+      "also": [
+        {
+          "label": "Microsoft Agent 365 service description (feature availability)",
+          "url": "https://learn.microsoft.com/en-us/office365/servicedescriptions/microsoft-agent-365/microsoft-agent-365"
+        },
+        {
+          "label": "Microsoft Entra security for AI overview",
+          "url": "https://learn.microsoft.com/en-us/entra/agent-id/security-for-ai-overview"
+        }
+      ],
+      "note": "",
+      "flag": "No single Learn page covers identity, endpoint and browser controls together. The Agent 365 security article covers Entra and network controls; Intune and Edge controls are on separate pages linked from the member items.",
+      "confidence": "medium"
+    },
+    "p-conditional-access-id-protection-and-governance-for-agents": {
+      "summary": "Microsoft Entra extends Conditional Access, ID Protection and ID Governance to agent identities. Policies evaluate agent context and risk before granting access, risky agents are flagged, and sponsors, access packages and lifecycle controls keep agent access intentional and time-bound.",
+      "highlights": [
+        "Conditional Access covers assistive, autonomous and agent user account patterns, using signals such as agent identity risk.",
+        "ID Protection flags anomalous agent activity and sends risk signals to Conditional Access.",
+        "Needs Microsoft 365 E7, or Agent 365 plus at least Entra P1 or Microsoft 365 E3."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/entra/agent-id/security-for-ai-overview",
+        "title": "Microsoft Entra security for AI overview - Microsoft Entra Agent ID",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Conditional Access for Agents in Microsoft Entra",
+          "url": "https://learn.microsoft.com/en-us/entra/identity/conditional-access/agent-id"
+        },
+        {
+          "label": "Governing Agent identities and access",
+          "url": "https://learn.microsoft.com/en-us/entra/id-governance/agent-id-governance-overview"
+        }
+      ],
+      "note": "",
+      "flag": "ID Protection for agents has its own page (https://learn.microsoft.com/en-us/entra/id-protection/concept-risky-agents); it says ID Protection for agents will soon require an Agent 365 license.",
+      "confidence": "high"
+    },
+    "p-edge-for-business-agent-controls": {
+      "summary": "Controls for Copilot agents that act in Microsoft Edge. Edge policies let admins allow or block Copilot browser actions and block them on specified URLs, and Cowork browser tasks inherit existing site restrictions, Conditional Access and Purview DLP.",
+      "highlights": [
+        "A policy controls whether Copilot can take browsing actions for the user; users can't change it once set.",
+        "Allow and block list policies set the URLs where Copilot browser use is allowed or blocked.",
+        "Cowork browser use is off by default and turned on with the Cowork Browsing tenant setting."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/copilot/cowork/cowork-local-browser",
+        "title": "Use the local browser with Copilot Cowork",
+        "match": "related"
+      },
+      "also": [
+        {
+          "label": "Edge policy: Allow Copilot to take browser actions",
+          "url": "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-policies/copilotcoworktoolactionsenabled"
+        },
+        {
+          "label": "Edge policy: Block Copilot browser use on specified URLs",
+          "url": "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-policies/copilotbrowseruseblocklist"
+        }
+      ],
+      "note": "",
+      "flag": "Low confidence. Learn has no page titled Edge for Business agent controls; these controls are documented as individual Edge policies plus the Cowork local browser article. Neither is labeled preview on Learn while the chart says Preview. Please verify the intended scope.",
+      "confidence": "low"
+    },
+    "p-global-secure-access-for-ai": {
+      "summary": "Network-level controls in Microsoft Entra Global Secure Access for generative AI use. They reveal unsanctioned AI apps, log prompts and MCP traffic, block prompt injection attempts and apply web filtering policies to Copilot Studio agent traffic.",
+      "highlights": [
+        "Prompt injection protection blocks adversarial prompts and jailbreak attempts at the network level before they reach AI models.",
+        "Shadow AI discovery reveals unsanctioned AI apps and MCP servers in use, with usage statistics and risk scores.",
+        "Generative AI Insights records prompt content and MCP operations with the user, destination and transaction for each event."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/entra/global-secure-access/how-to-ai-prompt-injection-protection",
+        "title": "Protect enterprise generative AI apps with prompt injection protection - Global Secure Access",
+        "match": "related"
+      },
+      "also": [
+        {
+          "label": "Generative AI Insights in Global Secure Access",
+          "url": "https://learn.microsoft.com/en-us/entra/global-secure-access/concept-generative-ai-insights"
+        },
+        {
+          "label": "Shadow AI discovery in Global Secure Access",
+          "url": "https://learn.microsoft.com/en-us/entra/global-secure-access/concept-shadow-ai-discovery"
+        }
+      ],
+      "note": "Network controls for Copilot Studio agents require a Microsoft Agent 365 license; prompt injection protection needs Entra Internet Access licensing.",
+      "flag": "No single Learn overview of Global Secure Access for AI. Summary combines the AI Gateway prompt injection, Generative AI Insights, Shadow AI discovery and Secure Web and AI Gateway for Copilot Studio agents pages. Only Generative AI Insights is labeled preview on Learn.",
+      "confidence": "medium"
+    },
+    "p-intune-controls-for-local-ai-agents": {
+      "summary": "Intune security baseline that limits unauthorized local AI agents, such as OpenClaw, on managed Windows devices. It disrupts common execution paths with device settings and firewall rules that block outbound connections from Node.js executables.",
+      "highlights": [
+        "Controls restrict runtime environments that local agents can use, such as Windows Subsystem for Linux and Node.js.",
+        "Settings might not block every execution path and can affect legitimate workloads, so test before deployment.",
+        "Use the Intune properties catalog to inventory local AI agents before deploying the baseline."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/intune/device-security/security-baselines/ref-openclaw-settings",
+        "title": "Settings list for the Local AI Agent Baseline - OpenClaw security baseline in Intune - Microsoft Intune",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Understand Local Agents in Microsoft 365 admin center",
+          "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/agent-local"
+        },
+        {
+          "label": "Learn about Intune security baselines for Windows devices",
+          "url": "https://learn.microsoft.com/en-us/intune/device-security/security-baselines/overview"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    }
+  }
+}

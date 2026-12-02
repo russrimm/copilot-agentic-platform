@@ -1,0 +1,44 @@
+{
+  "items": {
+    "p-model-router-in-foundry-models": {
+      "verdict": "ok",
+      "reason": "Summary and highlights match the model router concept page (routing model trained by Microsoft, pool of models from several providers, routing modes with Balanced as default, Responses and Chat Completions APIs, dedicated deployment rate limits, routing mode, model subset and content filter). The text avoids the preview-labeled features, as the researcher flagged."
+    },
+    "p-copilot-projects": {
+      "verdict": "fix",
+      "reason": "Summary and highlights match the GitHub Docs page on projects in the GitHub Copilot app. The linked training module landing page is only a loose match, so the link now points to its unit on the GitHub Copilot app, which is the closest Learn page (it does not mention projects). Note and flag updated to say so.",
+      "fixes": {
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/training/modules/github-copilot-across-environments/5-1-github-copilot-app",
+          "title": "The GitHub Copilot app - Training",
+          "match": "related"
+        },
+        "note": "Projects are part of the GitHub Copilot app; the linked Learn unit covers the app, while GitHub Docs describes projects.",
+        "flag": "No Learn page covers Copilot projects. The linked Learn unit describes the GitHub Copilot app (agent sessions, session modes) but does not mention projects. Summary and highlights come from GitHub Docs, which says projects in the app are in public preview."
+      }
+    },
+    "p-mcp-connectors-and-plugins-in-github-copilot": {
+      "verdict": "fix",
+      "reason": "Summary and highlights 1 and 2 are supported by the GitHub Docs MCP and plugins pages, and the Visual Studio page supports the MCP part. Highlight 3 named Visual Studio administrators, but the page says the allow list policies are set by organization administrators through GitHub, so it was reworded.",
+      "fixes": {
+        "highlights": [
+          "MCP works across IDEs, Copilot CLI, the Copilot app and agents on GitHub.com.",
+          "Enterprises and organizations control MCP use with the MCP servers in Copilot policy.",
+          "Organization administrators set MCP server allow list policies through GitHub that Visual Studio respects."
+        ]
+      }
+    },
+    "p-microsoft-work-iq-api": {
+      "verdict": "ok",
+      "reason": "Summary and highlights match the Work IQ API overview (A2A, MCP and REST protocols and when to use each, Entra delegated authentication with no application-only support, usage-based billing with Copilot Credits) and the Enable your tenant page (Global Administrator for one-time setup). Researcher flag about preview labeling stays for the maintainer."
+    },
+    "f-microsoft-agent-365": {
+      "verdict": "ok",
+      "reason": "Summary matches the Agent 365 service description (centralized control plane for agents from Microsoft platforms and third parties) and the overview (four pillars). Highlights match the overview (Entra, Purview and Defender roles; per-user licensing and the qualifying license prerequisite). Hub match is honest for a 13-member family."
+    },
+    "p-ai-security-posture-management-ai-spm": {
+      "verdict": "ok",
+      "reason": "Summary, highlights and note match the AI security posture management overview (Defender CSPM plan, AI bill of materials, supported AI services, vulnerable libraries in code and container images, agent-level discovery now requiring an Agent 365 license)."
+    }
+  }
+}

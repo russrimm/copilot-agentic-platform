@@ -1,0 +1,248 @@
+{
+  "items": {
+    "f-microsoft-copilot-studio": {
+      "summary": "A low-code studio for building, publishing and managing AI agents, workflows and agent flows. Its members cover the three harnesses plus tools such as computer use and MCP, knowledge sources, voice, prompts, and evaluation and analytics.",
+      "highlights": [
+        "Choose a harness before building: Microsoft Copilot, Customer Conversation or standard.",
+        "Agents reach users in Microsoft Teams, Microsoft Copilot, websites, mobile apps and other channels.",
+        "Admins manage agents through an inventory, role-based access and cost management."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/",
+        "title": "Official Microsoft Copilot Studio documentation - Microsoft Copilot Studio",
+        "match": "hub"
+      },
+      "also": [
+        {
+          "label": "What is Microsoft Copilot Studio?",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio"
+        },
+        {
+          "label": "Harnesses in Copilot Studio",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/harnesses-overview"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-microsoft-copilot-studio": {
+      "summary": "Makers use Microsoft Copilot Studio to build and manage AI-powered agents and workflows in one place, connect them to organizational data and systems through connectors, and publish them to the channels where users already work.",
+      "highlights": [
+        "Describe an agent in plain language, then test it before publishing.",
+        "Workflows use a drag-and-drop designer, and a workflow can call an agent to complete a step.",
+        "Analytics monitor performance; evaluations validate quality with test sets before and after publishing."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio",
+        "title": "Overview - Microsoft Copilot Studio",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Agents overview",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-overview"
+        },
+        {
+          "label": "Security and governance in Copilot Studio",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/security-and-governance"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-microsoft-copilot-harness": {
+      "summary": "A redesigned authoring and runtime environment for reasoning-heavy, multistep agents. Makers describe an agent in natural language and configure instructions, knowledge, tools, skills, a model and connected agents on one Build tab instead of authoring topics and branching flows.",
+      "highlights": [
+        "Creates, edits and reasons over Word, Excel, PowerPoint and PDF files natively.",
+        "Supports skills and memory, and runs each task in a secure sandbox.",
+        "Agents and workflows on this harness consume Copilot Credits through usage-based billing."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/overview",
+        "title": "About agents powered by the Microsoft Copilot harness - Microsoft Copilot Studio",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Harnesses in Copilot Studio",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/harnesses-overview"
+        },
+        {
+          "label": "Upgrade agents to the Microsoft Copilot harness",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/upgrade-to-microsoft-copilot-from-standard-harness"
+        }
+      ],
+      "note": "Copilot Studio can upgrade a standard harness agent to this harness, but not back. Some Learn pages still say GitHub Copilot harness.",
+      "flag": "Learn text and some URLs still use the old name 'GitHub Copilot harness' (training module, skills article; the older upgrade URL redirects). The chart name Microsoft Copilot harness matches the current article titles.",
+      "confidence": "high"
+    },
+    "p-customer-conversation-harness": {
+      "summary": "Built for customer-facing scenarios over voice and chat, this harness runs a primary agent with specialized sub-agents in a multi-agent architecture. Each sub-agent can have its own escalation path to a human representative, as in a contact center.",
+      "highlights": [
+        "Agents built on this harness are called Customer Assist Agents.",
+        "Publish to a website for chat, or assign a phone number for calls.",
+        "Prebuilt contact-center tools cover escalation to Teams Phone, email or a live agent, plus caller authentication."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/overview-customer-conversation",
+        "title": "Agents powered by the Customer Conversation harness overview - Microsoft Copilot Studio",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Create a new agent (Customer Conversation)",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/build-new-agent-customer-conversation"
+        },
+        {
+          "label": "Voice agents with Teams Phone Agent (Customer Conversation)",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/voice-teams-phone-agent-customer-conversation"
+        }
+      ],
+      "note": "Connecting an agent to a live contact center is done in the Microsoft Contact Center Intelligence portal by an Omnichannel Admin.",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-standard-harness": {
+      "summary": "A harness for rule-based agents, agent flows and structured, repeatable conversations. Makers design topics with connected steps, questions and conditions, and the agent matches each request to the best topic, giving predictable answers to well-understood questions.",
+      "highlights": [
+        "Falls back to generative answers from connected knowledge sources when no topic fits.",
+        "Publishes to internal teams or external customers on channels such as Microsoft Teams and websites.",
+        "Can draw on an existing prompt library and enterprise knowledge."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/harnesses-overview",
+        "title": "Harnesses in Copilot Studio - Microsoft Copilot Studio",
+        "match": "related"
+      },
+      "also": [
+        {
+          "label": "Quickstart: Create and deploy an agent with the standard harness",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-get-started"
+        },
+        {
+          "label": "Get access to Copilot Studio",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/requirements-licensing-subscriptions"
+        }
+      ],
+      "note": "Described in the Standard harness section of Harnesses in Copilot Studio. Earlier Learn content calls it the classic experience.",
+      "flag": "No standalone Learn overview for the standard harness; used the harness comparison page, which has a dedicated Standard harness section.",
+      "confidence": "medium"
+    },
+    "p-computer-use": {
+      "summary": "A tool that lets an agent operate websites and desktop apps on a Windows computer by clicking buttons, choosing menus and entering text, so tasks can be automated even when no API exists. An AI model that combines vision and reasoning adapts to interface changes.",
+      "highlights": [
+        "Describe the task in natural language; typical uses are data entry, invoice processing and data extraction.",
+        "Needs generative orchestration turned on and a machine set up to run the task.",
+        "Access control can restrict it to approved websites and desktop apps."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/computer-use",
+        "title": "Automate web and desktop apps with computer use - Microsoft Copilot Studio",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Standalone computer use tools for agents and agent flows",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/computer-use-standalone"
+        }
+      ],
+      "note": "",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-agent-flows-and-workflows": {
+      "summary": "Automations made of a trigger and one or more actions, which can run on demand, on a schedule or in response to events. Agent flows follow a deterministic, rule-based path; workflows use a redesigned visual canvas with native AI actions, agent handoffs and node-level testing.",
+      "highlights": [
+        "Actions can run AI prompts, request human review, use built-in tools and call connectors.",
+        "Agents can call flows and workflows as tools, and a flow can call an agent.",
+        "Each action consumes Copilot Studio capacity, and new runs are blocked when no Copilot Credits remain."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/flows-overview",
+        "title": "Agent flows overview - Microsoft Copilot Studio",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Workflows overview (Microsoft Copilot harness)",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/workflows-experience/flows-overview"
+        }
+      ],
+      "note": "Agent flows run on the standard harness; workflows run on the Microsoft Copilot harness.",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-autonomous-agents-and-agent-accounts": {
+      "summary": "Autonomous agents start work when an event occurs in a connected service, such as a new SharePoint item, an incoming email or a scheduled time. An agent account gives an agent its own Microsoft Entra ID, mailbox and presence in Microsoft Teams and the directory.",
+      "highlights": [
+        "Triggers send event details; the agent's instructions and tools decide what happens next.",
+        "Accounts let an agent respond to email, Teams messages and Office comments with its own identity.",
+        "Admins turn on agent accounts in both the Microsoft 365 and Power Platform admin centers."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/authoring-add-event-trigger",
+        "title": "Add triggers to an agent (Microsoft Copilot) (preview) - Microsoft Copilot Studio",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Give your agent an account (Frontier)",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/authoring-agent-account"
+        }
+      ],
+      "note": "Agent accounts are part of the Frontier program and need Microsoft 365 Frontier for AI Teammates licenses.",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-multi-agent-orchestration": {
+      "summary": "A primary agent can delegate work to specialist agents, so one front-door agent routes each request to the right expert. Connected agents can be built in Copilot Studio or Microsoft Foundry, use the Microsoft 365 Agents SDK, or run remotely over the Agent2Agent protocol.",
+      "highlights": [
+        "Each connected agent runs in its own orchestration context with its own configuration.",
+        "A connected agent can be published on its own channels and reused by several primary agents.",
+        "Delegation supports one level: a connected agent can't invoke another connected agent."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/authoring-add-other-agents",
+        "title": "Connected agents overview (Microsoft Copilot) - Microsoft Copilot Studio",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Customer Conversation harness: primary agent with sub-agents",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/overview-customer-conversation"
+        }
+      ],
+      "note": "Learn calls this capability connected agents. The Customer Conversation harness also supports sub-agents.",
+      "flag": "",
+      "confidence": "high"
+    },
+    "p-mcp": {
+      "summary": "Model Context Protocol (MCP) is an open standard for exposing tools and data to agents. In Copilot Studio, an agent connects to an MCP server and can use the tools and resources the server publishes, which update automatically when the server changes.",
+      "highlights": [
+        "An onboarding wizard adds a server with no authentication, an API key or OAuth 2.0.",
+        "Requires generative orchestration, and supports the Streamable transport but not SSE.",
+        "Microsoft Copilot harness agents can add servers from a gallery or by custom URL."
+      ],
+      "learn": {
+        "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agent-extend-action-mcp",
+        "title": "Extend your agent with Model Context Protocol - Microsoft Copilot Studio",
+        "match": "dedicated"
+      },
+      "also": [
+        {
+          "label": "Connect your agent to an existing MCP server",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/mcp-add-existing-server-to-agent"
+        },
+        {
+          "label": "Add an MCP server to your agent as a tool (Microsoft Copilot)",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/tools-add-mcp-server"
+        }
+      ],
+      "note": "Connect only to MCP servers you trust, and review the tools and resources a server exposes first.",
+      "flag": "",
+      "confidence": "high"
+    }
+  }
+}
