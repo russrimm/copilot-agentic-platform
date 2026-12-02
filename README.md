@@ -9,9 +9,49 @@ December 1, 2026). Select any product, family or layer to read what it is and op
 
 **Open:** `copilot-agentic-platform-interactive.html` (self-contained; works from disk or any web host, no server needed).
 
-- Search (`/`), status filters, jump links, shareable `#links`, arrow-key navigation, light and dark themes.
-- Docked details panel on wide screens; bottom sheet and collapsible filters on narrow screens.
-- Add `?scoutTheme=dark` (or `light`) to force a theme.
+![The full chart in the light theme: six layers and three trust rails, with the search box, status filters and layer jump links above it](docs/screenshots/overview-light.png)
+
+## Features
+
+**Explore the chart**
+
+- Six layers (People and the flow of work, Agentic work, Agents and plugins, Build, Microsoft IQ, Platform) and three trust rails (Observe and govern, Protect data, Defend), grouped by product family, with every one of the 295 solutions shown as a card.
+- Layer jump links under the toolbar scroll to a layer and highlight it. A scrollspy marks the layer you are reading.
+- Arrow keys move between cards (left and right in reading order, up and down by position); `Enter` or `Space` opens one.
+
+**Search and filter**
+
+- Search (press `/` to focus it) matches names, families, layers, summaries and highlights. Several words must all match, and the matching text is highlighted on the cards.
+- `Enter` in the search box opens the first match; `Esc` clears the search.
+- Seven status filters (Generally available, Available, Rolling out, Frontier program, Preview, Status not stated, Retiring), each with its count. Select one or more to filter; the legend in "How to read" does the same.
+- "Only matches" hides everything that does not match instead of dimming it. The result count and "Clear filters" reset everything, and screen readers hear the number of matches.
+
+![Searching for "MCP": 32 of 295 solutions match, the others are dimmed, and the first match is open in the details panel](docs/screenshots/search.png)
+
+![Filtering to Preview with "Only matches" on: 62 of 295 solutions remain](docs/screenshots/status-filter.png)
+
+**Read the details**
+
+- Select any product, family or layer to open the details panel. A product shows its status and what that status means, a summary, highlights, a "Good to know" note (or a "Retiring" warning that names the replacement), a Microsoft Learn link with extra Learn and GitHub Docs links, a "Where it sits" locator, and the other products in its family.
+- Previous and Next step through products in chart order, and Copy link copies a shareable URL.
+- A family panel adds its status mix and member list; a layer panel adds its status mix and product families.
+- Items without a dedicated Learn page link the closest related article or documentation hub, and the panel says so.
+- "How to read" explains the layers, the status markers and the reading tips.
+
+![The details panel for Microsoft 365 Copilot (Premium), with its status, summary, highlights and Microsoft Learn link](docs/screenshots/product-details.png)
+
+![The "How to read" panel: six layers, three trust rails, the status legend and reading tips](docs/screenshots/guide.png)
+
+**Share, theme and use anywhere**
+
+- Every selection has a shareable `#link` (for example `#p-microsoft-365-copilot-premium`); opening a link selects that item and scrolls to it.
+- Light and dark themes: the toggle remembers your choice, otherwise the page follows your system setting. Add `?scoutTheme=dark` (or `light`) to force a theme.
+- Docked details panel on wide screens; on narrow screens the details open as a bottom sheet and the filters collapse behind a Filters button.
+- Keyboard and screen reader support: skip link, visible focus, labeled controls, live announcements, and reduced-motion support.
+
+![The dark theme with the details panel docked beside the chart](docs/screenshots/dark-theme.png)
+
+![The mobile layout: collapsible filters and a bottom sheet with the product details](docs/screenshots/mobile-sheet.png)
 
 ## Rebuild
 
@@ -24,6 +64,22 @@ npm run verify:links # HTTP-checks every Microsoft Learn / GitHub Docs link in d
 
 Built and tested on Node.js 26. The browser QA drives Chromium through `playwright-core`: it uses a Playwright Chromium from
 `%LOCALAPPDATA%\ms-playwright` if one is installed, otherwise Edge, or the executable named in `CHROME_PATH`.
+
+### Screenshots
+
+The images in this README live in `docs/screenshots/`. Regenerate them after a visual change with `tools/shoot.js` (same browser lookup as the QA):
+
+```
+node tools/shoot.js --out docs/screenshots/overview-light.png --theme light
+node tools/shoot.js --out docs/screenshots/product-details.png --hash p-microsoft-365-copilot-premium
+node tools/shoot.js --out docs/screenshots/search.png --type "#search=MCP" --key Enter --wait 1200
+node tools/shoot.js --out docs/screenshots/status-filter.png --click '.chip[data-status="preview"]' --click '.switch' --wait 1000
+node tools/shoot.js --out docs/screenshots/guide.png --click '[data-action="guide"]'
+node tools/shoot.js --out docs/screenshots/dark-theme.png --theme dark --hash p-microsoft-365-copilot-premium
+node tools/shoot.js --out docs/screenshots/mobile-sheet.png --w 390 --h 844 --dpr 2 --hash p-microsoft-365-copilot-premium
+```
+
+The screenshots show the full 295-item standalone build, so they include pre-release items. This is a private repo, so that is fine here; do not reuse them in a public place.
 
 ## Publish to russrimmerman.com
 
