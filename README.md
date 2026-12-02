@@ -83,5 +83,6 @@ The deck is not in this repo. Rebuilding the page does not need it; only regener
 ## Notes
 
 - Status comes from the chart and varies by tenant. Summaries describe what Learn says and never restate status.
+- Status corrections made after the chart's date (1 December 2026) live in `data/status-overrides.json`, not in `data/catalog.json`, which stays a faithful extraction of the deck. `build.js` applies them to every build and fails if an entry's `from` no longer matches the catalog, for example after re-extracting from a newer deck; delete the entry then. To correct another product, add an entry with its `id`, current `from` status, new `to` status and the evidence.
 - The HTML does not carry the deck's sensitivity label, and the standalone build contains every item in the deck. Apply your normal handling before sharing it.
 - Items without a dedicated Learn page link the closest related article or documentation hub, and the page says so.

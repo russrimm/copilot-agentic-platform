@@ -21,6 +21,20 @@ const catalog = JSON.parse(read('data', 'catalog.json'));
 const enrichmentPath = path.join(root, 'data', 'enrichment.json');
 const enrichmentDoc = fs.existsSync(enrichmentPath) ? JSON.parse(fs.readFileSync(enrichmentPath, 'utf8')) : { items: {} };
 
+// Status corrections made after the chart's date (data/status-overrides.json). An entry that no longer matches the catalog
+// fails the build, so a stale one is noticed instead of silently masking a newer deck.
+const overridesPath = path.join(root, 'data', 'status-overrides.json');
+const statusOverrides = fs.existsSync(overridesPath) ? JSON.parse(fs.readFileSync(overridesPath, 'utf8')).overrides : [];
+const knownStatuses = new Set(catalog.statuses.map((s) => s.id));
+const productsById = new Map(catalog.layers.flatMap((l) => l.families.flatMap((f) => f.products)).map((p) => [p.id, p]));
+statusOverrides.forEach(({ id, from, to }) => {
+  const product = productsById.get(id);
+  if (!product) throw new Error(`status-overrides.json: ${id} is not in the catalog`);
+  if (!knownStatuses.has(to)) throw new Error(`status-overrides.json: unknown status "${to}" for ${id}`);
+  if (product.status !== from) throw new Error(`status-overrides.json: ${id} is "${product.status}" in the catalog but the override expects "${from}"; delete the override if the catalog is now right`);
+  product.status = to;
+});
+
 const tally = () => ({
   products: catalog.layers.reduce((n, l) => n + l.families.reduce((m, f) => m + f.products.length, 0), 0),
   families: catalog.layers.reduce((n, l) => n + l.families.length, 0),
