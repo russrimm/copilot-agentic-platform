@@ -13,6 +13,20 @@
         "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/the-github-copilot-harness-in-copilot-studio-is-now-the-microsoft-copilot-harness/",
         "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/overview"
       ]
+    },
+    {
+      "id": "p-github-copilot-app-desktop",
+      "name": "GitHub Copilot app (desktop)",
+      "from": "preview",
+      "to": "ga",
+      "date": "December 2, 2026",
+      "evidence": "Generally available on macOS, Windows, and Linux since June 17, 2026, and available on every Copilot plan, including Copilot Free and GitHub Education, since July 7, 2026. GitHub Docs describes the app without a preview label. Some features inside the app, such as Azure DevOps integration and browser use (both announced in public preview on November 17, 2026), have their own preview labels; those do not make the whole app Preview.",
+      "sources": [
+        "https://github.blog/changelog/2026-06-17-github-copilot-app-generally-available/",
+        "https://github.blog/changelog/2026-07-07-github-copilot-app-available-to-all/",
+        "https://github.blog/changelog/2026-11-17-github-copilot-app-microsoft-ignite-releases/",
+        "https://docs.github.com/en/copilot/concepts/copilot-surfaces/github-copilot-app"
+      ]
     }
   ]
 }
