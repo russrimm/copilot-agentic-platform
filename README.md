@@ -28,7 +28,7 @@ December 1, 2026). Select any product, family or layer to read what it is and op
 
 ![Searching for "MCP": 32 of 295 solutions match, the others are dimmed, and the first match is open in the details panel](docs/screenshots/search.png)
 
-![Filtering to Preview with "Only matches" on: 62 of 295 solutions remain](docs/screenshots/status-filter.png)
+![Filtering to Preview with "Only matches" on: 41 of 295 solutions remain](docs/screenshots/status-filter.png)
 
 **Read the details**
 
