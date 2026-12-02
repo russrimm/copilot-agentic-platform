@@ -29,7 +29,6 @@ jobs:
           npm run lint
       - name: Build the public page and check it
         run: npm run check:pages
-      - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
         with:
           path: pages
