@@ -1,0 +1,124 @@
+{
+  "batch": "batch-10",
+  "asOf": "December 2, 2026",
+  "items": [
+    {
+      "id": "p-azure-sre-agent",
+      "name": "Azure SRE Agent",
+      "layer": "Platform – models, data and compute",
+      "family": "Azure AI, data and compute",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "An agent that connects to Azure resources, observability tools, incident platforms and source repositories so teams can investigate incidents with more operational context. It identifies probable causes and suggests or, when configured, runs mitigations within set permissions and policies.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/azure/sre-agent/overview",
+          "title": "Overview of Azure SRE Agent",
+          "match": "dedicated"
+        },
+        "also": [],
+        "note": ""
+      }
+    },
+    {
+      "id": "p-azure-container-apps-dynamic-sessions-and-sandboxes",
+      "name": "Azure Container Apps dynamic sessions and sandboxes",
+      "layer": "Platform – models, data and compute",
+      "family": "Azure AI, data and compute",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "Isolated, ephemeral compute in Azure Container Apps for running untrusted or AI-generated code. Dynamic sessions offer prewarmed, pool-managed environments, while sandboxes give programmable microVMs with suspend, resume and snapshots.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/azure/container-apps/sandboxes-overview",
+          "title": "Azure Container Apps Sandboxes overview",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "Dynamic sessions in Azure Container Apps",
+            "url": "https://learn.microsoft.com/en-us/azure/container-apps/sessions"
+          }
+        ],
+        "note": "For new projects, Learn suggests sandboxes over dynamic sessions when persistent state or programmable control is needed."
+      }
+    },
+    {
+      "id": "p-azure-cosmos-db",
+      "name": "Azure Cosmos DB",
+      "layer": "Platform – models, data and compute",
+      "family": "Azure AI, data and compute",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "A fully managed NoSQL and vector database for operational data. It offers single-digit millisecond response times and automatic, instant scalability, and serves as the data layer for applications such as AI agents, digital commerce and IoT.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/azure/cosmos-db/overview",
+          "title": "Unified AI Database - Azure Cosmos DB",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "Azure Cosmos DB documentation",
+            "url": "https://learn.microsoft.com/en-us/azure/cosmos-db/"
+          }
+        ],
+        "note": ""
+      }
+    },
+    {
+      "id": "p-windows-agentic-features",
+      "name": "Windows agentic features",
+      "layer": "Platform – models, data and compute",
+      "family": "Windows platform for agents",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "Windows 11 capabilities for running AI agents on a device. An on-device registry lets agents discover Model Context Protocol (MCP) servers, while identity, containment, and management controls let IT govern what agents can access and do.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/windows/ai/mcp/overview",
+          "title": "Model Context Protocol (MCP) on Windows overview",
+          "match": "related"
+        },
+        "also": [
+          {
+            "label": "Agent governance on Windows 11",
+            "url": "https://learn.microsoft.com/en-us/windows/security/application-security/agent-governance"
+          },
+          {
+            "label": "Agent identity on Windows 11",
+            "url": "https://learn.microsoft.com/en-us/windows/security/application-security/agent-identity"
+          }
+        ],
+        "note": "Closest match: this article covers MCP and the on-device agent registry. Agent governance and identity are in the linked Windows security pages."
+      }
+    },
+    {
+      "id": "p-mcp-server-governance",
+      "name": "MCP server governance",
+      "layer": "Observe and govern",
+      "family": "Microsoft Agent 365",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "Agent 365 supports Model Context Protocol (MCP) servers from different sources and lets admins view and govern them through one experience. In the Microsoft 365 admin center, admins review registrations, approve or block servers, and can control individual tools a supported server exposes.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/tooling-servers-overview",
+          "title": "Understand MCP server options in Agent 365",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "Manage plugins, skills, and MCP servers",
+            "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/manage-plugins-skills-mcp-servers"
+          },
+          {
+            "label": "Bring your own (BYO) MCP server in Microsoft 365 admin center",
+            "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/manage-byo-mcp-server"
+          }
+        ],
+        "note": ""
+      }
+    }
+  ]
+}

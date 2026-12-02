@@ -1,0 +1,232 @@
+{
+  "file": "batch-05.json",
+  "checkedAt": "2026-12-02T18:38:53.673Z",
+  "items": {
+    "p-microsoft-copilot-tuning-and-frontier-tuning": [
+      {
+        "url": "https://devblogs.microsoft.com/microsoft365dev/frontier-tuning-opens-to-more-customers-with-new-tools-for-your-teams/",
+        "status": 200,
+        "finalUrl": "https://devblogs.microsoft.com/microsoft365dev/frontier-tuning-opens-to-more-customers-with-new-tools-for-your-teams/",
+        "title": "Frontier Tuning opens to more customers, with new tools for your teams - Microsoft 365 Developer Blog",
+        "pageDates": [
+          "2026-11-18"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "text: n june at microsoft build, we introduced frontier tuning and opened a private preview with a focused group of customers. the idea is to help ai work the way your business does"
+        ]
+      },
+      {
+        "url": "https://devblogs.microsoft.com/microsoft365dev/frontier-tuning-teaching-ai-to-work-the-way-you-do/",
+        "status": 200,
+        "finalUrl": "https://devblogs.microsoft.com/microsoft365dev/frontier-tuning-teaching-ai-to-work-the-way-you-do/",
+        "title": "Frontier Tuning: Teaching AI to work the way you do - Microsoft 365 Developer Blog",
+        "pageDates": [
+          "2026-06-02",
+          "2026-06-23"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "text: ry with your own data, processes, and conventions . w e're announcing private preview , available through forward deployed engineers , and upcoming availability in microsoft c"
+        ]
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/copilot/manage/copilot-tuning-overview",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/copilot/manage/copilot-tuning-overview",
+        "title": "Microsoft Copilot Tuning Overview (early access preview) | Microsoft Learn",
+        "pageDates": [
+          "2026-06-03",
+          "2026-11-19"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "title: Microsoft Copilot Tuning Overview (early access preview) | Microsoft Learn"
+        ]
+      }
+    ],
+    "p-customer-conversation-harness": [
+      {
+        "url": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/build-and-manage-business-processes-with-microsoft-copilot-studio/",
+        "status": 200,
+        "finalUrl": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/build-and-manage-business-processes-with-microsoft-copilot-studio/",
+        "title": "Build and manage business processes with Microsoft Copilot Studio | Microsoft Copilot Blog",
+        "pageDates": [
+          "2026-11-18"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "text: lot studio agent and workflow creation through cowork and code is now in public preview. but the bigger shift comes when an agent stops working for one person and starts working"
+        ]
+      },
+      {
+        "url": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/11/18/microsoft-contact-center-intelligence-now-generally-available-transform-customer-interactions/",
+        "status": 200,
+        "finalUrl": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/11/18/microsoft-contact-center-intelligence-now-generally-available-transform-customer-interactions/",
+        "title": "Microsoft Contact Center Intelligence now Generally Available",
+        "pageDates": [
+          "2026-11-18"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "text: ailability of microsoft contact center intelligence (cci) . since its public preview launch in october 2026, organizations across industries and segments have been using micr"
+        ]
+      },
+      {
+        "url": "https://techcommunity.microsoft.com/blog/copilot-studio-blog/introducing-the-customer-conversation-harness-in-microsoft-copilot-studio/4563954",
+        "status": 200,
+        "finalUrl": "https://techcommunity.microsoft.com/blog/copilot-studio-blog/introducing-the-customer-conversation-harness-in-microsoft-copilot-studio/4563954",
+        "title": "Introducing the customer conversation harness in Microsoft Copilot Studio",
+        "pageDates": [
+          "2026-10-21"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "text: g an ai agent embedded in an app or kiosk. today we're announcing the public preview of our new customer conversation harness in copilot studio. this is a purpose-built harne"
+        ]
+      }
+    ],
+    "p-autonomous-agents-and-agent-accounts": [
+      {
+        "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/whats-new",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/whats-new",
+        "title": "What's new in Copilot Studio - Microsoft Copilot Studio | Microsoft Learn",
+        "pageDates": [
+          "2026-11-04",
+          "2026-11-12"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/overview",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/overview",
+        "title": "About agents powered by the Microsoft Copilot harness - Microsoft Copilot Studio | Microsoft Learn",
+        "pageDates": [
+          "2026-11-17",
+          "2026-11-18"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/new-and-improved-agents-that-are-persistent-agents-for-customer-conversations-and-improved-maker-experience-in-microsoft-copilot-studio/",
+        "status": 200,
+        "finalUrl": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/new-and-improved-agents-that-are-persistent-agents-for-customer-conversations-and-improved-maker-experience-in-microsoft-copilot-studio/",
+        "title": "Agents that are persistent | New in Copilot Studio, October 2026 | Microsoft Copilot Blog",
+        "pageDates": [
+          "2026-11-04"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "text: look, and office files, like they would to a digital teammate. now in private preview through the frontier program, agents in microsoft copilot studio can now use their own ap"
+        ]
+      },
+      {
+        "url": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/build-and-manage-business-processes-with-microsoft-copilot-studio/",
+        "status": 200,
+        "finalUrl": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/build-and-manage-business-processes-with-microsoft-copilot-studio/",
+        "title": "Build and manage business processes with Microsoft Copilot Studio | Microsoft Copilot Blog",
+        "pageDates": [
+          "2026-11-18"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "text: lot studio agent and workflow creation through cowork and code is now in public preview. but the bigger shift comes when an agent stops working for one person and starts working"
+        ]
+      }
+    ],
+    "p-copilot-studio-mcp-server-for-vs-code-github-copilot-cli": [
+      {
+        "url": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/build-and-manage-business-processes-with-microsoft-copilot-studio/",
+        "status": 200,
+        "finalUrl": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/build-and-manage-business-processes-with-microsoft-copilot-studio/",
+        "title": "Build and manage business processes with Microsoft Copilot Studio | Microsoft Copilot Blog",
+        "pageDates": [
+          "2026-11-18"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "text: lot studio agent and workflow creation through cowork and code is now in public preview. but the bigger shift comes when an agent stops working for one person and starts working"
+        ]
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/copilot-studio-mcp",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/copilot-studio-mcp",
+        "title": "Connect to Microsoft Copilot Studio with MCP - Microsoft Copilot Studio | Microsoft Learn",
+        "pageDates": [
+          "2026-10-16",
+          "2026-11-12"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      }
+    ],
+    "p-custom-engine-agents-for-microsoft-365": [
+      {
+        "url": "https://devblogs.microsoft.com/microsoft365dev/bring-your-own-agents-into-microsoft-365-copilot/",
+        "status": 200,
+        "finalUrl": "https://devblogs.microsoft.com/microsoft365dev/bring-your-own-agents-into-microsoft-365-copilot/",
+        "title": "Bring your own agents into Microsoft 365 Copilot - Microsoft 365 Developer Blog",
+        "pageDates": [
+          "2025-07-16",
+          "2025-07-18"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/whats-new-history",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/whats-new-history",
+        "title": "What's New Archive for Microsoft 365 Copilot Extensibility | Microsoft Learn",
+        "pageDates": [
+          "2026-09-30",
+          "2026-11-16"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      }
+    ],
+    "p-api-plugins-and-mcp-actions-for-declarative-agents": [
+      {
+        "url": "https://devblogs.microsoft.com/microsoft365dev/build-declarative-agents-for-microsoft-365-copilot-with-mcp/",
+        "status": 200,
+        "finalUrl": "https://devblogs.microsoft.com/microsoft365dev/build-declarative-agents-for-microsoft-365-copilot-with-mcp/",
+        "title": "Build declarative agents for Microsoft 365 Copilot with MCP - Microsoft 365 Developer Blog",
+        "pageDates": [
+          "2025-12-15",
+          "2026-04-01"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://devblogs.microsoft.com/microsoft365dev/whats-new-for-microsoft-365-copilot-developer-tooling/",
+        "status": 200,
+        "finalUrl": "https://devblogs.microsoft.com/microsoft365dev/whats-new-for-microsoft-365-copilot-developer-tooling/",
+        "title": "What’s new for Microsoft 365 Copilot developer tooling",
+        "pageDates": [
+          "2024-10-31",
+          "2024-12-11"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/plugins/overview-plugins",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/plugins/overview-plugins",
+        "title": "MCP and API plugins for declarative agents | Microsoft Learn",
+        "pageDates": [
+          "2026-11-16"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      }
+    ]
+  }
+}

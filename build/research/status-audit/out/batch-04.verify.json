@@ -1,0 +1,196 @@
+{
+  "file": "batch-04.json",
+  "checkedAt": "2026-12-02T18:38:43.830Z",
+  "items": {
+    "p-procurement-agent-supplier-communications": [
+      {
+        "url": "https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/procurement-agent-supplier-com-overview",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/procurement-agent-supplier-com-overview",
+        "title": "Supplier communications features of the Procurement Agent (production-ready preview) - Supply Chain Management | Dynamics 365 | Microsoft Learn",
+        "pageDates": [
+          "2026-08-10",
+          "2026-09-01"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "title: Supplier communications features of the Procurement Agent (production-ready preview) - Supply Chain Management | Dynamic",
+          "text: of the procurement agent (production-ready preview) [this article is prerelease documentation and is subject to change.] purchasing personnel spend a large part of their day on manual"
+        ]
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/dynamics365/copilot/ai-get-started",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/dynamics365/copilot/ai-get-started",
+        "title": "Agents, Copilot, and AI capabilities in Dynamics 365 apps - Dynamics 365 | Microsoft Learn",
+        "pageDates": [
+          "2026-11-25"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/procurement-agent-overview",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/procurement-agent-overview",
+        "title": "Procurement Agent overview - Supply Chain Management | Dynamics 365 | Microsoft Learn",
+        "pageDates": [
+          "2026-08-10",
+          "2026-09-01"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "text: rocurement agent overview (production-ready preview) [this article is prerelease documentation and is subject to change.] the procurement agent in dynamics 365 supply chain management"
+        ]
+      }
+    ],
+    "p-sales-order-agent": [
+      {
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/sales-order-agent-setup",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/dynamics365/business-central/sales-order-agent-setup",
+        "title": "Set up Sales Order Agent - Business Central | Microsoft Learn",
+        "pageDates": [
+          "2026-11-16"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/whatsnew/whatsnew-update-27-1",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/whatsnew/whatsnew-update-27-1",
+        "title": "Update 27.1 for Microsoft Dynamics 365 Business Central 2025 Release Wave 2 - Business Central | Microsoft Learn",
+        "pageDates": [
+          "2026-11-18"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "text: ss central 2025 release wave 2 . feature changes product area feature public preview/general availability copilot and agents automate payables processes with the payables age"
+        ]
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/whatsnew/whatsnew-update-28-3",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/whatsnew/whatsnew-update-28-3",
+        "title": "Update 28.3 for Microsoft Dynamics 365 Business Central 2026 Release Wave 1 - Business Central | Microsoft Learn",
+        "pageDates": [
+          "2026-07-01",
+          "2026-07-08"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "text: ss central 2026 release wave 1 . feature changes product area feature public preview/general availability copilot and agents assign project in expense agent web app with proj"
+        ]
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/sales-order-agent",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/dynamics365/business-central/sales-order-agent",
+        "title": "Sales Order Agent overview - Business Central | Microsoft Learn",
+        "pageDates": [
+          "2026-11-16"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      }
+    ],
+    "p-payables-agent": [
+      {
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/payables-agent-setup",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/dynamics365/business-central/payables-agent-setup",
+        "title": "Set Up Payables Agent in Business Central - Business Central | Microsoft Learn",
+        "pageDates": [
+          "2026-11-03",
+          "2026-11-06"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/whatsnew/whatsnew-update-27-1",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/whatsnew/whatsnew-update-27-1",
+        "title": "Update 27.1 for Microsoft Dynamics 365 Business Central 2025 Release Wave 2 - Business Central | Microsoft Learn",
+        "pageDates": [
+          "2026-11-18"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "text: ss central 2025 release wave 2 . feature changes product area feature public preview/general availability copilot and agents automate payables processes with the payables age"
+        ]
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/whatsnew/whatsnew-update-29-0",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/whatsnew/whatsnew-update-29-0",
+        "title": "What's New or Changed in Business Central 2026 release wave 2 - Update 29.0 - Business Central | Microsoft Learn",
+        "pageDates": [
+          "2026-11-17",
+          "2026-11-18"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "text: oadmap id copilot and agents enable microsoft copilot chat experience public preview 573362 improve purchase order matching in payables agent general availability 573380 mana"
+        ]
+      }
+    ],
+    "p-customer-insights-journeys-agents-and-copilot": [
+      {
+        "url": "https://learn.microsoft.com/en-us/dynamics365/customer-insights/journeys/ai-hub",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/dynamics365/customer-insights/journeys/ai-hub",
+        "title": "Introduction to AI Hub in Customer Insights – Journeys (preview) - Dynamics 365 Customer Insights | Microsoft Learn",
+        "pageDates": [
+          "2026-10-13"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "title: Introduction to AI Hub in Customer Insights – Journeys (preview) - Dynamics 365 Customer Insights | Microsoft Learn",
+          "text: to ai hub in customer insights - journeys (preview) [this article is prerelease documentation and is subject to change.] ai hub is the settings area in customer insights - journeys wh"
+        ]
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/dynamics365/customer-insights/journeys/whats-new-marketing",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/dynamics365/customer-insights/journeys/whats-new-marketing",
+        "title": "New and upcoming features - Dynamics 365 Customer Insights | Microsoft Learn",
+        "pageDates": [
+          "2026-11-09",
+          "2026-11-24"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "text: ons such as editing, retrying, or deleting registration tickets. docs public preview update live segments to correct mistakes, apply campaign insights, or meet updated needs"
+        ]
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/dynamics365/customer-insights/journeys/journey-creation-agent",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/dynamics365/customer-insights/journeys/journey-creation-agent",
+        "title": "Journey Creation Agent in Customer Insights - Journeys (preview) - Dynamics 365 Customer Insights | Microsoft Learn",
+        "pageDates": [
+          "2026-11-17",
+          "2026-11-18"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "title: Journey Creation Agent in Customer Insights - Journeys (preview) - Dynamics 365 Customer Insights | Microsoft Learn",
+          "text: tion agent in customer insights - journeys (preview) [this article is prerelease documentation and is subject to change.] journey creation agent is an ai-powered assistant in dynamics"
+        ]
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/dynamics365/customer-insights/journeys/content-rewrite",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/dynamics365/customer-insights/journeys/content-rewrite",
+        "title": "Copilot - Refresh and perfect your message - Dynamics 365 Customer Insights | Microsoft Learn",
+        "pageDates": [
+          "2026-10-13"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      }
+    ]
+  }
+}

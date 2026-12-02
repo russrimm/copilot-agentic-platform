@@ -1,0 +1,156 @@
+{
+  "batch": "batch-05",
+  "asOf": "December 2, 2026",
+  "items": [
+    {
+      "id": "p-microsoft-copilot-tuning-and-frontier-tuning",
+      "name": "Microsoft Copilot Tuning and Frontier Tuning",
+      "layer": "Build – every maker",
+      "family": "No-code agent builders",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "Organizations can tune large language models with their own data to create task-specific agents, starting from templates in Agent Builder. Tuned agents reflect domain terminology, tone and quality standards, and tuning stays inside the Microsoft 365 trust boundary.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/copilot/manage/copilot-tuning-overview",
+          "title": "Microsoft Copilot Tuning Overview (early access preview)",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "Copilot Tuning admin guide",
+            "url": "https://learn.microsoft.com/en-us/copilot/manage/copilot-tuning-admin-guide"
+          },
+          {
+            "label": "Get started with the Microsoft Frontier Program",
+            "url": "https://learn.microsoft.com/en-us/microsoft-365/admin/manage/get-started-frontier?view=o365-worldwide"
+          }
+        ],
+        "note": "Learn documents this as Microsoft Copilot Tuning. The Frontier Program gives organizations opt-in preview access to emerging Microsoft 365 features."
+      }
+    },
+    {
+      "id": "p-customer-conversation-harness",
+      "name": "Customer Conversation harness",
+      "layer": "Build – every maker",
+      "family": "Microsoft Copilot Studio",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "Built for customer-facing scenarios over voice and chat, this harness runs a primary agent with specialized sub-agents in a multi-agent architecture. Each sub-agent can have its own escalation path to a human representative, as in a contact center.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/overview-customer-conversation",
+          "title": "Agents powered by the Customer Conversation harness overview - Microsoft Copilot Studio",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "Create a new agent (Customer Conversation)",
+            "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/build-new-agent-customer-conversation"
+          },
+          {
+            "label": "Voice agents with Teams Phone Agent (Customer Conversation)",
+            "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/voice-teams-phone-agent-customer-conversation"
+          }
+        ],
+        "note": "Connecting an agent to a live contact center is done in the Microsoft Contact Center Intelligence portal by an Omnichannel Admin."
+      }
+    },
+    {
+      "id": "p-autonomous-agents-and-agent-accounts",
+      "name": "Autonomous agents and agent accounts",
+      "layer": "Build – every maker",
+      "family": "Microsoft Copilot Studio",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "Autonomous agents start work when an event occurs in a connected service, such as a new SharePoint item, an incoming email or a scheduled time. An agent account gives an agent its own Microsoft Entra ID, mailbox and presence in Microsoft Teams and the directory.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/authoring-add-event-trigger",
+          "title": "Add triggers to an agent (Microsoft Copilot) (preview) - Microsoft Copilot Studio",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "Give your agent an account (Frontier)",
+            "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/authoring-agent-account"
+          }
+        ],
+        "note": "Agent accounts are part of the Frontier program and need Microsoft 365 Frontier for AI Teammates licenses."
+      }
+    },
+    {
+      "id": "p-copilot-studio-mcp-server-for-vs-code-github-copilot-cli",
+      "name": "Copilot Studio MCP server for VS Code / GitHub Copilot CLI",
+      "layer": "Build – every maker",
+      "family": "Microsoft Copilot Studio",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "A Microsoft-published MCP server that brings Copilot Studio tools into MCP-compatible clients such as Visual Studio Code and GitHub Copilot CLI. Makers can create, test, publish and monitor agents and workflows without leaving the tool, with access tied to their identity and environment permissions.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/copilot-studio-mcp",
+          "title": "Connect to Microsoft Copilot Studio with MCP - Microsoft Copilot Studio",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "Connect with Visual Studio Code and GitHub Copilot CLI",
+            "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/copilot-studio-mcp-vscode-copilot-cli"
+          },
+          {
+            "label": "GitHub Docs: Adding MCP servers for GitHub Copilot CLI",
+            "url": "https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/add-mcp-servers"
+          }
+        ],
+        "note": ""
+      }
+    },
+    {
+      "id": "p-custom-engine-agents-for-microsoft-365",
+      "name": "Custom engine agents for Microsoft 365",
+      "layer": "Build – every maker",
+      "family": "Extend Microsoft 365 Copilot",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "Specialized chat experiences built on any large language model, with full control over orchestration, AI models and data integrations. They can be created low-code in Copilot Studio or pro-code with SDKs and Microsoft Foundry.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/overview-custom-engine-agent",
+          "title": "Custom Engine Agents for Microsoft 365",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "Build Copilot-powered apps",
+            "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/apps-agents-overview"
+          }
+        ],
+        "note": ""
+      }
+    },
+    {
+      "id": "p-api-plugins-and-mcp-actions-for-declarative-agents",
+      "name": "API plugins and MCP actions for declarative agents",
+      "layer": "Build – every maker",
+      "family": "Extend Microsoft 365 Copilot",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "Custom actions that let a declarative agent in Microsoft 365 Copilot call Model Context Protocol (MCP) servers or REST APIs described by OpenAPI. Users can query the service and, where supported, create, update or delete data through natural language prompts.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/plugins/overview-plugins",
+          "title": "MCP and API plugins for declarative agents",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "What is a Microsoft 365 Copilot plugin?",
+            "url": "https://learn.microsoft.com/en-us/plugins/overview"
+          }
+        ],
+        "note": ""
+      }
+    }
+  ]
+}

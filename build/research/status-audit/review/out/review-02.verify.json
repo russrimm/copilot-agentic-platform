@@ -1,0 +1,217 @@
+{
+  "file": "review-02.json",
+  "checkedAt": "2026-12-02T19:14:04.121Z",
+  "items": {
+    "p-dynamics-365-customer-service-plugin-for-copilot-cowork": [
+      {
+        "url": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/06/16/copilot-cowork-dynamics-365/",
+        "status": 200,
+        "finalUrl": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/06/16/copilot-cowork-dynamics-365/",
+        "title": "Copilot Cowork for Dynamics 365: Extending AI Across Sales & Service",
+        "pageDates": [
+          "2026-06-16",
+          "2026-11-12"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2026/11/17/microsoft-ignite-2026-introducing-dynamics-365-in-copilot/",
+        "status": 200,
+        "finalUrl": "https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2026/11/17/microsoft-ignite-2026-introducing-dynamics-365-in-copilot/",
+        "title": "Microsoft Ignite 2026: Introducing Dynamics 365 in Copilot - Microsoft Dynamics 365 Blog",
+        "pageDates": [
+          "2026-11-17",
+          "2026-11-18"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://www.microsoft.com/en-us/copilot/blog/2026/06/16/copilot-cowork-is-now-generally-available/",
+        "status": 200,
+        "finalUrl": "https://www.microsoft.com/en-us/copilot/blog/2026/06/16/copilot-cowork-is-now-generally-available/",
+        "title": "Copilot Cowork is now generally available | Microsoft Copilot Blog",
+        "pageDates": [
+          "2026-06-16",
+          "2026-09-25"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      }
+    ],
+    "p-financial-reconciliation-agent": [
+      {
+        "url": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2025/10/20/empowering-finance-with-an-ai-assistant-in-microsoft-365-copilot/",
+        "status": 200,
+        "finalUrl": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2025/10/20/empowering-finance-with-an-ai-assistant-in-microsoft-365-copilot/",
+        "title": "Finance in Microsoft 365 Copilot is now generally available",
+        "pageDates": [
+          "2025-10-20",
+          "2026-09-10"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "text: e improving overall data quality. customer communications in outlook (public preview) finance teams often handle hundreds of customer inquiries via email: checking payment st"
+        ]
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/copilot/finance/whats-new/whats-new-october-2025",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/copilot/finance/whats-new/whats-new-october-2025",
+        "title": "What's new or changed in Finance Agent in October 2025 | Microsoft Learn",
+        "pageDates": [
+          "2025-10-15",
+          "2026-08-21"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/scaling-the-reach-of-finance-what%e2%80%99s-next-with-finance-agent-in-microsoft-365-cop/4522976",
+        "status": 200,
+        "finalUrl": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/scaling-the-reach-of-finance-what%e2%80%99s-next-with-finance-agent-in-microsoft-365-cop/4522976",
+        "title": "Scaling the reach of finance: what’s next with Finance Agent in Microsoft 365 Copilot | Microsoft Community Hub",
+        "pageDates": [
+          "2026-05-26"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "text: space and chat experience for finance agent in microsoft 365 copilot, in public preview today. these new experiences make it easy for finance teams and their stakeholders to get"
+        ]
+      }
+    ],
+    "p-sales-order-agent": [
+      {
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/sales-order-agent-setup",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/dynamics365/business-central/sales-order-agent-setup",
+        "title": "Set up Sales Order Agent - Business Central | Microsoft Learn",
+        "pageDates": [
+          "2026-11-16"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/whatsnew/whatsnew-update-27-1",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/whatsnew/whatsnew-update-27-1",
+        "title": "Update 27.1 for Microsoft Dynamics 365 Business Central 2025 Release Wave 2 - Business Central | Microsoft Learn",
+        "pageDates": [
+          "2026-11-18"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "text: ss central 2025 release wave 2 . feature changes product area feature public preview/general availability copilot and agents automate payables processes with the payables age"
+        ]
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/sales-order-agent",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/dynamics365/business-central/sales-order-agent",
+        "title": "Sales Order Agent overview - Business Central | Microsoft Learn",
+        "pageDates": [
+          "2026-11-16"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      }
+    ],
+    "p-payables-agent": [
+      {
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/payables-agent-setup",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/dynamics365/business-central/payables-agent-setup",
+        "title": "Set Up Payables Agent in Business Central - Business Central | Microsoft Learn",
+        "pageDates": [
+          "2026-11-03",
+          "2026-11-06"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/whatsnew/whatsnew-update-27-1",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/whatsnew/whatsnew-update-27-1",
+        "title": "Update 27.1 for Microsoft Dynamics 365 Business Central 2025 Release Wave 2 - Business Central | Microsoft Learn",
+        "pageDates": [
+          "2026-11-18"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "text: ss central 2025 release wave 2 . feature changes product area feature public preview/general availability copilot and agents automate payables processes with the payables age"
+        ]
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave2/smb/dynamics365-business-central/use-payables-agent-more-countries-regions",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave2/smb/dynamics365-business-central/use-payables-agent-more-countries-regions",
+        "title": "Use Payables Agent in more countries and regions | Microsoft Learn",
+        "pageDates": [
+          "2026-01-30",
+          "2026-08-27"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "text: arn for authoritative product guidance and documentation. enabled for public preview general availability users by admins, makers, or analysts jan 9, 2026 jan 9, 2026 busines"
+        ]
+      }
+    ],
+    "p-customer-conversation-harness": [
+      {
+        "url": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/build-and-manage-business-processes-with-microsoft-copilot-studio/",
+        "status": 200,
+        "finalUrl": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/build-and-manage-business-processes-with-microsoft-copilot-studio/",
+        "title": "Build and manage business processes with Microsoft Copilot Studio | Microsoft Copilot Blog",
+        "pageDates": [
+          "2026-11-18"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "text: lot studio agent and workflow creation through cowork and code is now in public preview. but the bigger shift comes when an agent stops working for one person and starts working"
+        ]
+      },
+      {
+        "url": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/11/18/microsoft-contact-center-intelligence-now-generally-available-transform-customer-interactions/",
+        "status": 200,
+        "finalUrl": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/11/18/microsoft-contact-center-intelligence-now-generally-available-transform-customer-interactions/",
+        "title": "Microsoft Contact Center Intelligence now Generally Available",
+        "pageDates": [
+          "2026-11-18"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "text: ailability of microsoft contact center intelligence (cci) . since its public preview launch in october 2026, organizations across industries and segments have been using micr"
+        ]
+      }
+    ],
+    "p-custom-engine-agents-for-microsoft-365": [
+      {
+        "url": "https://devblogs.microsoft.com/microsoft365dev/bring-your-own-agents-into-microsoft-365-copilot/",
+        "status": 200,
+        "finalUrl": "https://devblogs.microsoft.com/microsoft365dev/bring-your-own-agents-into-microsoft-365-copilot/",
+        "title": "Bring your own agents into Microsoft 365 Copilot - Microsoft 365 Developer Blog",
+        "pageDates": [
+          "2025-07-16",
+          "2025-07-18"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/whats-new-history",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/whats-new-history",
+        "title": "What's New Archive for Microsoft 365 Copilot Extensibility | Microsoft Learn",
+        "pageDates": [
+          "2026-09-30",
+          "2026-11-16"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      }
+    ]
+  }
+}

@@ -1,0 +1,201 @@
+{
+  "batch": "batch-08",
+  "asOf": "December 2, 2026",
+  "items": {
+    "p-foundry-agent-service-memory": {
+      "name": "Foundry Agent Service – memory",
+      "chartStatus": "preview",
+      "verdict": "confirmed",
+      "proposedStatus": "preview",
+      "confidence": "high",
+      "evidence": "Microsoft Learn pages last updated November 30, 2026 still label Memory in Foundry Agent Service as preview, including the Foundry feature readiness table, and the Memory Store API is preview too. The June 2, 2026 Azure Updates post describes a public preview refresh of Foundry Memory.",
+      "sources": [
+        {
+          "url": "https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/what-is-memory",
+          "title": "What is Memory? - Microsoft Foundry",
+          "publisher": "Microsoft Learn",
+          "published": "2026-06-02",
+          "updated": "2026-11-30",
+          "supports": "item",
+          "quote": "Memory (preview) in Foundry Agent Service and the Memory Store API (preview) are licensed to you as part of your Azure subscription and are subject to terms applicable to \"Previews\" in the Microsoft Product Terms"
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/azure/foundry/concepts/general-availability",
+          "title": "Microsoft Foundry portal general availability overview",
+          "publisher": "Microsoft Learn",
+          "published": "2026-11-30",
+          "updated": "",
+          "supports": "item",
+          "quote": "Build Memory Preview"
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/azure/foundry/concepts/capability-reference",
+          "title": "Microsoft Foundry capability reference",
+          "publisher": "Microsoft Learn",
+          "published": "2026-11-10",
+          "updated": "2026-11-17",
+          "supports": "item",
+          "quote": "Memory (preview) Give agents persistent memory across sessions."
+        },
+        {
+          "url": "https://www.microsoft.com/releasecommunications/api/v2/azure/563616",
+          "title": "Public Preview: Foundry Memory preview refresh",
+          "publisher": "Azure Updates",
+          "published": "2026-06-02",
+          "updated": "",
+          "supports": "item",
+          "quote": "Microsoft Foundry refreshes the Foundry Memory public preview with a redesigned storage model, new retrieval controls, and tighter integration with the Foundry Agent Service tool surface."
+        }
+      ],
+      "scopeNotes": "The Memory Store API is also preview. Not the same as memory snapshots for hosted agents, which is a separate public preview feature.",
+      "newestSourceDate": "2026-11-30"
+    },
+    "p-foundry-tool-catalog-and-toolboxes": {
+      "name": "Foundry tool catalog and Toolboxes",
+      "chartStatus": "preview",
+      "verdict": "change",
+      "proposedStatus": "ga",
+      "confidence": "medium",
+      "evidence": "Azure Updates announced Toolboxes in Microsoft Foundry as generally available on June 30, 2026, and the Foundry blog repeated it on September 9, 2026. The Foundry feature readiness table on Learn, updated November 30, 2026, lists both Tools and Toolboxes as GA, and notes that individual tools in the catalog carry their own labels.",
+      "sources": [
+        {
+          "url": "https://learn.microsoft.com/en-us/azure/foundry/concepts/general-availability",
+          "title": "Microsoft Foundry portal general availability overview",
+          "publisher": "Microsoft Learn",
+          "published": "2026-11-30",
+          "updated": "",
+          "supports": "item",
+          "quote": "Build Tools GA (check label on individual tools in the catalog to determine if they are GA or Preview) Build Toolboxes GA"
+        },
+        {
+          "url": "https://www.microsoft.com/releasecommunications/api/v2/azure/563481",
+          "title": "Generally Available: Toolboxes in Microsoft Foundry",
+          "publisher": "Azure Updates",
+          "published": "2026-06-30",
+          "updated": "",
+          "supports": "item",
+          "quote": "Microsoft Foundry brings Toolboxes to GA, providing a unified endpoint to invoke the most-used tools in prompt agents and callable outside of prompt agents."
+        },
+        {
+          "url": "https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-july-august-2026/",
+          "title": "What's new in Microsoft Foundry: July and August 2026",
+          "publisher": "Microsoft Foundry Blog",
+          "published": "2026-09-09",
+          "updated": "2026-09-10",
+          "supports": "item",
+          "quote": "Hosted Agents, Voice Live integration, and Toolboxes are now generally available, giving developers a managed runtime for agent code, real-time voice, and reusable tools managed outside the agent."
+        }
+      ],
+      "scopeNotes": "Still labeled preview inside the bundle: Skills in Toolbox, tool policies, and private tool catalogs. The September 9, 2026 Foundry blog also lists tool search as public preview. Individual tools in the catalog carry their own GA or Preview labels. The Learn tool catalog concept page now points to the Toolbox overview.",
+      "newestSourceDate": "2026-11-30"
+    },
+    "p-foundry-local-on-azure-local": {
+      "name": "Foundry Local on Azure Local",
+      "chartStatus": "nostatus",
+      "verdict": "change",
+      "proposedStatus": "ga",
+      "confidence": "medium",
+      "evidence": "Microsoft's Ignite 2026 announcement on November 17, 2026 says Foundry Local is now generally available on Azure Local, and an Azure blog dated December 2, 2026 repeats it. Learn pages last updated November 10, 2026 still call the extension preview, which predates the announcement.",
+      "sources": [
+        {
+          "url": "https://techcommunity.microsoft.com/blog/azurearcblog/whats-new-with-sovereign-private-cloud-at-microsoft-ignite-2026/4573886",
+          "title": "What's new with Sovereign Private Cloud at Microsoft Ignite 2026",
+          "publisher": "Microsoft Tech Community",
+          "published": "2026-11-17",
+          "updated": "",
+          "supports": "item",
+          "quote": "Foundry Local is now generally available on Azure Local. Organizations can deploy and run AI models close to their data, enabling local inference in connected and disconnected environments while maintaining control over their infrastructure, data, and operations."
+        },
+        {
+          "url": "https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/",
+          "title": "From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026",
+          "publisher": "Microsoft Azure Blog",
+          "published": "2026-12-02",
+          "updated": "",
+          "supports": "item",
+          "quote": "Foundry Local is now generally available on Azure Local"
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/azure/azure-sovereign-clouds/private/foundry-local/concept-model-foundry-portal-deployment",
+          "title": "Microsoft Foundry model deployment for Foundry Local on Azure Local",
+          "publisher": "Microsoft Learn",
+          "published": "2026-11-05",
+          "updated": "2026-11-10",
+          "supports": "item",
+          "quote": "Foundry Local on Azure Local is in preview."
+        }
+      ],
+      "scopeNotes": "Preview inside it: content safety guardrails, ARM64 hardware support, model deployment from the Microsoft Foundry portal, and Agent Service in the related Agents and Tools with Foundry Local extension. Also documented as Foundry Local enabled by Azure Arc and Foundry Local for Microsoft Sovereign Private Clouds. Not the desktop Foundry Local SDK. Recheck when the Learn pages are refreshed.",
+      "newestSourceDate": "2026-12-02"
+    },
+    "p-agent-grid": {
+      "name": "Agent Grid",
+      "chartStatus": "preview",
+      "verdict": "confirmed",
+      "proposedStatus": "preview",
+      "confidence": "high",
+      "evidence": "Learn, updated November 18, 2026, says Agent Grid is in limited preview for AI sandboxes in ACI and AKS, with access by request form. The November 17, 2026 Azure Updates post is titled Public Preview, and the Ignite announcement blog refers to the Agent Grid preview. All describe a preview.",
+      "sources": [
+        {
+          "url": "https://learn.microsoft.com/en-us/azure/agent-grid/overview",
+          "title": "What is Azure Agent Grid? (limited preview)",
+          "publisher": "Microsoft Learn",
+          "published": "2026-11-17",
+          "updated": "2026-11-18",
+          "supports": "item",
+          "quote": "Agent Grid is in limited preview for both AI sandboxes in Azure Container Instances (ACI) and Azure Kubernetes Service (AKS)."
+        },
+        {
+          "url": "https://techcommunity.microsoft.com/blog/AzureNetworkingBlog/introducing-agent-grid/4573407",
+          "title": "Introducing Agent Grid",
+          "publisher": "Microsoft Tech Community",
+          "published": "2026-11-17",
+          "updated": "",
+          "supports": "item",
+          "quote": "The Agent Grid preview supports three execution options:"
+        },
+        {
+          "url": "https://www.microsoft.com/releasecommunications/api/v2/azure/580684",
+          "title": "Public Preview: Agent Grid helping secure AI agent communications",
+          "publisher": "Azure Updates",
+          "published": "2026-11-17",
+          "updated": "",
+          "supports": "item",
+          "quote": "Agent Grid is now in public preview"
+        }
+      ],
+      "scopeNotes": "Learn calls it a limited preview with access by request, while Azure Updates titles it a public preview. Agent Grid was internally named Agent Fabric, and Azure Resource Manager resource types, the Azure CLI, and API properties might still use that name.",
+      "newestSourceDate": "2026-11-18"
+    },
+    "p-agent-sandbox-extension-for-aks": {
+      "name": "Agent Sandbox extension for AKS",
+      "chartStatus": "preview",
+      "verdict": "confirmed",
+      "proposedStatus": "preview",
+      "confidence": "high",
+      "evidence": "Learn, updated November 23, 2026, titles the page Agent Sandbox cluster extension (preview) and describes AKS preview features as opt-in. The November 17, 2026 Azure Updates post is titled Public Preview: Agent Sandbox cluster extension.",
+      "sources": [
+        {
+          "url": "https://learn.microsoft.com/en-us/azure/aks/agent-sandbox-cluster-extension",
+          "title": "Agent Sandbox cluster extension (preview) - Azure Kubernetes Service",
+          "publisher": "Microsoft Learn",
+          "published": "2026-11-18",
+          "updated": "2026-11-23",
+          "supports": "item",
+          "quote": "Run isolated AI agent workloads with the Agent Sandbox cluster extension (preview)"
+        },
+        {
+          "url": "https://www.microsoft.com/releasecommunications/api/v2/azure/580916",
+          "title": "Public Preview: Agent Sandbox cluster extension",
+          "publisher": "Azure Updates",
+          "published": "2026-11-17",
+          "updated": "",
+          "supports": "item",
+          "quote": "Public Preview: Agent Sandbox cluster extension"
+        }
+      ],
+      "scopeNotes": "Covers the Kata VM isolation v2 runtime and the serverless runtime powered by Azure Container Instances. The companion Pod snapshot cluster extension is also labeled preview.",
+      "newestSourceDate": "2026-11-23"
+    }
+  }
+}

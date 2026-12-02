@@ -1,0 +1,251 @@
+{
+  "file": "batch-03.json",
+  "checkedAt": "2026-12-02T18:38:47.031Z",
+  "items": {
+    "p-dynamics-365-customer-service-plugin-for-copilot-cowork": [
+      {
+        "url": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/06/16/copilot-cowork-dynamics-365/",
+        "status": 200,
+        "finalUrl": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/06/16/copilot-cowork-dynamics-365/",
+        "title": "Copilot Cowork for Dynamics 365: Extending AI Across Sales & Service",
+        "pageDates": [
+          "2026-06-16",
+          "2026-11-12"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2026/11/17/microsoft-ignite-2026-introducing-dynamics-365-in-copilot/",
+        "status": 200,
+        "finalUrl": "https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2026/11/17/microsoft-ignite-2026-introducing-dynamics-365-in-copilot/",
+        "title": "Microsoft Ignite 2026: Introducing Dynamics 365 in Copilot - Microsoft Dynamics 365 Blog",
+        "pageDates": [
+          "2026-11-17",
+          "2026-11-18"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://www.microsoft.com/en-us/copilot/blog/2026/06/16/copilot-cowork-is-now-generally-available/",
+        "status": 200,
+        "finalUrl": "https://www.microsoft.com/en-us/copilot/blog/2026/06/16/copilot-cowork-is-now-generally-available/",
+        "title": "Copilot Cowork is now generally available | Microsoft Copilot Blog",
+        "pageDates": [
+          "2026-06-16",
+          "2026-09-25"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      }
+    ],
+    "p-scheduling-operations-agent": [
+      {
+        "url": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/10/20/scheduling-operations-agent-field-service-planning/",
+        "status": 200,
+        "finalUrl": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/10/20/scheduling-operations-agent-field-service-planning/",
+        "title": "From quick schedule fixes to automated planning with Scheduling Operations Agent - Scheduling Operations Agent: Automate Field Service Planning",
+        "pageDates": [
+          "2026-10-20"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/dynamics365/field-service/soa-overview",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/dynamics365/field-service/soa-overview",
+        "title": "Scheduling Operations Agent overview (preview) - Dynamics 365 Field Service | Microsoft Learn",
+        "pageDates": [
+          "2026-09-03",
+          "2026-09-18"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "title: Scheduling Operations Agent overview (preview) - Dynamics 365 Field Service | Microsoft Learn",
+          "text: ies . scheduling operations agent overview (preview) [this article is prerelease documentation and is subject to change.] the scheduling operations agent in dynamics 365 field service"
+        ]
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/dynamics365/field-service/ai-agents-overview",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/dynamics365/field-service/ai-agents-overview",
+        "title": "AI agents in Dynamics 365 Field Service - Dynamics 365 Field Service | Microsoft Learn",
+        "pageDates": [
+          "2026-11-19",
+          "2026-11-23"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "text: learn more in field service capabilities in service agent and request public preview access . related information scheduling operations agent faq (preview) feedback was this"
+        ]
+      }
+    ],
+    "p-field-service-capabilities-in-service-agent": [
+      {
+        "url": "https://learn.microsoft.com/en-us/dynamics365/field-service/service-agent-overview",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/dynamics365/field-service/service-agent-overview",
+        "title": "Field Service capabilities in Service Agent (preview) - Dynamics 365 Field Service | Microsoft Learn",
+        "pageDates": [
+          "2026-11-23"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "title: Field Service capabilities in Service Agent (preview) - Dynamics 365 Field Service | Microsoft Learn",
+          "text: ield service capabilities in service agent (preview) [this article is prerelease documentation and is subject to change.] service agent helps technicians, dispatchers, and service mana"
+        ]
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/dynamics365/field-service/ai-agents-overview",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/dynamics365/field-service/ai-agents-overview",
+        "title": "AI agents in Dynamics 365 Field Service - Dynamics 365 Field Service | Microsoft Learn",
+        "pageDates": [
+          "2026-11-19",
+          "2026-11-23"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "text: learn more in field service capabilities in service agent and request public preview access . related information scheduling operations agent faq (preview) feedback was this"
+        ]
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/dynamics365/field-service/service-agent-mcp-tools-overview",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/dynamics365/field-service/service-agent-mcp-tools-overview",
+        "title": "How MCP tools support Field Service scenarios (preview) - Dynamics 365 Field Service | Microsoft Learn",
+        "pageDates": [
+          "2026-11-23"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "title: How MCP tools support Field Service scenarios (preview) - Dynamics 365 Field Service | Microsoft Learn",
+          "text: mcp tools support field service scenarios (preview) [this article is prerelease documentation and is subject to change.] service agent uses model context protocol (mcp) tools to retri"
+        ]
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/dynamics365/customer-service/develop/mcp-tools-overview",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/dynamics365/customer-service/develop/mcp-tools-overview",
+        "title": "Overview of Dynamics 365 Customer Service MCP tools | Microsoft Learn",
+        "pageDates": [
+          "2026-11-19",
+          "2026-11-23"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      }
+    ],
+    "p-account-reconciliation-agent": [
+      {
+        "url": "https://learn.microsoft.com/en-us/dynamics365/finance/general-ledger/acct-rec-agent",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/dynamics365/finance/general-ledger/acct-rec-agent",
+        "title": "Account Reconciliation Agent (production ready preview) - Finance | Dynamics 365 | Microsoft Learn",
+        "pageDates": [
+          "2026-11-02",
+          "2026-11-19"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "title: Account Reconciliation Agent (production ready preview) - Finance | Dynamics 365 | Microsoft Learn",
+          "text: ount reconciliation agent (production ready preview) [this article is prerelease documentation and is subject to change.] the account reconciliation agent represents a transformative s"
+        ]
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/dynamics365/finance/get-started/whats-new-changed-10-0-50",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/dynamics365/finance/get-started/whats-new-changed-10-0-50",
+        "title": "What's new or changed in Dynamics 365 Finance 10.0.50 (December 2026) - Finance | Dynamics 365 | Microsoft Learn",
+        "pageDates": [
+          "2026-11-16",
+          "2026-11-17"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/dynamics365/copilot/ai-get-started",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/dynamics365/copilot/ai-get-started",
+        "title": "Agents, Copilot, and AI capabilities in Dynamics 365 apps - Dynamics 365 | Microsoft Learn",
+        "pageDates": [
+          "2026-11-25"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      }
+    ],
+    "p-financial-reconciliation-agent": [
+      {
+        "url": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2025/10/20/empowering-finance-with-an-ai-assistant-in-microsoft-365-copilot/",
+        "status": 200,
+        "finalUrl": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2025/10/20/empowering-finance-with-an-ai-assistant-in-microsoft-365-copilot/",
+        "title": "Finance in Microsoft 365 Copilot is now generally available",
+        "pageDates": [
+          "2025-10-20",
+          "2026-09-10"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "text: e improving overall data quality. customer communications in outlook (public preview) finance teams often handle hundreds of customer inquiries via email: checking payment st"
+        ]
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/copilot/finance/whats-new/whats-new-october-2025",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/copilot/finance/whats-new/whats-new-october-2025",
+        "title": "What's new or changed in Finance Agent in October 2025 | Microsoft Learn",
+        "pageDates": [
+          "2025-10-15",
+          "2026-08-21"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      }
+    ],
+    "p-expense-agent-time-and-expense-agent": [
+      {
+        "url": "https://learn.microsoft.com/en-us/dynamics365/project-operations/expense/expense-agent-overview",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/dynamics365/project-operations/expense/expense-agent-overview",
+        "title": "Expense Agent overview (Preview) | Microsoft Learn",
+        "pageDates": [
+          "2026-01-05",
+          "2026-09-18"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "title: Expense Agent overview (Preview) | Microsoft Learn"
+        ]
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/dynamics365/project-operations/approvals/approvals-agent-intro",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/dynamics365/project-operations/approvals/approvals-agent-intro",
+        "title": "Approvals Agent overview (preview) | Microsoft Learn",
+        "pageDates": [
+          "2026-11-26",
+          "2026-12-01"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "title: Approvals Agent overview (preview) | Microsoft Learn"
+        ]
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/dynamics365/copilot/ai-get-started",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/dynamics365/copilot/ai-get-started",
+        "title": "Agents, Copilot, and AI capabilities in Dynamics 365 apps - Dynamics 365 | Microsoft Learn",
+        "pageDates": [
+          "2026-11-25"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      }
+    ]
+  }
+}

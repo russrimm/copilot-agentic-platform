@@ -1,0 +1,420 @@
+{
+  "asOf": "December 2, 2026",
+  "selected": [
+    {
+      "id": "p-project-manager-agent",
+      "reasons": [
+        "agent proposes preview -> ga"
+      ]
+    },
+    {
+      "id": "p-agent-store-in-microsoft-copilot",
+      "reasons": [
+        "agent proposes preview -> available"
+      ]
+    },
+    {
+      "id": "p-case-management-agent",
+      "reasons": [
+        "agent proposes preview -> ga"
+      ]
+    },
+    {
+      "id": "p-customer-intent-agent",
+      "reasons": [
+        "agent proposes preview -> ga"
+      ]
+    },
+    {
+      "id": "p-customer-knowledge-management-agent",
+      "reasons": [
+        "agent proposes preview -> ga"
+      ]
+    },
+    {
+      "id": "p-quality-evaluation-agent",
+      "reasons": [
+        "agent proposes nostatus -> ga"
+      ]
+    },
+    {
+      "id": "p-dynamics-365-customer-service-plugin-for-copilot-cowork",
+      "reasons": [
+        "agent proposes nostatus -> ga"
+      ]
+    },
+    {
+      "id": "p-financial-reconciliation-agent",
+      "reasons": [
+        "agent proposes nostatus -> ga"
+      ]
+    },
+    {
+      "id": "p-sales-order-agent",
+      "reasons": [
+        "agent proposes nostatus -> ga"
+      ]
+    },
+    {
+      "id": "p-payables-agent",
+      "reasons": [
+        "agent proposes preview -> ga"
+      ]
+    },
+    {
+      "id": "p-customer-conversation-harness",
+      "reasons": [
+        "agent proposes preview -> ga",
+        "blog audit verified \"preview\", agent says \"ga\" (change)"
+      ]
+    },
+    {
+      "id": "p-custom-engine-agents-for-microsoft-365",
+      "reasons": [
+        "agent proposes preview -> ga"
+      ]
+    },
+    {
+      "id": "p-api-plugins-and-mcp-actions-for-declarative-agents",
+      "reasons": [
+        "agent proposes preview -> ga"
+      ]
+    },
+    {
+      "id": "p-github-copilot-cli",
+      "reasons": [
+        "agent proposes nostatus -> ga"
+      ]
+    },
+    {
+      "id": "p-copilot-spaces",
+      "reasons": [
+        "agent proposes nostatus -> ga"
+      ]
+    },
+    {
+      "id": "p-github-copilot-modernization",
+      "reasons": [
+        "agent proposes preview -> ga"
+      ]
+    },
+    {
+      "id": "p-github-advanced-security-with-copilot-autofix-and-secret-scanning",
+      "reasons": [
+        "agent proposes preview -> ga"
+      ]
+    },
+    {
+      "id": "p-microsoft-work-iq-api",
+      "reasons": [
+        "agent proposes preview -> ga"
+      ]
+    },
+    {
+      "id": "p-foundry-tool-catalog-and-toolboxes",
+      "reasons": [
+        "agent proposes preview -> ga"
+      ]
+    },
+    {
+      "id": "p-foundry-local-on-azure-local",
+      "reasons": [
+        "agent proposes nostatus -> ga"
+      ]
+    },
+    {
+      "id": "p-fabric-real-time-intelligence-operations-agents",
+      "reasons": [
+        "agent proposes preview -> ga"
+      ]
+    },
+    {
+      "id": "p-azure-sre-agent",
+      "reasons": [
+        "agent proposes preview -> ga"
+      ]
+    },
+    {
+      "id": "p-azure-container-apps-dynamic-sessions-and-sandboxes",
+      "reasons": [
+        "agent proposes preview -> ga"
+      ]
+    },
+    {
+      "id": "p-azure-cosmos-db",
+      "reasons": [
+        "agent proposes preview -> ga"
+      ]
+    },
+    {
+      "id": "p-power-platform-inventory",
+      "reasons": [
+        "agent proposes preview -> ga"
+      ]
+    },
+    {
+      "id": "p-data-security-investigations",
+      "reasons": [
+        "agent proposes preview -> ga"
+      ]
+    },
+    {
+      "id": "p-data-security-posture-management-dspm",
+      "reasons": [
+        "agent proposes preview -> ga"
+      ]
+    },
+    {
+      "id": "p-microsoft-purview-protection-policies-for-fabric",
+      "reasons": [
+        "agent proposes preview -> ga"
+      ]
+    },
+    {
+      "id": "p-sentinel-for-agentic-security",
+      "reasons": [
+        "agent proposes preview -> ga"
+      ]
+    }
+  ],
+  "notSelected": [
+    {
+      "id": "p-copilot-memory-and-personalization",
+      "name": "Copilot memory and personalization",
+      "verdict": "unresolved",
+      "status": "preview",
+      "confidence": "low"
+    },
+    {
+      "id": "p-microsoft-copilot-in-viva-insights",
+      "name": "Microsoft Copilot in Viva Insights",
+      "verdict": "unresolved",
+      "status": "preview",
+      "confidence": "low"
+    },
+    {
+      "id": "p-recall",
+      "name": "Recall",
+      "verdict": "unresolved",
+      "status": "preview",
+      "confidence": "low"
+    },
+    {
+      "id": "p-salesforce-in-copilot",
+      "name": "Salesforce in Copilot",
+      "verdict": "confirmed",
+      "status": "preview",
+      "confidence": "high"
+    },
+    {
+      "id": "p-other-dynamics-365-sales-agents",
+      "name": "Other Dynamics 365 Sales agents",
+      "verdict": "mixed",
+      "status": "preview",
+      "confidence": "low"
+    },
+    {
+      "id": "p-scheduling-operations-agent",
+      "name": "Scheduling Operations Agent",
+      "verdict": "confirmed",
+      "status": "preview",
+      "confidence": "high"
+    },
+    {
+      "id": "p-field-service-capabilities-in-service-agent",
+      "name": "Field Service capabilities in Service Agent",
+      "verdict": "confirmed",
+      "status": "preview",
+      "confidence": "high"
+    },
+    {
+      "id": "p-account-reconciliation-agent",
+      "name": "Account Reconciliation Agent",
+      "verdict": "confirmed",
+      "status": "preview",
+      "confidence": "high"
+    },
+    {
+      "id": "p-expense-agent-time-and-expense-agent",
+      "name": "Expense Agent / Time and Expense Agent",
+      "verdict": "confirmed",
+      "status": "preview",
+      "confidence": "high"
+    },
+    {
+      "id": "p-procurement-agent-supplier-communications",
+      "name": "Procurement Agent – supplier communications",
+      "verdict": "confirmed",
+      "status": "preview",
+      "confidence": "high"
+    },
+    {
+      "id": "p-customer-insights-journeys-agents-and-copilot",
+      "name": "Customer Insights – Journeys agents and Copilot",
+      "verdict": "mixed",
+      "status": "preview",
+      "confidence": "medium"
+    },
+    {
+      "id": "p-microsoft-copilot-tuning-and-frontier-tuning",
+      "name": "Microsoft Copilot Tuning and Frontier Tuning",
+      "verdict": "confirmed",
+      "status": "preview",
+      "confidence": "high"
+    },
+    {
+      "id": "p-autonomous-agents-and-agent-accounts",
+      "name": "Autonomous agents and agent accounts",
+      "verdict": "confirmed",
+      "status": "preview",
+      "confidence": "high"
+    },
+    {
+      "id": "p-copilot-studio-mcp-server-for-vs-code-github-copilot-cli",
+      "name": "Copilot Studio MCP server for VS Code / GitHub Copilot CLI",
+      "verdict": "confirmed",
+      "status": "preview",
+      "confidence": "high"
+    },
+    {
+      "id": "p-copilot-projects",
+      "name": "Copilot projects",
+      "verdict": "confirmed",
+      "status": "preview",
+      "confidence": "high"
+    },
+    {
+      "id": "p-third-party-coding-agents-on-github-agent-hq",
+      "name": "Third-party coding agents on GitHub (Agent HQ)",
+      "verdict": "confirmed",
+      "status": "preview",
+      "confidence": "high"
+    },
+    {
+      "id": "p-fabric-iq-ontology",
+      "name": "Fabric IQ ontology",
+      "verdict": "confirmed",
+      "status": "preview",
+      "confidence": "high"
+    },
+    {
+      "id": "p-foundry-agent-service-memory",
+      "name": "Foundry Agent Service – memory",
+      "verdict": "confirmed",
+      "status": "preview",
+      "confidence": "high"
+    },
+    {
+      "id": "p-agent-grid",
+      "name": "Agent Grid",
+      "verdict": "confirmed",
+      "status": "preview",
+      "confidence": "high"
+    },
+    {
+      "id": "p-agent-sandbox-extension-for-aks",
+      "name": "Agent Sandbox extension for AKS",
+      "verdict": "confirmed",
+      "status": "preview",
+      "confidence": "high"
+    },
+    {
+      "id": "p-microsoft-fabric-horizondb",
+      "name": "Microsoft Fabric HorizonDB",
+      "verdict": "confirmed",
+      "status": "preview",
+      "confidence": "high"
+    },
+    {
+      "id": "p-fabric-data-engineering-data-engineering-agent",
+      "name": "Fabric Data Engineering – data engineering agent",
+      "verdict": "confirmed",
+      "status": "preview",
+      "confidence": "high"
+    },
+    {
+      "id": "p-fabric-mcp-servers",
+      "name": "Fabric MCP servers",
+      "verdict": "mixed",
+      "status": "nostatus",
+      "confidence": "high"
+    },
+    {
+      "id": "p-windows-agentic-features",
+      "name": "Windows agentic features",
+      "verdict": "mixed",
+      "status": "preview",
+      "confidence": "medium"
+    },
+    {
+      "id": "p-mcp-server-governance",
+      "name": "MCP server governance",
+      "verdict": "mixed",
+      "status": "preview",
+      "confidence": "medium"
+    },
+    {
+      "id": "p-power-platform-security-overview",
+      "name": "Power Platform security overview",
+      "verdict": "mixed",
+      "status": "preview",
+      "confidence": "medium"
+    },
+    {
+      "id": "p-insider-risk-management-for-ai-and-agents",
+      "name": "Insider Risk Management for AI and agents",
+      "verdict": "mixed",
+      "status": "preview",
+      "confidence": "medium"
+    },
+    {
+      "id": "p-security-copilot-agents-in-purview",
+      "name": "Security Copilot agents in Purview",
+      "verdict": "mixed",
+      "status": "preview",
+      "confidence": "medium"
+    },
+    {
+      "id": "p-copilot-memory-and-personalization-controls",
+      "name": "Copilot memory and personalization controls",
+      "verdict": "unresolved",
+      "status": "preview",
+      "confidence": "low"
+    },
+    {
+      "id": "p-global-secure-access-for-ai",
+      "name": "Global Secure Access for AI",
+      "verdict": "mixed",
+      "status": "preview",
+      "confidence": "medium"
+    },
+    {
+      "id": "p-intune-controls-for-local-ai-agents",
+      "name": "Intune controls for local AI agents",
+      "verdict": "confirmed",
+      "status": "preview",
+      "confidence": "high"
+    },
+    {
+      "id": "p-azure-policy-built-in-definitions-for-foundry",
+      "name": "Azure Policy built-in definitions for Foundry",
+      "verdict": "mixed",
+      "status": "preview",
+      "confidence": "high"
+    },
+    {
+      "id": "p-confidential-computing-for-ai",
+      "name": "Confidential computing for AI",
+      "verdict": "mixed",
+      "status": "preview",
+      "confidence": "medium"
+    },
+    {
+      "id": "p-foundry-guardrails-and-controls",
+      "name": "Foundry guardrails and controls",
+      "verdict": "mixed",
+      "status": "preview",
+      "confidence": "high"
+    }
+  ]
+}

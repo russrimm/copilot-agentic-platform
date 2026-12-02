@@ -1,0 +1,150 @@
+{
+  "batch": "batch-13",
+  "asOf": "December 2, 2026",
+  "items": {
+    "p-azure-policy-built-in-definitions-for-foundry": {
+      "name": "Azure Policy built-in definitions for Foundry",
+      "chartStatus": "preview",
+      "verdict": "mixed",
+      "proposedStatus": "preview",
+      "confidence": "high",
+      "evidence": "The Learn policy index labels the agent kind, tool, content filtering, hosted-agent egress and container image definitions as [Preview] with preview version numbers. The two model deployment definitions (approved models and eligibility requirements) are listed as Generally available, so the set spans both statuses. Azure Policy governance for hosted-agent egress is in preview as of December 1, 2026.",
+      "sources": [
+        {
+          "url": "https://learn.microsoft.com/en-us/azure/ai-services/policy-reference",
+          "title": "Built-in policy definitions for Foundry Tools - Foundry Tools | Microsoft Learn",
+          "publisher": "Microsoft Learn",
+          "published": "2025-10-02",
+          "updated": "2026-07-13",
+          "supports": "item",
+          "quote": "[Preview]: Microsoft Foundry agents and toolboxes should only use approved tools Restricts Microsoft Foundry agents and toolboxes to tool types, MCP endpoints, and MCP connectors approved by your organization. Audit, Deny, Disabled 1.0.0-preview"
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/azure/foundry/how-to/model-deployment-policy",
+          "title": "Built-in policies for model deployment - Microsoft Foundry | Microsoft Learn",
+          "publisher": "Microsoft Learn",
+          "published": "2026-08-18",
+          "updated": "2026-11-17",
+          "supports": "feature",
+          "quote": "Foundry model deployments should only use approved models Restrict deployments to a specific list of models or publishers that your organization explicitly approves. Generally available"
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/govern-hosted-agent-egress-azure-policy",
+          "title": "Govern Microsoft Foundry hosted agent egress with Azure Policy (preview) - Microsoft Foundry | Microsoft Learn",
+          "publisher": "Microsoft Learn",
+          "published": "2026-12-01",
+          "updated": "",
+          "supports": "feature",
+          "quote": "Govern Microsoft Foundry hosted agent egress with Azure Policy (preview) Use Azure Policy to require egress configurations that meet your organization's standards."
+        },
+        {
+          "url": "https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-ignite-2026/",
+          "title": "What's new in Microsoft Foundry | Ignite 2026 | Microsoft Foundry Blog",
+          "publisher": "Microsoft Foundry Blog",
+          "published": "2026-11-24",
+          "updated": "",
+          "supports": "context",
+          "quote": "Tool policy (public preview): centrally set approved tool types, MCP endpoints, and connectors for agent and Toolbox configurations."
+        }
+      ],
+      "scopeNotes": "Preview-labeled: agent kinds, approved or denied tools, content filtering levels, hosted-agent egress and container images. Generally available: the two model deployment definitions. The index also lists older Azure AI Services and Cognitive Services security definitions without a Preview label. Learn page title: Built-in policy definitions for Foundry Tools.",
+      "newestSourceDate": "2026-12-01"
+    },
+    "p-confidential-computing-for-ai": {
+      "name": "Confidential computing for AI",
+      "chartStatus": "preview",
+      "verdict": "mixed",
+      "proposedStatus": "preview",
+      "confidence": "medium",
+      "evidence": "Official sources give different statuses by component. Confidential GPU VMs with NVIDIA H100 have been generally available since September 24, 2024, while confidential inferencing with Azure OpenAI Whisper is in private preview and confidential GPUs on Azure Local are coming in preview. The Confidential AI overview still calls A100 GPU VMs limited preview.",
+      "sources": [
+        {
+          "url": "https://learn.microsoft.com/en-us/azure/confidential-computing/overview-azure-products",
+          "title": "Azure Confidential Computing Products | Microsoft Learn",
+          "publisher": "Microsoft Learn",
+          "published": "2026-11-09",
+          "updated": "",
+          "supports": "feature",
+          "quote": "Confidential inferencing with Azure OpenAI Whisper (private preview)"
+        },
+        {
+          "url": "https://techcommunity.microsoft.com/blog/azureconfidentialcomputingblog/general-availability-azure-confidential-vms-with-nvidia-h100-tensor-core-gpus/4242644",
+          "title": "General Availability: Azure confidential VMs with NVIDIA H100 Tensor Core GPUs | Microsoft Community Hub",
+          "publisher": "Microsoft Community Hub",
+          "published": "2024-09-24",
+          "updated": "",
+          "supports": "feature",
+          "quote": "Today, we are announcing the general availability of Azure confidential virtual machines (VMs) with NVIDIA H100 Tensor core GPUs."
+        },
+        {
+          "url": "https://techcommunity.microsoft.com/blog/AzureConfidentialComputingBlog/what%E2%80%99s-new-in-azure-confidential-computing-%E2%80%94-ignite-2026/4573909",
+          "title": "What's New in Azure Confidential Computing - Ignite 2026 | Microsoft Community Hub",
+          "publisher": "Microsoft Community Hub",
+          "published": "2026-11-17",
+          "updated": "",
+          "supports": "feature",
+          "quote": "We\u2019re soon extending confidential computing to GPU-accelerated AI workloads with preview support for confidential GPUs on Azure Local."
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/azure/confidential-computing/confidential-ai",
+          "title": "Confidential AI - Azure Confidential Computing | Microsoft Learn",
+          "publisher": "Microsoft Learn",
+          "published": "2026-06-30",
+          "updated": "2026-10-28",
+          "supports": "item",
+          "quote": "Azure Confidential GPU VMs based on AMD SEV-SNP and A100 GPUs are currently in limited preview"
+        }
+      ],
+      "scopeNotes": "The same portfolio page lists confidential GPU VMs (NCCadsH100v5), confidential VMs on AMD SEV-SNP and Intel TDX, confidential containers on Azure Container Instances and Azure AI Search with confidential computing as generally available, and confidential containers on AKS as public preview. Vera Rubin VR72 confidential VMs and Microsoft Foundry integration remain in development per the November 17, 2026 blog. Learn names this topic Confidential AI.",
+      "newestSourceDate": "2026-11-17"
+    },
+    "p-foundry-guardrails-and-controls": {
+      "name": "Foundry guardrails and controls",
+      "chartStatus": "preview",
+      "verdict": "mixed",
+      "proposedStatus": "preview",
+      "confidence": "high",
+      "evidence": "Statuses differ within guardrails and controls. Agent guardrails for content safety are in preview and guardrails with custom rules are in private preview, while network egress controls for hosted agents are generally available except for Transform rules. The overview covers models and agents together, so the box spans more than one status.",
+      "sources": [
+        {
+          "url": "https://learn.microsoft.com/en-us/azure/foundry/guardrails/guardrails-overview",
+          "title": "Guardrails and controls overview in Microsoft Foundry - Microsoft Foundry | Microsoft Learn",
+          "publisher": "Microsoft Learn",
+          "published": "2026-11-02",
+          "updated": "2026-11-17",
+          "supports": "item",
+          "quote": "Microsoft Foundry provides safety and security guardrails that you can apply to core models and agents. Agent guardrails for content safety in Foundry Agent Service are in preview."
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/hosted-agent-guardrails",
+          "title": "Hosted agent content safety overview - Microsoft Foundry | Microsoft Learn",
+          "publisher": "Microsoft Learn",
+          "published": "2026-10-13",
+          "updated": "2026-10-22",
+          "supports": "feature",
+          "quote": "Agent guardrails are in preview."
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/add-hosted-agent-guardrails",
+          "title": "Add guardrails to a hosted agent - Microsoft Foundry | Microsoft Learn",
+          "publisher": "Microsoft Learn",
+          "published": "2026-12-01",
+          "updated": "",
+          "supports": "feature",
+          "quote": "Network egress controls are generally available for hosted agents, except for Transform rules, which remain in preview."
+        },
+        {
+          "url": "https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-ignite-2026/",
+          "title": "What's new in Microsoft Foundry | Ignite 2026 | Microsoft Foundry Blog",
+          "publisher": "Microsoft Foundry Blog",
+          "published": "2026-11-24",
+          "updated": "",
+          "supports": "context",
+          "quote": "Fleet, Operations, and cost controls are in public preview; guardrails with custom rules are in private preview."
+        }
+      ],
+      "scopeNotes": "Preview parts per the overview: agent guardrails, tool call and tool response intervention points, and the spotlighting, groundedness, PII and task adherence risks. Guardrails for model deployments carry no preview label there. Groundedness detection (preview) retires on April 30, 2027; other guardrail controls are not part of that retirement. Azure Updates lists an updated Guardrails experience in Microsoft Foundry as public preview (November 23, 2026). Guardrails were previously called content filters.",
+      "newestSourceDate": "2026-12-01"
+    }
+  }
+}

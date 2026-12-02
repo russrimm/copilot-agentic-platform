@@ -1,0 +1,174 @@
+{
+  "file": "batch-01.json",
+  "checkedAt": "2026-12-02T18:38:54.892Z",
+  "items": {
+    "p-copilot-memory-and-personalization": [
+      {
+        "url": "https://learn.microsoft.com/en-us/copilot/manage/copilot-personalization-memory",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/copilot/manage/copilot-personalization-memory",
+        "title": "Manage Copilot personalization and memory | Microsoft Learn",
+        "pageDates": [
+          "2026-09-02",
+          "2026-11-03"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/the-end-of-starting-over-how-work-iq-helps-copilot-understand-you-and-your-work/4571169",
+        "status": 200,
+        "finalUrl": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/the-end-of-starting-over-how-work-iq-helps-copilot-understand-you-and-your-work/4571169",
+        "title": "The End of Starting Over: How Work IQ helps Copilot understand you and your work | Microsoft Community Hub",
+        "pageDates": [
+          "2026-11-18"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      }
+    ],
+    "p-microsoft-copilot-in-viva-insights": [
+      {
+        "url": "https://learn.microsoft.com/en-us/viva/insights/advanced/analyst/copilot-query",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/viva/insights/advanced/analyst/copilot-query",
+        "title": "Set up your queries using Microsoft Copilot in Viva Insights | Microsoft Learn",
+        "pageDates": [
+          "2026-07-07",
+          "2026-08-18"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/viva/copilot/viva-copilot-overview",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/viva/copilot/viva-copilot-overview",
+        "title": "Introduction to Microsoft Copilot in Microsoft Viva | Microsoft Learn",
+        "pageDates": [
+          "2026-11-16",
+          "2026-11-18"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      }
+    ],
+    "p-recall": [
+      {
+        "url": "https://learn.microsoft.com/en-us/windows/apps/develop/windows-integration/recall/",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/windows/apps/develop/windows-integration/recall/",
+        "title": "Recall overview - Windows apps | Microsoft Learn",
+        "pageDates": [
+          "2025-12-01",
+          "2026-02-03"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/windows/client-management/manage-recall",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/windows/client-management/manage-recall",
+        "title": "Manage Recall for Windows clients | Microsoft Learn",
+        "pageDates": [
+          "2025-12-10"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/windows/ai/cards/recall-application-card",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/windows/ai/cards/recall-application-card",
+        "title": "Application card - Recall | Microsoft Learn",
+        "pageDates": [
+          "2026-07-09"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://support.microsoft.com/en-us/windows/ai/ai-features/retrace-your-steps-with-recall",
+        "status": 200,
+        "finalUrl": "https://support.microsoft.com/en-us/windows/ai/ai-features/retrace-your-steps-with-recall",
+        "title": "Retrace your steps with Recall | Microsoft Support",
+        "pageDates": [
+          "2026-09-28"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      }
+    ],
+    "p-project-manager-agent": [
+      {
+        "url": "https://techcommunity.microsoft.com/blog/plannerblog/bringing-ai-assistance-to-basic-plans-in-microsoft-planner/4500074",
+        "status": 200,
+        "finalUrl": "https://techcommunity.microsoft.com/blog/plannerblog/bringing-ai-assistance-to-basic-plans-in-microsoft-planner/4500074",
+        "title": "Bringing AI assistance to basic plans in Microsoft Planner | Microsoft Community Hub",
+        "pageDates": [
+          "2026-03-10"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://techcommunity.microsoft.com/blog/plannerblog/planner-agent-in-microsoft-365-copilot-is-now-generally-available/4527629",
+        "status": 200,
+        "finalUrl": "https://techcommunity.microsoft.com/blog/plannerblog/planner-agent-in-microsoft-365-copilot-is-now-generally-available/4527629",
+        "title": "Planner Agent in Microsoft 365 Copilot is now generally available | Microsoft Community Hub",
+        "pageDates": [
+          "2026-06-15"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      }
+    ],
+    "p-agent-store-in-microsoft-copilot": [
+      {
+        "url": "https://devblogs.microsoft.com/microsoft365dev/introducing-the-agent-store-build-publish-and-discover-agents-in-microsoft-365-copilot/",
+        "status": 200,
+        "finalUrl": "https://devblogs.microsoft.com/microsoft365dev/introducing-the-agent-store-build-publish-and-discover-agents-in-microsoft-365-copilot/",
+        "title": "Introducing the Agent Store: Build, publish, and discover agents in Microsoft 365 Copilot",
+        "pageDates": [
+          "2025-05-22"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://techcommunity.microsoft.com/blog/copilot-studio-blog/4-ways-to-build-a-curated-agent-store-and-scale-agent-adoption/4518575",
+        "status": 200,
+        "finalUrl": "https://techcommunity.microsoft.com/blog/copilot-studio-blog/4-ways-to-build-a-curated-agent-store-and-scale-agent-adoption/4518575",
+        "title": "4 ways to build a curated Agent Store and scale agent adoption | Microsoft Community Hub",
+        "pageDates": [
+          "2026-05-11"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/copilot/manage/copilot-agent-store",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/copilot/manage/copilot-agent-store",
+        "title": "Understand Agents in Microsoft Copilot | Microsoft Learn",
+        "pageDates": [
+          "2026-12-01"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/introducing-the-plugin-registry---one-place-to-discover-and-govern-plugins-for-m/4559682",
+        "status": 200,
+        "finalUrl": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/introducing-the-plugin-registry---one-place-to-discover-and-govern-plugins-for-m/4559682",
+        "title": "Introducing the plugin registry - one place to discover and govern plugins for Microsoft Copilot | Microsoft Community Hub",
+        "pageDates": [
+          "2026-09-30"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      }
+    ]
+  }
+}

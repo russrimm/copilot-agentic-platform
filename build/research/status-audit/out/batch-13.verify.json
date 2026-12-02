@@ -1,0 +1,158 @@
+{
+  "file": "batch-13.json",
+  "checkedAt": "2026-12-02T18:38:48.526Z",
+  "items": {
+    "p-azure-policy-built-in-definitions-for-foundry": [
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/ai-services/policy-reference",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/azure/ai-services/policy-reference",
+        "title": "Built-in policy definitions for Foundry Tools - Foundry Tools | Microsoft Learn",
+        "pageDates": [
+          "2025-10-02",
+          "2026-11-24"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/how-to/model-deployment-policy",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/azure/foundry/how-to/model-deployment-policy",
+        "title": "Built-in policies for model deployment - Microsoft Foundry | Microsoft Learn",
+        "pageDates": [
+          "2026-08-18",
+          "2026-11-24"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/govern-hosted-agent-egress-azure-policy",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/govern-hosted-agent-egress-azure-policy",
+        "title": "Govern Microsoft Foundry hosted agent egress with Azure Policy (preview) - Microsoft Foundry | Microsoft Learn",
+        "pageDates": [
+          "2026-12-01"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "title: Govern Microsoft Foundry hosted agent egress with Azure Policy (preview) - Microsoft Foundry | Microsoft Learn"
+        ]
+      },
+      {
+        "url": "https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-ignite-2026/",
+        "status": 200,
+        "finalUrl": "https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-ignite-2026/",
+        "title": "What's new in Microsoft Foundry | Ignite 2026 | Microsoft Foundry Blog",
+        "pageDates": [
+          "2026-11-24"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "text: eo models, and baseten are in preview. training : programmed training is in public preview. write the loop and foundry runs the gpus. enterprise context : microsoft iq and foundry"
+        ]
+      }
+    ],
+    "p-confidential-computing-for-ai": [
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/confidential-computing/overview-azure-products",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/azure/confidential-computing/overview-azure-products",
+        "title": "Azure Confidential Computing Products | Microsoft Learn",
+        "pageDates": [
+          "2026-11-09",
+          "2026-11-25"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "text: omputing enforcement (cce) policies . confidential containers on aks (public preview) : confidential containers on aks provide container-level isolation for sensitive kuberne"
+        ]
+      },
+      {
+        "url": "https://techcommunity.microsoft.com/blog/azureconfidentialcomputingblog/general-availability-azure-confidential-vms-with-nvidia-h100-tensor-core-gpus/4242644",
+        "status": 200,
+        "finalUrl": "https://techcommunity.microsoft.com/blog/azureconfidentialcomputingblog/general-availability-azure-confidential-vms-with-nvidia-h100-tensor-core-gpus/4242644",
+        "title": "General Availability: Azure confidential VMs with NVIDIA H100 Tensor Core GPUs | Microsoft Community Hub",
+        "pageDates": [
+          "2024-09-24"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://techcommunity.microsoft.com/blog/AzureConfidentialComputingBlog/what%E2%80%99s-new-in-azure-confidential-computing-%E2%80%94-ignite-2026/4573909",
+        "status": 200,
+        "finalUrl": "https://techcommunity.microsoft.com/blog/AzureConfidentialComputingBlog/what%E2%80%99s-new-in-azure-confidential-computing-%E2%80%94-ignite-2026/4573909",
+        "title": "What’s New in Azure Confidential Computing — Ignite 2026 | Microsoft Community Hub",
+        "pageDates": [
+          "2026-11-17"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/confidential-computing/confidential-ai",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/azure/confidential-computing/confidential-ai",
+        "title": "Confidential AI - Azure Confidential Computing | Microsoft Learn",
+        "pageDates": [
+          "2026-06-30",
+          "2026-10-28"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      }
+    ],
+    "p-foundry-guardrails-and-controls": [
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/guardrails/guardrails-overview",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/azure/foundry/guardrails/guardrails-overview",
+        "title": "Guardrails and controls overview in Microsoft Foundry - Microsoft Foundry | Microsoft Learn",
+        "pageDates": [
+          "2026-11-02",
+          "2026-11-30"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/hosted-agent-guardrails",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/hosted-agent-guardrails",
+        "title": "Hosted agent content safety overview - Microsoft Foundry | Microsoft Learn",
+        "pageDates": [
+          "2026-10-13",
+          "2026-10-22"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/add-hosted-agent-guardrails",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/add-hosted-agent-guardrails",
+        "title": "Add guardrails to a hosted agent - Microsoft Foundry | Microsoft Learn",
+        "pageDates": [
+          "2026-12-01"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-ignite-2026/",
+        "status": 200,
+        "finalUrl": "https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-ignite-2026/",
+        "title": "What's new in Microsoft Foundry | Ignite 2026 | Microsoft Foundry Blog",
+        "pageDates": [
+          "2026-11-24"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "text: eo models, and baseten are in preview. training : programmed training is in public preview. write the loop and foundry runs the gpus. enterprise context : microsoft iq and foundry"
+        ]
+      }
+    ]
+  }
+}

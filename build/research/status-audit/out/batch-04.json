@@ -1,0 +1,180 @@
+{
+  "batch": "batch-04",
+  "asOf": "December 2, 2026",
+  "items": {
+    "p-procurement-agent-supplier-communications": {
+      "name": "Procurement Agent – supplier communications",
+      "chartStatus": "preview",
+      "verdict": "confirmed",
+      "proposedStatus": "preview",
+      "confidence": "high",
+      "evidence": "Microsoft Learn labels the Procurement Agent supplier communications features as a production-ready preview, and the Procurement Agent overview carries the same label. The Dynamics 365 AI capabilities page, updated November 25, 2026, still lists the Supplier Communications Agent as production ready preview. No source states general availability.",
+      "sources": [
+        {
+          "url": "https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/procurement-agent-supplier-com-overview",
+          "title": "Supplier communications features of the Procurement Agent (production-ready preview) - Supply Chain Management | Dynamics 365",
+          "publisher": "Microsoft Learn",
+          "published": "2026-08-10",
+          "updated": "",
+          "supports": "item",
+          "quote": "This is a production-ready preview feature. Production-ready previews are subject to supplemental terms of use"
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/dynamics365/copilot/ai-get-started",
+          "title": "Agents, Copilot, and AI capabilities in Dynamics 365 apps - Dynamics 365",
+          "publisher": "Microsoft Learn",
+          "published": "2026-11-25",
+          "updated": "",
+          "supports": "item",
+          "quote": "Supplier Communications Agent (production ready preview)"
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/procurement-agent-overview",
+          "title": "Procurement Agent overview - Supply Chain Management | Dynamics 365",
+          "publisher": "Microsoft Learn",
+          "published": "2026-08-10",
+          "updated": "",
+          "supports": "context",
+          "quote": "Procurement Agent overview (production-ready preview)"
+        }
+      ],
+      "scopeNotes": "Alternate name: Supplier Communications Agent. The agent's other capability, impact analysis, is also production-ready preview. Microsoft Copilot Roadmap items 573704 and 573705 (Procurement Agent supplier follow-up features) target General Availability in December 2026 with status In development, which is a plan and not proof of GA.",
+      "newestSourceDate": "2026-11-25"
+    },
+    "p-sales-order-agent": {
+      "name": "Sales Order Agent",
+      "chartStatus": "nostatus",
+      "verdict": "change",
+      "proposedStatus": "ga",
+      "confidence": "high",
+      "evidence": "The Business Central what's new page for Update 27.1 (2025 release wave 2) lists Use Sales Order Agent to automate sales order-taking under General availability. The setup article, updated November 16, 2026, says the Sales Order Agent is listed under Generally available. Update 28.3 (July 2026) adds another GA feature to the agent.",
+      "sources": [
+        {
+          "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/sales-order-agent-setup",
+          "title": "Set up Sales Order Agent - Business Central",
+          "publisher": "Microsoft Learn",
+          "published": "2026-11-16",
+          "updated": "",
+          "supports": "item",
+          "quote": "Sales Order Agent is listed under Generally available"
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/whatsnew/whatsnew-update-27-1",
+          "title": "Update 27.1 for Microsoft Dynamics 365 Business Central 2025 Release Wave 2 - Business Central",
+          "publisher": "Microsoft Learn",
+          "published": "2026-11-18",
+          "updated": "",
+          "supports": "item",
+          "quote": "Use Sales Order Agent to automate sales order-taking General availability"
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/whatsnew/whatsnew-update-28-3",
+          "title": "Update 28.3 for Microsoft Dynamics 365 Business Central 2026 Release Wave 1 - Business Central",
+          "publisher": "Microsoft Learn",
+          "published": "2026-07-01",
+          "updated": "",
+          "supports": "feature",
+          "quote": "Run multiple Sales Order Agents per company with smarter item matching, relevance filtering, and streamlined setup General availability"
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/sales-order-agent",
+          "title": "Sales Order Agent overview - Business Central",
+          "publisher": "Microsoft Learn",
+          "published": "2026-11-16",
+          "updated": "",
+          "supports": "feature",
+          "quote": "Item availability in Sales Order Agent (preview)"
+        }
+      ],
+      "scopeNotes": "Business Central only. Item availability in Sales Order Agent is labeled preview in the overview article. Country availability keeps expanding, for example Belgium and Switzerland in Update 28.2.",
+      "newestSourceDate": "2026-11-18"
+    },
+    "p-payables-agent": {
+      "name": "Payables Agent",
+      "chartStatus": "preview",
+      "verdict": "change",
+      "proposedStatus": "ga",
+      "confidence": "high",
+      "evidence": "The Business Central what's new page for Update 27.1 (2025 release wave 2) lists Automate payables processes with the Payables Agent under General availability. The setup article, updated November 3, 2026, says the Payables Agent is listed under Generally available. Update 29.0 (2026 release wave 2) adds improved purchase order matching as a GA feature.",
+      "sources": [
+        {
+          "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/payables-agent-setup",
+          "title": "Set Up Payables Agent in Business Central - Business Central",
+          "publisher": "Microsoft Learn",
+          "published": "2026-11-03",
+          "updated": "",
+          "supports": "item",
+          "quote": "The Payables Agent is listed under Generally available"
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/whatsnew/whatsnew-update-27-1",
+          "title": "Update 27.1 for Microsoft Dynamics 365 Business Central 2025 Release Wave 2 - Business Central",
+          "publisher": "Microsoft Learn",
+          "published": "2026-11-18",
+          "updated": "",
+          "supports": "item",
+          "quote": "Automate payables processes with the Payables Agent General availability"
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/whatsnew/whatsnew-update-29-0",
+          "title": "What's New or Changed in Business Central 2026 release wave 2 - Update 29.0 - Business Central",
+          "publisher": "Microsoft Learn",
+          "published": "2026-11-17",
+          "updated": "",
+          "supports": "feature",
+          "quote": "Improve purchase order matching in Payables Agent General availability"
+        }
+      ],
+      "scopeNotes": "The docs say the agent is validated and supported in English only and other languages might not work as intended. Later GA additions include improved purchase order matching (Update 29.0) and vendor credit note processing (Update 29.1).",
+      "newestSourceDate": "2026-11-18"
+    },
+    "p-customer-insights-journeys-agents-and-copilot": {
+      "name": "Customer Insights – Journeys agents and Copilot",
+      "chartStatus": "preview",
+      "verdict": "mixed",
+      "proposedStatus": "preview",
+      "confidence": "medium",
+      "evidence": "Journey Creation Agent, Outreach Optimization Agent and AI Hub are labeled preview on Microsoft Learn, and the November 9, 2026 what's new page lists the agents only as public preview. The content rewrite Copilot is also preview, but the Query Assist and content ideas pages carry no status label, so the parts of this bundle do not share one stated status.",
+      "sources": [
+        {
+          "url": "https://learn.microsoft.com/en-us/dynamics365/customer-insights/journeys/ai-hub",
+          "title": "Introduction to AI Hub in Customer Insights – Journeys (preview) - Dynamics 365 Customer Insights",
+          "publisher": "Microsoft Learn",
+          "published": "2026-10-13",
+          "updated": "",
+          "supports": "item",
+          "quote": "Introduction to AI Hub in Customer Insights – Journeys (preview)"
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/dynamics365/customer-insights/journeys/whats-new-marketing",
+          "title": "New and upcoming features - Dynamics 365 Customer Insights",
+          "publisher": "Microsoft Learn",
+          "published": "2026-11-09",
+          "updated": "",
+          "supports": "feature",
+          "quote": "Public preview Improve engagement and message timing with Outreach Optimization Agent"
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/dynamics365/customer-insights/journeys/journey-creation-agent",
+          "title": "Journey Creation Agent in Customer Insights - Journeys (preview) - Dynamics 365 Customer Insights",
+          "publisher": "Microsoft Learn",
+          "published": "2026-11-17",
+          "updated": "",
+          "supports": "feature",
+          "quote": "Journey Creation Agent in Customer Insights - Journeys (preview)"
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/dynamics365/customer-insights/journeys/content-rewrite",
+          "title": "Copilot - Refresh and perfect your message - Dynamics 365 Customer Insights",
+          "publisher": "Microsoft Learn",
+          "published": "2026-10-13",
+          "updated": "",
+          "supports": "feature",
+          "quote": "This is a preview feature."
+        }
+      ],
+      "scopeNotes": "Preview: Journey Creation Agent, Outreach Optimization Agent, AI Hub, the content rewrite Copilot and Copilot image recommendation. The Query Assist and content ideas pages state no status. The Microsoft Copilot Roadmap lists General Availability for both agents in April 2027 (In development). Journey Creation Agent replaces the earlier Journey Copilot for journey creation.",
+      "newestSourceDate": "2026-11-17"
+    }
+  }
+}

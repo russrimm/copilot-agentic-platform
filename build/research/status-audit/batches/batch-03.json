@@ -1,0 +1,146 @@
+{
+  "batch": "batch-03",
+  "asOf": "December 2, 2026",
+  "items": [
+    {
+      "id": "p-dynamics-365-customer-service-plugin-for-copilot-cowork",
+      "name": "Dynamics 365 Customer Service plugin for Copilot Cowork",
+      "layer": "Agents and plugins",
+      "family": "Dynamics 365 and business agents",
+      "chartStatus": "nostatus",
+      "chartStatusLabel": "Status not stated",
+      "leads": {
+        "summary": "Plugin that lets users delegate end-to-end case workflows to Copilot Cowork, grounded in Dynamics 365 Customer Service data. It helps investigate issues, surface the right records, draft replies and coordinate next steps, with checkpoints before anything is committed.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/dynamics365/customer-service/use/use-copilot-cowork-service-skills",
+          "title": "Use Dynamics 365 Customer Service skills in Copilot Cowork",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "Available plugins for Copilot Cowork",
+            "url": "https://learn.microsoft.com/en-us/copilot/cowork/cowork-available-plugins"
+          },
+          {
+            "label": "Overview of Dynamics 365 Customer Service MCP tools",
+            "url": "https://learn.microsoft.com/en-us/dynamics365/customer-service/develop/mcp-tools-overview"
+          }
+        ],
+        "note": "Service for Cowork is a separate role-based plugin, not the Dynamics 365 Customer Service plugin."
+      }
+    },
+    {
+      "id": "p-scheduling-operations-agent",
+      "name": "Scheduling Operations Agent",
+      "layer": "Agents and plugins",
+      "family": "Dynamics 365 and business agents",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "An agent in Dynamics 365 Field Service that optimizes schedules for one or more technicians at once. Dispatchers use it to handle cancellations, delays, backlogs and inefficient routes through interactive or batch runs, and can review suggested schedules before applying them.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/dynamics365/field-service/soa-overview",
+          "title": "Scheduling Operations Agent overview (preview) - Dynamics 365 Field Service",
+          "match": "dedicated"
+        },
+        "also": [],
+        "note": ""
+      }
+    },
+    {
+      "id": "p-field-service-capabilities-in-service-agent",
+      "name": "Field Service capabilities in Service Agent",
+      "layer": "Agents and plugins",
+      "family": "Dynamics 365 and business agents",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "Service Agent helps technicians, dispatchers and service managers work with Dynamics 365 Field Service through conversation. Users review schedules, prepare for jobs, record completed work and coordinate service visits without opening each record separately.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/dynamics365/field-service/service-agent-overview",
+          "title": "Field Service capabilities in Service Agent (preview) - Dynamics 365 Field Service",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "How MCP tools support Field Service scenarios",
+            "url": "https://learn.microsoft.com/en-us/dynamics365/field-service/service-agent-mcp-tools-overview"
+          },
+          {
+            "label": "Overview of Service Agent",
+            "url": "https://learn.microsoft.com/en-us/dynamics365/customer-service/use/service-agent-overview"
+          }
+        ],
+        "note": "Field Service and Customer Service capabilities use the same Service Agent."
+      }
+    },
+    {
+      "id": "p-account-reconciliation-agent",
+      "name": "Account Reconciliation Agent",
+      "layer": "Agents and plugins",
+      "family": "Dynamics 365 and business agents",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "An agent in Dynamics 365 Finance that makes subledger-to-general-ledger reconciliation proactive instead of reactive. It evaluates exceptions in the Account reconciliation workspace, recommends actions such as creating a journal entry, and logs every exception's history.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/dynamics365/finance/general-ledger/acct-rec-agent",
+          "title": "Account Reconciliation Agent (production ready preview) - Finance | Dynamics 365",
+          "match": "dedicated"
+        },
+        "also": [],
+        "note": ""
+      }
+    },
+    {
+      "id": "p-financial-reconciliation-agent",
+      "name": "Financial Reconciliation agent",
+      "layer": "Agents and plugins",
+      "family": "Dynamics 365 and business agents",
+      "chartStatus": "nostatus",
+      "chartStatusLabel": "Status not stated",
+      "leads": {
+        "summary": "A Finance Agent capability in Microsoft 365 Excel that reconciles two data sets held as tables in a workbook. AI suggests matching rules, and a report categorizes matched and unmatched transactions with a generative AI summary of discrepancies.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/copilot/finance/reconcile/reconcile-overview",
+          "title": "Reconciliation in Excel",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "Welcome to Finance Agent",
+            "url": "https://learn.microsoft.com/en-us/copilot/finance/welcome"
+          },
+          {
+            "label": "Reconcile data with the Financial Reconciliation agent",
+            "url": "https://learn.microsoft.com/en-us/copilot/finance/reconcile/reconcile-data"
+          }
+        ],
+        "note": ""
+      }
+    },
+    {
+      "id": "p-expense-agent-time-and-expense-agent",
+      "name": "Expense Agent / Time and Expense Agent",
+      "layer": "Agents and plugins",
+      "family": "Dynamics 365 and business agents",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "AI agents for Dynamics 365 Project Operations that reduce manual expense work. Expense Agent turns receipts into itemized expense lines and reports, while the Time and Expense Agent pre-reviews time, expense and material entries against policy documents.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/dynamics365/project-operations/expense/expense-agent-overview",
+          "title": "Expense Agent overview (Preview)",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "Approvals Agent overview",
+            "url": "https://learn.microsoft.com/en-us/dynamics365/project-operations/approvals/approvals-agent-intro"
+          }
+        ],
+        "note": "Learn uses the name Time and Expense Agent for the approvals feature that reviews time, expense and material entries."
+      }
+    }
+  ]
+}

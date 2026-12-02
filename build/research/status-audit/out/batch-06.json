@@ -1,0 +1,249 @@
+{
+  "batch": "batch-06",
+  "asOf": "December 2, 2026",
+  "items": {
+    "p-copilot-projects": {
+      "name": "Copilot projects",
+      "chartStatus": "preview",
+      "verdict": "confirmed",
+      "proposedStatus": "preview",
+      "confidence": "high",
+      "evidence": "GitHub's October 28, 2026 changelog says Copilot Projects are now in public preview, and GitHub Docs still says projects in the GitHub Copilot app are in public preview and subject to change. The parent app has been generally available since June 17, 2026, but that does not cover Projects.",
+      "sources": [
+        {
+          "url": "https://github.blog/changelog/2026-10-28-github-copilot-app-universe-releases/",
+          "title": "GitHub Copilot app, Universe releases - GitHub Changelog",
+          "publisher": "GitHub",
+          "published": "2026-10-28",
+          "updated": "",
+          "supports": "item",
+          "quote": "Copilot Projects are now in public preview."
+        },
+        {
+          "url": "https://docs.github.com/en/copilot/how-tos/github-copilot-app/working-with-projects",
+          "title": "Working with projects in the GitHub Copilot app - GitHub Docs",
+          "publisher": "GitHub",
+          "published": "2026-10-28",
+          "updated": "",
+          "supports": "item",
+          "quote": "Projects in the GitHub Copilot app are in public preview and subject to change."
+        },
+        {
+          "url": "https://github.blog/changelog/2026-06-17-github-copilot-app-generally-available/",
+          "title": "GitHub Copilot app generally available - GitHub Changelog",
+          "publisher": "GitHub",
+          "published": "2026-06-17",
+          "updated": "",
+          "supports": "context",
+          "quote": "The GitHub Copilot app is now generally available for macOS, Windows, and Linux."
+        }
+      ],
+      "scopeNotes": "Projects is a feature of the GitHub Copilot app. The app reached general availability on June 17, 2026; Projects arrived later and keeps its own public preview label.",
+      "newestSourceDate": "2026-10-28"
+    },
+    "p-third-party-coding-agents-on-github-agent-hq": {
+      "name": "Third-party coding agents on GitHub (Agent HQ)",
+      "chartStatus": "preview",
+      "verdict": "confirmed",
+      "proposedStatus": "preview",
+      "confidence": "high",
+      "evidence": "GitHub Docs, last changed October 28, 2026, says third-party coding agents are currently in public preview, with separate public preview notes for the Claude and Codex agents. GitHub announced both agents in public preview on February 4, 2026. A June 9, 2026 changelog makes security validation for these agents generally available, which is a feature, not the agents themselves.",
+      "sources": [
+        {
+          "url": "https://docs.github.com/en/copilot/concepts/agent-capabilities/about-agents/about-third-party-coding-agents",
+          "title": "Third-party coding agents - GitHub Docs",
+          "publisher": "GitHub",
+          "published": "2026-10-28",
+          "updated": "",
+          "supports": "item",
+          "quote": "Third-party coding agents are currently in public preview."
+        },
+        {
+          "url": "https://github.blog/changelog/2026-02-04-claude-and-codex-are-now-available-in-public-preview-on-github/",
+          "title": "Claude and Codex are now available in public preview on GitHub - GitHub Changelog",
+          "publisher": "GitHub",
+          "published": "2026-02-04",
+          "updated": "",
+          "supports": "item",
+          "quote": "Claude and Codex coding agents are now in public preview"
+        },
+        {
+          "url": "https://github.blog/news-insights/company-news/pick-your-agent-use-claude-and-codex-on-agent-hq/",
+          "title": "Pick your agent: Use Claude and Codex on Agent HQ - The GitHub Blog",
+          "publisher": "GitHub",
+          "published": "2026-02-04",
+          "updated": "",
+          "supports": "item",
+          "quote": "Claude by Anthropic and OpenAI Codex are now available in public preview on GitHub and VS Code with a Copilot Pro+ or Copilot Enterprise subscription."
+        },
+        {
+          "url": "https://github.blog/changelog/2026-06-09-security-validation-for-third-party-coding-agents/",
+          "title": "Security validation for third-party coding agents - GitHub Changelog",
+          "publisher": "GitHub",
+          "published": "2026-06-09",
+          "updated": "",
+          "supports": "feature",
+          "quote": "Security validation for third-party coding agents is now generally available."
+        }
+      ],
+      "scopeNotes": "Covers the Claude and Codex agents offered through Agent HQ. Security validation for third-party coding agents is a separate feature that reached general availability on June 9, 2026.",
+      "newestSourceDate": "2026-10-28"
+    },
+    "p-github-copilot-cli": {
+      "name": "GitHub Copilot CLI",
+      "chartStatus": "nostatus",
+      "verdict": "change",
+      "proposedStatus": "ga",
+      "confidence": "high",
+      "evidence": "GitHub's February 25, 2026 changelog states that GitHub Copilot CLI is now generally available for all Copilot subscribers, after a public preview that began in September 2025. A newer feature, Microsoft Entra sign-in, carries its own public preview label (November 17, 2026).",
+      "sources": [
+        {
+          "url": "https://github.blog/changelog/2026-02-25-github-copilot-cli-is-now-generally-available/",
+          "title": "GitHub Copilot CLI is now generally available - GitHub Changelog",
+          "publisher": "GitHub",
+          "published": "2026-02-25",
+          "updated": "2026-02-27",
+          "supports": "item",
+          "quote": "GitHub Copilot CLI—the terminal-native coding agent that brings the power of GitHub Copilot directly to your command line—is now generally available for all Copilot subscribers."
+        },
+        {
+          "url": "https://github.blog/changelog/2026-11-17-github-copilot-cli-adds-microsoft-entra-sign-in-as-a-preview/",
+          "title": "GitHub Copilot CLI adds Microsoft Entra sign-in as a preview - GitHub Changelog",
+          "publisher": "GitHub",
+          "published": "2026-11-17",
+          "updated": "",
+          "supports": "feature",
+          "quote": "GitHub Copilot CLI now supports Microsoft Entra authentication in public preview."
+        }
+      ],
+      "scopeNotes": "Microsoft Entra sign-in for Copilot CLI is a separate public preview feature. On Copilot Business and Enterprise plans an administrator must enable the Copilot CLI policy.",
+      "newestSourceDate": "2026-11-17"
+    },
+    "p-copilot-spaces": {
+      "name": "Copilot Spaces",
+      "chartStatus": "nostatus",
+      "verdict": "change",
+      "proposedStatus": "ga",
+      "confidence": "high",
+      "evidence": "GitHub's September 24, 2025 changelog announced that Copilot Spaces is now generally available, available on github.com to all Copilot users. The Spaces API followed with its own general availability announcement on May 18, 2026.",
+      "sources": [
+        {
+          "url": "https://github.blog/changelog/2025-09-24-copilot-spaces-is-now-generally-available/",
+          "title": "Copilot Spaces is now generally available - GitHub Changelog",
+          "publisher": "GitHub",
+          "published": "2025-09-24",
+          "updated": "",
+          "supports": "item",
+          "quote": "Copilot Spaces is now generally available"
+        },
+        {
+          "url": "https://github.blog/changelog/2026-05-18-copilot-spaces-api-now-generally-available/",
+          "title": "Copilot Spaces API now generally available - GitHub Changelog",
+          "publisher": "GitHub",
+          "published": "2026-05-18",
+          "updated": "",
+          "supports": "feature",
+          "quote": "The GitHub Copilot Spaces API is now generally available."
+        }
+      ],
+      "scopeNotes": "Generally available since September 24, 2025. The Spaces API is a separate general availability announcement (May 18, 2026).",
+      "newestSourceDate": "2026-05-18"
+    },
+    "p-github-copilot-modernization": {
+      "name": "GitHub Copilot modernization",
+      "chartStatus": "preview",
+      "verdict": "change",
+      "proposedStatus": "ga",
+      "confidence": "high",
+      "evidence": "Microsoft Learn lists three GitHub Copilot modernization capabilities as generally available: IDE upgrades for .NET, Java, and C++, IDE migration scenarios for .NET and Java, and the modernization agent CLI for assessment and planning. GitHub announced GA for Java and .NET on September 23, 2025, and Microsoft announced GA of the modernization agent on June 2, 2026.",
+      "sources": [
+        {
+          "url": "https://learn.microsoft.com/en-us/azure/developer/github-copilot-app-modernization/overview",
+          "title": "Analyze Applications and Migrate to Azure by Using GitHub Copilot Modernization - Azure | Microsoft Learn",
+          "publisher": "Microsoft",
+          "published": "2026-03-11",
+          "updated": "2026-06-12",
+          "supports": "item",
+          "quote": "General availability : IDE experience - language, framework, and toolset upgrades for .NET, Java, and C++. General availability : IDE experience - migration scenarios for .NET and Java."
+        },
+        {
+          "url": "https://github.blog/changelog/2025-09-23-github-copilot-app-modernization-is-now-generally-available-for-java-and-net/",
+          "title": "GitHub Copilot app modernization is now generally available for Java and .NET - GitHub Changelog",
+          "publisher": "GitHub",
+          "published": "2025-09-23",
+          "updated": "",
+          "supports": "item",
+          "quote": "GitHub Copilot app modernization is now generally available for Java and .NET projects."
+        },
+        {
+          "url": "https://techcommunity.microsoft.com/blog/appsonazureblog/closing-the-ai-readiness-gap-with-agentic-modernization/4524011",
+          "title": "Closing the AI-readiness gap with agentic modernization | Microsoft Community Hub",
+          "publisher": "Microsoft",
+          "published": "2026-06-02",
+          "updated": "",
+          "supports": "feature",
+          "quote": "Announcing the general availability of GitHub Copilot modernization agent"
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/azure/developer/github-copilot-app-modernization/modernization-agent/overview",
+          "title": "GitHub Copilot Modernization Agent Overview | Microsoft Learn",
+          "publisher": "Microsoft",
+          "published": "2026-10-27",
+          "updated": "2026-11-17",
+          "supports": "feature",
+          "quote": "The Modernize CLI includes two public-preview database workflows:"
+        }
+      ],
+      "scopeNotes": "Former name: GitHub Copilot app modernization. Two Modernize CLI database workflows (SQL Server migration readiness and Oracle-to-PostgreSQL application migration) are labeled public preview.",
+      "newestSourceDate": "2026-11-17"
+    },
+    "p-github-advanced-security-with-copilot-autofix-and-secret-scanning": {
+      "name": "GitHub Advanced Security with Copilot Autofix and secret scanning",
+      "chartStatus": "preview",
+      "verdict": "change",
+      "proposedStatus": "ga",
+      "confidence": "medium",
+      "evidence": "GitHub announced general availability of Copilot Autofix in GitHub Advanced Security on August 14, 2024, and an April 1, 2021 changelog states that secret scanning for private repositories is generally available for GitHub Advanced Security customers. Agentic autofix reached general availability on October 15, 2026. These are separate announcements for each named part, not one page for the whole box.",
+      "sources": [
+        {
+          "url": "https://github.blog/news-insights/product-news/secure-code-more-than-three-times-faster-with-copilot-autofix/",
+          "title": "Found means fixed: Secure code more than three times faster with Copilot Autofix - The GitHub Blog",
+          "publisher": "GitHub",
+          "published": "2024-08-14",
+          "updated": "",
+          "supports": "item",
+          "quote": "That’s why today we’re announcing the general availability of AI-powered remediation with Copilot Autofix in GitHub Advanced Security (GHAS)."
+        },
+        {
+          "url": "https://github.blog/changelog/2021-03-31-secret-scanning-for-private-repositories-is-generally-available/",
+          "title": "Secret scanning for private repositories is generally available! - GitHub Changelog",
+          "publisher": "GitHub",
+          "published": "2021-04-01",
+          "updated": "",
+          "supports": "item",
+          "quote": "Secret scanning for private repositories is now generally available for all GitHub Advanced Security customers on GitHub Enterprise Cloud."
+        },
+        {
+          "url": "https://github.blog/changelog/2026-10-15-agentic-autofix-for-code-scanning-alerts-general-availability/",
+          "title": "Agentic autofix for code scanning alerts general availability - GitHub Changelog",
+          "publisher": "GitHub",
+          "published": "2026-10-15",
+          "updated": "",
+          "supports": "feature",
+          "quote": "Agentic autofix for code scanning alerts is now generally available."
+        },
+        {
+          "url": "https://github.blog/changelog/2026-11-17-secret-scanning-on-demand-for-developers-and-agents/",
+          "title": "Secret scanning on demand for developers and agents - GitHub Changelog",
+          "publisher": "GitHub",
+          "published": "2026-11-17",
+          "updated": "",
+          "supports": "feature",
+          "quote": "Copilot’s security review specialist now runs GitHub secret scanning, so developers and agents can catch secrets in code changes before they’re merged. You can use the public preview in Copilot CLI and Copilot app sessions, through Copilot SDK integrations, and in Copilot code review."
+        }
+      ],
+      "scopeNotes": "Newer secret detection features keep preview labels: secret scanning on demand in Copilot security review (public preview, November 17, 2026) and push protection for AI-detected secrets (public preview in GitHub Docs). GitHub also sells these capabilities as GitHub Code Security and GitHub Secret Protection.",
+      "newestSourceDate": "2026-11-17"
+    }
+  }
+}

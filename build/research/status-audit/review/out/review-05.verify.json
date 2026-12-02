@@ -1,0 +1,194 @@
+{
+  "file": "review-05.json",
+  "checkedAt": "2026-12-02T19:14:12.116Z",
+  "items": {
+    "p-power-platform-inventory": [
+      {
+        "url": "https://www.microsoft.com/en-us/power-platform/blog/power-apps/whats-new-in-power-platform-march-2026-feature-update/",
+        "status": 200,
+        "finalUrl": "https://www.microsoft.com/en-us/power-platform/blog/power-apps/whats-new-in-power-platform-march-2026-feature-update/",
+        "title": "What’s new in Power Platform: March 2026 feature update - Microsoft Power Platform Blog",
+        "pageDates": [
+          "2026-03-19"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "text: ed resources. learn more the new usage page the new usage page is now in public preview with modern dashboards showing adoption trends and resource-level analytics for power app"
+        ]
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/power-platform/admin/power-platform-inventory",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/power-platform/admin/power-platform-inventory",
+        "title": "Power Platform inventory - Power Platform | Microsoft Learn",
+        "pageDates": [
+          "2026-11-06",
+          "2026-11-12"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://www.microsoft.com/en-us/power-platform/blog/power-pages/discover-and-review-power-pages-sites-with-power-platform-inventory-public-preview/",
+        "status": 200,
+        "finalUrl": "https://www.microsoft.com/en-us/power-platform/blog/power-pages/discover-and-review-power-pages-sites-with-power-platform-inventory-public-preview/",
+        "title": "Discover and review Power Pages sites with Power Platform inventory (public preview) - Microsoft Power Platform Blog",
+        "pageDates": [
+          "2026-11-20"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "title: Discover and review Power Pages sites with Power Platform inventory (public preview) - Microsoft Power Platform Blog",
+          "text: discover and review power pages sites with power platform inventory (public preview) - microsoft power platform blog skip to content skip to content skip to main content pow"
+        ]
+      }
+    ],
+    "p-data-security-investigations": [
+      {
+        "url": "https://techcommunity.microsoft.com/blog/microsoft-security-blog/microsoft-purview-data-security-investigations-is-now-generally-available/4489363",
+        "status": 200,
+        "finalUrl": "https://techcommunity.microsoft.com/blog/microsoft-security-blog/microsoft-purview-data-security-investigations-is-now-generally-available/4489363",
+        "title": "Microsoft Purview Data Security Investigations is now generally available | Microsoft Community Hub",
+        "pageDates": [
+          "2026-01-26"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "text: ew data security investigations does - and what's new since launching public preview, we've listened closely to customer feedback and made significant enhancements to help te"
+        ]
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/purview/data-security-investigations-posture-agent",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/purview/data-security-investigations-posture-agent",
+        "title": "Get started with the Data Security Posture agent (preview) in Data Security Investigations | Microsoft Learn",
+        "pageDates": [
+          "2026-03-23",
+          "2026-06-12"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "title: Get started with the Data Security Posture agent (preview) in Data Security Investigations | Microsoft Learn"
+        ]
+      }
+    ],
+    "p-data-security-posture-management-dspm": [
+      {
+        "url": "https://www.microsoft.com/en-us/security/blog/2026/05/21/whats-new-in-microsoft-security-may-2026/",
+        "status": 200,
+        "finalUrl": "https://www.microsoft.com/en-us/security/blog/2026/05/21/whats-new-in-microsoft-security-may-2026/",
+        "title": "What’s new in Microsoft Security: May 2026 | Microsoft Security Blog",
+        "pageDates": [
+          "2026-05-21",
+          "2026-10-27"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "text: ai agent execution environment windows 365 for agents , now expanding in public preview, and microsoft agent 365 work together to provide a consistent, secure environment to run"
+        ]
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/purview/whats-new",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/purview/whats-new",
+        "title": "What's new in Microsoft Purview | Microsoft Learn",
+        "pageDates": [
+          "2026-10-16",
+          "2026-10-20"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://www.microsoft.com/releasecommunications/api/v2/m365/rss/532728",
+        "status": 200,
+        "finalUrl": "https://www.microsoft.com/releasecommunications/api/v2/m365/rss/532728",
+        "title": "Microsoft 365 Roadmap - Microsoft Purview: New Microsoft Purview Data Security Posture Management Experience",
+        "pageDates": [],
+        "quoteVerified": true,
+        "previewMarkers": []
+      }
+    ],
+    "p-microsoft-purview-protection-policies-for-fabric": [
+      {
+        "url": "https://www.microsoft.com/en-us/security/blog/2025/09/16/microsoft-purview-innovations-for-your-fabric-data-unify-data-security-and-governance-for-the-ai-era/",
+        "status": 200,
+        "finalUrl": "https://www.microsoft.com/en-us/security/blog/2025/09/16/microsoft-purview-innovations-for-your-fabric-data-unify-data-security-and-governance-for-the-ai-era/",
+        "title": "​​Unifying Data Security & Governance for the AI Era: Microsoft Purview Innovations for Your Fabric Data",
+        "pageDates": [
+          "2025-09-16",
+          "2026-06-25"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/fabric/governance/protection-policies-overview",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/fabric/governance/protection-policies-overview",
+        "title": "Protection policies in Microsoft Fabric - Microsoft Fabric | Microsoft Learn",
+        "pageDates": [
+          "2025-12-03",
+          "2026-11-24"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/purview/data-gov-protection-policy-azure-sources",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/purview/data-gov-protection-policy-azure-sources",
+        "title": "Authoring and publishing protection policies for Azure sources (preview) | Microsoft Learn",
+        "pageDates": [
+          "2026-10-13",
+          "2026-11-12"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "title: Authoring and publishing protection policies for Azure sources (preview) | Microsoft Learn"
+        ]
+      }
+    ],
+    "p-sentinel-for-agentic-security": [
+      {
+        "url": "https://techcommunity.microsoft.com/blog/microsoft-security-blog/microsoft-sentinel-mcp-server---generally-available-with-exciting-new-capabiliti/4470125",
+        "status": 200,
+        "finalUrl": "https://techcommunity.microsoft.com/blog/microsoft-security-blog/microsoft-sentinel-mcp-server---generally-available-with-exciting-new-capabiliti/4470125",
+        "title": "Microsoft Sentinel MCP server - Generally Available With Exciting New Capabilities | Microsoft Community Hub",
+        "pageDates": [
+          "2025-11-18"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "text: rmance and effectiveness, enabling them to do more for you. since the public preview launch on september 30, hundreds of customers have explored mcp tools that provide semant"
+        ]
+      },
+      {
+        "url": "https://techcommunity.microsoft.com/blog/microsoft-security-blog/uncover-hidden-security-risks-with-microsoft-sentinel-graph/4469437",
+        "status": 200,
+        "finalUrl": "https://techcommunity.microsoft.com/blog/microsoft-security-blog/uncover-hidden-security-risks-with-microsoft-sentinel-graph/4469437",
+        "title": "Uncover hidden security risks with Microsoft Sentinel graph | Microsoft Community Hub",
+        "pageDates": [
+          "2025-11-18"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "text: king sentinel graph to the next level and are excited to announce the public preview of the following new capabilities. graph mcp tools building on the hunting graph and blas"
+        ]
+      },
+      {
+        "url": "https://techcommunity.microsoft.com/blog/microsoft-security-blog/microsoft-sentinel-data-lake-is-now-generally-available/4456342",
+        "status": 200,
+        "finalUrl": "https://techcommunity.microsoft.com/blog/microsoft-security-blog/microsoft-sentinel-data-lake-is-now-generally-available/4456342",
+        "title": "Microsoft Sentinel data lake is now generally available | Microsoft Community Hub",
+        "pageDates": [
+          "2025-09-30"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "text: ney. what's new regional expansion in light of strong customer demand in public preview, at ga we are expanding sentinel data lake availability to additional regions. these new"
+        ]
+      }
+    ]
+  }
+}

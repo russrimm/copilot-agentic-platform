@@ -1,0 +1,231 @@
+{
+  "batch": "batch-05",
+  "asOf": "December 2, 2026",
+  "items": {
+    "p-microsoft-copilot-tuning-and-frontier-tuning": {
+      "name": "Microsoft Copilot Tuning and Frontier Tuning",
+      "chartStatus": "preview",
+      "verdict": "confirmed",
+      "proposedStatus": "preview",
+      "confidence": "high",
+      "evidence": "Learn still labels Copilot Tuning an early access preview for a limited set of customers. Frontier Tuning was announced in private preview on June 2, 2026, and a November 18, 2026 Microsoft 365 Developer Blog post says that private preview is expanding to more customers in the Frontier program.",
+      "sources": [
+        {
+          "url": "https://devblogs.microsoft.com/microsoft365dev/frontier-tuning-opens-to-more-customers-with-new-tools-for-your-teams/",
+          "title": "Frontier Tuning opens to more customers, with new tools for your teams - Microsoft 365 Developer Blog",
+          "publisher": "Microsoft",
+          "published": "2026-11-18",
+          "updated": "",
+          "supports": "item",
+          "quote": "Today at Microsoft Ignite, we’re sharing three updates: new tools that let your own teams tune, a look at how EY is putting Frontier Tuning to work, and an expanded private preview so more organizations can get started."
+        },
+        {
+          "url": "https://devblogs.microsoft.com/microsoft365dev/frontier-tuning-teaching-ai-to-work-the-way-you-do/",
+          "title": "Frontier Tuning: Teaching AI to work the way you do - Microsoft 365 Developer Blog",
+          "publisher": "Microsoft",
+          "published": "2026-06-02",
+          "updated": "",
+          "supports": "item",
+          "quote": "And today, Frontier Tuning is available in Private Preview through our Forward Deployed Engineering (FDE) team."
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/copilot/manage/copilot-tuning-overview",
+          "title": "Microsoft Copilot Tuning Overview (early access preview) | Microsoft Learn",
+          "publisher": "Microsoft",
+          "published": "2026-06-03",
+          "updated": "",
+          "supports": "item",
+          "quote": "Microsoft Copilot Tuning is currently available to a limited set of customers through early access programs."
+        }
+      ],
+      "scopeNotes": "The Learn pages for Copilot Tuning still say access through Frontier is planned for April 2026, so Frontier availability is not confirmed. The Microsoft 365 roadmap entry for Copilot Tuning still shows In development with a June 2026 GA target, which is a plan only. Frontier Tuning is a separate private preview offering and is described as coming to Microsoft Copilot Studio in the near future.",
+      "newestSourceDate": "2026-11-18"
+    },
+    "p-customer-conversation-harness": {
+      "name": "Customer Conversation harness",
+      "chartStatus": "preview",
+      "verdict": "change",
+      "proposedStatus": "ga",
+      "confidence": "high",
+      "evidence": "A November 18, 2026 Copilot Studio post published during Microsoft Ignite says the customer conversation harness is now generally available. It was announced in public preview on October 21, 2026 and was still described as preview on November 4, 2026, so the November 18 statement is the newest.",
+      "sources": [
+        {
+          "url": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/build-and-manage-business-processes-with-microsoft-copilot-studio/",
+          "title": "Build and manage business processes with Microsoft Copilot Studio | Microsoft Copilot Blog",
+          "publisher": "Microsoft",
+          "published": "2026-11-18",
+          "updated": "",
+          "supports": "item",
+          "quote": "now generally available, is purpose-built for customer-facing voice and chat, including the ability to hand off to a live agent with context when needed."
+        },
+        {
+          "url": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/11/18/microsoft-contact-center-intelligence-now-generally-available-transform-customer-interactions/",
+          "title": "Microsoft Contact Center Intelligence now Generally Available",
+          "publisher": "Microsoft",
+          "published": "2026-11-18",
+          "updated": "",
+          "supports": "context",
+          "quote": "Today we’re announcing the general availability of Microsoft Contact Center Intelligence (CCI)"
+        },
+        {
+          "url": "https://techcommunity.microsoft.com/blog/copilot-studio-blog/introducing-the-customer-conversation-harness-in-microsoft-copilot-studio/4563954",
+          "title": "Introducing the customer conversation harness in Microsoft Copilot Studio",
+          "publisher": "Microsoft",
+          "published": "2026-10-21",
+          "updated": "",
+          "supports": "item",
+          "quote": "Today we’re announcing the public preview of our new customer conversation harness in Copilot Studio."
+        }
+      ],
+      "scopeNotes": "This is separate from the Microsoft Copilot harness (formerly the GitHub Copilot harness). Microsoft Contact Center Intelligence, the product that connects agents to live contact centers, also reached general availability on November 18, 2026. Model choice for each sub-agent was described as coming soon. The Learn What's new entry for October 2026 still shows Preview.",
+      "newestSourceDate": "2026-11-18"
+    },
+    "p-autonomous-agents-and-agent-accounts": {
+      "name": "Autonomous agents and agent accounts",
+      "chartStatus": "preview",
+      "verdict": "confirmed",
+      "proposedStatus": "preview",
+      "confidence": "high",
+      "evidence": "Copilot Studio's October 2026 What's new lists triggers for autonomous agents as Preview, and Learn still marks triggers on the Microsoft Copilot harness as preview. Posts on November 4 and November 18, 2026 say agent accounts are in private preview through the Frontier program and enter public preview in December 2026.",
+      "sources": [
+        {
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/whats-new",
+          "title": "What's new in Copilot Studio - Microsoft Copilot Studio | Microsoft Learn",
+          "publisher": "Microsoft",
+          "published": "2026-11-04",
+          "updated": "2026-11-12",
+          "supports": "item",
+          "quote": "(Preview) Add triggers to run your agent autonomously when an event happens in a connected service, such as a new SharePoint item, an incoming email, or a scheduled time."
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/overview",
+          "title": "About agents powered by the Microsoft Copilot harness - Microsoft Copilot Studio | Microsoft Learn",
+          "publisher": "Microsoft",
+          "published": "2026-11-17",
+          "updated": "2026-11-18",
+          "supports": "item",
+          "quote": "In the Microsoft Copilot harness, use triggers (preview) or an Agent Node in Workflows"
+        },
+        {
+          "url": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/new-and-improved-agents-that-are-persistent-agents-for-customer-conversations-and-improved-maker-experience-in-microsoft-copilot-studio/",
+          "title": "Agents that are persistent | New in Copilot Studio, October 2026 | Microsoft Copilot Blog",
+          "publisher": "Microsoft",
+          "published": "2026-11-04",
+          "updated": "",
+          "supports": "item",
+          "quote": "Now in private preview through the Frontier program, agents in Microsoft Copilot Studio can now use their own approved credentials and scoped permissions to carry out that work."
+        },
+        {
+          "url": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/build-and-manage-business-processes-with-microsoft-copilot-studio/",
+          "title": "Build and manage business processes with Microsoft Copilot Studio | Microsoft Copilot Blog",
+          "publisher": "Microsoft",
+          "published": "2026-11-18",
+          "updated": "",
+          "supports": "item",
+          "quote": "entering public preview in December 2026, provide managed credentials and access to approved resources for Copilot Studio agents."
+        }
+      ],
+      "scopeNotes": "Agent accounts need Frontier Program enrollment, an early release cycle environment and Microsoft 365 Frontier for AI Teammates licenses, and Learn says Frontier previews fall under preview terms. Triggers are preview only on the Microsoft Copilot harness (formerly the GitHub Copilot harness); the standard harness lists autonomous triggering as supported and is documented separately.",
+      "newestSourceDate": "2026-11-18"
+    },
+    "p-copilot-studio-mcp-server-for-vs-code-github-copilot-cli": {
+      "name": "Copilot Studio MCP server for VS Code / GitHub Copilot CLI",
+      "chartStatus": "preview",
+      "verdict": "confirmed",
+      "proposedStatus": "preview",
+      "confidence": "high",
+      "evidence": "A November 18, 2026 Copilot Studio post from Microsoft Ignite refers to the public preview of command-line tools and Copilot Studio MCP. The October 2026 What's new entry and the Learn pages for the server describe it without a preview or GA label.",
+      "sources": [
+        {
+          "url": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/build-and-manage-business-processes-with-microsoft-copilot-studio/",
+          "title": "Build and manage business processes with Microsoft Copilot Studio | Microsoft Copilot Blog",
+          "publisher": "Microsoft",
+          "published": "2026-11-18",
+          "updated": "",
+          "supports": "item",
+          "quote": "with the public preview of command-line tools and Copilot Studio MCP"
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/copilot-studio-mcp",
+          "title": "Connect to Microsoft Copilot Studio with MCP - Microsoft Copilot Studio | Microsoft Learn",
+          "publisher": "Microsoft",
+          "published": "2026-10-16",
+          "updated": "",
+          "supports": "context",
+          "quote": "Microsoft Copilot Studio MCP brings Copilot Studio tools into Model Context Protocol (MCP)-compatible CLIs, developer tools, and agentic interfaces."
+        }
+      ],
+      "scopeNotes": "The server is a Microsoft-published npm package, @microsoft/copilot-studio-mcp, for Visual Studio Code, GitHub Copilot CLI and other MCP clients. The same Ignite post also calls the Copilot Studio command-line tools public preview.",
+      "newestSourceDate": "2026-11-18"
+    },
+    "p-custom-engine-agents-for-microsoft-365": {
+      "name": "Custom engine agents for Microsoft 365",
+      "chartStatus": "preview",
+      "verdict": "change",
+      "proposedStatus": "ga",
+      "confidence": "high",
+      "evidence": "The Microsoft 365 Developer Blog announced the general availability of custom engine agents in Microsoft 365 Copilot on July 16, 2025, and Learn's What's new archive for Microsoft 365 Copilot extensibility lists them as generally available in its July 2025 entries.",
+      "sources": [
+        {
+          "url": "https://devblogs.microsoft.com/microsoft365dev/bring-your-own-agents-into-microsoft-365-copilot/",
+          "title": "Bring your own agents into Microsoft 365 Copilot - Microsoft 365 Developer Blog",
+          "publisher": "Microsoft",
+          "published": "2025-07-16",
+          "updated": "",
+          "supports": "item",
+          "quote": "We’re excited to announce the General Availability of custom engine agents in Microsoft 365 Copilot."
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/whats-new-history",
+          "title": "What's New Archive for Microsoft 365 Copilot Extensibility | Microsoft Learn",
+          "publisher": "Microsoft",
+          "published": "2026-09-30",
+          "updated": "",
+          "supports": "item",
+          "quote": "Custom engine agents for Microsoft 365 Copilot are now generally available (GA)."
+        }
+      ],
+      "scopeNotes": "Build options include Copilot Studio, the Microsoft 365 Agents SDK, the Teams SDK and Microsoft Foundry. The Microsoft 365 roadmap tracks custom engine agents in GCC, GCC High and DoD as separate launched items, and file upload for custom engine agents is still planned.",
+      "newestSourceDate": "2026-09-30"
+    },
+    "p-api-plugins-and-mcp-actions-for-declarative-agents": {
+      "name": "API plugins and MCP actions for declarative agents",
+      "chartStatus": "preview",
+      "verdict": "change",
+      "proposedStatus": "ga",
+      "confidence": "medium",
+      "evidence": "The Microsoft 365 Developer Blog announced general availability of MCP support in declarative agents on December 15, 2025. API plugins are the other action type in declarative agents, which became generally available on October 31, 2024, and the current Learn plugin overview carries no preview marker.",
+      "sources": [
+        {
+          "url": "https://devblogs.microsoft.com/microsoft365dev/build-declarative-agents-for-microsoft-365-copilot-with-mcp/",
+          "title": "Build declarative agents for Microsoft 365 Copilot with MCP - Microsoft 365 Developer Blog",
+          "publisher": "Microsoft",
+          "published": "2025-12-15",
+          "updated": "",
+          "supports": "item",
+          "quote": "In keeping with this trend, we’re announcing the general availability (GA) of Model Context Protocol (MCP) support in declarative agents."
+        },
+        {
+          "url": "https://devblogs.microsoft.com/microsoft365dev/whats-new-for-microsoft-365-copilot-developer-tooling/",
+          "title": "What’s new for Microsoft 365 Copilot developer tooling",
+          "publisher": "Microsoft",
+          "published": "2024-10-31",
+          "updated": "",
+          "supports": "context",
+          "quote": "Declarative agents (previously known as declarative copilots) are now generally available"
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/plugins/overview-plugins",
+          "title": "MCP and API plugins for declarative agents | Microsoft Learn",
+          "publisher": "Microsoft",
+          "published": "2026-11-16",
+          "updated": "",
+          "supports": "context",
+          "quote": "MCP and API plugins are custom actions that enable declarative agents in Microsoft 365 Copilot to interact with Model Context Protocol (MCP) servers or REST APIs that have an OpenAPI description"
+        }
+      ],
+      "scopeNotes": "Medium confidence: the explicit GA statement covers MCP support, and API plugins rest on the GA declarative agents announcement plus the absence of any preview marker. Related capabilities such as interactive MCP app widgets and dynamic tool discovery are documented separately.",
+      "newestSourceDate": "2026-11-16"
+    }
+  }
+}

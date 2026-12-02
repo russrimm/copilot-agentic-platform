@@ -1,0 +1,192 @@
+{
+  "batch": "batch-01",
+  "asOf": "December 2, 2026",
+  "items": {
+    "p-copilot-memory-and-personalization": {
+      "name": "Copilot memory and personalization",
+      "chartStatus": "preview",
+      "verdict": "unresolved",
+      "proposedStatus": "preview",
+      "confidence": "low",
+      "evidence": "The dedicated Learn page, last updated November 3, 2026, still says Copilot personalization and memory are in preview. The Ignite post of November 18, 2026 says memory citations are now generally available and memory across Microsoft 365 apps is rolling out to general availability, so the official statements conflict.",
+      "sources": [
+        {
+          "url": "https://learn.microsoft.com/en-us/copilot/manage/copilot-personalization-memory",
+          "title": "Manage Copilot personalization and memory | Microsoft Learn",
+          "publisher": "Microsoft Learn",
+          "published": "2026-09-02",
+          "updated": "2026-11-03",
+          "supports": "item",
+          "quote": "Copilot personalization and memory are in preview and subject to change."
+        },
+        {
+          "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/the-end-of-starting-over-how-work-iq-helps-copilot-understand-you-and-your-work/4571169",
+          "title": "The End of Starting Over: How Work IQ helps Copilot understand you and your work | Microsoft Community Hub",
+          "publisher": "Microsoft Tech Community",
+          "published": "2026-11-18",
+          "updated": "",
+          "supports": "feature",
+          "quote": "Now generally available. You can see what shaped a response. When Copilot Chat uses memory to personalize an answer, you can select Sources under the response and open the Personalization tab"
+        }
+      ],
+      "scopeNotes": "Covers saved memories, details inferred from chat history and custom instructions. Also called Copilot Memory and Memory in Work IQ. Memory citations, memory across Microsoft 365 apps and memory through the Work IQ MCP tool have their own rollout statuses.",
+      "newestSourceDate": "2026-11-18"
+    },
+    "p-microsoft-copilot-in-viva-insights": {
+      "name": "Microsoft Copilot in Viva Insights",
+      "chartStatus": "preview",
+      "verdict": "unresolved",
+      "proposedStatus": "preview",
+      "confidence": "low",
+      "evidence": "Learn pages updated in July and November 2026 describe Copilot in Viva Insights as an on-by-default feature for analysts and show no preview or generally available label. None of the sources states a launch status, so the dot is left unchanged.",
+      "sources": [
+        {
+          "url": "https://learn.microsoft.com/en-us/viva/insights/advanced/analyst/copilot-query",
+          "title": "Set up your queries using Microsoft Copilot in Viva Insights | Microsoft Learn",
+          "publisher": "Microsoft Learn",
+          "published": "2026-07-07",
+          "updated": "2026-08-18",
+          "supports": "item",
+          "quote": "This feature is on by default. If you don't want users to access Copilot, you as a Viva Insights admin can disable this feature using the Microsoft 365 admin center."
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/viva/copilot/viva-copilot-overview",
+          "title": "Introduction to Microsoft Copilot in Microsoft Viva | Microsoft Learn",
+          "publisher": "Microsoft Learn",
+          "published": "2026-11-16",
+          "updated": "2026-11-18",
+          "supports": "item",
+          "quote": "Copilot in Viva Insights can help analysts choose a Power BI report or custom person query, and simplify the query building process by suggesting metrics, filters, and attributes relevant to their analysis."
+        }
+      ],
+      "scopeNotes": "Applies to Copilot in the Viva Insights analyst experience. Other Viva Insights reports can carry their own preview labels, for example the Microsoft Copilot latest usage snapshot report.",
+      "newestSourceDate": "2026-11-18"
+    },
+    "p-recall": {
+      "name": "Recall",
+      "chartStatus": "preview",
+      "verdict": "unresolved",
+      "proposedStatus": "preview",
+      "confidence": "low",
+      "evidence": "The Learn Recall overview for developers lists the GA release of Recall on Copilot+ PCs on April 25, 2025, but the Manage Recall article, the Application card and the Microsoft Support Recall article (updated September 28, 2026) still call it Recall (preview). The official labels conflict.",
+      "sources": [
+        {
+          "url": "https://learn.microsoft.com/en-us/windows/apps/develop/windows-integration/recall/",
+          "title": "Recall overview - Windows apps | Microsoft Learn",
+          "publisher": "Microsoft Learn",
+          "published": "2025-12-01",
+          "updated": "2026-02-03",
+          "supports": "item",
+          "quote": "Recall updates: GA release of Recall on Copilot+ PCs (April 25, 2025)"
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/windows/client-management/manage-recall",
+          "title": "Manage Recall for Windows clients | Microsoft Learn",
+          "publisher": "Microsoft Learn",
+          "published": "2025-12-10",
+          "updated": "",
+          "supports": "item",
+          "quote": "Recall (preview) allows users to search locally saved and locally analyzed snapshots of their screen using natural language."
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/windows/ai/cards/recall-application-card",
+          "title": "Application card - Recall | Microsoft Learn",
+          "publisher": "Microsoft Learn",
+          "published": "2026-07-09",
+          "updated": "",
+          "supports": "item",
+          "quote": "Recall (preview) was introduced earlier this year, with the ability to enable you to quickly find and jump back into what you have seen before on your PC."
+        },
+        {
+          "url": "https://support.microsoft.com/en-us/windows/ai/ai-features/retrace-your-steps-with-recall",
+          "title": "Retrace your steps with Recall | Microsoft Support",
+          "publisher": "Microsoft Support",
+          "published": "2026-09-28",
+          "updated": "",
+          "supports": "item",
+          "quote": "Recall (preview) was introduced earlier this year, with the ability to enable you to quickly find and jump back into what you have seen before on your PC."
+        }
+      ],
+      "scopeNotes": "Available on Copilot+ PCs only. Users must opt in before snapshots are saved, and Recall is disabled and removed by default on managed devices.",
+      "newestSourceDate": "2026-09-28"
+    },
+    "p-project-manager-agent": {
+      "name": "Project Manager agent",
+      "chartStatus": "preview",
+      "verdict": "change",
+      "proposedStatus": "ga",
+      "confidence": "high",
+      "evidence": "On March 9, 2026 Microsoft announced that the Project Manager Agent in Planner was renamed Planner Agent and that its features will be generally available across basic and premium plans. A June 15, 2026 post says Planner Agent in Microsoft 365 is now generally available to all users with a Microsoft 365 Copilot license.",
+      "sources": [
+        {
+          "url": "https://techcommunity.microsoft.com/blog/plannerblog/bringing-ai-assistance-to-basic-plans-in-microsoft-planner/4500074",
+          "title": "Bringing AI assistance to basic plans in Microsoft Planner | Microsoft Community Hub",
+          "publisher": "Microsoft Tech Community",
+          "published": "2026-03-09",
+          "updated": "2026-03-10",
+          "supports": "item",
+          "quote": "Today, we are excited to announce that the Project Manager Agent in Microsoft Planner has been officially renamed to \"Planner Agent,\" and its powerful AI-driven features will be generally available across both plan types."
+        },
+        {
+          "url": "https://techcommunity.microsoft.com/blog/plannerblog/planner-agent-in-microsoft-365-copilot-is-now-generally-available/4527629",
+          "title": "Planner Agent in Microsoft 365 Copilot is now generally available | Microsoft Community Hub",
+          "publisher": "Microsoft Tech Community",
+          "published": "2026-06-15",
+          "updated": "",
+          "supports": "item",
+          "quote": "Planner Agent in Microsoft 365 is now generally available to all users with a Microsoft 365 Copilot license, ensuring broad access across organizations and seamless integration with Teams, Loop, SharePoint, and other Microsoft 365 apps."
+        }
+      ],
+      "scopeNotes": "Former name: Project Manager agent, renamed Planner Agent on March 9, 2026. Individual capabilities, such as saved AI-generated filters in Planner Agent chat, follow their own Microsoft 365 roadmap dates.",
+      "newestSourceDate": "2026-06-15"
+    },
+    "p-agent-store-in-microsoft-copilot": {
+      "name": "Agent Store in Microsoft Copilot",
+      "chartStatus": "preview",
+      "verdict": "change",
+      "proposedStatus": "available",
+      "confidence": "medium",
+      "evidence": "Microsoft introduced the Agent Store in May 2025 and said it launches with over 70 agents, without a preview or general availability label. A May 12, 2026 post calls it a curated hub where users discover, install, and use agents, and Learn now shows it as the Plugins page.",
+      "sources": [
+        {
+          "url": "https://devblogs.microsoft.com/microsoft365dev/introducing-the-agent-store-build-publish-and-discover-agents-in-microsoft-365-copilot/",
+          "title": "Introducing the Agent Store: Build, publish, and discover agents in Microsoft 365 Copilot",
+          "publisher": "Microsoft 365 Developer Blog",
+          "published": "2025-05-22",
+          "updated": "",
+          "supports": "item",
+          "quote": "The Agent Store launches with over 70 agents and a growing catalog."
+        },
+        {
+          "url": "https://techcommunity.microsoft.com/blog/copilot-studio-blog/4-ways-to-build-a-curated-agent-store-and-scale-agent-adoption/4518575",
+          "title": "4 ways to build a curated Agent Store and scale agent adoption | Microsoft Community Hub",
+          "publisher": "Microsoft Tech Community",
+          "published": "2026-05-12",
+          "updated": "",
+          "supports": "item",
+          "quote": "Agent Store is a curated hub in Microsoft 365 Copilot where users can discover, install, and use agents directly in the flow of work."
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/copilot/manage/copilot-agent-store",
+          "title": "Understand Agents in Microsoft Copilot | Microsoft Learn",
+          "publisher": "Microsoft Learn",
+          "published": "2026-12-01",
+          "updated": "",
+          "supports": "item",
+          "quote": "Agent Store used to appear as Agents & Skills or Agent Store in the left pane of Microsoft Copilot."
+        },
+        {
+          "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/introducing-the-plugin-registry---one-place-to-discover-and-govern-plugins-for-m/4559682",
+          "title": "Introducing the plugin registry - one place to discover and govern plugins for Microsoft Copilot | Microsoft Community Hub",
+          "publisher": "Microsoft Tech Community",
+          "published": "2026-09-30",
+          "updated": "",
+          "supports": "context",
+          "quote": "today we're also announcing the Microsoft plugin registry, rolling out now."
+        }
+      ],
+      "scopeNotes": "Now surfaced as the Plugins page in Microsoft Copilot, where agents are listed with skills and connectors; formerly Agent Store and Agents & Skills. The plugin registry behind it was announced as rolling out on September 30, 2026. Frontier agents listed in the store carry their own preview status.",
+      "newestSourceDate": "2026-12-01"
+    }
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "batch": "batch-13",
+  "asOf": "December 2, 2026",
+  "items": [
+    {
+      "id": "p-azure-policy-built-in-definitions-for-foundry",
+      "name": "Azure Policy built-in definitions for Foundry",
+      "layer": "Defend",
+      "family": "Azure AI security",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "Organizations can audit or enforce governance rules on Foundry resources with Azure Policy built-in definitions, covering content filtering levels, approved tools, allowed agent kinds, hosted-agent egress, and container image sources.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/azure/ai-services/policy-reference",
+          "title": "Built-in policy definitions for Foundry Tools - Foundry Tools",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "Built-in policies for model deployment",
+            "url": "https://learn.microsoft.com/en-us/azure/foundry/how-to/model-deployment-policy"
+          }
+        ],
+        "note": ""
+      }
+    },
+    {
+      "id": "p-confidential-computing-for-ai",
+      "name": "Confidential computing for AI",
+      "layer": "Defend",
+      "family": "Azure AI security",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "Hardware-backed trusted execution environments on CPUs and GPUs protect data and model assets while AI workloads run, including prompts and responses during inferencing. Scenarios span confidential training, fine-tuning, multi-party training, federated learning, and inferencing.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/azure/confidential-computing/confidential-ai",
+          "title": "Confidential AI - Azure Confidential Computing",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "Azure Confidential GPU options",
+            "url": "https://learn.microsoft.com/en-us/azure/confidential-computing/gpu-options"
+          }
+        ],
+        "note": ""
+      }
+    },
+    {
+      "id": "p-foundry-guardrails-and-controls",
+      "name": "Foundry guardrails and controls",
+      "layer": "Defend",
+      "family": "Azure AI security",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "Foundry provides safety and security guardrails for core models and agents. A guardrail is a named collection of controls, each defining a risk to detect, where to scan for it, and the response action, backed by Azure AI Content Safety classification models.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/azure/foundry/guardrails/guardrails-overview",
+          "title": "Guardrails and controls overview in Microsoft Foundry - Microsoft Foundry",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "How to configure guardrails and controls in Microsoft Foundry",
+            "url": "https://learn.microsoft.com/en-us/azure/foundry/guardrails/how-to-create-guardrails"
+          },
+          {
+            "label": "Prompt Shields in Microsoft Foundry",
+            "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/content-filter-prompt-shields"
+          }
+        ],
+        "note": ""
+      }
+    }
+  ]
+}

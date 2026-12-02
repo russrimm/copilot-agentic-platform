@@ -1,0 +1,231 @@
+{
+  "batch": "batch-11",
+  "asOf": "December 2, 2026",
+  "items": {
+    "p-power-platform-inventory": {
+      "name": "Power Platform inventory",
+      "chartStatus": "preview",
+      "verdict": "change",
+      "proposedStatus": "ga",
+      "confidence": "high",
+      "evidence": "The Microsoft Power Platform Blog said on March 19, 2026 that Power Platform inventory is now generally available. Learn's inventory page (updated November 12, 2026) labels only Power Pages sites in inventory and the pac resource-query CLI command as preview, and a November 20, 2026 blog confirms Power Pages sites are in public preview.",
+      "sources": [
+        {
+          "url": "https://www.microsoft.com/en-us/power-platform/blog/power-apps/whats-new-in-power-platform-march-2026-feature-update/",
+          "title": "What's new in Power Platform: March 2026 feature update - Microsoft Power Platform Blog",
+          "publisher": "Microsoft Power Platform Blog",
+          "published": "2026-03-19",
+          "updated": "",
+          "supports": "item",
+          "quote": "Power Platform inventory is now generally available, giving tenant administrators a unified view of cloud flows, Copilot Studio agent flows, and Workflows agent workflows across every environment."
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/power-platform/admin/power-platform-inventory",
+          "title": "Power Platform inventory - Power Platform | Microsoft Learn",
+          "publisher": "Microsoft Learn",
+          "published": "2026-11-06",
+          "updated": "2026-11-12",
+          "supports": "feature",
+          "quote": "You can run inventory queries from a terminal by using the preview pac resource-query query-resources command."
+        },
+        {
+          "url": "https://www.microsoft.com/en-us/power-platform/blog/power-pages/discover-and-review-power-pages-sites-with-power-platform-inventory-public-preview/",
+          "title": "Discover and review Power Pages sites with Power Platform inventory (public preview) - Microsoft Power Platform Blog",
+          "publisher": "Microsoft Power Platform Blog",
+          "published": "2026-11-20",
+          "updated": "",
+          "supports": "feature",
+          "quote": "Support for Power Pages sites in Power Platform inventory is now in public preview."
+        }
+      ],
+      "scopeNotes": "Preview parts: Power Pages sites in inventory (public preview, November 20, 2026) and the pac resource-query CLI command. Resource type coverage in GCC, GCC High and DoD is partial, and inventory is not available in 21Vianet (China).",
+      "newestSourceDate": "2026-11-20"
+    },
+    "p-power-platform-security-overview": {
+      "name": "Power Platform security overview",
+      "chartStatus": "preview",
+      "verdict": "mixed",
+      "proposedStatus": "preview",
+      "confidence": "medium",
+      "evidence": "The Learn Security overview page (updated August 14, 2026) labels the security score a preview feature and says Microsoft does not plan to invest in the current preview implementation. It gives no preview or GA label for the recommendations or proactive policies parts, and says turning on environment management is still rolling out.",
+      "sources": [
+        {
+          "url": "https://learn.microsoft.com/en-us/power-platform/admin/security/security-overview",
+          "title": "Security overview - Power Platform | Microsoft Learn",
+          "publisher": "Microsoft Learn",
+          "published": "2026-04-10",
+          "updated": "2026-08-14",
+          "supports": "item",
+          "quote": "Given that this functionality is in preview, behaviors may change as we continue to make changes. We recommend using the security score for evaluation purposes only at this time."
+        }
+      ],
+      "scopeNotes": "Only the Security score section carries a preview label; the recommendations and proactive policies sections carry none. Environment group-level security management currently covers only Sharing, IP Firewall, and IP address-based cookie binding.",
+      "newestSourceDate": "2026-08-14"
+    },
+    "p-data-security-investigations": {
+      "name": "Data Security Investigations",
+      "chartStatus": "preview",
+      "verdict": "change",
+      "proposedStatus": "ga",
+      "confidence": "high",
+      "evidence": "The Microsoft Security blog on Tech Community announced on January 26, 2026 that Microsoft Purview Data Security Investigations is now generally available. Only its Data Security Posture agent is still labeled preview in Learn (page updated June 12, 2026).",
+      "sources": [
+        {
+          "url": "https://techcommunity.microsoft.com/blog/microsoft-security-blog/microsoft-purview-data-security-investigations-is-now-generally-available/4489363",
+          "title": "Microsoft Purview Data Security Investigations is now generally available | Microsoft Community Hub",
+          "publisher": "Microsoft Tech Community",
+          "published": "2026-01-26",
+          "updated": "",
+          "supports": "item",
+          "quote": "Microsoft Purview Data Security Investigations is now generally available, giving organizations a modern, AI-powered approach to uncovering and mitigating risk"
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/purview/data-security-investigations-posture-agent",
+          "title": "Get started with the Data Security Posture agent (preview) in Data Security Investigations | Microsoft Learn",
+          "publisher": "Microsoft Learn",
+          "published": "2026-03-23",
+          "updated": "2026-06-12",
+          "supports": "feature",
+          "quote": "The Data Security Posture agent (preview) in Data Security Investigations helps your organization proactively surface credentials buried in data across your organization at scale."
+        }
+      ],
+      "scopeNotes": "Preview feature: the Data Security Posture agent in Data Security Investigations. Also abbreviated DSI.",
+      "newestSourceDate": "2026-06-12"
+    },
+    "p-data-security-posture-management-dspm": {
+      "name": "Data Security Posture Management (DSPM)",
+      "chartStatus": "preview",
+      "verdict": "change",
+      "proposedStatus": "ga",
+      "confidence": "high",
+      "evidence": "The Microsoft Security blog said on May 21, 2026 that the new Microsoft Purview Data Security Posture Management experience is now generally available. Learn's What's new page lists the new version as GA under May 2026, and the Microsoft 365 Roadmap item shows Launched with GA in May 2026. Partner solutions for non-Microsoft data sources and the Data Security Posture Agent remain in preview.",
+      "sources": [
+        {
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/05/21/whats-new-in-microsoft-security-may-2026/",
+          "title": "What's new in Microsoft Security: May 2026 | Microsoft Security Blog",
+          "publisher": "Microsoft Security Blog",
+          "published": "2026-05-21",
+          "updated": "",
+          "supports": "item",
+          "quote": "The new Microsoft Purview Data Security Posture Management (DSPM) experience is now generally available."
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/purview/whats-new",
+          "title": "What's new in Microsoft Purview | Microsoft Learn",
+          "publisher": "Microsoft Learn",
+          "published": "2026-10-16",
+          "updated": "2026-10-20",
+          "supports": "item",
+          "quote": "The new version of Data Security Posture Management is now generally available. Partner solutions for non-Microsoft data sources remain in preview, as does the Data Security Posture Agent."
+        },
+        {
+          "url": "https://www.microsoft.com/releasecommunications/api/v2/m365/rss/532728",
+          "title": "Microsoft 365 Roadmap - Microsoft Purview: New Microsoft Purview Data Security Posture Management Experience",
+          "publisher": "Microsoft 365 Roadmap",
+          "published": "2025-11-25",
+          "updated": "2026-06-01",
+          "supports": "item",
+          "quote": "Launched General Availability Preview Worldwide (Standard Multi-Tenant) Microsoft Purview Web Microsoft Purview: New Microsoft Purview Data Security Posture Management Experience"
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/purview/data-security-posture-management-considerations",
+          "title": "Considerations for deploying Microsoft Purview Data Security Posture Management | Microsoft Learn",
+          "publisher": "Microsoft Learn",
+          "published": "2026-05-01",
+          "updated": "2026-06-25",
+          "supports": "feature",
+          "quote": "The Data Security Posture Agent is currently in preview."
+        }
+      ],
+      "scopeNotes": "The new version replaces DSPM (classic) and DSPM for AI (classic). Preview parts: partner solutions for non-Microsoft data sources and the Data Security Posture Agent. The roadmap lists GCC, GCC High and DoD as in development with GA planned for January 2027. A few Learn pages, such as the Data Security Investigations overview, still show a preview label next to DSPM.",
+      "newestSourceDate": "2026-10-20"
+    },
+    "p-insider-risk-management-for-ai-and-agents": {
+      "name": "Insider Risk Management for AI and agents",
+      "chartStatus": "preview",
+      "verdict": "mixed",
+      "proposedStatus": "preview",
+      "confidence": "medium",
+      "evidence": "Learn labels the Risky Agents policy as preview (page updated August 4, 2026), while the Risky AI usage template carries no preview label. The Microsoft 365 Roadmap lists Insider risk management for agents as Launched with GA in June 2026, which conflicts with the Learn label. The box covers both AI and agents, so its parts do not share one status.",
+      "sources": [
+        {
+          "url": "https://learn.microsoft.com/en-us/purview/insider-risk-management-monitoring-agents",
+          "title": "Monitoring agents with Insider Risk Management | Microsoft Learn",
+          "publisher": "Microsoft Learn",
+          "published": "2026-08-04",
+          "updated": "",
+          "supports": "item",
+          "quote": "The Risky Agents (preview) policy provides out-of-the-box coverage for common risk scenarios associated with AI agents."
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/purview/insider-risk-management-policy-templates",
+          "title": "Learn about Insider Risk Management policy templates | Microsoft Learn",
+          "publisher": "Microsoft Learn",
+          "published": "2025-07-18",
+          "updated": "2026-05-05",
+          "supports": "item",
+          "quote": "Risky Agents (preview) This template helps you detect activities of agents hosted on Microsoft Copilot Studio and Microsoft Foundry."
+        },
+        {
+          "url": "https://www.microsoft.com/releasecommunications/api/v2/m365/rss/516032",
+          "title": "Microsoft 365 Roadmap - Microsoft Purview: Insider Risk Management-Insider risk management for agents",
+          "publisher": "Microsoft 365 Roadmap",
+          "published": "2025-12-11",
+          "updated": "2026-07-13",
+          "supports": "item",
+          "quote": "Launched General Availability Preview Worldwide (Standard Multi-Tenant) Microsoft Purview Web Microsoft Purview: Insider Risk Management-Insider risk management for agents"
+        }
+      ],
+      "scopeNotes": "Risky Agents covers Copilot Studio and Microsoft Foundry agents and is applied by default. Risky AI usage covers user prompts and responses in Microsoft AI tools. The roadmap item text still carries a January 30 note about a delay to April 2026.",
+      "newestSourceDate": "2026-08-04"
+    },
+    "p-security-copilot-agents-in-purview": {
+      "name": "Security Copilot agents in Purview",
+      "chartStatus": "preview",
+      "verdict": "mixed",
+      "proposedStatus": "preview",
+      "confidence": "medium",
+      "evidence": "Learn's overview lists the DLP and Insider Risk Management triage agents without a preview label but marks the two posture agents as preview, and the posture agent page (updated November 30, 2026) still says preview. The Microsoft 365 Roadmap lists the Data Security Triage agent in DLP as generally available worldwide in December 2025.",
+      "sources": [
+        {
+          "url": "https://learn.microsoft.com/en-us/purview/copilot-in-purview-agents-overview",
+          "title": "Security Copilot Agents in Microsoft Purview overview | Microsoft Learn",
+          "publisher": "Microsoft Learn",
+          "published": "2026-03-23",
+          "updated": "",
+          "supports": "item",
+          "quote": "Data Security Posture Management posture agent in preview Data Security Investigations posture agent in preview"
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/purview/copilot-in-purview-posture-agent-get-started",
+          "title": "Get started with the Microsoft Purview Posture Agent | Microsoft Learn",
+          "publisher": "Microsoft Learn",
+          "published": "2026-06-23",
+          "updated": "2026-11-30",
+          "supports": "feature",
+          "quote": "This feature is in preview. The Microsoft Purview Posture Agent in Data Security Posture Management uses natural language prompts to help you find sensitive information across your organization."
+        },
+        {
+          "url": "https://www.microsoft.com/releasecommunications/api/v2/m365/rss/542187",
+          "title": "Microsoft 365 Roadmap - Microsoft Purview: Data Security Triage agent in DLP is generally available worldwide",
+          "publisher": "Microsoft 365 Roadmap",
+          "published": "2025-12-11",
+          "updated": "2026-05-14",
+          "supports": "feature",
+          "quote": "Launched General Availability Worldwide (Standard Multi-Tenant) Microsoft Purview Web Microsoft Purview: Data Security Triage agent in DLP is generally available worldwide"
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/purview/copilot-in-purview-agents",
+          "title": "Microsoft Security Copilot agents in Microsoft Purview (preview) | Microsoft Learn",
+          "publisher": "Microsoft Learn",
+          "published": "2026-02-24",
+          "updated": "",
+          "supports": "item",
+          "quote": "In preview, Microsoft Security Copilot agents are available in Microsoft Purview to help triage Microsoft Purview Data Loss Prevention (DLP) and Microsoft Purview Insider Risk Management alerts."
+        }
+      ],
+      "scopeNotes": "An older Learn page (updated February 24, 2026) still titles the agents as preview. The roadmap shows the Data Security Posture Agent in DSPM as Launched with GA in June 2026, which conflicts with Learn. The triage agents are also called the Data Security Triage Agent.",
+      "newestSourceDate": "2026-11-30"
+    }
+  }
+}

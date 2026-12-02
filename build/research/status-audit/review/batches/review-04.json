@@ -1,0 +1,579 @@
+{
+  "batch": "review-04",
+  "asOf": "December 2, 2026",
+  "items": [
+    {
+      "id": "p-foundry-tool-catalog-and-toolboxes",
+      "name": "Foundry tool catalog and Toolboxes",
+      "layer": "Platform – models, data and compute",
+      "family": "Microsoft Foundry",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "reasons": [
+        "agent proposes preview -> ga"
+      ],
+      "agent": {
+        "name": "Foundry tool catalog and Toolboxes",
+        "chartStatus": "preview",
+        "verdict": "change",
+        "proposedStatus": "ga",
+        "confidence": "medium",
+        "evidence": "Azure Updates announced Toolboxes in Microsoft Foundry as generally available on June 30, 2026, and the Foundry blog repeated it on September 9, 2026. The Foundry feature readiness table on Learn, updated November 30, 2026, lists both Tools and Toolboxes as GA, and notes that individual tools in the catalog carry their own labels.",
+        "sources": [
+          {
+            "url": "https://learn.microsoft.com/en-us/azure/foundry/concepts/general-availability",
+            "title": "Microsoft Foundry portal general availability overview",
+            "publisher": "Microsoft Learn",
+            "published": "2026-11-30",
+            "updated": "",
+            "supports": "item",
+            "quote": "Build Tools GA (check label on individual tools in the catalog to determine if they are GA or Preview) Build Toolboxes GA"
+          },
+          {
+            "url": "https://www.microsoft.com/releasecommunications/api/v2/azure/563481",
+            "title": "Generally Available: Toolboxes in Microsoft Foundry",
+            "publisher": "Azure Updates",
+            "published": "2026-06-30",
+            "updated": "",
+            "supports": "item",
+            "quote": "Microsoft Foundry brings Toolboxes to GA, providing a unified endpoint to invoke the most-used tools in prompt agents and callable outside of prompt agents."
+          },
+          {
+            "url": "https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-july-august-2026/",
+            "title": "What's new in Microsoft Foundry: July and August 2026",
+            "publisher": "Microsoft Foundry Blog",
+            "published": "2026-09-09",
+            "updated": "2026-09-10",
+            "supports": "item",
+            "quote": "Hosted Agents, Voice Live integration, and Toolboxes are now generally available, giving developers a managed runtime for agent code, real-time voice, and reusable tools managed outside the agent."
+          }
+        ],
+        "scopeNotes": "Still labeled preview inside the bundle: Skills in Toolbox, tool policies, and private tool catalogs. The September 9, 2026 Foundry blog also lists tool search as public preview. Individual tools in the catalog carry their own GA or Preview labels. The Learn tool catalog concept page now points to the Toolbox overview.",
+        "newestSourceDate": "2026-11-30"
+      },
+      "verify": [
+        {
+          "url": "https://learn.microsoft.com/en-us/azure/foundry/concepts/general-availability",
+          "status": 200,
+          "finalUrl": "https://learn.microsoft.com/en-us/azure/foundry/concepts/general-availability",
+          "title": "Microsoft Foundry portal general availability overview - Microsoft Foundry | Microsoft Learn",
+          "pageDates": [
+            "2026-11-30"
+          ],
+          "quoteVerified": true,
+          "previewMarkers": []
+        },
+        {
+          "url": "https://www.microsoft.com/releasecommunications/api/v2/azure/563481",
+          "status": 200,
+          "finalUrl": "https://www.microsoft.com/releasecommunications/api/v2/azure/563481",
+          "title": "",
+          "pageDates": [],
+          "quoteVerified": true,
+          "previewMarkers": []
+        },
+        {
+          "url": "https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-july-august-2026/",
+          "status": 200,
+          "finalUrl": "https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-july-august-2026/",
+          "title": "Microsoft Foundry updates: July and August 2026",
+          "pageDates": [
+            "2026-09-09",
+            "2026-09-10"
+          ],
+          "quoteVerified": true,
+          "previewMarkers": []
+        }
+      ],
+      "blog": {
+        "name": "Foundry tool catalog and Toolboxes",
+        "chartStatus": "preview",
+        "reviewed": true,
+        "verdict": "verified",
+        "status": "ga",
+        "effective": "ga",
+        "url": "https://azure.microsoft.com/en-us/updates?id=563481",
+        "published": "2026-06",
+        "modified": "2026-06-30",
+        "checked": "2026-12-02",
+        "scope": "Azure Updates 563481 explicitly marks Toolboxes Launched with June 2026 GA timing. The current Toolbox overview separately marks Skills Preview; that enhancement must not make all toolboxes Preview. The later September product roundup corroborates GA, not a second launch."
+      }
+    },
+    {
+      "id": "p-foundry-local-on-azure-local",
+      "name": "Foundry Local on Azure Local",
+      "layer": "Platform – models, data and compute",
+      "family": "Microsoft Foundry",
+      "chartStatus": "nostatus",
+      "chartStatusLabel": "Status not stated",
+      "reasons": [
+        "agent proposes nostatus -> ga"
+      ],
+      "agent": {
+        "name": "Foundry Local on Azure Local",
+        "chartStatus": "nostatus",
+        "verdict": "change",
+        "proposedStatus": "ga",
+        "confidence": "medium",
+        "evidence": "Microsoft's Ignite 2026 announcement on November 17, 2026 says Foundry Local is now generally available on Azure Local, and an Azure blog dated December 2, 2026 repeats it. Learn pages last updated November 10, 2026 still call the extension preview, which predates the announcement.",
+        "sources": [
+          {
+            "url": "https://techcommunity.microsoft.com/blog/azurearcblog/whats-new-with-sovereign-private-cloud-at-microsoft-ignite-2026/4573886",
+            "title": "What's new with Sovereign Private Cloud at Microsoft Ignite 2026",
+            "publisher": "Microsoft Tech Community",
+            "published": "2026-11-17",
+            "updated": "",
+            "supports": "item",
+            "quote": "Foundry Local is now generally available on Azure Local. Organizations can deploy and run AI models close to their data, enabling local inference in connected and disconnected environments while maintaining control over their infrastructure, data, and operations."
+          },
+          {
+            "url": "https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/",
+            "title": "From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026",
+            "publisher": "Microsoft Azure Blog",
+            "published": "2026-12-02",
+            "updated": "",
+            "supports": "item",
+            "quote": "Foundry Local is now generally available on Azure Local"
+          },
+          {
+            "url": "https://learn.microsoft.com/en-us/azure/azure-sovereign-clouds/private/foundry-local/concept-model-foundry-portal-deployment",
+            "title": "Microsoft Foundry model deployment for Foundry Local on Azure Local",
+            "publisher": "Microsoft Learn",
+            "published": "2026-11-05",
+            "updated": "2026-11-10",
+            "supports": "item",
+            "quote": "Foundry Local on Azure Local is in preview."
+          }
+        ],
+        "scopeNotes": "Preview inside it: content safety guardrails, ARM64 hardware support, model deployment from the Microsoft Foundry portal, and Agent Service in the related Agents and Tools with Foundry Local extension. Also documented as Foundry Local enabled by Azure Arc and Foundry Local for Microsoft Sovereign Private Clouds. Not the desktop Foundry Local SDK. Recheck when the Learn pages are refreshed.",
+        "newestSourceDate": "2026-12-02"
+      },
+      "verify": [
+        {
+          "url": "https://techcommunity.microsoft.com/blog/azurearcblog/whats-new-with-sovereign-private-cloud-at-microsoft-ignite-2026/4573886",
+          "status": 200,
+          "finalUrl": "https://techcommunity.microsoft.com/blog/azurearcblog/whats-new-with-sovereign-private-cloud-at-microsoft-ignite-2026/4573886",
+          "title": "What's new with Sovereign Private Cloud at Microsoft Ignite 2026 | Microsoft Community Hub",
+          "pageDates": [
+            "2026-11-17"
+          ],
+          "quoteVerified": true,
+          "previewMarkers": [
+            "text: ual machines, and github enterprise local, on azure local, along with public previews for agentic ai, connected to disconnected operations, and local data services. these ann"
+          ]
+        },
+        {
+          "url": "https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/",
+          "status": 200,
+          "finalUrl": "https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/",
+          "title": "Deploy AI on your terms with capabilities announced at Ignite",
+          "pageDates": [
+            "2026-12-02"
+          ],
+          "quoteVerified": true,
+          "previewMarkers": [
+            "text: ve information during inference. confidential gpus are coming soon to public preview, extending protection to gpu-accelerated ai workloads, while intel tdx-based confidential"
+          ]
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/azure/azure-sovereign-clouds/private/foundry-local/concept-model-foundry-portal-deployment",
+          "status": 200,
+          "finalUrl": "https://learn.microsoft.com/en-us/azure/azure-sovereign-clouds/private/foundry-local/concept-model-foundry-portal-deployment",
+          "title": "Microsoft Foundry model deployment for Foundry Local on Azure Local | Microsoft Learn",
+          "pageDates": [
+            "2026-11-05",
+            "2026-11-10"
+          ],
+          "quoteVerified": true,
+          "previewMarkers": []
+        }
+      ],
+      "blog": null
+    },
+    {
+      "id": "p-fabric-real-time-intelligence-operations-agents",
+      "name": "Fabric Real-Time Intelligence – operations agents",
+      "layer": "Platform – models, data and compute",
+      "family": "Microsoft Fabric",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "reasons": [
+        "agent proposes preview -> ga"
+      ],
+      "agent": {
+        "name": "Fabric Real-Time Intelligence – operations agents",
+        "chartStatus": "preview",
+        "verdict": "change",
+        "proposedStatus": "ga",
+        "confidence": "high",
+        "evidence": "Microsoft's Build blog (June 2, 2026) states that operations agents are now generally available. Later posts and docs show only add-on capabilities in preview, such as pre-approved actions, root-cause analysis and Investigator insights, so nothing contradicts GA for the product itself.",
+        "sources": [
+          {
+            "url": "https://azure.microsoft.com/en-us/blog/microsoft-build-2026-building-agentic-apps-with-microsoft-fabric-and-microsoft-databases/",
+            "title": "Microsoft Build 2026: Building agentic apps with Microsoft Fabric and Microsoft Databases",
+            "publisher": "Microsoft Azure Blog",
+            "published": "2026-06-02",
+            "updated": "2026-06-11",
+            "supports": "item",
+            "quote": "Microsoft Fabric supports this shift with native agent capabilities, including Fabric data agents and operations agents. I'm excited to share operations agents are now generally available."
+          },
+          {
+            "url": "https://azure.microsoft.com/en-us/blog/fabcon-and-sqlcon-2026-in-barcelona-building-the-data-foundation-for-microsoft-copilot-and-agents/",
+            "title": "FabCon and SQLCon 2026 in Barcelona: Building the data foundation for Microsoft Copilot and agents",
+            "publisher": "Microsoft Azure Blog",
+            "published": "2026-09-28",
+            "updated": "2026-10-09",
+            "supports": "feature",
+            "quote": "Operations agents are adding pre-approved actions and new root-cause analysis into preview, helping teams investigate issues, identify likely causes, and automate repeatable responses while maintaining human oversight and control."
+          },
+          {
+            "url": "https://learn.microsoft.com/en-us/fabric/fundamentals/whats-new",
+            "title": "What's New? - Microsoft Fabric",
+            "publisher": "Microsoft Learn",
+            "published": "2026-11-16",
+            "updated": "2026-11-19",
+            "supports": "feature",
+            "quote": "Investigator insights in Operations Agent (Preview) Investigator insights in Operations Agent analyze related data after an operations agent alert and surface scope, observations, patterns, and recommended next steps in Teams."
+          }
+        ],
+        "scopeNotes": "Add-on capabilities still in preview: Investigator insights, pre-approved actions, root-cause analysis, performance view, workspace outbound access protection, Operations Agent for Pipelines in Data Factory, and the remote MCP server for operations agents. Trial capacities are not supported.",
+        "newestSourceDate": "2026-11-16"
+      },
+      "verify": [
+        {
+          "url": "https://azure.microsoft.com/en-us/blog/microsoft-build-2026-building-agentic-apps-with-microsoft-fabric-and-microsoft-databases/",
+          "status": 200,
+          "finalUrl": "https://azure.microsoft.com/en-us/blog/microsoft-build-2026-building-agentic-apps-with-microsoft-fabric-and-microsoft-databases/",
+          "title": "Microsoft Build 2026: Building agentic apps with Microsoft Fabric and Microsoft Databases | Microsoft Azure Blog",
+          "pageDates": [
+            "2026-06-02",
+            "2026-06-11"
+          ],
+          "quoteVerified": true,
+          "previewMarkers": [
+            "text: , a new postgresql database designed for ai‑powered applications, now in public preview. unify teams and data with microsoft fabric introducing rayfin: from prompt to production"
+          ]
+        },
+        {
+          "url": "https://azure.microsoft.com/en-us/blog/fabcon-and-sqlcon-2026-in-barcelona-building-the-data-foundation-for-microsoft-copilot-and-agents/",
+          "status": 200,
+          "finalUrl": "https://azure.microsoft.com/en-us/blog/fabcon-and-sqlcon-2026-in-barcelona-building-the-data-foundation-for-microsoft-copilot-and-agents/",
+          "title": "FabCon and SQLCon 2026: Explore Microsoft Fabric and SQL innovations | Microsoft Azure Blog",
+          "pageDates": [
+            "2026-09-29",
+            "2026-10-09"
+          ],
+          "quoteVerified": true,
+          "previewMarkers": []
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/fabric/fundamentals/whats-new",
+          "status": 200,
+          "finalUrl": "https://learn.microsoft.com/en-us/fabric/fundamentals/whats-new",
+          "title": "What's New? - Microsoft Fabric | Microsoft Learn",
+          "pageDates": [
+            "2026-11-16",
+            "2026-11-19"
+          ],
+          "quoteVerified": true,
+          "previewMarkers": []
+        }
+      ],
+      "blog": {
+        "name": "Fabric Real-Time Intelligence – operations agents",
+        "chartStatus": "preview",
+        "reviewed": true,
+        "verdict": "unresolved",
+        "status": null,
+        "effective": "nostatus",
+        "url": "https://learn.microsoft.com/en-us/fabric/real-time-intelligence/operations-agent",
+        "published": "",
+        "modified": "2026-10-23",
+        "checked": "2026-12-02",
+        "scope": "Current operations-agent setup guidance does not state Preview or an explicit GA milestone. The absence of a preview heading is not sufficient to promote this capability."
+      }
+    },
+    {
+      "id": "p-azure-sre-agent",
+      "name": "Azure SRE Agent",
+      "layer": "Platform – models, data and compute",
+      "family": "Azure AI, data and compute",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "reasons": [
+        "agent proposes preview -> ga"
+      ],
+      "agent": {
+        "name": "Azure SRE Agent",
+        "chartStatus": "preview",
+        "verdict": "change",
+        "proposedStatus": "ga",
+        "confidence": "high",
+        "evidence": "Microsoft announced general availability of Azure SRE Agent on March 10, 2026, stating that the same platform is now generally available to every customer. Later Azure Updates entries label only individual new capabilities as previews; none returns the service to preview.",
+        "sources": [
+          {
+            "url": "https://techcommunity.microsoft.com/blog/appsonazureblog/announcing-general-availability-for-the-azure-sre-agent/4500682",
+            "title": "Announcing general availability for the Azure SRE Agent",
+            "publisher": "Microsoft Tech Community (Apps on Azure Blog)",
+            "published": "2026-03-10",
+            "updated": "2026-04-10",
+            "supports": "item",
+            "quote": "The same platform is now generally available to every customer."
+          },
+          {
+            "url": "https://techcommunity.microsoft.com/blog/appsonazureblog/whats-new-in-azure-sre-agent-in-the-ga-release/4500779",
+            "title": "What's new in Azure SRE Agent in the GA release",
+            "publisher": "Microsoft Tech Community (Apps on Azure Blog)",
+            "published": "2026-03-10",
+            "updated": "2026-03-10",
+            "supports": "item",
+            "quote": "Azure SRE Agent is now generally available"
+          }
+        ],
+        "scopeNotes": "Individual capabilities carry their own labels in Azure Updates: Live Reports (public preview, August 2026); Microsoft Teams integration, Agent-to-Agent protocol support, Microsoft Entra Agent ID and Agent 365 support, and native AWS and Google Cloud support (public preview, November 2026); Slack integration (private preview, November 2026). The service was first announced in public preview in May 2025.",
+        "newestSourceDate": "2026-04-10"
+      },
+      "verify": [
+        {
+          "url": "https://techcommunity.microsoft.com/blog/appsonazureblog/announcing-general-availability-for-the-azure-sre-agent/4500682",
+          "status": 200,
+          "finalUrl": "https://techcommunity.microsoft.com/blog/appsonazureblog/announcing-general-availability-for-the-azure-sre-agent/4500682",
+          "title": "Announcing general availability for the Azure SRE Agent | Microsoft Community Hub",
+          "pageDates": [
+            "2026-04-10"
+          ],
+          "quoteVerified": true,
+          "previewMarkers": []
+        },
+        {
+          "url": "https://techcommunity.microsoft.com/blog/appsonazureblog/whats-new-in-azure-sre-agent-in-the-ga-release/4500779",
+          "status": 200,
+          "finalUrl": "https://techcommunity.microsoft.com/blog/appsonazureblog/whats-new-in-azure-sre-agent-in-the-ga-release/4500779",
+          "title": "What's new in Azure SRE Agent in the GA release | Microsoft Community Hub",
+          "pageDates": [
+            "2026-03-10"
+          ],
+          "quoteVerified": true,
+          "previewMarkers": []
+        }
+      ],
+      "blog": {
+        "name": "Azure SRE Agent",
+        "chartStatus": "preview",
+        "reviewed": true,
+        "verdict": "verified",
+        "status": "ga",
+        "effective": "ga",
+        "url": "https://techcommunity.microsoft.com/blog/appsonazureblog/announcing-general-availability-for-the-azure-sre-agent/4500682",
+        "published": "2026-03-10",
+        "modified": "",
+        "checked": "2026-12-02",
+        "scope": "The Azure SRE Agent service, not just an integration. The announcement was updated April 10, 2026. Azure Updates record 558321 independently reports Launched with a March 2026 GA month; newer integration previews do not reverse service GA."
+      }
+    },
+    {
+      "id": "p-azure-container-apps-dynamic-sessions-and-sandboxes",
+      "name": "Azure Container Apps dynamic sessions and sandboxes",
+      "layer": "Platform – models, data and compute",
+      "family": "Azure AI, data and compute",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "reasons": [
+        "agent proposes preview -> ga"
+      ],
+      "agent": {
+        "name": "Azure Container Apps dynamic sessions and sandboxes",
+        "chartStatus": "preview",
+        "verdict": "change",
+        "proposedStatus": "ga",
+        "confidence": "high",
+        "evidence": "Both members are generally available. Microsoft announced dynamic sessions GA on November 19, 2024 (Python code interpreter and custom container sessions) and Azure Container Apps Sandboxes GA on September 23, 2026; the Ignite 2026 post of November 17, 2026 repeats the Sandboxes GA.",
+        "sources": [
+          {
+            "url": "https://techcommunity.microsoft.com/blog/appsonazureblog/azure-container-apps-sandboxes-now-generally-available/4559125",
+            "title": "Azure Container Apps Sandboxes, Now Generally Available",
+            "publisher": "Microsoft Tech Community (Apps on Azure Blog)",
+            "published": "2026-09-23",
+            "updated": "2026-10-15",
+            "supports": "item",
+            "quote": "Azure Container Apps Sandboxes, Now Generally Available"
+          },
+          {
+            "url": "https://techcommunity.microsoft.com/blog/appsonazureblog/whats-new-in-azure-container-apps-at-ignite26/4573042",
+            "title": "What's new in Azure Container Apps at Ignite'26",
+            "publisher": "Microsoft Tech Community (Apps on Azure Blog)",
+            "published": "2026-11-17",
+            "updated": "",
+            "supports": "item",
+            "quote": "Azure Container Apps Sandboxes are now generally available"
+          },
+          {
+            "url": "https://techcommunity.microsoft.com/blog/appsonazureblog/azure-container-apps-dynamic-sessions-general-availability-and-more/4303561",
+            "title": "Azure Container Apps dynamic sessions general availability, and more",
+            "publisher": "Microsoft Tech Community (Apps on Azure Blog)",
+            "published": "2024-11-19",
+            "updated": "",
+            "supports": "item",
+            "quote": "Python code interpreter and custom dynamic sessions are now generally available."
+          }
+        ],
+        "scopeNotes": "Some features inside the two offerings keep preview labels: JavaScript code interpreter sessions (public preview announced January 2025), dynamic shell sessions with the platform-managed MCP server (preview on Learn), sandbox Connectors and Triggers (preview), and the Terraform provider for sandboxes (preview). Learn positions sandboxes for explicit lifecycle control and persistent state; neither offering is marked deprecated.",
+        "newestSourceDate": "2026-11-17"
+      },
+      "verify": [
+        {
+          "url": "https://techcommunity.microsoft.com/blog/appsonazureblog/azure-container-apps-sandboxes-now-generally-available/4559125",
+          "status": 200,
+          "finalUrl": "https://techcommunity.microsoft.com/blog/appsonazureblog/azure-container-apps-sandboxes-now-generally-available/4559125",
+          "title": "Azure Container Apps Sandboxes, Now Generally Available | Microsoft Community Hub",
+          "pageDates": [
+            "2026-10-15"
+          ],
+          "quoteVerified": true,
+          "previewMarkers": []
+        },
+        {
+          "url": "https://techcommunity.microsoft.com/blog/appsonazureblog/whats-new-in-azure-container-apps-at-ignite26/4573042",
+          "status": 200,
+          "finalUrl": "https://techcommunity.microsoft.com/blog/appsonazureblog/whats-new-in-azure-container-apps-at-ignite26/4573042",
+          "title": "What's new in Azure Container Apps at Ignite'26 | Microsoft Community Hub",
+          "pageDates": [
+            "2026-11-17"
+          ],
+          "quoteVerified": true,
+          "previewMarkers": []
+        },
+        {
+          "url": "https://techcommunity.microsoft.com/blog/appsonazureblog/azure-container-apps-dynamic-sessions-general-availability-and-more/4303561",
+          "status": 200,
+          "finalUrl": "https://techcommunity.microsoft.com/blog/appsonazureblog/azure-container-apps-dynamic-sessions-general-availability-and-more/4303561",
+          "title": "Azure Container Apps dynamic sessions general availability, and more | Microsoft Community Hub",
+          "pageDates": [
+            "2024-11-18"
+          ],
+          "quoteVerified": true,
+          "previewMarkers": [
+            "text: essions are now generally available. new: javascript code interpreter is in public preview. azure container apps dynamic sessions powers microsoft copilot. with azure container app"
+          ]
+        }
+      ],
+      "blog": {
+        "name": "Azure Container Apps dynamic sessions and sandboxes",
+        "chartStatus": "preview",
+        "reviewed": true,
+        "verdict": "mixed",
+        "status": null,
+        "effective": "nostatus",
+        "url": "https://learn.microsoft.com/en-us/azure/container-apps/sandboxes-overview",
+        "published": "",
+        "modified": "2026-11-10",
+        "checked": "2026-12-02",
+        "scope": "The catalog combines dynamic sessions and persistent sandboxes. The linked sandbox overview recommends sandboxes for some scenarios but does not verify a single lifecycle for both offerings."
+      }
+    },
+    {
+      "id": "p-azure-cosmos-db",
+      "name": "Azure Cosmos DB",
+      "layer": "Platform – models, data and compute",
+      "family": "Azure AI, data and compute",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "reasons": [
+        "agent proposes preview -> ga"
+      ],
+      "agent": {
+        "name": "Azure Cosmos DB",
+        "chartStatus": "preview",
+        "verdict": "change",
+        "proposedStatus": "ga",
+        "confidence": "high",
+        "evidence": "Microsoft announced the general availability of Azure Cosmos DB on May 10, 2017, and no later official source returns the service to preview. The November 17, 2026 Ignite post and Learn label only individual agent capabilities as GA or preview.",
+        "sources": [
+          {
+            "url": "https://azure.microsoft.com/en-us/blog/azure-cosmos-db-microsofts-globally-distributed-multi-model-database-service/",
+            "title": "Azure Cosmos DB: The industry's first globally-distributed, multi-model database service",
+            "publisher": "Microsoft Azure Blog",
+            "published": "2017-05-10",
+            "updated": "",
+            "supports": "item",
+            "quote": "Today, we’re excited to announce the general availability of Azure Cosmos DB"
+          },
+          {
+            "url": "https://devblogs.microsoft.com/cosmosdb/whats-new-azure-cosmos-db-ignite-2026/",
+            "title": "What's new in Azure Cosmos DB at Microsoft Ignite 2026",
+            "publisher": "Azure Cosmos DB Blog (Microsoft Developer Blogs)",
+            "published": "2026-11-17",
+            "updated": "",
+            "supports": "feature",
+            "quote": "Managed MCP Server in Azure Cosmos DB (public preview):"
+          },
+          {
+            "url": "https://learn.microsoft.com/en-us/azure/cosmos-db/gen-ai/agent-memory-toolkit",
+            "title": "Agent Memory Toolkit (Preview) - Azure Cosmos DB for NoSQL",
+            "publisher": "Microsoft Learn",
+            "published": "2026-05-20",
+            "updated": "",
+            "supports": "feature",
+            "quote": "This feature is currently in preview and is provided without a service-level agreement."
+          }
+        ],
+        "scopeNotes": "The chart box is named Azure Cosmos DB and described as the whole database, so the product status applies. Agent-related capabilities keep their own labels: Agent Kit (listed in the box highlights) and the semantic reranker are GA; the Managed MCP Server, automatic embedding generation and the Agent Memory Toolkit are in preview. No retirement notice covers the service itself.",
+        "newestSourceDate": "2026-11-17"
+      },
+      "verify": [
+        {
+          "url": "https://azure.microsoft.com/en-us/blog/azure-cosmos-db-microsofts-globally-distributed-multi-model-database-service/",
+          "status": 200,
+          "finalUrl": "https://azure.microsoft.com/en-us/blog/azure-cosmos-db-microsofts-globally-distributed-multi-model-database-service/",
+          "title": "Azure Cosmos DB: The industry’s first globally-distributed, multi-model database service | Microsoft Azure Blog",
+          "pageDates": [
+            "2017-05-10",
+            "2025-06-19"
+          ],
+          "quoteVerified": true,
+          "previewMarkers": []
+        },
+        {
+          "url": "https://devblogs.microsoft.com/cosmosdb/whats-new-azure-cosmos-db-ignite-2026/",
+          "status": 200,
+          "finalUrl": "https://devblogs.microsoft.com/cosmosdb/whats-new-azure-cosmos-db-ignite-2026/",
+          "title": "What's new in Azure Cosmos DB at Microsoft Ignite 2026 - Azure Cosmos DB Blog",
+          "pageDates": [
+            "2026-11-17"
+          ],
+          "quoteVerified": true,
+          "previewMarkers": [
+            "text: and updates to the azure cosmos db extension for visual studio code (public preview): design data models using ai-assisted recommendations based on document structures, quer"
+          ]
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/azure/cosmos-db/gen-ai/agent-memory-toolkit",
+          "status": 200,
+          "finalUrl": "https://learn.microsoft.com/en-us/azure/cosmos-db/gen-ai/agent-memory-toolkit",
+          "title": "Agent Memory Toolkit (Preview) - Azure Cosmos DB for NoSQL | Microsoft Learn",
+          "pageDates": [
+            "2026-05-20",
+            "2026-06-02"
+          ],
+          "quoteVerified": true,
+          "previewMarkers": [
+            "title: Agent Memory Toolkit (Preview) - Azure Cosmos DB for NoSQL | Microsoft Learn"
+          ]
+        }
+      ],
+      "blog": {
+        "name": "Azure Cosmos DB",
+        "chartStatus": "preview",
+        "reviewed": true,
+        "verdict": "verified",
+        "status": "ga",
+        "effective": "ga",
+        "url": "https://azure.microsoft.com/en-us/blog/azure-cosmos-db-microsofts-globally-distributed-multi-model-database-service/",
+        "published": "2017-05-10",
+        "modified": "2017-05-10",
+        "checked": "2026-12-02",
+        "scope": "The Azure Cosmos DB service is GA, explicitly announced May 10, 2017. This does not establish GA for every later vector, AI, or Agent Kit enhancement."
+      }
+    }
+  ]
+}

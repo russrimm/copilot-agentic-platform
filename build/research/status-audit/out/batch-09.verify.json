@@ -1,0 +1,179 @@
+{
+  "file": "batch-09.json",
+  "checkedAt": "2026-12-02T18:38:46.378Z",
+  "items": {
+    "p-microsoft-fabric-horizondb": [
+      {
+        "url": "https://learn.microsoft.com/en-us/fabric/database/horizondb/overview",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/fabric/database/horizondb/overview",
+        "title": "What is Microsoft Fabric HorizonDB (preview)? - Microsoft Fabric | Microsoft Learn",
+        "pageDates": [
+          "2026-11-06",
+          "2026-11-20"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "title: What is Microsoft Fabric HorizonDB (preview)? - Microsoft Fabric | Microsoft Learn",
+          "text: and integration with analytical workloads. important fabric horizondb is in public preview. capabilities, limits, and behavior might change before general availability. for more in"
+        ]
+      },
+      {
+        "url": "https://techcommunity.microsoft.com/blog/adforpostgresql/horizondb-postgresql-for-enterprises-developers-and-agents-on-azure-and-fabric/4573498",
+        "status": 200,
+        "finalUrl": "https://techcommunity.microsoft.com/blog/adforpostgresql/horizondb-postgresql-for-enterprises-developers-and-agents-on-azure-and-fabric/4573498",
+        "title": "HorizonDB: PostgreSQL for enterprises, developers, and agents on Azure and Fabric | Microsoft Community Hub",
+        "pageDates": [
+          "2026-11-17"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "text: illed to announce the general availability of azure horizondb and the public preview of microsoft fabric horizondb, expanding what's possible with postgresql on azure. horizo"
+        ]
+      },
+      {
+        "url": "https://azure.microsoft.com/en-us/blog/microsoft-ignite-2026-whats-new-in-azure-the-platform-purpose-built-for-ai/",
+        "status": 200,
+        "finalUrl": "https://azure.microsoft.com/en-us/blog/microsoft-ignite-2026-whats-new-in-azure-the-platform-purpose-built-for-ai/",
+        "title": "Microsoft Ignite 2026: What's new in Azure, the platform purpose-built for AI | Microsoft Azure Blog",
+        "pageDates": [
+          "2026-11-17",
+          "2026-11-21"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      }
+    ],
+    "p-fabric-data-engineering-data-engineering-agent": [
+      {
+        "url": "https://learn.microsoft.com/en-us/fabric/data-engineering/data-engineering-agent-overview",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/fabric/data-engineering/data-engineering-agent-overview",
+        "title": "What is Fabric data engineering agent (Project Osmos)? Preview - Microsoft Fabric | Microsoft Learn",
+        "pageDates": [
+          "2026-10-23",
+          "2026-10-29"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "title: What is Fabric data engineering agent (Project Osmos)? Preview - Microsoft Fabric | Microsoft Learn",
+          "text: ent disconnects. important the data engineering agent (project osmos) is in preview. preview features are released with limited capabilities and are subject to separate supp"
+        ]
+      },
+      {
+        "url": "https://azure.microsoft.com/en-us/blog/fabcon-and-sqlcon-2026-in-barcelona-building-the-data-foundation-for-microsoft-copilot-and-agents/",
+        "status": 200,
+        "finalUrl": "https://azure.microsoft.com/en-us/blog/fabcon-and-sqlcon-2026-in-barcelona-building-the-data-foundation-for-microsoft-copilot-and-agents/",
+        "title": "FabCon and SQLCon 2026: Explore Microsoft Fabric and SQL innovations | Microsoft Azure Blog",
+        "pageDates": [
+          "2026-09-29",
+          "2026-10-09"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/fabric/fundamentals/whats-new",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/fabric/fundamentals/whats-new",
+        "title": "What's New? - Microsoft Fabric | Microsoft Learn",
+        "pageDates": [
+          "2026-11-16",
+          "2026-11-19"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      }
+    ],
+    "p-fabric-mcp-servers": [
+      {
+        "url": "https://learn.microsoft.com/en-us/fabric/fundamentals/whats-new",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/fabric/fundamentals/whats-new",
+        "title": "What's New? - Microsoft Fabric | Microsoft Learn",
+        "pageDates": [
+          "2026-11-16",
+          "2026-11-19"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/fabric/iq/connectors/fabric-iq-mcp",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/fabric/iq/connectors/fabric-iq-mcp",
+        "title": "Get started with the Fabric IQ MCP server - Microsoft Fabric | Microsoft Learn",
+        "pageDates": [
+          "2026-11-10",
+          "2026-11-26"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/fabric/data-warehouse/data-warehouse-mcp-server",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/fabric/data-warehouse/data-warehouse-mcp-server",
+        "title": "Connect to Fabric Data Warehouse MCP Server - Microsoft Fabric | Microsoft Learn",
+        "pageDates": [
+          "2026-06-16",
+          "2026-11-24"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/fabric/real-time-intelligence/mcp-overview",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/fabric/real-time-intelligence/mcp-overview",
+        "title": "What Is MCP in Real-Time Intelligence? - Microsoft Fabric | Microsoft Learn",
+        "pageDates": [
+          "2026-10-21",
+          "2026-10-23"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      }
+    ],
+    "p-fabric-real-time-intelligence-operations-agents": [
+      {
+        "url": "https://azure.microsoft.com/en-us/blog/microsoft-build-2026-building-agentic-apps-with-microsoft-fabric-and-microsoft-databases/",
+        "status": 200,
+        "finalUrl": "https://azure.microsoft.com/en-us/blog/microsoft-build-2026-building-agentic-apps-with-microsoft-fabric-and-microsoft-databases/",
+        "title": "Microsoft Build 2026: Building agentic apps with Microsoft Fabric and Microsoft Databases | Microsoft Azure Blog",
+        "pageDates": [
+          "2026-06-02",
+          "2026-06-11"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "text: , a new postgresql database designed for ai‑powered applications, now in public preview. unify teams and data with microsoft fabric introducing rayfin: from prompt to production"
+        ]
+      },
+      {
+        "url": "https://azure.microsoft.com/en-us/blog/fabcon-and-sqlcon-2026-in-barcelona-building-the-data-foundation-for-microsoft-copilot-and-agents/",
+        "status": 200,
+        "finalUrl": "https://azure.microsoft.com/en-us/blog/fabcon-and-sqlcon-2026-in-barcelona-building-the-data-foundation-for-microsoft-copilot-and-agents/",
+        "title": "FabCon and SQLCon 2026: Explore Microsoft Fabric and SQL innovations | Microsoft Azure Blog",
+        "pageDates": [
+          "2026-09-29",
+          "2026-10-09"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/fabric/fundamentals/whats-new",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/fabric/fundamentals/whats-new",
+        "title": "What's New? - Microsoft Fabric | Microsoft Learn",
+        "pageDates": [
+          "2026-11-16",
+          "2026-11-19"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      }
+    ]
+  }
+}

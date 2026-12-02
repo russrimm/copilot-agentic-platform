@@ -34,6 +34,10 @@ statusOverrides.forEach(({ id, from, to }) => {
   if (product.status !== from) throw new Error(`status-overrides.json: ${id} is "${product.status}" in the catalog but the override expects "${from}"; delete the override if the catalog is now right`);
   product.status = to;
 });
+if (statusOverrides.length) {
+  const lastChecked = statusOverrides.map((o) => o.date).filter(Boolean).sort((a, b) => Date.parse(b) - Date.parse(a))[0];
+  catalog.meta.readingTips.push(`Status dots follow the source chart, except for ${statusOverrides.length} that were corrected afterward against official Microsoft and GitHub sources${lastChecked ? ` (last checked ${lastChecked})` : ''}.`);
+}
 
 const tally = () => ({
   products: catalog.layers.reduce((n, l) => n + l.families.reduce((m, f) => m + f.products.length, 0), 0),

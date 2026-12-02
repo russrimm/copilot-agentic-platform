@@ -1,0 +1,201 @@
+{
+  "batch": "batch-10",
+  "asOf": "December 2, 2026",
+  "items": {
+    "p-azure-sre-agent": {
+      "name": "Azure SRE Agent",
+      "chartStatus": "preview",
+      "verdict": "change",
+      "proposedStatus": "ga",
+      "confidence": "high",
+      "evidence": "Microsoft announced general availability of Azure SRE Agent on March 10, 2026, stating that the same platform is now generally available to every customer. Later Azure Updates entries label only individual new capabilities as previews; none returns the service to preview.",
+      "sources": [
+        {
+          "url": "https://techcommunity.microsoft.com/blog/appsonazureblog/announcing-general-availability-for-the-azure-sre-agent/4500682",
+          "title": "Announcing general availability for the Azure SRE Agent",
+          "publisher": "Microsoft Tech Community (Apps on Azure Blog)",
+          "published": "2026-03-10",
+          "updated": "2026-04-10",
+          "supports": "item",
+          "quote": "The same platform is now generally available to every customer."
+        },
+        {
+          "url": "https://techcommunity.microsoft.com/blog/appsonazureblog/whats-new-in-azure-sre-agent-in-the-ga-release/4500779",
+          "title": "What's new in Azure SRE Agent in the GA release",
+          "publisher": "Microsoft Tech Community (Apps on Azure Blog)",
+          "published": "2026-03-10",
+          "updated": "2026-03-10",
+          "supports": "item",
+          "quote": "Azure SRE Agent is now generally available"
+        }
+      ],
+      "scopeNotes": "Individual capabilities carry their own labels in Azure Updates: Live Reports (public preview, August 2026); Microsoft Teams integration, Agent-to-Agent protocol support, Microsoft Entra Agent ID and Agent 365 support, and native AWS and Google Cloud support (public preview, November 2026); Slack integration (private preview, November 2026). The service was first announced in public preview in May 2025.",
+      "newestSourceDate": "2026-04-10"
+    },
+    "p-azure-container-apps-dynamic-sessions-and-sandboxes": {
+      "name": "Azure Container Apps dynamic sessions and sandboxes",
+      "chartStatus": "preview",
+      "verdict": "change",
+      "proposedStatus": "ga",
+      "confidence": "high",
+      "evidence": "Both members are generally available. Microsoft announced dynamic sessions GA on November 19, 2024 (Python code interpreter and custom container sessions) and Azure Container Apps Sandboxes GA on September 23, 2026; the Ignite 2026 post of November 17, 2026 repeats the Sandboxes GA.",
+      "sources": [
+        {
+          "url": "https://techcommunity.microsoft.com/blog/appsonazureblog/azure-container-apps-sandboxes-now-generally-available/4559125",
+          "title": "Azure Container Apps Sandboxes, Now Generally Available",
+          "publisher": "Microsoft Tech Community (Apps on Azure Blog)",
+          "published": "2026-09-23",
+          "updated": "2026-10-15",
+          "supports": "item",
+          "quote": "Azure Container Apps Sandboxes, Now Generally Available"
+        },
+        {
+          "url": "https://techcommunity.microsoft.com/blog/appsonazureblog/whats-new-in-azure-container-apps-at-ignite26/4573042",
+          "title": "What's new in Azure Container Apps at Ignite'26",
+          "publisher": "Microsoft Tech Community (Apps on Azure Blog)",
+          "published": "2026-11-17",
+          "updated": "",
+          "supports": "item",
+          "quote": "Azure Container Apps Sandboxes are now generally available"
+        },
+        {
+          "url": "https://techcommunity.microsoft.com/blog/appsonazureblog/azure-container-apps-dynamic-sessions-general-availability-and-more/4303561",
+          "title": "Azure Container Apps dynamic sessions general availability, and more",
+          "publisher": "Microsoft Tech Community (Apps on Azure Blog)",
+          "published": "2024-11-19",
+          "updated": "",
+          "supports": "item",
+          "quote": "Python code interpreter and custom dynamic sessions are now generally available."
+        }
+      ],
+      "scopeNotes": "Some features inside the two offerings keep preview labels: JavaScript code interpreter sessions (public preview announced January 2025), dynamic shell sessions with the platform-managed MCP server (preview on Learn), sandbox Connectors and Triggers (preview), and the Terraform provider for sandboxes (preview). Learn positions sandboxes for explicit lifecycle control and persistent state; neither offering is marked deprecated.",
+      "newestSourceDate": "2026-11-17"
+    },
+    "p-azure-cosmos-db": {
+      "name": "Azure Cosmos DB",
+      "chartStatus": "preview",
+      "verdict": "change",
+      "proposedStatus": "ga",
+      "confidence": "high",
+      "evidence": "Microsoft announced the general availability of Azure Cosmos DB on May 10, 2017, and no later official source returns the service to preview. The November 17, 2026 Ignite post and Learn label only individual agent capabilities as GA or preview.",
+      "sources": [
+        {
+          "url": "https://azure.microsoft.com/en-us/blog/azure-cosmos-db-microsofts-globally-distributed-multi-model-database-service/",
+          "title": "Azure Cosmos DB: The industry's first globally-distributed, multi-model database service",
+          "publisher": "Microsoft Azure Blog",
+          "published": "2017-05-10",
+          "updated": "",
+          "supports": "item",
+          "quote": "Today, we’re excited to announce the general availability of Azure Cosmos DB"
+        },
+        {
+          "url": "https://devblogs.microsoft.com/cosmosdb/whats-new-azure-cosmos-db-ignite-2026/",
+          "title": "What's new in Azure Cosmos DB at Microsoft Ignite 2026",
+          "publisher": "Azure Cosmos DB Blog (Microsoft Developer Blogs)",
+          "published": "2026-11-17",
+          "updated": "",
+          "supports": "feature",
+          "quote": "Managed MCP Server in Azure Cosmos DB (public preview):"
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/azure/cosmos-db/gen-ai/agent-memory-toolkit",
+          "title": "Agent Memory Toolkit (Preview) - Azure Cosmos DB for NoSQL",
+          "publisher": "Microsoft Learn",
+          "published": "2026-05-20",
+          "updated": "",
+          "supports": "feature",
+          "quote": "This feature is currently in preview and is provided without a service-level agreement."
+        }
+      ],
+      "scopeNotes": "The chart box is named Azure Cosmos DB and described as the whole database, so the product status applies. Agent-related capabilities keep their own labels: Agent Kit (listed in the box highlights) and the semantic reranker are GA; the Managed MCP Server, automatic embedding generation and the Agent Memory Toolkit are in preview. No retirement notice covers the service itself.",
+      "newestSourceDate": "2026-11-17"
+    },
+    "p-windows-agentic-features": {
+      "name": "Windows agentic features",
+      "chartStatus": "preview",
+      "verdict": "mixed",
+      "proposedStatus": "preview",
+      "confidence": "medium",
+      "evidence": "The box spans parts with different labels. Microsoft Execution Containers are called generally available in a November 5, 2026 post that also calls Intune, Entra and Agent 365 integration upcoming, while the MCP on Windows registry docs carry a prerelease note and agent workspace is described as an initial preview.",
+      "sources": [
+        {
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/11/05/whats-new-in-microsoft-security-november-2026/",
+          "title": "What's new in Microsoft Security: November 2026",
+          "publisher": "Microsoft Security Blog",
+          "published": "2026-11-05",
+          "updated": "",
+          "supports": "feature",
+          "quote": "Microsoft Execution Containers (MXC), now generally available, gives organizations an operating system-enforced containment layer for AI agents, designed to limit what an agent can access."
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/windows/ai/mcp/overview",
+          "title": "Model Context Protocol (MCP) on Windows overview",
+          "publisher": "Microsoft Learn",
+          "published": "2025-12-06",
+          "updated": "2026-06-04",
+          "supports": "feature",
+          "quote": "Some information relates to prereleased product that might change substantially before it's commercially released."
+        },
+        {
+          "url": "https://support.microsoft.com/en-us/windows/ai/ai-features/experimental-agentic-features",
+          "title": "Experimental Agentic Features",
+          "publisher": "Microsoft Support",
+          "published": "2025-10-16",
+          "updated": "2026-09-28",
+          "supports": "feature",
+          "quote": "For this initial preview release, agent workspace runs in a separate Windows session, allowing agents to interact with apps in parallel to your own session."
+        }
+      ],
+      "scopeNotes": "Windows Experience Blog posts of October 7 and November 17, 2026 add that Microsoft Execution Containers have been GA on Windows 11 since October 2026, learning and permissive modes are GA, process container improvements are in preview, and local micro VMs are experimental. Related names: Experimental agentic features, agent workspace, MCP on Windows, on-device agent registry (ODR), Microsoft Execution Containers (MXC).",
+      "newestSourceDate": "2026-11-05"
+    },
+    "p-mcp-server-governance": {
+      "name": "MCP server governance",
+      "chartStatus": "preview",
+      "verdict": "mixed",
+      "proposedStatus": "preview",
+      "confidence": "medium",
+      "evidence": "Agent 365 became generally available on May 1, 2026, and its May 2026 post lists Tools management (view, allow or block MCP servers) without a preview tag. Other parts are labeled: BYO MCP registration and the Tools Gateway are in preview, the Requests tab is marked preview, and tool-level control is rolling out.",
+      "sources": [
+        {
+          "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/manage-plugins-skills-mcp-servers",
+          "title": "Manage plugins, skills, and MCP servers in Microsoft 365 admin center",
+          "publisher": "Microsoft Learn",
+          "published": "2026-11-24",
+          "updated": "2026-11-25",
+          "supports": "item",
+          "quote": "Tool-level granular control is rolling out to tenants and supports only specific types of MCP servers registered on Agent 365."
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/manage-byo-mcp-server",
+          "title": "Bring your own (BYO) MCP server in Microsoft 365 admin center",
+          "publisher": "Microsoft Learn",
+          "published": "2026-11-05",
+          "updated": "2026-11-16",
+          "supports": "feature",
+          "quote": "This feature is in preview. Preview features aren't meant for production use and might have restricted functionality."
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/manage-tools-gateway",
+          "title": "Manage Tools Gateway in Microsoft 365 admin center",
+          "publisher": "Microsoft Learn",
+          "published": "2026-11-05",
+          "updated": "2026-11-16",
+          "supports": "feature",
+          "quote": "This feature is in preview. Preview features aren't meant for production use and might have restricted functionality."
+        },
+        {
+          "url": "https://techcommunity.microsoft.com/blog/agent-365-blog/what%E2%80%99s-new-in-agent-365-may-2026/4516340",
+          "title": "What's New in Agent 365: May 2026",
+          "publisher": "Microsoft Tech Community (Agent 365 Blog)",
+          "published": "2026-05-01",
+          "updated": "2026-06-08",
+          "supports": "feature",
+          "quote": "Tools management in Agent 365 gives AI admins a centralized control point to view, allow, or block the tools agents can use, such as Microsoft MCP servers, across the tenant."
+        }
+      ],
+      "scopeNotes": "Microsoft-hosted workload MCP servers (Copilot, Calendar, Mail, SharePoint, OneDrive, Teams, User, Word, Dataverse, Fabric IQ Ontology) are individually labeled preview on Learn. Related names: Tools registry, Tools page, Tools Gateway, BYO MCP server, tool-level granular control, Work IQ MCP.",
+      "newestSourceDate": "2026-11-25"
+    }
+  }
+}

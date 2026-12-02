@@ -1,0 +1,239 @@
+{
+  "file": "review-01.json",
+  "checkedAt": "2026-12-02T19:14:05.018Z",
+  "items": {
+    "p-project-manager-agent": [
+      {
+        "url": "https://support.microsoft.com/en-us/planner/copilot/frequently-asked-questions-about-planner-agent",
+        "status": 200,
+        "finalUrl": "https://support.microsoft.com/en-us/planner/copilot/frequently-asked-questions-about-planner-agent",
+        "title": "Frequently asked questions about Planner agent | Microsoft Support",
+        "pageDates": [
+          "2026-11-19"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://techcommunity.microsoft.com/blog/plannerblog/bringing-ai-assistance-to-basic-plans-in-microsoft-planner/4500074",
+        "status": 200,
+        "finalUrl": "https://techcommunity.microsoft.com/blog/plannerblog/bringing-ai-assistance-to-basic-plans-in-microsoft-planner/4500074",
+        "title": "Bringing AI assistance to basic plans in Microsoft Planner | Microsoft Community Hub",
+        "pageDates": [
+          "2026-03-10"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://techcommunity.microsoft.com/blog/plannerblog/planner-agent-in-microsoft-365-copilot-is-now-generally-available/4527629",
+        "status": 200,
+        "finalUrl": "https://techcommunity.microsoft.com/blog/plannerblog/planner-agent-in-microsoft-365-copilot-is-now-generally-available/4527629",
+        "title": "Planner Agent in Microsoft 365 Copilot is now generally available | Microsoft Community Hub",
+        "pageDates": [
+          "2026-06-15"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      }
+    ],
+    "p-agent-store-in-microsoft-copilot": [
+      {
+        "url": "https://www.microsoft.com/en-us/copilot/blog/2026/04/13/bring-your-everyday-business-apps-into-the-flow-of-work-with-agents-in-microsoft-365-copilot/",
+        "status": 200,
+        "finalUrl": "https://www.microsoft.com/en-us/copilot/blog/2026/04/13/bring-your-everyday-business-apps-into-the-flow-of-work-with-agents-in-microsoft-365-copilot/",
+        "title": "Bring your everyday business apps into the flow of work with agents in Microsoft 365 Copilot | Microsoft Copilot Blog",
+        "pageDates": [
+          "2026-04-13",
+          "2026-04-17"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://devblogs.microsoft.com/microsoft365dev/introducing-the-agent-store-build-publish-and-discover-agents-in-microsoft-365-copilot/",
+        "status": 200,
+        "finalUrl": "https://devblogs.microsoft.com/microsoft365dev/introducing-the-agent-store-build-publish-and-discover-agents-in-microsoft-365-copilot/",
+        "title": "Introducing the Agent Store: Build, publish, and discover agents in Microsoft 365 Copilot",
+        "pageDates": [
+          "2025-05-22"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/copilot/manage/copilot-agent-store",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/copilot/manage/copilot-agent-store",
+        "title": "Understand Agents in Microsoft Copilot | Microsoft Learn",
+        "pageDates": [
+          "2026-12-01"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      }
+    ],
+    "p-case-management-agent": [
+      {
+        "url": "https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2025/10/21/from-systems-of-record-to-systems-of-action-dynamics-365-agentic-business-applications-for-the-frontier/",
+        "status": 200,
+        "finalUrl": "https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2025/10/21/from-systems-of-record-to-systems-of-action-dynamics-365-agentic-business-applications-for-the-frontier/",
+        "title": "From systems of record to systems of action: Dynamics 365, agentic business applications for the frontier - Microsoft Dynamics 365 Blog",
+        "pageDates": [
+          "2025-10-21",
+          "2026-01-12"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "text: oriented outcomes. in dynamics 365 sales , the new sales close agent (in public preview beginning october 25, 2025) help sellers prioritize high-value opportunities, identify an"
+        ]
+      },
+      {
+        "url": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2025/11/14/effortlessly-create-and-update-cases-with-case-management-agent/",
+        "status": 200,
+        "finalUrl": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2025/11/14/effortlessly-create-and-update-cases-with-case-management-agent/",
+        "title": "Effortlessly create and update cases with Case Management Agent - Microsoft Dynamics 365 Blog",
+        "pageDates": [
+          "2025-11-14",
+          "2025-11-20"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "text: r. key features and capabilities we released the first version of cma in public preview in april 2025, and now it's generally available. we've taken customer feedback into accou"
+        ]
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/dynamics365/customer-service/use/use-case-follow-up-closure",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/dynamics365/customer-service/use/use-case-follow-up-closure",
+        "title": "Use autonomous follow-up and closure of cases | Microsoft Learn",
+        "pageDates": [
+          "2026-11-26",
+          "2026-11-27"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "text: ries . use autonomous follow-up and closure of cases [this article is prerelease documentation and is subject to change.] case management agent generates and sends periodic follow-up e"
+        ]
+      }
+    ],
+    "p-customer-intent-agent": [
+      {
+        "url": "https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2025/10/21/from-systems-of-record-to-systems-of-action-dynamics-365-agentic-business-applications-for-the-frontier/",
+        "status": 200,
+        "finalUrl": "https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2025/10/21/from-systems-of-record-to-systems-of-action-dynamics-365-agentic-business-applications-for-the-frontier/",
+        "title": "From systems of record to systems of action: Dynamics 365, agentic business applications for the frontier - Microsoft Dynamics 365 Blog",
+        "pageDates": [
+          "2025-10-21",
+          "2026-01-12"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "text: oriented outcomes. in dynamics 365 sales , the new sales close agent (in public preview beginning october 25, 2025) help sellers prioritize high-value opportunities, identify an"
+        ]
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2026wave1/service/dynamics365-customer-service/",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2026wave1/service/dynamics365-customer-service/",
+        "title": "Overview of Dynamics 365 Customer Service 2026 release wave 1 | Microsoft Learn",
+        "pageDates": [
+          "2026-04-20",
+          "2026-08-27"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/configure-intent-driven-routing",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/configure-intent-driven-routing",
+        "title": "Configure intent-driven routing (preview) | Microsoft Learn",
+        "pageDates": [
+          "2026-11-27"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "title: Configure intent-driven routing (preview) | Microsoft Learn",
+          "text: ectories . configure intent-driven routing (preview) [this article is prerelease documentation and is subject to change.] intent-driven routing makes intent a native part of unified ro"
+        ]
+      }
+    ],
+    "p-customer-knowledge-management-agent": [
+      {
+        "url": "https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2025/10/21/from-systems-of-record-to-systems-of-action-dynamics-365-agentic-business-applications-for-the-frontier/",
+        "status": 200,
+        "finalUrl": "https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2025/10/21/from-systems-of-record-to-systems-of-action-dynamics-365-agentic-business-applications-for-the-frontier/",
+        "title": "From systems of record to systems of action: Dynamics 365, agentic business applications for the frontier - Microsoft Dynamics 365 Blog",
+        "pageDates": [
+          "2025-10-21",
+          "2026-01-12"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "text: oriented outcomes. in dynamics 365 sales , the new sales close agent (in public preview beginning october 25, 2025) help sellers prioritize high-value opportunities, identify an"
+        ]
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2026wave1/service/dynamics365-customer-service/",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2026wave1/service/dynamics365-customer-service/",
+        "title": "Overview of Dynamics 365 Customer Service 2026 release wave 1 | Microsoft Learn",
+        "pageDates": [
+          "2026-04-20",
+          "2026-08-27"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/admin-km-agent",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/admin-km-agent",
+        "title": "Manage Customer Knowledge Management Agent (classic experience) | Microsoft Learn",
+        "pageDates": [
+          "2026-11-27"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      }
+    ],
+    "p-quality-evaluation-agent": [
+      {
+        "url": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/02/05/quality-evaluation-agent-conversation-ga/",
+        "status": 200,
+        "finalUrl": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/02/05/quality-evaluation-agent-conversation-ga/",
+        "title": "Quality Evaluation Agent: Conversation GA Release",
+        "pageDates": [
+          "2026-02-05"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2025/10/30/elevate-support-excellence-with-quality-evaluation-agent/",
+        "status": 200,
+        "finalUrl": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2025/10/30/elevate-support-excellence-with-quality-evaluation-agent/",
+        "title": "Elevate support excellence with Quality Evaluation Agent - Microsoft Dynamics 365 Blog",
+        "pageDates": [
+          "2025-10-30"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "text: pabilities are generally available, and conversation capabilities are in public preview. what is the quality evaluation agent? qea is an ai-powered agent that automatically eval"
+        ]
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/dynamics365/contact-center/administer/manage-quality-evaluation-agent",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/dynamics365/contact-center/administer/manage-quality-evaluation-agent",
+        "title": "Manage quality evaluation | Microsoft Learn",
+        "pageDates": [
+          "2026-10-23"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      }
+    ]
+  }
+}

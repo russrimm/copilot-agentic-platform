@@ -1,0 +1,234 @@
+{
+  "batch": "review-02",
+  "asOf": "December 2, 2026",
+  "items": {
+    "p-dynamics-365-customer-service-plugin-for-copilot-cowork": {
+      "name": "Dynamics 365 Customer Service plugin for Copilot Cowork",
+      "chartStatus": "nostatus",
+      "verdict": "change",
+      "proposedStatus": "ga",
+      "confidence": "high",
+      "decision": "accept",
+      "evidence": "The Dynamics 365 blog of June 16, 2026 says that, with the general availability of Copilot Cowork, the Dynamics 365 Customer Service plugin is now generally available. The Ignite post of November 17, 2026 again lists the Customer Service plugin as generally available.",
+      "sources": [
+        {
+          "url": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/06/16/copilot-cowork-dynamics-365/",
+          "title": "Turning Copilot into a system of action with Dynamics 365 Sales and Service plug-ins in Copilot Cowork",
+          "publisher": "Microsoft Dynamics 365 Blog",
+          "published": "2026-06-16",
+          "updated": "",
+          "supports": "item",
+          "quote": "With the general availability of Copilot Cowork, our Sales and Customer Service capabilities are now also generally available as the Dynamics 365 Sales and Dynamics 365 Customer Service plugins."
+        },
+        {
+          "url": "https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2026/11/17/microsoft-ignite-2026-introducing-dynamics-365-in-copilot/",
+          "title": "Microsoft Ignite 2026: Introducing Dynamics 365 in Copilot",
+          "publisher": "Microsoft Dynamics 365 Blog",
+          "published": "2026-11-17",
+          "updated": "",
+          "supports": "item",
+          "quote": "Together, with the Customer Service plugin (generally available), our customer experience plugins now deliver more than 57 business skills"
+        },
+        {
+          "url": "https://www.microsoft.com/en-us/copilot/blog/2026/06/16/copilot-cowork-is-now-generally-available/",
+          "title": "Copilot Cowork is now generally available",
+          "publisher": "Microsoft Copilot Blog",
+          "published": "2026-06-16",
+          "updated": "",
+          "supports": "context",
+          "quote": "Fabric and Dynamics 365 Sales, Customer Service, and ERP apps are also now GA."
+        }
+      ],
+      "scopeNotes": "Service for Cowork is a separate role-based plugin and is not covered here. Copilot Cowork itself became generally available worldwide on June 16, 2026.",
+      "newestSourceDate": "2026-11-17",
+      "reviewNotes": "Opened all three sources: both Dynamics 365 posts name the Customer Service plugin as generally available, and the Copilot Cowork launch post lists Customer Service among the apps now GA. I found no preview label or newer contradicting statement, and Service for Cowork is a different plugin."
+    },
+    "p-financial-reconciliation-agent": {
+      "name": "Financial Reconciliation agent",
+      "chartStatus": "nostatus",
+      "verdict": "change",
+      "proposedStatus": "ga",
+      "confidence": "medium",
+      "decision": "accept",
+      "evidence": "Microsoft's October 20, 2025 Dynamics 365 blog lists Financial Reconciliation as Generally Available in the Finance solution in Microsoft 365 Copilot, and the Finance Agent release notes for October 10, 2025 say the feature is now generally available. A May 27, 2026 Microsoft Copilot blog post still describes the Finance Agent solution as generally available. One Learn overview article, Reconciliation in Excel, still carries a prerelease banner.",
+      "sources": [
+        {
+          "url": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2025/10/20/empowering-finance-with-an-ai-assistant-in-microsoft-365-copilot/",
+          "title": "Empowering Finance with an AI Assistant in Microsoft 365 Copilot",
+          "publisher": "Microsoft Dynamics 365 Blog",
+          "published": "2025-10-20",
+          "updated": "",
+          "supports": "item",
+          "quote": "Financial Reconciliation (Generally Available) Reconciliation has always been one of finance's most time-consuming tasks: matching transactions, detecting exceptions, and validating balances."
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/copilot/finance/whats-new/whats-new-october-2025",
+          "title": "What's new or changed in Finance Agent in October 2025",
+          "publisher": "Microsoft Learn",
+          "published": "2025-10-15",
+          "updated": "2026-08-21",
+          "supports": "item",
+          "quote": "Financial Reconciliation is generally available The Financial Reconciliation feature is now generally available for customers of Microsoft Copilot."
+        },
+        {
+          "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/scaling-the-reach-of-finance-what%e2%80%99s-next-with-finance-agent-in-microsoft-365-cop/4522976",
+          "title": "Scaling the reach of finance: what's next with Finance Agent in Microsoft 365 Copilot",
+          "publisher": "Microsoft Copilot Blog",
+          "published": "2026-05-27",
+          "updated": "",
+          "supports": "context",
+          "quote": "The solution is generally available, ready to connect to your existing ERP environment, and continually evolving with new capabilities and experiences."
+        }
+      ],
+      "scopeNotes": "Former names: Microsoft Copilot for Finance (now Finance Agent), and the Data Reconciliation feature, renamed Financial Reconciliation agent on March 31, 2025. Other Finance Agent capabilities carry their own labels: Learn's May 2026 release notes mark Variance Analysis as preview, and Finance Agent in Copilot chat is labeled Frontier. Separate from the Account Reconciliation Agent in Dynamics 365 Finance, which Learn labels production ready preview.",
+      "newestSourceDate": "2026-08-21",
+      "reviewNotes": "The October 2025 blog and Learn release note both say Financial Reconciliation is generally available, and a May 27, 2026 post still calls the solution generally available. The prerelease banner on Reconciliation in Excel looks like a leftover (an archived copy from October 11, 2025 already has it and the sibling articles do not), so I accepted with medium confidence because it is still public."
+    },
+    "p-sales-order-agent": {
+      "name": "Sales Order Agent",
+      "chartStatus": "nostatus",
+      "verdict": "change",
+      "proposedStatus": "ga",
+      "confidence": "high",
+      "decision": "accept",
+      "evidence": "The Business Central what's new page for Update 27.1 lists Use Sales Order Agent to automate sales order-taking under General availability. The setup article, updated November 16, 2026, says the Sales Order Agent is listed under Generally available.",
+      "sources": [
+        {
+          "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/sales-order-agent-setup",
+          "title": "Set up Sales Order Agent - Business Central",
+          "publisher": "Microsoft Learn",
+          "published": "2026-11-16",
+          "updated": "",
+          "supports": "item",
+          "quote": "Sales Order Agent is listed under Generally available"
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/whatsnew/whatsnew-update-27-1",
+          "title": "Update 27.1 for Microsoft Dynamics 365 Business Central 2025 Release Wave 2 - Business Central",
+          "publisher": "Microsoft Learn",
+          "published": "2026-11-18",
+          "updated": "",
+          "supports": "item",
+          "quote": "Use Sales Order Agent to automate sales order-taking General availability"
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/sales-order-agent",
+          "title": "Sales Order Agent overview - Business Central",
+          "publisher": "Microsoft Learn",
+          "published": "2026-11-16",
+          "updated": "",
+          "supports": "feature",
+          "quote": "Item availability in Sales Order Agent (preview)"
+        }
+      ],
+      "scopeNotes": "Business Central only. The Item availability in Sales Order Agent capability is labeled preview in the overview article.",
+      "newestSourceDate": "2026-11-18",
+      "reviewNotes": "The Update 27.1 table and the November 16, 2026 setup article both treat the agent as generally available, and the later Update 28.3 entry for it is also labeled General availability. Only item availability carries a preview label, so it stays in scopeNotes."
+    },
+    "p-payables-agent": {
+      "name": "Payables Agent",
+      "chartStatus": "preview",
+      "verdict": "change",
+      "proposedStatus": "ga",
+      "confidence": "high",
+      "decision": "accept",
+      "evidence": "The Business Central what's new page for Update 27.1 lists Automate payables processes with the Payables Agent under General availability, and the setup article, updated November 3, 2026, says the Payables Agent is listed under Generally available. A 2025 release wave 2 release plan page says the agent, which began in preview, has since become generally available.",
+      "sources": [
+        {
+          "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/payables-agent-setup",
+          "title": "Set Up Payables Agent in Business Central - Business Central",
+          "publisher": "Microsoft Learn",
+          "published": "2026-11-03",
+          "updated": "",
+          "supports": "item",
+          "quote": "The Payables Agent is listed under Generally available"
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/whatsnew/whatsnew-update-27-1",
+          "title": "Update 27.1 for Microsoft Dynamics 365 Business Central 2025 Release Wave 2 - Business Central",
+          "publisher": "Microsoft Learn",
+          "published": "2026-11-18",
+          "updated": "",
+          "supports": "item",
+          "quote": "Automate payables processes with the Payables Agent General availability"
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2025wave2/smb/dynamics365-business-central/use-payables-agent-more-countries-regions",
+          "title": "Use Payables Agent in more countries and regions",
+          "publisher": "Microsoft Learn",
+          "published": "2026-01-30",
+          "updated": "",
+          "supports": "item",
+          "quote": "The agent has since become generally available, meaning it is no longer in preview."
+        }
+      ],
+      "scopeNotes": "Business Central only. Learn says the agent is validated and supported in English only, and availability depends on the Business Central country or region version.",
+      "newestSourceDate": "2026-11-18",
+      "reviewNotes": "Update 27.1, the November 3, 2026 setup article and the archived release plan prose all say the agent is generally available, and Updates 29.0 and 29.1 add generally available features for it. The blog audit agrees, and no preview label remains on the agent overview."
+    },
+    "p-customer-conversation-harness": {
+      "name": "Customer Conversation harness",
+      "chartStatus": "preview",
+      "verdict": "change",
+      "proposedStatus": "ga",
+      "confidence": "high",
+      "decision": "accept",
+      "evidence": "A November 18, 2026 Copilot Studio post from Microsoft Ignite says the customer conversation harness is now generally available. It launched in public preview on October 21, 2026, and Learn's October 2026 release entry (last updated November 12) still says Preview, so the November 18 statement is the newest. Microsoft Contact Center Intelligence also reached general availability on November 18.",
+      "sources": [
+        {
+          "url": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/build-and-manage-business-processes-with-microsoft-copilot-studio/",
+          "title": "Build and manage business processes with Microsoft Copilot Studio",
+          "publisher": "Microsoft Copilot Blog",
+          "published": "2026-11-18",
+          "updated": "",
+          "supports": "item",
+          "quote": "now generally available, is purpose-built for customer-facing voice and chat, including the ability to hand off to a live agent with context when needed."
+        },
+        {
+          "url": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/11/18/microsoft-contact-center-intelligence-now-generally-available-transform-customer-interactions/",
+          "title": "Microsoft Contact Center Intelligence now Generally Available",
+          "publisher": "Microsoft Dynamics 365 Blog",
+          "published": "2026-11-18",
+          "updated": "",
+          "supports": "context",
+          "quote": "Today we're announcing the general availability of Microsoft Contact Center Intelligence (CCI)"
+        }
+      ],
+      "scopeNotes": "Separate from the Microsoft Copilot harness (formerly the GitHub Copilot harness). The November 18 Contact Center Intelligence post lists model choice for each sub-agent as coming soon. Connecting an agent to a live contact center is done in the Microsoft Contact Center Intelligence portal.",
+      "newestSourceDate": "2026-11-18",
+      "reviewNotes": "Adjudicated for GA: the blog audit rests on the October 2026 Learn What's new entry (updated November 12), which predates the November 18 statement from the Copilot Studio VP of Product. Learn's Customer Conversation overview was revised November 16: an archived copy from November 11 has a '(preview)' title and a prerelease banner, and the live page has neither. Roadmap item 575277 is only a narrower plan item."
+    },
+    "p-custom-engine-agents-for-microsoft-365": {
+      "name": "Custom engine agents for Microsoft 365",
+      "chartStatus": "preview",
+      "verdict": "change",
+      "proposedStatus": "ga",
+      "confidence": "high",
+      "decision": "accept",
+      "evidence": "The Microsoft 365 Developer Blog announced the general availability of custom engine agents in Microsoft 365 Copilot on July 16, 2025, and Learn's What's New archive for Microsoft 365 Copilot extensibility lists them as generally available under its July 2025 entries.",
+      "sources": [
+        {
+          "url": "https://devblogs.microsoft.com/microsoft365dev/bring-your-own-agents-into-microsoft-365-copilot/",
+          "title": "Bring your own agents into Microsoft 365 Copilot - Microsoft 365 Developer Blog",
+          "publisher": "Microsoft 365 Developer Blog",
+          "published": "2025-07-16",
+          "updated": "",
+          "supports": "item",
+          "quote": "We're excited to announce the General Availability of custom engine agents in Microsoft 365 Copilot."
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/whats-new-history",
+          "title": "What's New Archive for Microsoft 365 Copilot Extensibility",
+          "publisher": "Microsoft Learn",
+          "published": "2026-09-30",
+          "updated": "",
+          "supports": "item",
+          "quote": "Custom engine agents for Microsoft 365 Copilot are now generally available (GA)."
+        }
+      ],
+      "scopeNotes": "Build options include Copilot Studio, the Microsoft 365 Agents SDK, the Teams SDK and Microsoft Foundry. The Microsoft 365 Roadmap tracks custom engine agents in GCC, GCC High and DoD as separate items, and file upload for custom engine agents is planned for January 2027.",
+      "newestSourceDate": "2026-09-30",
+      "reviewNotes": "Both sources carry the July 2025 GA announcement, and I found no later preview label, rename or restart. The blog audit agrees, and the roadmap shows the government cloud items as launched with only file upload still planned."
+    }
+  }
+}

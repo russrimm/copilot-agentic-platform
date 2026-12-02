@@ -1,0 +1,240 @@
+{
+  "batch": "batch-03",
+  "asOf": "December 2, 2026",
+  "items": {
+    "p-dynamics-365-customer-service-plugin-for-copilot-cowork": {
+      "name": "Dynamics 365 Customer Service plugin for Copilot Cowork",
+      "chartStatus": "nostatus",
+      "verdict": "change",
+      "proposedStatus": "ga",
+      "confidence": "high",
+      "evidence": "Microsoft announced on June 16, 2026, alongside the general availability of Copilot Cowork, that the Dynamics 365 Customer Service plugin is generally available. The November 17, 2026 Ignite announcement again describes it as the Customer Service plugin (generally available).",
+      "sources": [
+        {
+          "url": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/06/16/copilot-cowork-dynamics-365/",
+          "title": "Turning Copilot into a system of action with Dynamics 365 Sales and Service plug-ins in Copilot Cowork",
+          "publisher": "Microsoft Dynamics 365 Blog",
+          "published": "2026-06-16",
+          "updated": "",
+          "supports": "item",
+          "quote": "With the general availability of Copilot Cowork, our Sales and Customer Service capabilities are now also generally available as the Dynamics 365 Sales and Dynamics 365 Customer Service plugins."
+        },
+        {
+          "url": "https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2026/11/17/microsoft-ignite-2026-introducing-dynamics-365-in-copilot/",
+          "title": "Microsoft Ignite 2026: Introducing Dynamics 365 in Copilot",
+          "publisher": "Microsoft Dynamics 365 Blog",
+          "published": "2026-11-17",
+          "updated": "",
+          "supports": "item",
+          "quote": "Together, with the Customer Service plugin (generally available), our customer experience plugins now deliver more than 57 business skills"
+        },
+        {
+          "url": "https://www.microsoft.com/en-us/copilot/blog/2026/06/16/copilot-cowork-is-now-generally-available/",
+          "title": "Copilot Cowork is now generally available",
+          "publisher": "Microsoft Copilot Blog",
+          "published": "2026-06-16",
+          "updated": "",
+          "supports": "context",
+          "quote": "Fabric and Dynamics 365 Sales, Customer Service, and ERP apps are also now GA."
+        }
+      ],
+      "scopeNotes": "Service for Cowork is a separate role-based plugin and is not covered here. Copilot Cowork itself became generally available on June 16, 2026.",
+      "newestSourceDate": "2026-11-17"
+    },
+    "p-scheduling-operations-agent": {
+      "name": "Scheduling Operations Agent",
+      "chartStatus": "preview",
+      "verdict": "confirmed",
+      "proposedStatus": "preview",
+      "confidence": "high",
+      "evidence": "A Dynamics 365 blog post dated October 20, 2026 says Scheduling Operations Agent remains in public preview and availability varies with regional rollout. The Field Service documentation, updated November 23, 2026, still labels it a preview feature.",
+      "sources": [
+        {
+          "url": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/10/20/scheduling-operations-agent-field-service-planning/",
+          "title": "From quick schedule fixes to automated planning with Scheduling Operations Agent",
+          "publisher": "Microsoft Dynamics 365 Blog",
+          "published": "2026-10-20",
+          "updated": "",
+          "supports": "item",
+          "quote": "Scheduling Operations Agent remains in public preview and availability varies with regional rollout."
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/dynamics365/field-service/soa-overview",
+          "title": "Scheduling Operations Agent overview (preview) - Dynamics 365 Field Service",
+          "publisher": "Microsoft Learn",
+          "published": "2026-09-03",
+          "updated": "2026-09-18",
+          "supports": "item",
+          "quote": "This is a preview feature. Preview features aren't meant for production use and may have restricted functionality."
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/dynamics365/field-service/ai-agents-overview",
+          "title": "AI agents in Dynamics 365 Field Service - Dynamics 365 Field Service",
+          "publisher": "Microsoft Learn",
+          "published": "2026-11-19",
+          "updated": "2026-11-23",
+          "supports": "item",
+          "quote": "This preview feature simplifies making changes for cancellations, delays, or availability updates, enhancing efficiency and reducing the need for manual rescheduling."
+        }
+      ],
+      "scopeNotes": "Interactive, batch and recurring optimizations are all preview capabilities, and availability varies with regional rollout.",
+      "newestSourceDate": "2026-11-23"
+    },
+    "p-field-service-capabilities-in-service-agent": {
+      "name": "Field Service capabilities in Service Agent",
+      "chartStatus": "preview",
+      "verdict": "confirmed",
+      "proposedStatus": "preview",
+      "confidence": "high",
+      "evidence": "Field Service documentation updated November 23, 2026 labels Field Service capabilities in Service Agent a preview feature and says they require public preview enrollment. A Customer Service page from November 19, 2026 says Field Service preview access is separate from the availability it describes.",
+      "sources": [
+        {
+          "url": "https://learn.microsoft.com/en-us/dynamics365/field-service/service-agent-overview",
+          "title": "Field Service capabilities in Service Agent (preview) - Dynamics 365 Field Service",
+          "publisher": "Microsoft Learn",
+          "published": "2026-11-23",
+          "updated": "",
+          "supports": "item",
+          "quote": "This is a preview feature. Preview features aren't meant for production use and may have restricted functionality."
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/dynamics365/field-service/ai-agents-overview",
+          "title": "AI agents in Dynamics 365 Field Service - Dynamics 365 Field Service",
+          "publisher": "Microsoft Learn",
+          "published": "2026-11-19",
+          "updated": "2026-11-23",
+          "supports": "item",
+          "quote": "Field Service capabilities in Service Agent (preview) Service Agent supports conversational Field Service workflows for technicians, dispatchers, and service managers."
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/dynamics365/field-service/service-agent-mcp-tools-overview",
+          "title": "How MCP tools support Field Service scenarios (preview) - Dynamics 365 Field Service",
+          "publisher": "Microsoft Learn",
+          "published": "2026-11-23",
+          "updated": "",
+          "supports": "feature",
+          "quote": "Field Service capabilities require public preview enrollment"
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/dynamics365/customer-service/develop/mcp-tools-overview",
+          "title": "Overview of Dynamics 365 Customer Service MCP tools",
+          "publisher": "Microsoft Learn",
+          "published": "2026-11-19",
+          "updated": "",
+          "supports": "context",
+          "quote": "Field Service preview access and requirements are separate from the availability described in this Customer Service overview."
+        }
+      ],
+      "scopeNotes": "Preview enrollment does not enable offline use or every Field Service client. The Customer Service capabilities of Service Agent are documented separately and are not covered here.",
+      "newestSourceDate": "2026-11-23"
+    },
+    "p-account-reconciliation-agent": {
+      "name": "Account Reconciliation Agent",
+      "chartStatus": "preview",
+      "verdict": "confirmed",
+      "proposedStatus": "preview",
+      "confidence": "high",
+      "evidence": "Learn labels the Account Reconciliation Agent in Dynamics 365 Finance a production ready preview. The agent page (updated November 10, 2026), the Finance 10.0.50 what's new article (November 17, 2026) and the Dynamics 365 AI capabilities overview (November 25, 2026) all still use that label.",
+      "sources": [
+        {
+          "url": "https://learn.microsoft.com/en-us/dynamics365/finance/general-ledger/acct-rec-agent",
+          "title": "Account Reconciliation Agent (production ready preview) - Finance | Dynamics 365",
+          "publisher": "Microsoft Learn",
+          "published": "2026-11-02",
+          "updated": "2026-11-10",
+          "supports": "item",
+          "quote": "Account Reconciliation Agent (production ready preview) [This article is prerelease documentation and is subject to change.]"
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/dynamics365/finance/get-started/whats-new-changed-10-0-50",
+          "title": "What's new or changed in Dynamics 365 Finance 10.0.50 (December 2026) - Finance | Dynamics 365",
+          "publisher": "Microsoft Learn",
+          "published": "2026-11-16",
+          "updated": "2026-11-17",
+          "supports": "item",
+          "quote": "Account reconciliation agent (Production ready preview) Starting in Dynamics 365 Finance version 10.0.50, budget control reconciliation is part of the Accounting reconciliation workspace in Dynamics 365 Finance."
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/dynamics365/copilot/ai-get-started",
+          "title": "Agents, Copilot, and AI capabilities in Dynamics 365 apps - Dynamics 365",
+          "publisher": "Microsoft Learn",
+          "published": "2026-11-25",
+          "updated": "",
+          "supports": "item",
+          "quote": "Account Reconciliation Agent (production ready preview) Reconciliation of data is a time-consuming process that you often defer until the end of a period."
+        }
+      ],
+      "scopeNotes": "The agent is turned on through the (Preview) Account reconciliation agent feature in Feature management.",
+      "newestSourceDate": "2026-11-25"
+    },
+    "p-financial-reconciliation-agent": {
+      "name": "Financial Reconciliation agent",
+      "chartStatus": "nostatus",
+      "verdict": "change",
+      "proposedStatus": "ga",
+      "confidence": "medium",
+      "evidence": "The Dynamics 365 blog of October 20, 2025 lists Financial Reconciliation as Generally Available in the Finance solution in Microsoft 365 Copilot, and the Finance Agent release notes dated October 10, 2025 say the feature is now generally available. One Learn overview page still shows a prerelease banner, which conflicts with both.",
+      "sources": [
+        {
+          "url": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2025/10/20/empowering-finance-with-an-ai-assistant-in-microsoft-365-copilot/",
+          "title": "Empowering Finance with an AI Assistant in Microsoft 365 Copilot",
+          "publisher": "Microsoft Dynamics 365 Blog",
+          "published": "2025-10-20",
+          "updated": "",
+          "supports": "item",
+          "quote": "Financial Reconciliation (Generally Available) Reconciliation has always been one of finance's most time-consuming tasks: matching transactions, detecting exceptions, and validating balances."
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/copilot/finance/whats-new/whats-new-october-2025",
+          "title": "What's new or changed in Finance Agent in October 2025",
+          "publisher": "Microsoft Learn",
+          "published": "2025-10-15",
+          "updated": "2026-08-21",
+          "supports": "item",
+          "quote": "Financial Reconciliation is generally available The Financial Reconciliation feature is now generally available for customers of Microsoft Copilot."
+        }
+      ],
+      "scopeNotes": "Former name: Microsoft Copilot for Finance, now the Finance solution in Microsoft 365 Copilot (Finance Agent). Customer communications in Outlook, variance analysis and data preparation in the same solution are public preview, custom reconciliation agents are preview, and Finance Agent in Copilot Chat is Frontier.",
+      "newestSourceDate": "2026-08-21"
+    },
+    "p-expense-agent-time-and-expense-agent": {
+      "name": "Expense Agent / Time and Expense Agent",
+      "chartStatus": "preview",
+      "verdict": "confirmed",
+      "proposedStatus": "preview",
+      "confidence": "high",
+      "evidence": "Learn labels both agents a production-ready preview: the Expense Agent overview (updated January 6, 2026) and the Approvals Agent overview, which documents the Time and Expense Agent (updated December 1, 2026). The Dynamics 365 AI capabilities overview from November 25, 2026 still lists both as production ready preview.",
+      "sources": [
+        {
+          "url": "https://learn.microsoft.com/en-us/dynamics365/project-operations/expense/expense-agent-overview",
+          "title": "Expense Agent overview (Preview)",
+          "publisher": "Microsoft Learn",
+          "published": "2026-01-05",
+          "updated": "2026-01-06",
+          "supports": "item",
+          "quote": "This is a production-ready preview feature."
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/dynamics365/project-operations/approvals/approvals-agent-intro",
+          "title": "Approvals Agent overview (preview)",
+          "publisher": "Microsoft Learn",
+          "published": "2026-12-01",
+          "updated": "",
+          "supports": "item",
+          "quote": "This is a production-ready preview feature."
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/dynamics365/copilot/ai-get-started",
+          "title": "Agents, Copilot, and AI capabilities in Dynamics 365 apps - Dynamics 365",
+          "publisher": "Microsoft Learn",
+          "published": "2026-11-25",
+          "updated": "",
+          "supports": "item",
+          "quote": "Expense Agent (production ready preview) Streamlines Expense Management by automatically extracting receipt data, generating expense entries, itemizing complex receipts and grouping them to create reports based on a trip or project."
+        }
+      ],
+      "scopeNotes": "Learn documents the Time and Expense Agent as the Approvals Agent. The separate Time Entry Agent is also production ready preview. Dynamics 365 Business Central has its own Expense Agent, which this item does not cover.",
+      "newestSourceDate": "2026-12-01"
+    }
+  }
+}

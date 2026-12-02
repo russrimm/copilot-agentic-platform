@@ -1,0 +1,207 @@
+{
+  "file": "review-03.json",
+  "checkedAt": "2026-12-02T19:14:04.181Z",
+  "items": {
+    "p-api-plugins-and-mcp-actions-for-declarative-agents": [
+      {
+        "url": "https://devblogs.microsoft.com/microsoft365dev/build-declarative-agents-for-microsoft-365-copilot-with-mcp/",
+        "status": 200,
+        "finalUrl": "https://devblogs.microsoft.com/microsoft365dev/build-declarative-agents-for-microsoft-365-copilot-with-mcp/",
+        "title": "Build declarative agents for Microsoft 365 Copilot with MCP - Microsoft 365 Developer Blog",
+        "pageDates": [
+          "2025-12-15",
+          "2026-04-01"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://devblogs.microsoft.com/microsoft365dev/whats-new-for-microsoft-365-copilot-developer-tooling/",
+        "status": 200,
+        "finalUrl": "https://devblogs.microsoft.com/microsoft365dev/whats-new-for-microsoft-365-copilot-developer-tooling/",
+        "title": "What’s new for Microsoft 365 Copilot developer tooling",
+        "pageDates": [
+          "2024-10-31",
+          "2024-12-11"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/plugins/overview-plugins",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/plugins/overview-plugins",
+        "title": "MCP and API plugins for declarative agents | Microsoft Learn",
+        "pageDates": [
+          "2026-11-16"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      }
+    ],
+    "p-github-copilot-cli": [
+      {
+        "url": "https://github.blog/changelog/2026-02-25-github-copilot-cli-is-now-generally-available/",
+        "status": 200,
+        "finalUrl": "https://blog.github.com/changelog/2026-02-25-github-copilot-cli-is-now-generally-available/",
+        "title": "GitHub Copilot CLI is now generally available - GitHub Changelog",
+        "pageDates": [
+          "2026-02-25"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "text: copilot cli is available to all copilot subscribers. since launching in public preview in september 2025 , we've shipped hundreds of improvements shaped by your feedback. copil"
+        ]
+      },
+      {
+        "url": "https://github.blog/changelog/2026-11-17-github-copilot-cli-adds-microsoft-entra-sign-in-as-a-preview/",
+        "status": 200,
+        "finalUrl": "https://blog.github.com/changelog/2026-11-17-github-copilot-cli-adds-microsoft-entra-sign-in-as-a-preview/",
+        "title": "GitHub Copilot CLI adds Microsoft Entra sign-in as a preview - GitHub Changelog",
+        "pageDates": [
+          "2026-11-17"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "title: GitHub Copilot CLI adds Microsoft Entra sign-in as a preview - GitHub Changelog",
+          "text: review github copilot cli now supports microsoft entra authentication in public preview. you can sign in with your microsoft entra account to silently authenticate to a linked g"
+        ]
+      }
+    ],
+    "p-copilot-spaces": [
+      {
+        "url": "https://github.blog/changelog/2025-09-24-copilot-spaces-is-now-generally-available/",
+        "status": 200,
+        "finalUrl": "https://blog.github.com/changelog/2025-09-24-copilot-spaces-is-now-generally-available/",
+        "title": "Copilot Spaces is now generally available - GitHub Changelog",
+        "pageDates": [
+          "2025-09-24"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://github.blog/changelog/2026-05-18-copilot-spaces-api-now-generally-available/",
+        "status": 200,
+        "finalUrl": "https://blog.github.com/changelog/2026-05-18-copilot-spaces-api-now-generally-available/",
+        "title": "Copilot Spaces API now generally available - GitHub Changelog",
+        "pageDates": [
+          "2026-05-18"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      }
+    ],
+    "p-github-copilot-modernization": [
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/developer/github-copilot-app-modernization/overview",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/azure/developer/github-copilot-app-modernization/overview",
+        "title": "Analyze Applications and Migrate to Azure by Using GitHub Copilot Modernization - Azure | Microsoft Learn",
+        "pageDates": [
+          "2026-03-11",
+          "2026-11-20"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://techcommunity.microsoft.com/blog/appsonazureblog/closing-the-ai-readiness-gap-with-agentic-modernization/4524011",
+        "status": 200,
+        "finalUrl": "https://techcommunity.microsoft.com/blog/appsonazureblog/closing-the-ai-readiness-gap-with-agentic-modernization/4524011",
+        "title": "Closing the AI-readiness gap with agentic modernization | Microsoft Community Hub",
+        "pageDates": [
+          "2026-06-02"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "text: ing the estate-wide modernization plan azure copilot migration agent (public preview) brings ai to every step of estate modernization planning - from discovery and assessment"
+        ]
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/developer/github-copilot-app-modernization/modernization-agent/overview",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/azure/developer/github-copilot-app-modernization/modernization-agent/overview",
+        "title": "GitHub Copilot Modernization Agent Overview | Microsoft Learn",
+        "pageDates": [
+          "2026-10-27",
+          "2026-11-20"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      }
+    ],
+    "p-github-advanced-security-with-copilot-autofix-and-secret-scanning": [
+      {
+        "url": "https://github.blog/news-insights/product-news/secure-code-more-than-three-times-faster-with-copilot-autofix/",
+        "status": 200,
+        "finalUrl": "https://blog.github.com/news-insights/product-news/secure-code-more-than-three-times-faster-with-copilot-autofix/",
+        "title": "Found means fixed: Secure code more than three times faster with Copilot Autofix - The GitHub Blog",
+        "pageDates": [
+          "2024-08-14",
+          "2025-01-21"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://github.blog/changelog/2021-03-31-secret-scanning-for-private-repositories-is-generally-available/",
+        "status": 200,
+        "finalUrl": "https://blog.github.com/changelog/2021-03-31-secret-scanning-for-private-repositories-is-generally-available/",
+        "title": "Secret scanning for private repositories is generally available! - GitHub Changelog",
+        "pageDates": [
+          "2021-04-01"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/devops/repos/security/configure-github-advanced-security-features?view=azure-devops",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/azure/devops/repos/security/configure-github-advanced-security-features?view=azure-devops",
+        "title": "Configure GitHub Advanced Security for Azure DevOps features - Azure Repos | Microsoft Learn",
+        "pageDates": [
+          "2026-11-06"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      }
+    ],
+    "p-microsoft-work-iq-api": [
+      {
+        "url": "https://techcommunity.microsoft.com/blog/PlannerBlog/enable-agentic-work-management-with-microsoft-planner-mcp-server/4529339",
+        "status": 200,
+        "finalUrl": "https://techcommunity.microsoft.com/blog/PlannerBlog/enable-agentic-work-management-with-microsoft-planner-mcp-server/4529339",
+        "title": "Enable agentic work management with Microsoft Planner MCP Server | Microsoft Community Hub",
+        "pageDates": [
+          "2026-06-25"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://www.microsoft.com/releasecommunications/api/v1/m365?$filter=id%20eq%20559021",
+        "status": 200,
+        "finalUrl": "https://www.microsoft.com/releasecommunications/api/v1/m365?$filter=id%20eq%20559021",
+        "title": "",
+        "pageDates": [],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/work-iq/mcp/overview",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/work-iq/mcp/overview",
+        "title": "Work IQ MCP overview | Microsoft Learn",
+        "pageDates": [
+          "2026-11-10",
+          "2026-11-18"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "text: ll through a single mcp endpoint. note the retrieve tool is available in public preview. tip explore the work iq mcp tools in the interactive demo . you can inspect tool schemas"
+        ]
+      }
+    ]
+  }
+}

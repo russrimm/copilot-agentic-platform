@@ -124,6 +124,25 @@ and the workflow runs it before it uploads anything. Only `pages/index.html` is 
 To publish an omitted item after it is announced, delete its entry from `site.omit.json` and push to `main`; the guard follows that file.
 To take the page down: `gh api -X DELETE repos/russrimm/copilot-agentic-platform/pages`.
 
+## Status audit
+
+On December 2, 2026 every product the public chart showed as Preview or "Status not stated" was checked against official Microsoft and
+GitHub sources, and the confirmed corrections were added to `data/status-overrides.json`. The records live in `build/research/status-audit/`:
+`brief.md` and `review-brief.md` (the rules), `batches/`, `out/` and `review/out/` (each item's verdict, dated sources and verbatim quotes),
+`blog-audit.json` (a read-only cross-check against the audit that the blog's copy of the page uses) and `report.md` (the result, including
+everything left unchanged and why).
+
+```
+node tools/make-status-audit-batches.js       # lists the items to check and splits them into research batches
+node tools/validate-status-audit.js <file>    # schema check; re-fetches every source to confirm the quoted sentence is on the page
+node tools/make-status-review-batches.js      # selects what needs an independent review
+node tools/apply-status-audit.js [--dry-run]  # applies the reviewed corrections and writes report.md
+```
+
+A correction needs an official first-party source about that product, with a dated, verbatim quote, and an independent review. Plans and
+forecast dates are not proof, a product whose parts are in different states stays as it was, and the "How to read" panel says how many
+dots were corrected.
+
 ## Where things come from
 
 | Part | Source | How it was made |

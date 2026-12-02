@@ -1,0 +1,171 @@
+{
+  "batch": "batch-09",
+  "asOf": "December 2, 2026",
+  "items": {
+    "p-microsoft-fabric-horizondb": {
+      "name": "Microsoft Fabric HorizonDB",
+      "chartStatus": "preview",
+      "verdict": "confirmed",
+      "proposedStatus": "preview",
+      "confidence": "high",
+      "evidence": "Learn (November 6, 2026) says Fabric HorizonDB is in public preview, and the November 17, 2026 Ignite posts announce the public preview of Microsoft Fabric HorizonDB. Azure HorizonDB, a separate product, became generally available the same day.",
+      "sources": [
+        {
+          "url": "https://learn.microsoft.com/en-us/fabric/database/horizondb/overview",
+          "title": "What is Microsoft Fabric HorizonDB (preview)? - Microsoft Fabric",
+          "publisher": "Microsoft Learn",
+          "published": "2026-11-06",
+          "updated": "2026-11-20",
+          "supports": "item",
+          "quote": "Fabric HorizonDB is in public preview. Capabilities, limits, and behavior might change before general availability."
+        },
+        {
+          "url": "https://techcommunity.microsoft.com/blog/adforpostgresql/horizondb-postgresql-for-enterprises-developers-and-agents-on-azure-and-fabric/4573498",
+          "title": "HorizonDB: PostgreSQL for enterprises, developers, and agents on Azure and Fabric",
+          "publisher": "Microsoft Tech Community",
+          "published": "2026-11-17",
+          "updated": "",
+          "supports": "item",
+          "quote": "Today at Microsoft Ignite, we're thrilled to announce the general availability of Azure HorizonDB and the public preview of Microsoft Fabric HorizonDB, expanding what's possible with PostgreSQL on Azure."
+        },
+        {
+          "url": "https://azure.microsoft.com/en-us/blog/microsoft-ignite-2026-whats-new-in-azure-the-platform-purpose-built-for-ai/",
+          "title": "Microsoft Ignite 2026: What's new in Azure, the platform purpose-built for AI",
+          "publisher": "Microsoft Azure Blog",
+          "published": "2026-11-17",
+          "updated": "2026-11-21",
+          "supports": "item",
+          "quote": "now in public preview, brings a serverless, Fabric-native PostgreSQL experience alongside SQL database in Fabric and Cosmos DB in Fabric."
+        }
+      ],
+      "scopeNotes": "Only Microsoft Fabric HorizonDB is in preview. Azure HorizonDB is a different product and is generally available. In the Fabric preview, only the Microsoft Entra identity that created a database can connect.",
+      "newestSourceDate": "2026-11-17"
+    },
+    "p-fabric-data-engineering-data-engineering-agent": {
+      "name": "Fabric Data Engineering – data engineering agent",
+      "chartStatus": "preview",
+      "verdict": "confirmed",
+      "proposedStatus": "preview",
+      "confidence": "high",
+      "evidence": "Learn (October 23, 2026) says the data engineering agent (Project Osmos) is in preview, the Azure blog from FabCon Barcelona (September 28, 2026) says it is now in preview, and the Fabric What's New page (November 16, 2026) still lists it as a preview feature.",
+      "sources": [
+        {
+          "url": "https://learn.microsoft.com/en-us/fabric/data-engineering/data-engineering-agent-overview",
+          "title": "What is Fabric data engineering agent (Project Osmos)? Preview - Microsoft Fabric",
+          "publisher": "Microsoft Learn",
+          "published": "2026-10-23",
+          "updated": "2026-10-29",
+          "supports": "item",
+          "quote": "The Data engineering agent (Project Osmos) is in preview."
+        },
+        {
+          "url": "https://azure.microsoft.com/en-us/blog/fabcon-and-sqlcon-2026-in-barcelona-building-the-data-foundation-for-microsoft-copilot-and-agents/",
+          "title": "FabCon and SQLCon 2026 in Barcelona: Building the data foundation for Microsoft Copilot and agents",
+          "publisher": "Microsoft Azure Blog",
+          "published": "2026-09-28",
+          "updated": "2026-10-09",
+          "supports": "item",
+          "quote": "Now in preview, the data engineering agent brings governed, autonomous execution to complex, long-running initiatives such as data platform migrations, lakehouse modernization, performance optimization, complex extracting, transforming, and loading (ETL), and data preparation."
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/fabric/fundamentals/whats-new",
+          "title": "What's New? - Microsoft Fabric",
+          "publisher": "Microsoft Learn",
+          "published": "2026-11-16",
+          "updated": "2026-11-19",
+          "supports": "item",
+          "quote": "Fabric data engineering agent (Project Osmos) (Preview)"
+        }
+      ],
+      "scopeNotes": "Also called Project Osmos, built on technology from Microsoft's acquisition of Osmos. Preview terms apply: not intended for production use and no service-level agreement.",
+      "newestSourceDate": "2026-11-16"
+    },
+    "p-fabric-mcp-servers": {
+      "name": "Fabric MCP servers",
+      "chartStatus": "nostatus",
+      "verdict": "mixed",
+      "proposedStatus": "nostatus",
+      "confidence": "high",
+      "evidence": "The box bundles many servers with different statuses. Fabric Core MCP Server and Fabric IQ MCP server are listed as generally available (September 2026), while the Data Warehouse, Eventhouse, Activator and operations agent MCP servers are labeled preview.",
+      "sources": [
+        {
+          "url": "https://learn.microsoft.com/en-us/fabric/fundamentals/whats-new",
+          "title": "What's New? - Microsoft Fabric",
+          "publisher": "Microsoft Learn",
+          "published": "2026-11-16",
+          "updated": "2026-11-19",
+          "supports": "feature",
+          "quote": "Fabric Core MCP Server (Generally Available) Fabric Core MCP Server gives compatible AI agents authenticated, audited access to Fabric workspaces, items, permissions, search, and capacity information."
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/fabric/iq/connectors/fabric-iq-mcp",
+          "title": "Get started with the Fabric IQ MCP server - Microsoft Fabric",
+          "publisher": "Microsoft Learn",
+          "published": "2026-11-10",
+          "updated": "2026-11-26",
+          "supports": "feature",
+          "quote": "Fabric IQ MCP is generally available."
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/fabric/data-warehouse/data-warehouse-mcp-server",
+          "title": "Connect to Fabric Data Warehouse MCP Server - Microsoft Fabric",
+          "publisher": "Microsoft Learn",
+          "published": "2026-06-16",
+          "updated": "2026-11-24",
+          "supports": "feature",
+          "quote": "Fabric Data Warehouse MCP server (Preview)"
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/fabric/real-time-intelligence/mcp-overview",
+          "title": "What Is MCP in Real-Time Intelligence? - Microsoft Fabric",
+          "publisher": "Microsoft Learn",
+          "published": "2026-10-21",
+          "updated": "2026-10-23",
+          "supports": "feature",
+          "quote": "What is MCP in Real-Time Intelligence (preview)?"
+        }
+      ],
+      "scopeNotes": "Learn also labels the ontology MCP server and the local Real-Time Intelligence MCP server as preview. Power BI Authoring MCP is preview when hosted and generally available when local. The list page itself states no status.",
+      "newestSourceDate": "2026-11-16"
+    },
+    "p-fabric-real-time-intelligence-operations-agents": {
+      "name": "Fabric Real-Time Intelligence – operations agents",
+      "chartStatus": "preview",
+      "verdict": "change",
+      "proposedStatus": "ga",
+      "confidence": "high",
+      "evidence": "Microsoft's Build blog (June 2, 2026) states that operations agents are now generally available. Later posts and docs show only add-on capabilities in preview, such as pre-approved actions, root-cause analysis and Investigator insights, so nothing contradicts GA for the product itself.",
+      "sources": [
+        {
+          "url": "https://azure.microsoft.com/en-us/blog/microsoft-build-2026-building-agentic-apps-with-microsoft-fabric-and-microsoft-databases/",
+          "title": "Microsoft Build 2026: Building agentic apps with Microsoft Fabric and Microsoft Databases",
+          "publisher": "Microsoft Azure Blog",
+          "published": "2026-06-02",
+          "updated": "2026-06-11",
+          "supports": "item",
+          "quote": "Microsoft Fabric supports this shift with native agent capabilities, including Fabric data agents and operations agents. I'm excited to share operations agents are now generally available."
+        },
+        {
+          "url": "https://azure.microsoft.com/en-us/blog/fabcon-and-sqlcon-2026-in-barcelona-building-the-data-foundation-for-microsoft-copilot-and-agents/",
+          "title": "FabCon and SQLCon 2026 in Barcelona: Building the data foundation for Microsoft Copilot and agents",
+          "publisher": "Microsoft Azure Blog",
+          "published": "2026-09-28",
+          "updated": "2026-10-09",
+          "supports": "feature",
+          "quote": "Operations agents are adding pre-approved actions and new root-cause analysis into preview, helping teams investigate issues, identify likely causes, and automate repeatable responses while maintaining human oversight and control."
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/fabric/fundamentals/whats-new",
+          "title": "What's New? - Microsoft Fabric",
+          "publisher": "Microsoft Learn",
+          "published": "2026-11-16",
+          "updated": "2026-11-19",
+          "supports": "feature",
+          "quote": "Investigator insights in Operations Agent (Preview) Investigator insights in Operations Agent analyze related data after an operations agent alert and surface scope, observations, patterns, and recommended next steps in Teams."
+        }
+      ],
+      "scopeNotes": "Add-on capabilities still in preview: Investigator insights, pre-approved actions, root-cause analysis, performance view, workspace outbound access protection, Operations Agent for Pipelines in Data Factory, and the remote MCP server for operations agents. Trial capacities are not supported.",
+      "newestSourceDate": "2026-11-16"
+    }
+  }
+}

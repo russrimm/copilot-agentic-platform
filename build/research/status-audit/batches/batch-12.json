@@ -1,0 +1,124 @@
+{
+  "batch": "batch-12",
+  "asOf": "December 2, 2026",
+  "items": [
+    {
+      "id": "p-copilot-memory-and-personalization-controls",
+      "name": "Copilot memory and personalization controls",
+      "layer": "Protect data",
+      "family": "Microsoft 365 Copilot data controls",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "Settings that govern Copilot memory, which keeps saved memories, details inferred from chat history and custom instructions to personalize responses. Admins use the Enhanced personalization control to turn memory off for the tenant or for end users.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/copilot/manage/copilot-personalization-memory",
+          "title": "Manage Copilot personalization and memory",
+          "match": "dedicated"
+        },
+        "also": [],
+        "note": ""
+      }
+    },
+    {
+      "id": "p-microsoft-purview-protection-policies-for-fabric",
+      "name": "Microsoft Purview protection policies for Fabric",
+      "layer": "Protect data",
+      "family": "Microsoft Fabric and OneLake governance",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "Access control for labeled Fabric items. Each Microsoft Purview protection policy is tied to a sensitivity label, lets specified users and groups keep their permissions and blocks everyone else.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/fabric/governance/protection-policies-overview",
+          "title": "Protection policies in Microsoft Fabric - Microsoft Fabric",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "Create and manage protection policies for Fabric",
+            "url": "https://learn.microsoft.com/en-us/fabric/governance/protection-policies-create"
+          }
+        ],
+        "note": ""
+      }
+    },
+    {
+      "id": "p-sentinel-for-agentic-security",
+      "name": "Sentinel for agentic security",
+      "layer": "Defend",
+      "family": "Security operations",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "Sentinel serves as a SIEM and unified security platform for agentic defense. A security data lake and graph analytics let defenders and AI agents reason over connected data, and a hosted MCP server lets teams build security agents that query it in natural language.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/azure/sentinel/sentinel-overview",
+          "title": "What is Microsoft Sentinel?",
+          "match": "related"
+        },
+        "also": [
+          {
+            "label": "What is Microsoft Sentinel's support for MCP?",
+            "url": "https://learn.microsoft.com/en-us/azure/sentinel/datalake/sentinel-mcp-overview"
+          }
+        ],
+        "note": "Closest match: Learn describes Microsoft Sentinel as a SIEM and unified security platform for agentic defense."
+      }
+    },
+    {
+      "id": "p-global-secure-access-for-ai",
+      "name": "Global Secure Access for AI",
+      "layer": "Defend",
+      "family": "Identity, endpoint and browser",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "Network-level controls in Microsoft Entra Global Secure Access for generative AI use. They reveal unsanctioned AI apps, log prompts and MCP traffic, block prompt injection attempts and apply web filtering policies to Copilot Studio agent traffic.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/entra/global-secure-access/how-to-ai-prompt-injection-protection",
+          "title": "Protect enterprise generative AI apps with prompt injection protection - Global Secure Access",
+          "match": "related"
+        },
+        "also": [
+          {
+            "label": "Generative AI Insights in Global Secure Access",
+            "url": "https://learn.microsoft.com/en-us/entra/global-secure-access/concept-generative-ai-insights"
+          },
+          {
+            "label": "Shadow AI discovery in Global Secure Access",
+            "url": "https://learn.microsoft.com/en-us/entra/global-secure-access/concept-shadow-ai-discovery"
+          }
+        ],
+        "note": "Network controls for Copilot Studio agents require a Microsoft Agent 365 license; prompt injection protection needs Entra Internet Access licensing."
+      }
+    },
+    {
+      "id": "p-intune-controls-for-local-ai-agents",
+      "name": "Intune controls for local AI agents",
+      "layer": "Defend",
+      "family": "Identity, endpoint and browser",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "Intune security baseline that limits unauthorized local AI agents, such as OpenClaw, on managed Windows devices. It disrupts common execution paths with device settings and firewall rules that block outbound connections from Node.js executables.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/intune/device-security/security-baselines/ref-openclaw-settings",
+          "title": "Settings list for the Local AI Agent Baseline - OpenClaw security baseline in Intune - Microsoft Intune",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "Understand Local Agents in Microsoft 365 admin center",
+            "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/agent-local"
+          },
+          {
+            "label": "Learn about Intune security baselines for Windows devices",
+            "url": "https://learn.microsoft.com/en-us/intune/device-security/security-baselines/overview"
+          }
+        ],
+        "note": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "batch": "batch-02",
+  "asOf": "December 2, 2026",
+  "items": [
+    {
+      "id": "p-salesforce-in-copilot",
+      "name": "Salesforce in Copilot",
+      "layer": "Agents and plugins",
+      "family": "Dynamics 365 and business agents",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "A Microsoft and Salesforce integration that brings live Salesforce CRM data and Salesforce-built skills into Microsoft 365 Copilot. Users work with accounts, deals and pipelines in natural language, and Salesforce permissions continue to govern what each person can see.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/salesforce-admin-published-federated-connector",
+          "title": "Salesforce connector (preview) - Copilotforce - Microsoft 365 Copilot connectors",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "Federated connectors overview",
+            "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview"
+          }
+        ],
+        "note": "Learn documents this as the Salesforce connector, also known as Copilotforce."
+      }
+    },
+    {
+      "id": "p-other-dynamics-365-sales-agents",
+      "name": "Other Dynamics 365 Sales agents",
+      "layer": "Agents and plugins",
+      "family": "Dynamics 365 and business agents",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "Additional AI agents in Dynamics 365 Sales that help sellers work opportunities and answer data questions. They include Sales Opportunity Agent, Sales Research Agent and Recommended Actions Agent, plus AI-powered data enrichment for sales records.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/dynamics365/sales/ai-agent-overview",
+          "title": "AI agents in Dynamics 365 Sales",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "Sales Opportunity Agent overview",
+            "url": "https://learn.microsoft.com/en-us/dynamics365/sales/sales-opportunity-agent"
+          },
+          {
+            "label": "Sales Research Agent overview",
+            "url": "https://learn.microsoft.com/en-us/dynamics365/sales/sales-research-agent"
+          }
+        ],
+        "note": "Learn says Sales Close Agent can't be created from September 30, 2026 and existing instances are removed October 30, 2026; use Sales Development agent."
+      }
+    },
+    {
+      "id": "p-case-management-agent",
+      "name": "Case Management Agent",
+      "layer": "Agents and plugins",
+      "family": "Dynamics 365 and business agents",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "Automation for the case lifecycle in Dynamics 365 Customer Service. The agent creates cases from conversations, updates case fields, drafts or sends resolution emails, and can follow up and close cases, depending on the automation level that admins configure.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/case-management-global-settings",
+          "title": "Configure global settings for Case Management Agent",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "Use Case Management Agent to create and update cases",
+            "url": "https://learn.microsoft.com/en-us/dynamics365/customer-service/use/use-case-creation-agent"
+          },
+          {
+            "label": "Create rollout plans to manage AI agents",
+            "url": "https://learn.microsoft.com/en-us/dynamics365/contact-center/administer/create-rollout-plans"
+          }
+        ],
+        "note": ""
+      }
+    },
+    {
+      "id": "p-customer-intent-agent",
+      "name": "Customer Intent Agent",
+      "layer": "Agents and plugins",
+      "family": "Dynamics 365 and business agents",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "A Dynamics 365 agent that uses generative AI to discover customer intents from past service interactions and build an intent library. Representatives and self-service agents use the intents to understand needs, ask follow-up questions and suggest solutions.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/dynamics365/contact-center/administer/overview-customer-intent-agent",
+          "title": "Overview of Customer Intent Agent",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "Manage Customer Intent Agent",
+            "url": "https://learn.microsoft.com/en-us/dynamics365/contact-center/administer/manage-customer-intent-agent"
+          },
+          {
+            "label": "Use intent-based suggestions",
+            "url": "https://learn.microsoft.com/en-us/dynamics365/contact-center/use/use-intent-suggestions"
+          }
+        ],
+        "note": ""
+      }
+    },
+    {
+      "id": "p-customer-knowledge-management-agent",
+      "name": "Customer Knowledge Management Agent",
+      "layer": "Agents and plugins",
+      "family": "Dynamics 365 and business agents",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "Knowledge creation and maintenance for Dynamics 365 Customer Service. The agent drafts articles from cases, conversations and other supported data sources, and admins define automation plans, scope fields and article defaults that control how drafts are generated.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/set-up-customer-knowledge-management-agent",
+          "title": "Set up Customer Knowledge Management Agent",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "Manage Customer Knowledge Management Agent (classic experience)",
+            "url": "https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/admin-km-agent"
+          }
+        ],
+        "note": ""
+      }
+    },
+    {
+      "id": "p-quality-evaluation-agent",
+      "name": "Quality Evaluation Agent",
+      "layer": "Agents and plugins",
+      "family": "Dynamics 365 and business agents",
+      "chartStatus": "nostatus",
+      "chartStatusLabel": "Status not stated",
+      "leads": {
+        "summary": "An AI agent that scores customer service interactions against a supervisor-defined evaluation framework. It evaluates cases, conversations and emails, generates summaries and recommended actions, and gives supervisors consistent, scalable visibility into quality trends.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/dynamics365/contact-center/administer/manage-quality-evaluation-agent",
+          "title": "Manage quality evaluation",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "Overview of Quality Management",
+            "url": "https://learn.microsoft.com/en-us/dynamics365/contact-center/use/overview-quality-management"
+          }
+        ],
+        "note": "Learn's setup article calls the capability quality evaluation. Evaluations aren't intended for decisions that affect employment, such as compensation, rewards or seniority."
+      }
+    }
+  ]
+}

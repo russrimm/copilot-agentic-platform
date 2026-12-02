@@ -1,0 +1,106 @@
+{
+  "batch": "batch-09",
+  "asOf": "December 2, 2026",
+  "items": [
+    {
+      "id": "p-microsoft-fabric-horizondb",
+      "name": "Microsoft Fabric HorizonDB",
+      "layer": "Platform – models, data and compute",
+      "family": "Microsoft Fabric",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "A managed PostgreSQL service in Microsoft Fabric where each database is a native Fabric item. Applications connect through the PostgreSQL protocol while Fabric manages compute, durable storage, maintenance and integration with analytical workloads.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/fabric/database/horizondb/overview",
+          "title": "What is Microsoft Fabric HorizonDB (preview)? - Microsoft Fabric",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "Federated Analytics in Microsoft Fabric HorizonDB",
+            "url": "https://learn.microsoft.com/en-us/fabric/database/horizondb/federated-analytics-overview"
+          },
+          {
+            "label": "Limitations for Microsoft Fabric HorizonDB",
+            "url": "https://learn.microsoft.com/en-us/fabric/database/horizondb/limitations"
+          }
+        ],
+        "note": "Currently, only the Microsoft Entra identity that created a database can connect; other users and service principals can't."
+      }
+    },
+    {
+      "id": "p-fabric-data-engineering-data-engineering-agent",
+      "name": "Fabric Data Engineering – data engineering agent",
+      "layer": "Platform – models, data and compute",
+      "family": "Microsoft Fabric",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "An autonomous data engineering capability that plans, executes and validates work against lakehouse resources the user is authorized to access. A user describes the outcome from a command-line client, and the task keeps running in Fabric after the client disconnects.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/fabric/data-engineering/data-engineering-agent-overview",
+          "title": "What is Fabric data engineering agent (Project Osmos)? Preview - Microsoft Fabric",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "Get started with the data engineering agent (Project Osmos)",
+            "url": "https://learn.microsoft.com/en-us/fabric/data-engineering/data-engineering-agent-get-started"
+          }
+        ],
+        "note": "Learn also refers to it as Project Osmos."
+      }
+    },
+    {
+      "id": "p-fabric-mcp-servers",
+      "name": "Fabric MCP servers",
+      "layer": "Platform – models, data and compute",
+      "family": "Microsoft Fabric",
+      "chartStatus": "nostatus",
+      "chartStatusLabel": "Status not stated",
+      "leads": {
+        "summary": "Microsoft Fabric provides Model Context Protocol servers that let AI agents work with Fabric resources and data. Hosted remote servers cover areas such as workspace management, Data Warehouse T-SQL, Eventhouse KQL, Activator rules and Power BI semantic models, while local servers support development.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/rest/api/fabric/articles/mcp-servers/fabric-mcp-servers-list",
+          "title": "List of Microsoft Fabric MCP servers - Microsoft Fabric REST APIs",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "Get started with Fabric Core MCP Server",
+            "url": "https://learn.microsoft.com/en-us/rest/api/fabric/articles/mcp-servers/core-remote/get-started-core"
+          },
+          {
+            "label": "Get started with the Fabric IQ MCP server",
+            "url": "https://learn.microsoft.com/en-us/fabric/iq/connectors/fabric-iq-mcp"
+          }
+        ],
+        "note": ""
+      }
+    },
+    {
+      "id": "p-fabric-real-time-intelligence-operations-agents",
+      "name": "Fabric Real-Time Intelligence – operations agents",
+      "layer": "Platform – models, data and compute",
+      "family": "Microsoft Fabric",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "Operations agents in Real-Time Intelligence monitor real-time data against instructions and rules, surface insights and recommend targeted actions. Each agent is a dedicated Fabric item built for a specific business process, and by default it can message people in Microsoft Teams.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/fabric/real-time-intelligence/operations-agent",
+          "title": "Create and Configure Operations Agents - Microsoft Fabric",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "What is Real-Time Intelligence?",
+            "url": "https://learn.microsoft.com/en-us/fabric/real-time-intelligence/overview"
+          }
+        ],
+        "note": ""
+      }
+    }
+  ]
+}

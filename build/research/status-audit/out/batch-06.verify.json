@@ -1,0 +1,246 @@
+{
+  "file": "batch-06.json",
+  "checkedAt": "2026-12-02T18:38:47.383Z",
+  "items": {
+    "p-copilot-projects": [
+      {
+        "url": "https://github.blog/changelog/2026-10-28-github-copilot-app-universe-releases/",
+        "status": 200,
+        "finalUrl": "https://blog.github.com/changelog/2026-10-28-github-copilot-app-universe-releases/",
+        "title": "GitHub Copilot app, Universe releases - GitHub Changelog",
+        "pageDates": [
+          "2026-10-28"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "text: art a session directly from that repository. copilot projects are now in public preview. you can learn more in the projects documentation . handle the work around your code use"
+        ]
+      },
+      {
+        "url": "https://docs.github.com/en/copilot/how-tos/github-copilot-app/working-with-projects",
+        "status": 200,
+        "finalUrl": "https://docs.github.com/en/copilot/how-tos/github-copilot-app/working-with-projects",
+        "title": "Working with projects in the GitHub Copilot app - GitHub Docs",
+        "pageDates": [],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "text: ub copilot app in this article projects in the github copilot app are in public preview and subject to change. about projects a project brings together related work with copilot"
+        ]
+      },
+      {
+        "url": "https://github.blog/changelog/2026-06-17-github-copilot-app-generally-available/",
+        "status": 200,
+        "finalUrl": "https://blog.github.com/changelog/2026-06-17-github-copilot-app-generally-available/",
+        "title": "GitHub Copilot app generally available - GitHub Changelog",
+        "pageDates": [
+          "2026-06-17"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      }
+    ],
+    "p-third-party-coding-agents-on-github-agent-hq": [
+      {
+        "url": "https://docs.github.com/en/copilot/concepts/agent-capabilities/about-agents/about-third-party-coding-agents",
+        "status": 200,
+        "finalUrl": "https://docs.github.com/en/copilot/concepts/agent-capabilities/about-agents/about-third-party-coding-agents",
+        "title": "Third-party coding agents - GitHub Docs",
+        "pageDates": [],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "text: copilot in this article note third-party coding agents are currently in public preview. introduction you can use third-party coding agents alongside copilot to work asynchronou"
+        ]
+      },
+      {
+        "url": "https://github.blog/changelog/2026-02-04-claude-and-codex-are-now-available-in-public-preview-on-github/",
+        "status": 200,
+        "finalUrl": "https://blog.github.com/changelog/2026-02-04-claude-and-codex-are-now-available-in-public-preview-on-github/",
+        "title": "Claude and Codex are now available in public preview on GitHub - GitHub Changelog",
+        "pageDates": [
+          "2026-02-04"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "title: Claude and Codex are now available in public preview on GitHub - GitHub Changelog",
+          "text: claude and codex are now available in public preview on github - github changelog back to changelog release february 4, 2026 • 3 minutes read"
+        ]
+      },
+      {
+        "url": "https://github.blog/news-insights/company-news/pick-your-agent-use-claude-and-codex-on-agent-hq/",
+        "status": 200,
+        "finalUrl": "https://blog.github.com/news-insights/company-news/pick-your-agent-use-claude-and-codex-on-agent-hq/",
+        "title": "Pick your agent: Use Claude and Codex on Agent HQ - The GitHub Blog",
+        "pageDates": [
+          "2026-02-04"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "text: ex on agent hq claude by anthropic and openai codex are now available in public preview on github and vs code with a copilot pro+ or copilot enterprise subscription. here's what"
+        ]
+      },
+      {
+        "url": "https://github.blog/changelog/2026-06-09-security-validation-for-third-party-coding-agents/",
+        "status": 200,
+        "finalUrl": "https://blog.github.com/changelog/2026-06-09-security-validation-for-third-party-coding-agents/",
+        "title": "Security validation for third-party coding agents - GitHub Changelog",
+        "pageDates": [
+          "2026-06-09"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      }
+    ],
+    "p-github-copilot-cli": [
+      {
+        "url": "https://github.blog/changelog/2026-02-25-github-copilot-cli-is-now-generally-available/",
+        "status": 200,
+        "finalUrl": "https://blog.github.com/changelog/2026-02-25-github-copilot-cli-is-now-generally-available/",
+        "title": "GitHub Copilot CLI is now generally available - GitHub Changelog",
+        "pageDates": [
+          "2026-02-25"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "text: copilot cli is available to all copilot subscribers. since launching in public preview in september 2025 , we've shipped hundreds of improvements shaped by your feedback. copil"
+        ]
+      },
+      {
+        "url": "https://github.blog/changelog/2026-11-17-github-copilot-cli-adds-microsoft-entra-sign-in-as-a-preview/",
+        "status": 200,
+        "finalUrl": "https://blog.github.com/changelog/2026-11-17-github-copilot-cli-adds-microsoft-entra-sign-in-as-a-preview/",
+        "title": "GitHub Copilot CLI adds Microsoft Entra sign-in as a preview - GitHub Changelog",
+        "pageDates": [
+          "2026-11-17"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "title: GitHub Copilot CLI adds Microsoft Entra sign-in as a preview - GitHub Changelog",
+          "text: review github copilot cli now supports microsoft entra authentication in public preview. you can sign in with your microsoft entra account to silently authenticate to a linked g"
+        ]
+      }
+    ],
+    "p-copilot-spaces": [
+      {
+        "url": "https://github.blog/changelog/2025-09-24-copilot-spaces-is-now-generally-available/",
+        "status": 200,
+        "finalUrl": "https://blog.github.com/changelog/2025-09-24-copilot-spaces-is-now-generally-available/",
+        "title": "Copilot Spaces is now generally available - GitHub Changelog",
+        "pageDates": [
+          "2025-09-24"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://github.blog/changelog/2026-05-18-copilot-spaces-api-now-generally-available/",
+        "status": 200,
+        "finalUrl": "https://blog.github.com/changelog/2026-05-18-copilot-spaces-api-now-generally-available/",
+        "title": "Copilot Spaces API now generally available - GitHub Changelog",
+        "pageDates": [
+          "2026-05-18"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      }
+    ],
+    "p-github-copilot-modernization": [
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/developer/github-copilot-app-modernization/overview",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/azure/developer/github-copilot-app-modernization/overview",
+        "title": "Analyze Applications and Migrate to Azure by Using GitHub Copilot Modernization - Azure | Microsoft Learn",
+        "pageDates": [
+          "2026-03-11",
+          "2026-11-20"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://github.blog/changelog/2025-09-23-github-copilot-app-modernization-is-now-generally-available-for-java-and-net/",
+        "status": 200,
+        "finalUrl": "https://blog.github.com/changelog/2025-09-23-github-copilot-app-modernization-is-now-generally-available-for-java-and-net/",
+        "title": "GitHub Copilot app modernization is now generally available for Java and .NET - GitHub Changelog",
+        "pageDates": [
+          "2025-09-23"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://techcommunity.microsoft.com/blog/appsonazureblog/closing-the-ai-readiness-gap-with-agentic-modernization/4524011",
+        "status": 200,
+        "finalUrl": "https://techcommunity.microsoft.com/blog/appsonazureblog/closing-the-ai-readiness-gap-with-agentic-modernization/4524011",
+        "title": "Closing the AI-readiness gap with agentic modernization | Microsoft Community Hub",
+        "pageDates": [
+          "2026-06-02"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "text: ing the estate-wide modernization plan azure copilot migration agent (public preview) brings ai to every step of estate modernization planning - from discovery and assessment"
+        ]
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/developer/github-copilot-app-modernization/modernization-agent/overview",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/azure/developer/github-copilot-app-modernization/modernization-agent/overview",
+        "title": "GitHub Copilot Modernization Agent Overview | Microsoft Learn",
+        "pageDates": [
+          "2026-10-27",
+          "2026-11-20"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      }
+    ],
+    "p-github-advanced-security-with-copilot-autofix-and-secret-scanning": [
+      {
+        "url": "https://github.blog/news-insights/product-news/secure-code-more-than-three-times-faster-with-copilot-autofix/",
+        "status": 200,
+        "finalUrl": "https://blog.github.com/news-insights/product-news/secure-code-more-than-three-times-faster-with-copilot-autofix/",
+        "title": "Found means fixed: Secure code more than three times faster with Copilot Autofix - The GitHub Blog",
+        "pageDates": [
+          "2024-08-14",
+          "2025-01-21"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://github.blog/changelog/2021-03-31-secret-scanning-for-private-repositories-is-generally-available/",
+        "status": 200,
+        "finalUrl": "https://blog.github.com/changelog/2021-03-31-secret-scanning-for-private-repositories-is-generally-available/",
+        "title": "Secret scanning for private repositories is generally available! - GitHub Changelog",
+        "pageDates": [
+          "2021-04-01"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://github.blog/changelog/2026-10-15-agentic-autofix-for-code-scanning-alerts-general-availability/",
+        "status": 200,
+        "finalUrl": "https://blog.github.com/changelog/2026-10-15-agentic-autofix-for-code-scanning-alerts-general-availability/",
+        "title": "Agentic autofix for code scanning alerts general availability - GitHub Changelog",
+        "pageDates": [
+          "2026-10-15"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://github.blog/changelog/2026-11-17-secret-scanning-on-demand-for-developers-and-agents/",
+        "status": 200,
+        "finalUrl": "https://blog.github.com/changelog/2026-11-17-secret-scanning-on-demand-for-developers-and-agents/",
+        "title": "Secret scanning on demand for developers and agents - GitHub Changelog",
+        "pageDates": [
+          "2026-11-17"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "text: catch secrets in code changes before they're merged. you can use the public preview in copilot cli and copilot app sessions, through copilot sdk integrations, and in copilot"
+        ]
+      }
+    ]
+  }
+}

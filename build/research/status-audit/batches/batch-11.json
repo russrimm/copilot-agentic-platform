@@ -1,0 +1,134 @@
+{
+  "batch": "batch-11",
+  "asOf": "December 2, 2026",
+  "items": [
+    {
+      "id": "p-power-platform-inventory",
+      "name": "Power Platform inventory",
+      "layer": "Observe and govern",
+      "family": "Power Platform and Copilot Studio governance",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "A unified view for tenant admins of the agents, apps, flows, and sites built on Power Platform across the organization. Admins search, filter, sort, and export resources to map connector usage, find orphaned resources, and check for nonapproved regions.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/power-platform/admin/power-platform-inventory",
+          "title": "Power Platform inventory - Power Platform",
+          "match": "dedicated"
+        },
+        "also": [],
+        "note": ""
+      }
+    },
+    {
+      "id": "p-power-platform-security-overview",
+      "name": "Power Platform security overview",
+      "layer": "Observe and govern",
+      "family": "Power Platform and Copilot Studio governance",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "The Overview page under Security in the Power Platform admin center gives tenant admins one place to assess a security score, act on system-generated recommendations, and manage proactive policies for governance and security.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/power-platform/admin/security/security-overview",
+          "title": "Security overview - Power Platform",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "Managed security",
+            "url": "https://learn.microsoft.com/en-us/power-platform/admin/security/managed-security"
+          }
+        ],
+        "note": ""
+      }
+    },
+    {
+      "id": "p-data-security-investigations",
+      "name": "Data Security Investigations",
+      "layer": "Protect data",
+      "family": "Microsoft Purview",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "Data Security Investigations helps cybersecurity teams use generative AI to analyze and respond to data security incidents, risky insiders and data breaches. Analysts search for impacted data, examine it for risks such as compromised credentials, and collaborate with stakeholders on remediation.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/purview/data-security-investigations",
+          "title": "Learn about Data Security Investigations",
+          "match": "dedicated"
+        },
+        "also": [],
+        "note": ""
+      }
+    },
+    {
+      "id": "p-data-security-posture-management-dspm",
+      "name": "Data Security Posture Management (DSPM)",
+      "layer": "Protect data",
+      "family": "Microsoft Purview",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "Data Security Posture Management helps organizations discover, protect and investigate sensitive data risks across their digital estate, for both traditional apps and AI apps and agents. It consolidates insights from DLP, Insider Risk Management, information protection and Data Security Investigations.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/purview/data-security-posture-management-learn-about",
+          "title": "Learn about Microsoft Purview Data Security Posture Management (DSPM)",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "Data Security Posture Management for AI (classic)",
+            "url": "https://learn.microsoft.com/en-us/purview/dspm-for-ai"
+          }
+        ],
+        "note": ""
+      }
+    },
+    {
+      "id": "p-insider-risk-management-for-ai-and-agents",
+      "name": "Insider Risk Management for AI and agents",
+      "layer": "Protect data",
+      "family": "Microsoft Purview",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "Insider Risk Management monitors AI agent activity and risky AI usage to surface behaviors that could lead to data exposure or compliance violations. The default Risky Agents policy detects risky prompts, agents generating sensitive responses, agents accessing sensitive data and accessing risky websites.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/purview/insider-risk-management-monitoring-agents",
+          "title": "Monitoring agents with Insider Risk Management",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "Insider Risk Management policy templates",
+            "url": "https://learn.microsoft.com/en-us/purview/insider-risk-management-policy-templates"
+          }
+        ],
+        "note": ""
+      }
+    },
+    {
+      "id": "p-security-copilot-agents-in-purview",
+      "name": "Security Copilot agents in Purview",
+      "layer": "Protect data",
+      "family": "Microsoft Purview",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "Security Copilot agents in Microsoft Purview are AI-powered processes for role-based tasks. Triage agents prioritize DLP and Insider Risk Management alerts and explain their reasoning, while posture agents help discover sensitive data and exposed credentials.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/purview/copilot-in-purview-agents-overview",
+          "title": "Security Copilot Agents in Microsoft Purview overview",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "Security Copilot agents in Microsoft Purview",
+            "url": "https://learn.microsoft.com/en-us/purview/copilot-in-purview-agents"
+          }
+        ],
+        "note": ""
+      }
+    }
+  ]
+}

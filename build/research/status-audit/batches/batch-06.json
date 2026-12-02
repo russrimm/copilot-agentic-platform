@@ -1,0 +1,152 @@
+{
+  "batch": "batch-06",
+  "asOf": "December 2, 2026",
+  "items": [
+    {
+      "id": "p-copilot-projects",
+      "name": "Copilot projects",
+      "layer": "Build – every maker",
+      "family": "GitHub Copilot",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "Projects in the GitHub Copilot app give Copilot an ongoing goal and let it coordinate related work across repositories, sessions and recurring tasks, so progress and results stay together as the work evolves.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/training/modules/github-copilot-across-environments/5-1-github-copilot-app",
+          "title": "The GitHub Copilot app - Training",
+          "match": "related"
+        },
+        "also": [
+          {
+            "label": "Working with projects in the GitHub Copilot app",
+            "url": "https://docs.github.com/en/copilot/how-tos/github-copilot-app/working-with-projects"
+          }
+        ],
+        "note": "Projects are part of the GitHub Copilot app; the linked Learn unit covers the app, while GitHub Docs describes projects."
+      }
+    },
+    {
+      "id": "p-third-party-coding-agents-on-github-agent-hq",
+      "name": "Third-party coding agents on GitHub (Agent HQ)",
+      "layer": "Build – every maker",
+      "family": "GitHub Copilot",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "Third-party coding agents, such as Anthropic Claude and OpenAI Codex, work asynchronously alongside Copilot on GitHub. Assign an issue or give a prompt, and the agent makes the changes and opens a pull request for review.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/visualstudio/ide/copilot-specialized-agents?view=visualstudio",
+          "title": "Use GitHub Copilot agents in Visual Studio - Visual Studio (Windows)",
+          "match": "related"
+        },
+        "also": [
+          {
+            "label": "Third-party coding agents (GitHub Docs)",
+            "url": "https://docs.github.com/en/copilot/concepts/agent-capabilities/about-agents/about-third-party-coding-agents"
+          }
+        ],
+        "note": "The linked Learn article covers GitHub cloud agent sessions and custom agents in Visual Studio; GitHub Docs covers third-party agents."
+      }
+    },
+    {
+      "id": "p-github-copilot-cli",
+      "name": "GitHub Copilot CLI",
+      "layer": "Build – every maker",
+      "family": "GitHub Copilot",
+      "chartStatus": "nostatus",
+      "chartStatusLabel": "Status not stated",
+      "leads": {
+        "summary": "A command-line interface that brings Copilot's AI agent to the terminal. Developers can ask questions, write and debug code, work with GitHub.com and have Copilot change a project and create a pull request, interactively or from a single prompt.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/work-iq/mcp/quickstart/github-copilot-cli",
+          "title": "Connect GitHub Copilot CLI to the Work IQ MCP server",
+          "match": "related"
+        },
+        "also": [
+          {
+            "label": "GitHub Copilot CLI (GitHub Docs)",
+            "url": "https://docs.github.com/en/copilot/concepts/copilot-surfaces/copilot-cli"
+          }
+        ],
+        "note": "The linked Learn quickstart shows Copilot CLI connecting to Work IQ over MCP; GitHub Docs covers the CLI itself."
+      }
+    },
+    {
+      "id": "p-copilot-spaces",
+      "name": "Copilot Spaces",
+      "layer": "Build – every maker",
+      "family": "GitHub Copilot",
+      "chartStatus": "nostatus",
+      "chartStatusLabel": "Status not stated",
+      "leads": {
+        "summary": "Spaces organize the context Copilot uses to answer questions, including repositories, code, pull requests, issues, notes, images and uploaded files. Teams can ask grounded questions and share a space with collaborators.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/training/modules/introduction-copilot-spaces/",
+          "title": "Introduction to Copilot Spaces - Training",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "About GitHub Copilot Spaces (GitHub Docs)",
+            "url": "https://docs.github.com/en/copilot/concepts/prompting-and-context/spaces"
+          }
+        ],
+        "note": ""
+      }
+    },
+    {
+      "id": "p-github-copilot-modernization",
+      "name": "GitHub Copilot modernization",
+      "layer": "Build – every maker",
+      "family": "GitHub Copilot",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "An agentic, end-to-end solution that analyzes and upgrades Java, .NET and C++ applications and helps migrate supported apps to Azure. A modernization agent plans work across applications, and IDE tools carry out the changes with humans in the loop.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/azure/developer/github-copilot-app-modernization/overview",
+          "title": "Analyze Applications and Migrate to Azure by Using GitHub Copilot Modernization - Azure",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "Using GitHub Copilot to reduce technical debt (GitHub Docs)",
+            "url": "https://docs.github.com/en/copilot/tutorials/reduce-technical-debt"
+          },
+          {
+            "label": "GitHub Copilot upgrade overview (.NET docs)",
+            "url": "https://learn.microsoft.com/en-us/dotnet/core/porting/github-copilot-upgrade/overview"
+          }
+        ],
+        "note": ""
+      }
+    },
+    {
+      "id": "p-github-advanced-security-with-copilot-autofix-and-secret-scanning",
+      "name": "GitHub Advanced Security with Copilot Autofix and secret scanning",
+      "layer": "Build – every maker",
+      "family": "GitHub Copilot",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "GitHub Advanced Security adds code scanning, secret scanning with push protection and dependency security features to repositories. Copilot Autofix proposes fixes for code scanning alerts that developers review and apply themselves.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/azure/devops/repos/security/configure-github-advanced-security-features?view=azure-devops",
+          "title": "Configure GitHub Advanced Security for Azure DevOps features - Azure Repos",
+          "match": "related"
+        },
+        "also": [
+          {
+            "label": "About GitHub Advanced Security (GitHub Docs)",
+            "url": "https://docs.github.com/en/get-started/learning-about-github/about-github-advanced-security"
+          },
+          {
+            "label": "About autofix for code scanning (GitHub Docs)",
+            "url": "https://docs.github.com/en/code-security/concepts/code-scanning/autofix-for-code-scanning"
+          }
+        ],
+        "note": "The linked Learn article covers GitHub Advanced Security for Azure DevOps (Azure Repos); GitHub Docs covers it for GitHub repositories."
+      }
+    }
+  ]
+}

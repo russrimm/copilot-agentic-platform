@@ -1,0 +1,224 @@
+{
+  "file": "batch-11.json",
+  "checkedAt": "2026-12-02T18:38:51.849Z",
+  "items": {
+    "p-power-platform-inventory": [
+      {
+        "url": "https://www.microsoft.com/en-us/power-platform/blog/power-apps/whats-new-in-power-platform-march-2026-feature-update/",
+        "status": 200,
+        "finalUrl": "https://www.microsoft.com/en-us/power-platform/blog/power-apps/whats-new-in-power-platform-march-2026-feature-update/",
+        "title": "What’s new in Power Platform: March 2026 feature update - Microsoft Power Platform Blog",
+        "pageDates": [
+          "2026-03-19"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "text: ed resources. learn more the new usage page the new usage page is now in public preview with modern dashboards showing adoption trends and resource-level analytics for power app"
+        ]
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/power-platform/admin/power-platform-inventory",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/power-platform/admin/power-platform-inventory",
+        "title": "Power Platform inventory - Power Platform | Microsoft Learn",
+        "pageDates": [
+          "2026-11-06",
+          "2026-11-12"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://www.microsoft.com/en-us/power-platform/blog/power-pages/discover-and-review-power-pages-sites-with-power-platform-inventory-public-preview/",
+        "status": 200,
+        "finalUrl": "https://www.microsoft.com/en-us/power-platform/blog/power-pages/discover-and-review-power-pages-sites-with-power-platform-inventory-public-preview/",
+        "title": "Discover and review Power Pages sites with Power Platform inventory (public preview) - Microsoft Power Platform Blog",
+        "pageDates": [
+          "2026-11-20"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "title: Discover and review Power Pages sites with Power Platform inventory (public preview) - Microsoft Power Platform Blog",
+          "text: discover and review power pages sites with power platform inventory (public preview) - microsoft power platform blog skip to content skip to content skip to main content pow"
+        ]
+      }
+    ],
+    "p-power-platform-security-overview": [
+      {
+        "url": "https://learn.microsoft.com/en-us/power-platform/admin/security/security-overview",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/power-platform/admin/security/security-overview",
+        "title": "Security overview - Power Platform | Microsoft Learn",
+        "pageDates": [
+          "2026-04-10",
+          "2026-08-14"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "text: the following meter symbol: security score (preview) [this section is prerelease documentation and is subject to change.] important this is a preview feature. preview features aren't m"
+        ]
+      }
+    ],
+    "p-data-security-investigations": [
+      {
+        "url": "https://techcommunity.microsoft.com/blog/microsoft-security-blog/microsoft-purview-data-security-investigations-is-now-generally-available/4489363",
+        "status": 200,
+        "finalUrl": "https://techcommunity.microsoft.com/blog/microsoft-security-blog/microsoft-purview-data-security-investigations-is-now-generally-available/4489363",
+        "title": "Microsoft Purview Data Security Investigations is now generally available | Microsoft Community Hub",
+        "pageDates": [
+          "2026-01-26"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "text: ew data security investigations does - and what's new since launching public preview, we've listened closely to customer feedback and made significant enhancements to help te"
+        ]
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/purview/data-security-investigations-posture-agent",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/purview/data-security-investigations-posture-agent",
+        "title": "Get started with the Data Security Posture agent (preview) in Data Security Investigations | Microsoft Learn",
+        "pageDates": [
+          "2026-03-23",
+          "2026-06-12"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "title: Get started with the Data Security Posture agent (preview) in Data Security Investigations | Microsoft Learn"
+        ]
+      }
+    ],
+    "p-data-security-posture-management-dspm": [
+      {
+        "url": "https://www.microsoft.com/en-us/security/blog/2026/05/21/whats-new-in-microsoft-security-may-2026/",
+        "status": 200,
+        "finalUrl": "https://www.microsoft.com/en-us/security/blog/2026/05/21/whats-new-in-microsoft-security-may-2026/",
+        "title": "What’s new in Microsoft Security: May 2026 | Microsoft Security Blog",
+        "pageDates": [
+          "2026-05-21",
+          "2026-10-27"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "text: ai agent execution environment windows 365 for agents , now expanding in public preview, and microsoft agent 365 work together to provide a consistent, secure environment to run"
+        ]
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/purview/whats-new",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/purview/whats-new",
+        "title": "What's new in Microsoft Purview | Microsoft Learn",
+        "pageDates": [
+          "2026-10-16",
+          "2026-10-20"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://www.microsoft.com/releasecommunications/api/v2/m365/rss/532728",
+        "status": 200,
+        "finalUrl": "https://www.microsoft.com/releasecommunications/api/v2/m365/rss/532728",
+        "title": "Microsoft 365 Roadmap - Microsoft Purview: New Microsoft Purview Data Security Posture Management Experience",
+        "pageDates": [],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/purview/data-security-posture-management-considerations",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/purview/data-security-posture-management-considerations",
+        "title": "Considerations for deploying Microsoft Purview Data Security Posture Management | Microsoft Learn",
+        "pageDates": [
+          "2026-05-01",
+          "2026-06-25"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      }
+    ],
+    "p-insider-risk-management-for-ai-and-agents": [
+      {
+        "url": "https://learn.microsoft.com/en-us/purview/insider-risk-management-monitoring-agents",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/purview/insider-risk-management-monitoring-agents",
+        "title": "Monitoring agents with Insider Risk Management | Microsoft Learn",
+        "pageDates": [
+          "2026-08-04"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/purview/insider-risk-management-policy-templates",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/purview/insider-risk-management-policy-templates",
+        "title": "Learn about Insider Risk Management policy templates | Microsoft Learn",
+        "pageDates": [
+          "2025-07-18",
+          "2026-05-05"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://www.microsoft.com/releasecommunications/api/v2/m365/rss/516032",
+        "status": 200,
+        "finalUrl": "https://www.microsoft.com/releasecommunications/api/v2/m365/rss/516032",
+        "title": "Microsoft 365 Roadmap - Microsoft Purview: Insider Risk Management-Insider risk management for agents",
+        "pageDates": [],
+        "quoteVerified": true,
+        "previewMarkers": []
+      }
+    ],
+    "p-security-copilot-agents-in-purview": [
+      {
+        "url": "https://learn.microsoft.com/en-us/purview/copilot-in-purview-agents-overview",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/purview/copilot-in-purview-agents-overview",
+        "title": "Security Copilot Agents in Microsoft Purview overview | Microsoft Learn",
+        "pageDates": [
+          "2026-03-23"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/purview/copilot-in-purview-posture-agent-get-started",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/purview/copilot-in-purview-posture-agent-get-started",
+        "title": "Get started with the Microsoft Purview Posture Agent | Microsoft Learn",
+        "pageDates": [
+          "2026-06-23",
+          "2026-11-30"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "text: ories . get started with the data security posture agent this feature is in preview. the microsoft purview posture agent in data security posture management uses natural lan"
+        ]
+      },
+      {
+        "url": "https://www.microsoft.com/releasecommunications/api/v2/m365/rss/542187",
+        "status": 200,
+        "finalUrl": "https://www.microsoft.com/releasecommunications/api/v2/m365/rss/542187",
+        "title": "Microsoft 365 Roadmap - Microsoft Purview: Data Security Triage agent in DLP is generally available worldwide",
+        "pageDates": [],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/purview/copilot-in-purview-agents",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/purview/copilot-in-purview-agents",
+        "title": "Microsoft Security Copilot agents in Microsoft Purview (preview) | Microsoft Learn",
+        "pageDates": [
+          "2026-02-24"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "title: Microsoft Security Copilot agents in Microsoft Purview (preview) | Microsoft Learn"
+        ]
+      }
+    ]
+  }
+}

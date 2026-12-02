@@ -1,0 +1,124 @@
+{
+  "batch": "batch-01",
+  "asOf": "December 2, 2026",
+  "items": [
+    {
+      "id": "p-copilot-memory-and-personalization",
+      "name": "Copilot memory and personalization",
+      "layer": "People and the flow of work",
+      "family": "Microsoft Copilot app and core experiences",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "Lets Microsoft Copilot remember saved memories, details inferred from chat history and custom instructions, so responses reflect each person's preferences. Memories are stored in a hidden folder of the user's Exchange mailbox, and admins can turn enhanced personalization off.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/copilot/manage/copilot-personalization-memory",
+          "title": "Manage Copilot personalization and memory",
+          "match": "dedicated"
+        },
+        "also": [],
+        "note": ""
+      }
+    },
+    {
+      "id": "p-microsoft-copilot-in-viva-insights",
+      "name": "Microsoft Copilot in Viva Insights",
+      "layer": "People and the flow of work",
+      "family": "Microsoft Viva",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "Copilot in the Viva Insights analyst experience turns a plain-language question into a suggested Power BI report or custom person query, and proposes metrics, filters, and attributes for the analysis.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/viva/insights/advanced/analyst/copilot-query",
+          "title": "Set up your queries using Microsoft Copilot in Viva Insights",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "Data, privacy, and security for Copilot in Viva Insights",
+            "url": "https://learn.microsoft.com/en-us/viva/insights/copilot-data-privacy-security"
+          },
+          {
+            "label": "Introduction to Microsoft Copilot in Microsoft Viva",
+            "url": "https://learn.microsoft.com/en-us/viva/copilot/viva-copilot-overview"
+          }
+        ],
+        "note": ""
+      }
+    },
+    {
+      "id": "p-recall",
+      "name": "Recall",
+      "layer": "People and the flow of work",
+      "family": "Windows and Copilot+ PCs",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "Finds what people have seen on their PC when they describe it in natural language. Recall searches a timeline of screen snapshots that are saved and analyzed locally, and users must opt in before any snapshot is saved.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/windows/client-management/manage-recall",
+          "title": "Manage Recall for Windows clients",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "Application card: Recall",
+            "url": "https://learn.microsoft.com/en-us/windows/ai/cards/recall-application-card"
+          }
+        ],
+        "note": ""
+      }
+    },
+    {
+      "id": "p-project-manager-agent",
+      "name": "Project Manager agent",
+      "layer": "Agents and plugins",
+      "family": "Microsoft prebuilt agents",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "An agent in Microsoft Planner that helps move work forward by creating plans from goals, executing tasks, and acting on feedback with less manual effort.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/planner/turn-off-planner-agent",
+          "title": "Turn off or restrict access to Planner Agent and Planner Agent chat in Planner - Microsoft Planner",
+          "match": "related"
+        },
+        "also": [
+          {
+            "label": "2025 Release Notes for Microsoft 365 Copilot",
+            "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/previous-year-release-notes"
+          },
+          {
+            "label": "Microsoft Planner for admins",
+            "url": "https://learn.microsoft.com/en-us/planner/planner-for-admins"
+          }
+        ],
+        "note": "Current Planner documentation uses the name Planner Agent; the 2025 release notes refer to a Project Manager agent."
+      }
+    },
+    {
+      "id": "p-agent-store-in-microsoft-copilot",
+      "name": "Agent Store in Microsoft Copilot",
+      "layer": "Agents and plugins",
+      "family": "Plugins, connectors and the Agent Store",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "Place in Microsoft Copilot where people find and add agents from Microsoft, trusted partners and their own organization. Admins review submitted agents and control which ones become available.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/copilot/manage/copilot-agent-store",
+          "title": "Understand Agents in Microsoft Copilot",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "Manage agents in the Microsoft 365 admin center",
+            "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/manage-copilot-agents-integrated-apps"
+          }
+        ],
+        "note": "Formerly shown as Agent Store or Agents & Skills, it now appears as the Plugins page, with agents listed alongside skills and connectors."
+      }
+    }
+  ]
+}

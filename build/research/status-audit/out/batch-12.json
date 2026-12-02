@@ -1,0 +1,237 @@
+{
+  "batch": "batch-12",
+  "asOf": "December 2, 2026",
+  "items": {
+    "p-copilot-memory-and-personalization-controls": {
+      "name": "Copilot memory and personalization controls",
+      "chartStatus": "preview",
+      "verdict": "unresolved",
+      "proposedStatus": "preview",
+      "confidence": "low",
+      "evidence": "The Learn admin article for these controls says Copilot personalization and memory are in preview and subject to change. The Microsoft 365 Roadmap lists the memory and personalization updates as Rolling out in the General Availability ring, and a November 18, 2026 Microsoft blog says new memory capabilities are rolling out to general availability. The sources conflict, so the status is not settled.",
+      "sources": [
+        {
+          "url": "https://learn.microsoft.com/en-us/copilot/manage/copilot-personalization-memory",
+          "title": "Manage Copilot personalization and memory",
+          "publisher": "Microsoft Learn",
+          "published": "2026-09-02",
+          "updated": "2026-11-03",
+          "supports": "item",
+          "quote": "Copilot personalization and memory are in preview and subject to change."
+        },
+        {
+          "url": "https://www.microsoft.com/releasecommunications/api/v2/m365/rss/503955",
+          "title": "Microsoft 365 Roadmap - Microsoft Copilot (Microsoft 365): Updates to Memory and Personalization in Microsoft 365 Copilot",
+          "publisher": "Microsoft 365 Roadmap",
+          "published": "2025-09-23",
+          "updated": "2026-09-01",
+          "supports": "item",
+          "quote": "Rolling out General Availability Preview Worldwide (Standard Multi-Tenant) Microsoft Copilot (Microsoft 365)"
+        },
+        {
+          "url": "https://www.microsoft.com/releasecommunications/api/v2/m365/rss/499153",
+          "title": "Microsoft 365 Roadmap - Microsoft Copilot (Microsoft 365): Enhanced personalization with memory in Copilot",
+          "publisher": "Microsoft 365 Roadmap",
+          "published": "2025-07-25",
+          "updated": "2026-09-09",
+          "supports": "item",
+          "quote": "Rolling out General Availability Worldwide (Standard Multi-Tenant) GCC GCC High DoD Microsoft Copilot (Microsoft 365)"
+        },
+        {
+          "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/the-end-of-starting-over-how-work-iq-helps-copilot-understand-you-and-your-work/4571169",
+          "title": "The End of Starting Over: How Work IQ helps Copilot understand you and your work",
+          "publisher": "Microsoft Community Hub",
+          "published": "2026-11-18",
+          "updated": "",
+          "supports": "feature",
+          "quote": "Memory across Microsoft 365 apps. Rolling out to general availability."
+        }
+      ],
+      "scopeNotes": "Former or alternate names: Copilot Memory, Memory in Work IQ. The Learn article ties its preview note to the Frontier program. The same November 2026 blog calls memory citations generally available.",
+      "newestSourceDate": "2026-11-18"
+    },
+    "p-microsoft-purview-protection-policies-for-fabric": {
+      "name": "Microsoft Purview protection policies for Fabric",
+      "chartStatus": "preview",
+      "verdict": "change",
+      "proposedStatus": "ga",
+      "confidence": "medium",
+      "evidence": "A September 16, 2025 Microsoft Security blog post says Purview Information Protection policies for Fabric items are now generally available, with access controls enforced by administrator-defined protection policies. Later Learn pages still carry preview labels: the Fabric how-to names the portal page Protection policies (preview), and the Purview umbrella guide, updated November 12, 2026, is titled (preview). Neither page's text states a status for the Fabric feature.",
+      "sources": [
+        {
+          "url": "https://www.microsoft.com/en-us/security/blog/2025/09/16/microsoft-purview-innovations-for-your-fabric-data-unify-data-security-and-governance-for-the-ai-era/",
+          "title": "Microsoft Purview innovations for your Fabric data: Unify data security and governance for the AI era",
+          "publisher": "Microsoft Security Blog",
+          "published": "2025-09-16",
+          "updated": "",
+          "supports": "item",
+          "quote": "Now generally available, Microsoft Purview Information Protection policies allow Fabric users to manually label Fabric items, with access controls automatically enforced according to pre-defined protection policies set by administrators."
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/fabric/governance/protection-policies-overview",
+          "title": "Protection policies in Microsoft Fabric",
+          "publisher": "Microsoft Learn",
+          "published": "2025-12-03",
+          "updated": "",
+          "supports": "item",
+          "quote": "Microsoft Purview protection access control policies (protection policies) enable organizations to control access to items in Fabric using sensitivity labels."
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/fabric/governance/protection-policies-create",
+          "title": "Create and manage protection policies for Fabric",
+          "publisher": "Microsoft Learn",
+          "published": "2025-12-03",
+          "updated": "",
+          "supports": "context",
+          "quote": "Open the Protection policies (preview) page in the Microsoft Purview portal."
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/purview/data-gov-protection-policy",
+          "title": "Get Started with Protection Policies (preview)",
+          "publisher": "Microsoft Learn",
+          "published": "2026-10-13",
+          "updated": "2026-11-12",
+          "supports": "context",
+          "quote": "Get Started with Protection Policies (preview)"
+        }
+      ],
+      "scopeNotes": "Covers native Fabric items and Power BI semantic models; Power BI reports and dashboards are not supported. The Azure sources variant of protection policies in Purview data governance is a separate feature that Learn labels preview. A June 2026 Fabric community post also calls protection policies for Power BI generally available, but that host is not on the approved list.",
+      "newestSourceDate": "2026-10-13"
+    },
+    "p-sentinel-for-agentic-security": {
+      "name": "Sentinel for agentic security",
+      "chartStatus": "preview",
+      "verdict": "change",
+      "proposedStatus": "ga",
+      "confidence": "medium",
+      "evidence": "Microsoft Sentinel as a SIEM and platform for agentic defense is generally available: Learn What's new lists the data lake as GA (September 2025) and Sentinel as GA in the Defender portal (January 2026), and a November 18, 2025 Microsoft Security blog announced GA of the Sentinel MCP server and said the Sentinel graph is generally available. Custom graphs and graph MCP tools stay in preview, and one Learn overview link still says preview.",
+      "sources": [
+        {
+          "url": "https://learn.microsoft.com/en-us/azure/sentinel/whats-new",
+          "title": "What's new in Microsoft Sentinel",
+          "publisher": "Microsoft Learn",
+          "published": "2025-09-01",
+          "updated": "2026-11-16",
+          "supports": "item",
+          "quote": "Microsoft Sentinel data lake is now generally available (GA)"
+        },
+        {
+          "url": "https://techcommunity.microsoft.com/blog/microsoft-security-blog/microsoft-sentinel-mcp-server---generally-available-with-exciting-new-capabiliti/4470125",
+          "title": "Microsoft Sentinel MCP server - Generally Available With Exciting New Capabilities",
+          "publisher": "Microsoft Community Hub",
+          "published": "2025-11-18",
+          "updated": "",
+          "supports": "feature",
+          "quote": "Today, we’re excited to announce the General Availability of Microsoft Sentinel MCP (Model Context Protocol) server, a fully managed cloud service built on an open standard that empowers AI agents to seamlessly access your entire security context through natural language, eliminating the need for complex data engineering as you build agents."
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/azure/sentinel/datalake/sentinel-graph-overview",
+          "title": "What is Microsoft Sentinel graph?",
+          "publisher": "Microsoft Learn",
+          "published": "2026-08-07",
+          "updated": "",
+          "supports": "feature",
+          "quote": "Custom graphs in Microsoft Sentinel (preview)"
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/azure/sentinel/sentinel-overview",
+          "title": "What is Microsoft Sentinel?",
+          "publisher": "Microsoft Learn",
+          "published": "2025-09-14",
+          "updated": "2026-05-14",
+          "supports": "context",
+          "quote": "Get started with Microsoft Sentinel MCP server (preview)"
+        }
+      ],
+      "scopeNotes": "Preview features inside the platform: custom graphs, the Defender portal graphs experience for custom graphs, and the graph MCP tool collection (preview as of June 2026). Entity analyzer in the MCP server became GA in April 2026. Only the Azure portal experience retires on March 31, 2027; Sentinel continues in the Defender portal.",
+      "newestSourceDate": "2026-08-07"
+    },
+    "p-global-secure-access-for-ai": {
+      "name": "Global Secure Access for AI",
+      "chartStatus": "preview",
+      "verdict": "mixed",
+      "proposedStatus": "preview",
+      "confidence": "medium",
+      "evidence": "Prompt injection protection in the AI Gateway reached general availability (Entra release notes, November 2025), while Generative AI Insights, the prompt and MCP logging feature, is still in preview, as is AI agent discovery. The box bundles features with different statuses, so no single dot fits.",
+      "sources": [
+        {
+          "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new-archive",
+          "title": "Archive for Microsoft Entra releases and announcements",
+          "publisher": "Microsoft Learn",
+          "published": "2025-11-01",
+          "updated": "2026-06-15",
+          "supports": "feature",
+          "quote": "General Availability - Protect enterprise GenAI applications with Prompt Injection Protection"
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/entra/global-secure-access/concept-generative-ai-insights",
+          "title": "Generative AI Insights in Global Secure Access (preview)",
+          "publisher": "Microsoft Learn",
+          "published": "2026-06-04",
+          "updated": "2026-06-11",
+          "supports": "feature",
+          "quote": "Generative AI Insights logging is currently in preview."
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/entra/global-secure-access/concept-ai-agent-discovery",
+          "title": "AI agent discovery in Global Secure Access (preview)",
+          "publisher": "Microsoft Learn",
+          "published": "2026-11-22",
+          "updated": "2026-11-23",
+          "supports": "context",
+          "quote": "AI agent discovery, including unclassified agent discovery, is in preview."
+        }
+      ],
+      "scopeNotes": "Shadow AI discovery and network controls for Copilot Studio agents carry no preview or GA label on their Learn pages.",
+      "newestSourceDate": "2026-11-22"
+    },
+    "p-intune-controls-for-local-ai-agents": {
+      "name": "Intune controls for local AI agents",
+      "chartStatus": "preview",
+      "verdict": "confirmed",
+      "proposedStatus": "preview",
+      "confidence": "high",
+      "evidence": "The Intune baseline for local AI agents is still labeled Preview: a November 17, 2026 Intune Customer Success post calls it the Local AI Agent Baseline - OpenClaw (Preview), introduced in May 2026, and the Intune What's new entry for the week of June 8, 2026 says the feature is in preview. The November 12, 2026 baselines overview still lists it as (Preview).",
+      "sources": [
+        {
+          "url": "https://techcommunity.microsoft.com/blog/IntuneCustomerSuccess/a-guide-to-governing-local-ai-agents-with-intune/4573284",
+          "title": "A guide to governing local AI agents with Intune",
+          "publisher": "Microsoft Community Hub",
+          "published": "2026-11-17",
+          "updated": "",
+          "supports": "item",
+          "quote": "On Windows devices where these runtimes aren’t needed, the Local AI Agent Baseline - OpenClaw (Preview), introduced in May 2026, can help disable or restrict them."
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/intune/whats-new/",
+          "title": "What's new in Microsoft Intune",
+          "publisher": "Microsoft Learn",
+          "published": "2026-06-08",
+          "updated": "2026-11-30",
+          "supports": "item",
+          "quote": "Use the Local AI Agent Baseline - OpenClaw (Preview) to block users from using OpenClaw."
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/intune/device-security/security-baselines/overview",
+          "title": "Learn about Intune security baselines for Windows devices",
+          "publisher": "Microsoft Learn",
+          "published": "2026-11-12",
+          "updated": "",
+          "supports": "item",
+          "quote": "Local AI Agent Baseline - OpenClaw (Preview)"
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/intune/device-security/security-baselines/ref-openclaw-settings",
+          "title": "Settings list for the Local AI Agent Baseline - OpenClaw security baseline in Intune",
+          "publisher": "Microsoft Learn",
+          "published": "2026-05-29",
+          "updated": "2026-06-02",
+          "supports": "item",
+          "quote": "Local AI Agent Baseline - OpenClaw (Preview), Version 1"
+        }
+      ],
+      "scopeNotes": "Covers the OpenClaw baseline plus the properties catalog and Device Query pieces announced with it. The Intune software compliance policy for local AI agents is also described as public preview.",
+      "newestSourceDate": "2026-11-17"
+    }
+  }
+}

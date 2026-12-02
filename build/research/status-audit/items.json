@@ -1,0 +1,1487 @@
+{
+  "asOf": "December 2, 2026",
+  "items": [
+    {
+      "id": "p-copilot-memory-and-personalization",
+      "name": "Copilot memory and personalization",
+      "layer": "People and the flow of work",
+      "family": "Microsoft Copilot app and core experiences",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "Lets Microsoft Copilot remember saved memories, details inferred from chat history and custom instructions, so responses reflect each person's preferences. Memories are stored in a hidden folder of the user's Exchange mailbox, and admins can turn enhanced personalization off.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/copilot/manage/copilot-personalization-memory",
+          "title": "Manage Copilot personalization and memory",
+          "match": "dedicated"
+        },
+        "also": [],
+        "note": ""
+      }
+    },
+    {
+      "id": "p-microsoft-copilot-in-viva-insights",
+      "name": "Microsoft Copilot in Viva Insights",
+      "layer": "People and the flow of work",
+      "family": "Microsoft Viva",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "Copilot in the Viva Insights analyst experience turns a plain-language question into a suggested Power BI report or custom person query, and proposes metrics, filters, and attributes for the analysis.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/viva/insights/advanced/analyst/copilot-query",
+          "title": "Set up your queries using Microsoft Copilot in Viva Insights",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "Data, privacy, and security for Copilot in Viva Insights",
+            "url": "https://learn.microsoft.com/en-us/viva/insights/copilot-data-privacy-security"
+          },
+          {
+            "label": "Introduction to Microsoft Copilot in Microsoft Viva",
+            "url": "https://learn.microsoft.com/en-us/viva/copilot/viva-copilot-overview"
+          }
+        ],
+        "note": ""
+      }
+    },
+    {
+      "id": "p-recall",
+      "name": "Recall",
+      "layer": "People and the flow of work",
+      "family": "Windows and Copilot+ PCs",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "Finds what people have seen on their PC when they describe it in natural language. Recall searches a timeline of screen snapshots that are saved and analyzed locally, and users must opt in before any snapshot is saved.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/windows/client-management/manage-recall",
+          "title": "Manage Recall for Windows clients",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "Application card: Recall",
+            "url": "https://learn.microsoft.com/en-us/windows/ai/cards/recall-application-card"
+          }
+        ],
+        "note": ""
+      }
+    },
+    {
+      "id": "p-project-manager-agent",
+      "name": "Project Manager agent",
+      "layer": "Agents and plugins",
+      "family": "Microsoft prebuilt agents",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "An agent in Microsoft Planner that helps move work forward by creating plans from goals, executing tasks, and acting on feedback with less manual effort.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/planner/turn-off-planner-agent",
+          "title": "Turn off or restrict access to Planner Agent and Planner Agent chat in Planner - Microsoft Planner",
+          "match": "related"
+        },
+        "also": [
+          {
+            "label": "2025 Release Notes for Microsoft 365 Copilot",
+            "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/previous-year-release-notes"
+          },
+          {
+            "label": "Microsoft Planner for admins",
+            "url": "https://learn.microsoft.com/en-us/planner/planner-for-admins"
+          }
+        ],
+        "note": "Current Planner documentation uses the name Planner Agent; the 2025 release notes refer to a Project Manager agent."
+      }
+    },
+    {
+      "id": "p-agent-store-in-microsoft-copilot",
+      "name": "Agent Store in Microsoft Copilot",
+      "layer": "Agents and plugins",
+      "family": "Plugins, connectors and the Agent Store",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "Place in Microsoft Copilot where people find and add agents from Microsoft, trusted partners and their own organization. Admins review submitted agents and control which ones become available.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/copilot/manage/copilot-agent-store",
+          "title": "Understand Agents in Microsoft Copilot",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "Manage agents in the Microsoft 365 admin center",
+            "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/manage-copilot-agents-integrated-apps"
+          }
+        ],
+        "note": "Formerly shown as Agent Store or Agents & Skills, it now appears as the Plugins page, with agents listed alongside skills and connectors."
+      }
+    },
+    {
+      "id": "p-salesforce-in-copilot",
+      "name": "Salesforce in Copilot",
+      "layer": "Agents and plugins",
+      "family": "Dynamics 365 and business agents",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "A Microsoft and Salesforce integration that brings live Salesforce CRM data and Salesforce-built skills into Microsoft 365 Copilot. Users work with accounts, deals and pipelines in natural language, and Salesforce permissions continue to govern what each person can see.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/salesforce-admin-published-federated-connector",
+          "title": "Salesforce connector (preview) - Copilotforce - Microsoft 365 Copilot connectors",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "Federated connectors overview",
+            "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/federated-connectors-overview"
+          }
+        ],
+        "note": "Learn documents this as the Salesforce connector, also known as Copilotforce."
+      }
+    },
+    {
+      "id": "p-other-dynamics-365-sales-agents",
+      "name": "Other Dynamics 365 Sales agents",
+      "layer": "Agents and plugins",
+      "family": "Dynamics 365 and business agents",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "Additional AI agents in Dynamics 365 Sales that help sellers work opportunities and answer data questions. They include Sales Opportunity Agent, Sales Research Agent and Recommended Actions Agent, plus AI-powered data enrichment for sales records.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/dynamics365/sales/ai-agent-overview",
+          "title": "AI agents in Dynamics 365 Sales",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "Sales Opportunity Agent overview",
+            "url": "https://learn.microsoft.com/en-us/dynamics365/sales/sales-opportunity-agent"
+          },
+          {
+            "label": "Sales Research Agent overview",
+            "url": "https://learn.microsoft.com/en-us/dynamics365/sales/sales-research-agent"
+          }
+        ],
+        "note": "Learn says Sales Close Agent can't be created from September 30, 2026 and existing instances are removed October 30, 2026; use Sales Development agent."
+      }
+    },
+    {
+      "id": "p-case-management-agent",
+      "name": "Case Management Agent",
+      "layer": "Agents and plugins",
+      "family": "Dynamics 365 and business agents",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "Automation for the case lifecycle in Dynamics 365 Customer Service. The agent creates cases from conversations, updates case fields, drafts or sends resolution emails, and can follow up and close cases, depending on the automation level that admins configure.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/case-management-global-settings",
+          "title": "Configure global settings for Case Management Agent",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "Use Case Management Agent to create and update cases",
+            "url": "https://learn.microsoft.com/en-us/dynamics365/customer-service/use/use-case-creation-agent"
+          },
+          {
+            "label": "Create rollout plans to manage AI agents",
+            "url": "https://learn.microsoft.com/en-us/dynamics365/contact-center/administer/create-rollout-plans"
+          }
+        ],
+        "note": ""
+      }
+    },
+    {
+      "id": "p-customer-intent-agent",
+      "name": "Customer Intent Agent",
+      "layer": "Agents and plugins",
+      "family": "Dynamics 365 and business agents",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "A Dynamics 365 agent that uses generative AI to discover customer intents from past service interactions and build an intent library. Representatives and self-service agents use the intents to understand needs, ask follow-up questions and suggest solutions.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/dynamics365/contact-center/administer/overview-customer-intent-agent",
+          "title": "Overview of Customer Intent Agent",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "Manage Customer Intent Agent",
+            "url": "https://learn.microsoft.com/en-us/dynamics365/contact-center/administer/manage-customer-intent-agent"
+          },
+          {
+            "label": "Use intent-based suggestions",
+            "url": "https://learn.microsoft.com/en-us/dynamics365/contact-center/use/use-intent-suggestions"
+          }
+        ],
+        "note": ""
+      }
+    },
+    {
+      "id": "p-customer-knowledge-management-agent",
+      "name": "Customer Knowledge Management Agent",
+      "layer": "Agents and plugins",
+      "family": "Dynamics 365 and business agents",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "Knowledge creation and maintenance for Dynamics 365 Customer Service. The agent drafts articles from cases, conversations and other supported data sources, and admins define automation plans, scope fields and article defaults that control how drafts are generated.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/set-up-customer-knowledge-management-agent",
+          "title": "Set up Customer Knowledge Management Agent",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "Manage Customer Knowledge Management Agent (classic experience)",
+            "url": "https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/admin-km-agent"
+          }
+        ],
+        "note": ""
+      }
+    },
+    {
+      "id": "p-quality-evaluation-agent",
+      "name": "Quality Evaluation Agent",
+      "layer": "Agents and plugins",
+      "family": "Dynamics 365 and business agents",
+      "chartStatus": "nostatus",
+      "chartStatusLabel": "Status not stated",
+      "leads": {
+        "summary": "An AI agent that scores customer service interactions against a supervisor-defined evaluation framework. It evaluates cases, conversations and emails, generates summaries and recommended actions, and gives supervisors consistent, scalable visibility into quality trends.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/dynamics365/contact-center/administer/manage-quality-evaluation-agent",
+          "title": "Manage quality evaluation",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "Overview of Quality Management",
+            "url": "https://learn.microsoft.com/en-us/dynamics365/contact-center/use/overview-quality-management"
+          }
+        ],
+        "note": "Learn's setup article calls the capability quality evaluation. Evaluations aren't intended for decisions that affect employment, such as compensation, rewards or seniority."
+      }
+    },
+    {
+      "id": "p-dynamics-365-customer-service-plugin-for-copilot-cowork",
+      "name": "Dynamics 365 Customer Service plugin for Copilot Cowork",
+      "layer": "Agents and plugins",
+      "family": "Dynamics 365 and business agents",
+      "chartStatus": "nostatus",
+      "chartStatusLabel": "Status not stated",
+      "leads": {
+        "summary": "Plugin that lets users delegate end-to-end case workflows to Copilot Cowork, grounded in Dynamics 365 Customer Service data. It helps investigate issues, surface the right records, draft replies and coordinate next steps, with checkpoints before anything is committed.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/dynamics365/customer-service/use/use-copilot-cowork-service-skills",
+          "title": "Use Dynamics 365 Customer Service skills in Copilot Cowork",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "Available plugins for Copilot Cowork",
+            "url": "https://learn.microsoft.com/en-us/copilot/cowork/cowork-available-plugins"
+          },
+          {
+            "label": "Overview of Dynamics 365 Customer Service MCP tools",
+            "url": "https://learn.microsoft.com/en-us/dynamics365/customer-service/develop/mcp-tools-overview"
+          }
+        ],
+        "note": "Service for Cowork is a separate role-based plugin, not the Dynamics 365 Customer Service plugin."
+      }
+    },
+    {
+      "id": "p-scheduling-operations-agent",
+      "name": "Scheduling Operations Agent",
+      "layer": "Agents and plugins",
+      "family": "Dynamics 365 and business agents",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "An agent in Dynamics 365 Field Service that optimizes schedules for one or more technicians at once. Dispatchers use it to handle cancellations, delays, backlogs and inefficient routes through interactive or batch runs, and can review suggested schedules before applying them.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/dynamics365/field-service/soa-overview",
+          "title": "Scheduling Operations Agent overview (preview) - Dynamics 365 Field Service",
+          "match": "dedicated"
+        },
+        "also": [],
+        "note": ""
+      }
+    },
+    {
+      "id": "p-field-service-capabilities-in-service-agent",
+      "name": "Field Service capabilities in Service Agent",
+      "layer": "Agents and plugins",
+      "family": "Dynamics 365 and business agents",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "Service Agent helps technicians, dispatchers and service managers work with Dynamics 365 Field Service through conversation. Users review schedules, prepare for jobs, record completed work and coordinate service visits without opening each record separately.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/dynamics365/field-service/service-agent-overview",
+          "title": "Field Service capabilities in Service Agent (preview) - Dynamics 365 Field Service",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "How MCP tools support Field Service scenarios",
+            "url": "https://learn.microsoft.com/en-us/dynamics365/field-service/service-agent-mcp-tools-overview"
+          },
+          {
+            "label": "Overview of Service Agent",
+            "url": "https://learn.microsoft.com/en-us/dynamics365/customer-service/use/service-agent-overview"
+          }
+        ],
+        "note": "Field Service and Customer Service capabilities use the same Service Agent."
+      }
+    },
+    {
+      "id": "p-account-reconciliation-agent",
+      "name": "Account Reconciliation Agent",
+      "layer": "Agents and plugins",
+      "family": "Dynamics 365 and business agents",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "An agent in Dynamics 365 Finance that makes subledger-to-general-ledger reconciliation proactive instead of reactive. It evaluates exceptions in the Account reconciliation workspace, recommends actions such as creating a journal entry, and logs every exception's history.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/dynamics365/finance/general-ledger/acct-rec-agent",
+          "title": "Account Reconciliation Agent (production ready preview) - Finance | Dynamics 365",
+          "match": "dedicated"
+        },
+        "also": [],
+        "note": ""
+      }
+    },
+    {
+      "id": "p-financial-reconciliation-agent",
+      "name": "Financial Reconciliation agent",
+      "layer": "Agents and plugins",
+      "family": "Dynamics 365 and business agents",
+      "chartStatus": "nostatus",
+      "chartStatusLabel": "Status not stated",
+      "leads": {
+        "summary": "A Finance Agent capability in Microsoft 365 Excel that reconciles two data sets held as tables in a workbook. AI suggests matching rules, and a report categorizes matched and unmatched transactions with a generative AI summary of discrepancies.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/copilot/finance/reconcile/reconcile-overview",
+          "title": "Reconciliation in Excel",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "Welcome to Finance Agent",
+            "url": "https://learn.microsoft.com/en-us/copilot/finance/welcome"
+          },
+          {
+            "label": "Reconcile data with the Financial Reconciliation agent",
+            "url": "https://learn.microsoft.com/en-us/copilot/finance/reconcile/reconcile-data"
+          }
+        ],
+        "note": ""
+      }
+    },
+    {
+      "id": "p-expense-agent-time-and-expense-agent",
+      "name": "Expense Agent / Time and Expense Agent",
+      "layer": "Agents and plugins",
+      "family": "Dynamics 365 and business agents",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "AI agents for Dynamics 365 Project Operations that reduce manual expense work. Expense Agent turns receipts into itemized expense lines and reports, while the Time and Expense Agent pre-reviews time, expense and material entries against policy documents.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/dynamics365/project-operations/expense/expense-agent-overview",
+          "title": "Expense Agent overview (Preview)",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "Approvals Agent overview",
+            "url": "https://learn.microsoft.com/en-us/dynamics365/project-operations/approvals/approvals-agent-intro"
+          }
+        ],
+        "note": "Learn uses the name Time and Expense Agent for the approvals feature that reviews time, expense and material entries."
+      }
+    },
+    {
+      "id": "p-procurement-agent-supplier-communications",
+      "name": "Procurement Agent – supplier communications",
+      "layer": "Agents and plugins",
+      "family": "Dynamics 365 and business agents",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "The supplier communications capability of the Procurement Agent in Dynamics 365 Supply Chain Management automates routine vendor communication. It reads supplier emails to identify purchase order confirmations and change requests, and generates follow-up emails so purchasers focus on exceptions.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/procurement-agent-supplier-com-overview",
+          "title": "Supplier communications features of the Procurement Agent (production-ready preview) - Supply Chain Management | Dynamics 365",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "Procurement Agent overview",
+            "url": "https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/procurement-agent-overview"
+          }
+        ],
+        "note": "Supplier communications is one of two Procurement Agent capabilities; the other is impact analysis."
+      }
+    },
+    {
+      "id": "p-sales-order-agent",
+      "name": "Sales Order Agent",
+      "layer": "Agents and plugins",
+      "family": "Dynamics 365 and business agents",
+      "chartStatus": "nostatus",
+      "chartStatusLabel": "Status not stated",
+      "leads": {
+        "summary": "A Business Central agent that automates capturing sales orders from customer emails. It locates the customer, checks inventory, clarifies missing details through multiturn email conversations, and replies with a PDF sales quote or order based on configuration.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/sales-order-agent",
+          "title": "Sales Order Agent overview - Business Central",
+          "match": "dedicated"
+        },
+        "also": [],
+        "note": ""
+      }
+    },
+    {
+      "id": "p-payables-agent",
+      "name": "Payables Agent",
+      "layer": "Agents and plugins",
+      "family": "Dynamics 365 and business agents",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "In Business Central, the Payables Agent processes vendor invoices and credit notes end to end. It monitors mailboxes for incoming documents, uses AI to analyze PDF content, and shows purchase document drafts to agent supervisors for review.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/payables-agent",
+          "title": "Payables Agent Overview in Business Central - Business Central",
+          "match": "dedicated"
+        },
+        "also": [],
+        "note": "Validated and supported in English only; other languages might not work as intended."
+      }
+    },
+    {
+      "id": "p-customer-insights-journeys-agents-and-copilot",
+      "name": "Customer Insights – Journeys agents and Copilot",
+      "layer": "Agents and plugins",
+      "family": "Dynamics 365 and business agents",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "AI features in Dynamics 365 Customer Insights – Journeys that let marketers work in natural language. They build journeys, define audience segments, draft and rewrite emails and recommend images, and include agents for journey creation and send-time optimization.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/dynamics365/customer-insights/journeys/copilot-overview",
+          "title": "Copilot features in Customer Insights - Journeys - Dynamics 365 Customer Insights",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "Introduction to AI Hub in Customer Insights – Journeys",
+            "url": "https://learn.microsoft.com/en-us/dynamics365/customer-insights/journeys/ai-hub"
+          },
+          {
+            "label": "Journey Creation Agent in Customer Insights – Journeys",
+            "url": "https://learn.microsoft.com/en-us/dynamics365/customer-insights/journeys/journey-creation-agent"
+          }
+        ],
+        "note": ""
+      }
+    },
+    {
+      "id": "p-microsoft-copilot-tuning-and-frontier-tuning",
+      "name": "Microsoft Copilot Tuning and Frontier Tuning",
+      "layer": "Build – every maker",
+      "family": "No-code agent builders",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "Organizations can tune large language models with their own data to create task-specific agents, starting from templates in Agent Builder. Tuned agents reflect domain terminology, tone and quality standards, and tuning stays inside the Microsoft 365 trust boundary.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/copilot/manage/copilot-tuning-overview",
+          "title": "Microsoft Copilot Tuning Overview (early access preview)",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "Copilot Tuning admin guide",
+            "url": "https://learn.microsoft.com/en-us/copilot/manage/copilot-tuning-admin-guide"
+          },
+          {
+            "label": "Get started with the Microsoft Frontier Program",
+            "url": "https://learn.microsoft.com/en-us/microsoft-365/admin/manage/get-started-frontier?view=o365-worldwide"
+          }
+        ],
+        "note": "Learn documents this as Microsoft Copilot Tuning. The Frontier Program gives organizations opt-in preview access to emerging Microsoft 365 features."
+      }
+    },
+    {
+      "id": "p-customer-conversation-harness",
+      "name": "Customer Conversation harness",
+      "layer": "Build – every maker",
+      "family": "Microsoft Copilot Studio",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "Built for customer-facing scenarios over voice and chat, this harness runs a primary agent with specialized sub-agents in a multi-agent architecture. Each sub-agent can have its own escalation path to a human representative, as in a contact center.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/overview-customer-conversation",
+          "title": "Agents powered by the Customer Conversation harness overview - Microsoft Copilot Studio",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "Create a new agent (Customer Conversation)",
+            "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/build-new-agent-customer-conversation"
+          },
+          {
+            "label": "Voice agents with Teams Phone Agent (Customer Conversation)",
+            "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/voice-teams-phone-agent-customer-conversation"
+          }
+        ],
+        "note": "Connecting an agent to a live contact center is done in the Microsoft Contact Center Intelligence portal by an Omnichannel Admin."
+      }
+    },
+    {
+      "id": "p-autonomous-agents-and-agent-accounts",
+      "name": "Autonomous agents and agent accounts",
+      "layer": "Build – every maker",
+      "family": "Microsoft Copilot Studio",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "Autonomous agents start work when an event occurs in a connected service, such as a new SharePoint item, an incoming email or a scheduled time. An agent account gives an agent its own Microsoft Entra ID, mailbox and presence in Microsoft Teams and the directory.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/authoring-add-event-trigger",
+          "title": "Add triggers to an agent (Microsoft Copilot) (preview) - Microsoft Copilot Studio",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "Give your agent an account (Frontier)",
+            "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/authoring-agent-account"
+          }
+        ],
+        "note": "Agent accounts are part of the Frontier program and need Microsoft 365 Frontier for AI Teammates licenses."
+      }
+    },
+    {
+      "id": "p-copilot-studio-mcp-server-for-vs-code-github-copilot-cli",
+      "name": "Copilot Studio MCP server for VS Code / GitHub Copilot CLI",
+      "layer": "Build – every maker",
+      "family": "Microsoft Copilot Studio",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "A Microsoft-published MCP server that brings Copilot Studio tools into MCP-compatible clients such as Visual Studio Code and GitHub Copilot CLI. Makers can create, test, publish and monitor agents and workflows without leaving the tool, with access tied to their identity and environment permissions.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/copilot-studio-mcp",
+          "title": "Connect to Microsoft Copilot Studio with MCP - Microsoft Copilot Studio",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "Connect with Visual Studio Code and GitHub Copilot CLI",
+            "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/copilot-studio-mcp-vscode-copilot-cli"
+          },
+          {
+            "label": "GitHub Docs: Adding MCP servers for GitHub Copilot CLI",
+            "url": "https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/add-mcp-servers"
+          }
+        ],
+        "note": ""
+      }
+    },
+    {
+      "id": "p-custom-engine-agents-for-microsoft-365",
+      "name": "Custom engine agents for Microsoft 365",
+      "layer": "Build – every maker",
+      "family": "Extend Microsoft 365 Copilot",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "Specialized chat experiences built on any large language model, with full control over orchestration, AI models and data integrations. They can be created low-code in Copilot Studio or pro-code with SDKs and Microsoft Foundry.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/overview-custom-engine-agent",
+          "title": "Custom Engine Agents for Microsoft 365",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "Build Copilot-powered apps",
+            "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/apps-agents-overview"
+          }
+        ],
+        "note": ""
+      }
+    },
+    {
+      "id": "p-api-plugins-and-mcp-actions-for-declarative-agents",
+      "name": "API plugins and MCP actions for declarative agents",
+      "layer": "Build – every maker",
+      "family": "Extend Microsoft 365 Copilot",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "Custom actions that let a declarative agent in Microsoft 365 Copilot call Model Context Protocol (MCP) servers or REST APIs described by OpenAPI. Users can query the service and, where supported, create, update or delete data through natural language prompts.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/plugins/overview-plugins",
+          "title": "MCP and API plugins for declarative agents",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "What is a Microsoft 365 Copilot plugin?",
+            "url": "https://learn.microsoft.com/en-us/plugins/overview"
+          }
+        ],
+        "note": ""
+      }
+    },
+    {
+      "id": "p-copilot-projects",
+      "name": "Copilot projects",
+      "layer": "Build – every maker",
+      "family": "GitHub Copilot",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "Projects in the GitHub Copilot app give Copilot an ongoing goal and let it coordinate related work across repositories, sessions and recurring tasks, so progress and results stay together as the work evolves.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/training/modules/github-copilot-across-environments/5-1-github-copilot-app",
+          "title": "The GitHub Copilot app - Training",
+          "match": "related"
+        },
+        "also": [
+          {
+            "label": "Working with projects in the GitHub Copilot app",
+            "url": "https://docs.github.com/en/copilot/how-tos/github-copilot-app/working-with-projects"
+          }
+        ],
+        "note": "Projects are part of the GitHub Copilot app; the linked Learn unit covers the app, while GitHub Docs describes projects."
+      }
+    },
+    {
+      "id": "p-third-party-coding-agents-on-github-agent-hq",
+      "name": "Third-party coding agents on GitHub (Agent HQ)",
+      "layer": "Build – every maker",
+      "family": "GitHub Copilot",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "Third-party coding agents, such as Anthropic Claude and OpenAI Codex, work asynchronously alongside Copilot on GitHub. Assign an issue or give a prompt, and the agent makes the changes and opens a pull request for review.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/visualstudio/ide/copilot-specialized-agents?view=visualstudio",
+          "title": "Use GitHub Copilot agents in Visual Studio - Visual Studio (Windows)",
+          "match": "related"
+        },
+        "also": [
+          {
+            "label": "Third-party coding agents (GitHub Docs)",
+            "url": "https://docs.github.com/en/copilot/concepts/agent-capabilities/about-agents/about-third-party-coding-agents"
+          }
+        ],
+        "note": "The linked Learn article covers GitHub cloud agent sessions and custom agents in Visual Studio; GitHub Docs covers third-party agents."
+      }
+    },
+    {
+      "id": "p-github-copilot-cli",
+      "name": "GitHub Copilot CLI",
+      "layer": "Build – every maker",
+      "family": "GitHub Copilot",
+      "chartStatus": "nostatus",
+      "chartStatusLabel": "Status not stated",
+      "leads": {
+        "summary": "A command-line interface that brings Copilot's AI agent to the terminal. Developers can ask questions, write and debug code, work with GitHub.com and have Copilot change a project and create a pull request, interactively or from a single prompt.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/work-iq/mcp/quickstart/github-copilot-cli",
+          "title": "Connect GitHub Copilot CLI to the Work IQ MCP server",
+          "match": "related"
+        },
+        "also": [
+          {
+            "label": "GitHub Copilot CLI (GitHub Docs)",
+            "url": "https://docs.github.com/en/copilot/concepts/copilot-surfaces/copilot-cli"
+          }
+        ],
+        "note": "The linked Learn quickstart shows Copilot CLI connecting to Work IQ over MCP; GitHub Docs covers the CLI itself."
+      }
+    },
+    {
+      "id": "p-copilot-spaces",
+      "name": "Copilot Spaces",
+      "layer": "Build – every maker",
+      "family": "GitHub Copilot",
+      "chartStatus": "nostatus",
+      "chartStatusLabel": "Status not stated",
+      "leads": {
+        "summary": "Spaces organize the context Copilot uses to answer questions, including repositories, code, pull requests, issues, notes, images and uploaded files. Teams can ask grounded questions and share a space with collaborators.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/training/modules/introduction-copilot-spaces/",
+          "title": "Introduction to Copilot Spaces - Training",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "About GitHub Copilot Spaces (GitHub Docs)",
+            "url": "https://docs.github.com/en/copilot/concepts/prompting-and-context/spaces"
+          }
+        ],
+        "note": ""
+      }
+    },
+    {
+      "id": "p-github-copilot-modernization",
+      "name": "GitHub Copilot modernization",
+      "layer": "Build – every maker",
+      "family": "GitHub Copilot",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "An agentic, end-to-end solution that analyzes and upgrades Java, .NET and C++ applications and helps migrate supported apps to Azure. A modernization agent plans work across applications, and IDE tools carry out the changes with humans in the loop.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/azure/developer/github-copilot-app-modernization/overview",
+          "title": "Analyze Applications and Migrate to Azure by Using GitHub Copilot Modernization - Azure",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "Using GitHub Copilot to reduce technical debt (GitHub Docs)",
+            "url": "https://docs.github.com/en/copilot/tutorials/reduce-technical-debt"
+          },
+          {
+            "label": "GitHub Copilot upgrade overview (.NET docs)",
+            "url": "https://learn.microsoft.com/en-us/dotnet/core/porting/github-copilot-upgrade/overview"
+          }
+        ],
+        "note": ""
+      }
+    },
+    {
+      "id": "p-github-advanced-security-with-copilot-autofix-and-secret-scanning",
+      "name": "GitHub Advanced Security with Copilot Autofix and secret scanning",
+      "layer": "Build – every maker",
+      "family": "GitHub Copilot",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "GitHub Advanced Security adds code scanning, secret scanning with push protection and dependency security features to repositories. Copilot Autofix proposes fixes for code scanning alerts that developers review and apply themselves.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/azure/devops/repos/security/configure-github-advanced-security-features?view=azure-devops",
+          "title": "Configure GitHub Advanced Security for Azure DevOps features - Azure Repos",
+          "match": "related"
+        },
+        "also": [
+          {
+            "label": "About GitHub Advanced Security (GitHub Docs)",
+            "url": "https://docs.github.com/en/get-started/learning-about-github/about-github-advanced-security"
+          },
+          {
+            "label": "About autofix for code scanning (GitHub Docs)",
+            "url": "https://docs.github.com/en/code-security/concepts/code-scanning/autofix-for-code-scanning"
+          }
+        ],
+        "note": "The linked Learn article covers GitHub Advanced Security for Azure DevOps (Azure Repos); GitHub Docs covers it for GitHub repositories."
+      }
+    },
+    {
+      "id": "p-microsoft-work-iq-api",
+      "name": "Microsoft Work IQ API",
+      "layer": "Microsoft IQ – intelligence",
+      "family": "Work IQ",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "Lets developers build agentic and AI-powered apps that reason over Microsoft 365 data while preserving existing permissions, compliance, and governance controls. Apps and agents connect through Agent-to-Agent (A2A), Model Context Protocol (MCP), or REST instead of building their own data pipelines.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/work-iq/api-overview",
+          "title": "Microsoft Work IQ API",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "Enable your tenant for Work IQ",
+            "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/work-iq/enable-work-iq"
+          },
+          {
+            "label": "Work IQ MCP overview",
+            "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/work-iq/mcp/overview"
+          }
+        ],
+        "note": ""
+      }
+    },
+    {
+      "id": "p-fabric-iq-ontology",
+      "name": "Fabric IQ ontology",
+      "layer": "Microsoft IQ – intelligence",
+      "family": "Fabric IQ",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "Item in Fabric IQ that models the business as shared, machine-understandable concepts such as customers, products, assets and orders, with their properties, relationships, rules and metrics. Definitions bind to enterprise data so people, apps and AI agents use the same vocabulary.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/fabric/iq/ontology/overview",
+          "title": "What Is Ontology (Preview)? - Microsoft Fabric",
+          "match": "dedicated"
+        },
+        "also": [],
+        "note": "The old ontology experience retires on January 31, 2027; the Learn page explains how to migrate to the new experience."
+      }
+    },
+    {
+      "id": "p-foundry-agent-service-memory",
+      "name": "Foundry Agent Service – memory",
+      "layer": "Platform – models, data and compute",
+      "family": "Microsoft Foundry",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "A managed, long-term memory solution that lets agents keep continuity across sessions, devices and workflows. Memory stores extract key information from conversations, consolidate it and retrieve it later, so agents can retain user preferences and personalize responses.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/what-is-memory",
+          "title": "What is Memory? - Microsoft Foundry",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "Create and use memory in Foundry Agent Service",
+            "url": "https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/memory-usage"
+          }
+        ],
+        "note": ""
+      }
+    },
+    {
+      "id": "p-foundry-tool-catalog-and-toolboxes",
+      "name": "Foundry tool catalog and Toolboxes",
+      "layer": "Platform – models, data and compute",
+      "family": "Microsoft Foundry",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "A centralized way to manage and share agent tools in Foundry. Teams define a curated set of tools once and expose them through a single MCP-compatible endpoint that agents use across frameworks, with centralized authentication and governance.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/toolbox-overview",
+          "title": "What is Toolbox in Microsoft Foundry? - Microsoft Foundry",
+          "match": "dedicated"
+        },
+        "also": [],
+        "note": ""
+      }
+    },
+    {
+      "id": "p-foundry-local-on-azure-local",
+      "name": "Foundry Local on Azure Local",
+      "layer": "Platform – models, data and compute",
+      "family": "Microsoft Foundry",
+      "chartStatus": "nostatus",
+      "chartStatusLabel": "Status not stated",
+      "leads": {
+        "summary": "Brings AI inference to an Azure Local environment by running models on an Arc-enabled Kubernetes cluster with Kubernetes-native operations. Data processing stays on-premises, and the deployment can run in disconnected environments.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/azure/azure-sovereign-clouds/private/foundry-local/overview",
+          "title": "What is Foundry Local on Azure Local?",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "What is Foundry Local?",
+            "url": "https://learn.microsoft.com/en-us/azure/foundry-local/what-is-foundry-local"
+          }
+        ],
+        "note": ""
+      }
+    },
+    {
+      "id": "p-agent-grid",
+      "name": "Agent Grid",
+      "layer": "Platform – models, data and compute",
+      "family": "Microsoft Foundry",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "A network security capability that protects AI agents, and the models, tools and services they connect to, from within the Azure network platform. Each enrolled workload gets a verifiable identity, mTLS-protected traffic and identity-based policies enforced outside the agent's sandbox.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/azure/agent-grid/overview",
+          "title": "What is Azure Agent Grid? (limited preview)",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "Configure Azure Agent Grid (limited preview)",
+            "url": "https://learn.microsoft.com/en-us/azure/agent-grid/configure-agent-grid"
+          }
+        ],
+        "note": "Access is by request (limited preview). Agent Grid was internally named Agent Fabric, a name that CLI and API properties might still use."
+      }
+    },
+    {
+      "id": "p-agent-sandbox-extension-for-aks",
+      "name": "Agent Sandbox extension for AKS",
+      "layer": "Platform – models, data and compute",
+      "family": "Microsoft Foundry",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "A cluster extension that uses the open-source Kubernetes Agent Sandbox project to run isolated AI agent workloads on AKS. A declarative Sandbox resource describes each environment, such as a coding agent's code-execution space, and the chosen runtime isolates it.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/azure/aks/agent-sandbox-cluster-extension",
+          "title": "Agent Sandbox cluster extension (preview) - Azure Kubernetes Service",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "What is Azure Agent Grid? (limited preview)",
+            "url": "https://learn.microsoft.com/en-us/azure/agent-grid/overview"
+          }
+        ],
+        "note": ""
+      }
+    },
+    {
+      "id": "p-microsoft-fabric-horizondb",
+      "name": "Microsoft Fabric HorizonDB",
+      "layer": "Platform – models, data and compute",
+      "family": "Microsoft Fabric",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "A managed PostgreSQL service in Microsoft Fabric where each database is a native Fabric item. Applications connect through the PostgreSQL protocol while Fabric manages compute, durable storage, maintenance and integration with analytical workloads.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/fabric/database/horizondb/overview",
+          "title": "What is Microsoft Fabric HorizonDB (preview)? - Microsoft Fabric",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "Federated Analytics in Microsoft Fabric HorizonDB",
+            "url": "https://learn.microsoft.com/en-us/fabric/database/horizondb/federated-analytics-overview"
+          },
+          {
+            "label": "Limitations for Microsoft Fabric HorizonDB",
+            "url": "https://learn.microsoft.com/en-us/fabric/database/horizondb/limitations"
+          }
+        ],
+        "note": "Currently, only the Microsoft Entra identity that created a database can connect; other users and service principals can't."
+      }
+    },
+    {
+      "id": "p-fabric-data-engineering-data-engineering-agent",
+      "name": "Fabric Data Engineering – data engineering agent",
+      "layer": "Platform – models, data and compute",
+      "family": "Microsoft Fabric",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "An autonomous data engineering capability that plans, executes and validates work against lakehouse resources the user is authorized to access. A user describes the outcome from a command-line client, and the task keeps running in Fabric after the client disconnects.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/fabric/data-engineering/data-engineering-agent-overview",
+          "title": "What is Fabric data engineering agent (Project Osmos)? Preview - Microsoft Fabric",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "Get started with the data engineering agent (Project Osmos)",
+            "url": "https://learn.microsoft.com/en-us/fabric/data-engineering/data-engineering-agent-get-started"
+          }
+        ],
+        "note": "Learn also refers to it as Project Osmos."
+      }
+    },
+    {
+      "id": "p-fabric-mcp-servers",
+      "name": "Fabric MCP servers",
+      "layer": "Platform – models, data and compute",
+      "family": "Microsoft Fabric",
+      "chartStatus": "nostatus",
+      "chartStatusLabel": "Status not stated",
+      "leads": {
+        "summary": "Microsoft Fabric provides Model Context Protocol servers that let AI agents work with Fabric resources and data. Hosted remote servers cover areas such as workspace management, Data Warehouse T-SQL, Eventhouse KQL, Activator rules and Power BI semantic models, while local servers support development.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/rest/api/fabric/articles/mcp-servers/fabric-mcp-servers-list",
+          "title": "List of Microsoft Fabric MCP servers - Microsoft Fabric REST APIs",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "Get started with Fabric Core MCP Server",
+            "url": "https://learn.microsoft.com/en-us/rest/api/fabric/articles/mcp-servers/core-remote/get-started-core"
+          },
+          {
+            "label": "Get started with the Fabric IQ MCP server",
+            "url": "https://learn.microsoft.com/en-us/fabric/iq/connectors/fabric-iq-mcp"
+          }
+        ],
+        "note": ""
+      }
+    },
+    {
+      "id": "p-fabric-real-time-intelligence-operations-agents",
+      "name": "Fabric Real-Time Intelligence – operations agents",
+      "layer": "Platform – models, data and compute",
+      "family": "Microsoft Fabric",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "Operations agents in Real-Time Intelligence monitor real-time data against instructions and rules, surface insights and recommend targeted actions. Each agent is a dedicated Fabric item built for a specific business process, and by default it can message people in Microsoft Teams.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/fabric/real-time-intelligence/operations-agent",
+          "title": "Create and Configure Operations Agents - Microsoft Fabric",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "What is Real-Time Intelligence?",
+            "url": "https://learn.microsoft.com/en-us/fabric/real-time-intelligence/overview"
+          }
+        ],
+        "note": ""
+      }
+    },
+    {
+      "id": "p-azure-sre-agent",
+      "name": "Azure SRE Agent",
+      "layer": "Platform – models, data and compute",
+      "family": "Azure AI, data and compute",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "An agent that connects to Azure resources, observability tools, incident platforms and source repositories so teams can investigate incidents with more operational context. It identifies probable causes and suggests or, when configured, runs mitigations within set permissions and policies.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/azure/sre-agent/overview",
+          "title": "Overview of Azure SRE Agent",
+          "match": "dedicated"
+        },
+        "also": [],
+        "note": ""
+      }
+    },
+    {
+      "id": "p-azure-container-apps-dynamic-sessions-and-sandboxes",
+      "name": "Azure Container Apps dynamic sessions and sandboxes",
+      "layer": "Platform – models, data and compute",
+      "family": "Azure AI, data and compute",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "Isolated, ephemeral compute in Azure Container Apps for running untrusted or AI-generated code. Dynamic sessions offer prewarmed, pool-managed environments, while sandboxes give programmable microVMs with suspend, resume and snapshots.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/azure/container-apps/sandboxes-overview",
+          "title": "Azure Container Apps Sandboxes overview",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "Dynamic sessions in Azure Container Apps",
+            "url": "https://learn.microsoft.com/en-us/azure/container-apps/sessions"
+          }
+        ],
+        "note": "For new projects, Learn suggests sandboxes over dynamic sessions when persistent state or programmable control is needed."
+      }
+    },
+    {
+      "id": "p-azure-cosmos-db",
+      "name": "Azure Cosmos DB",
+      "layer": "Platform – models, data and compute",
+      "family": "Azure AI, data and compute",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "A fully managed NoSQL and vector database for operational data. It offers single-digit millisecond response times and automatic, instant scalability, and serves as the data layer for applications such as AI agents, digital commerce and IoT.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/azure/cosmos-db/overview",
+          "title": "Unified AI Database - Azure Cosmos DB",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "Azure Cosmos DB documentation",
+            "url": "https://learn.microsoft.com/en-us/azure/cosmos-db/"
+          }
+        ],
+        "note": ""
+      }
+    },
+    {
+      "id": "p-windows-agentic-features",
+      "name": "Windows agentic features",
+      "layer": "Platform – models, data and compute",
+      "family": "Windows platform for agents",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "Windows 11 capabilities for running AI agents on a device. An on-device registry lets agents discover Model Context Protocol (MCP) servers, while identity, containment, and management controls let IT govern what agents can access and do.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/windows/ai/mcp/overview",
+          "title": "Model Context Protocol (MCP) on Windows overview",
+          "match": "related"
+        },
+        "also": [
+          {
+            "label": "Agent governance on Windows 11",
+            "url": "https://learn.microsoft.com/en-us/windows/security/application-security/agent-governance"
+          },
+          {
+            "label": "Agent identity on Windows 11",
+            "url": "https://learn.microsoft.com/en-us/windows/security/application-security/agent-identity"
+          }
+        ],
+        "note": "Closest match: this article covers MCP and the on-device agent registry. Agent governance and identity are in the linked Windows security pages."
+      }
+    },
+    {
+      "id": "p-mcp-server-governance",
+      "name": "MCP server governance",
+      "layer": "Observe and govern",
+      "family": "Microsoft Agent 365",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "Agent 365 supports Model Context Protocol (MCP) servers from different sources and lets admins view and govern them through one experience. In the Microsoft 365 admin center, admins review registrations, approve or block servers, and can control individual tools a supported server exposes.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/tooling-servers-overview",
+          "title": "Understand MCP server options in Agent 365",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "Manage plugins, skills, and MCP servers",
+            "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/manage-plugins-skills-mcp-servers"
+          },
+          {
+            "label": "Bring your own (BYO) MCP server in Microsoft 365 admin center",
+            "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/manage-byo-mcp-server"
+          }
+        ],
+        "note": ""
+      }
+    },
+    {
+      "id": "p-power-platform-inventory",
+      "name": "Power Platform inventory",
+      "layer": "Observe and govern",
+      "family": "Power Platform and Copilot Studio governance",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "A unified view for tenant admins of the agents, apps, flows, and sites built on Power Platform across the organization. Admins search, filter, sort, and export resources to map connector usage, find orphaned resources, and check for nonapproved regions.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/power-platform/admin/power-platform-inventory",
+          "title": "Power Platform inventory - Power Platform",
+          "match": "dedicated"
+        },
+        "also": [],
+        "note": ""
+      }
+    },
+    {
+      "id": "p-power-platform-security-overview",
+      "name": "Power Platform security overview",
+      "layer": "Observe and govern",
+      "family": "Power Platform and Copilot Studio governance",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "The Overview page under Security in the Power Platform admin center gives tenant admins one place to assess a security score, act on system-generated recommendations, and manage proactive policies for governance and security.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/power-platform/admin/security/security-overview",
+          "title": "Security overview - Power Platform",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "Managed security",
+            "url": "https://learn.microsoft.com/en-us/power-platform/admin/security/managed-security"
+          }
+        ],
+        "note": ""
+      }
+    },
+    {
+      "id": "p-data-security-investigations",
+      "name": "Data Security Investigations",
+      "layer": "Protect data",
+      "family": "Microsoft Purview",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "Data Security Investigations helps cybersecurity teams use generative AI to analyze and respond to data security incidents, risky insiders and data breaches. Analysts search for impacted data, examine it for risks such as compromised credentials, and collaborate with stakeholders on remediation.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/purview/data-security-investigations",
+          "title": "Learn about Data Security Investigations",
+          "match": "dedicated"
+        },
+        "also": [],
+        "note": ""
+      }
+    },
+    {
+      "id": "p-data-security-posture-management-dspm",
+      "name": "Data Security Posture Management (DSPM)",
+      "layer": "Protect data",
+      "family": "Microsoft Purview",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "Data Security Posture Management helps organizations discover, protect and investigate sensitive data risks across their digital estate, for both traditional apps and AI apps and agents. It consolidates insights from DLP, Insider Risk Management, information protection and Data Security Investigations.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/purview/data-security-posture-management-learn-about",
+          "title": "Learn about Microsoft Purview Data Security Posture Management (DSPM)",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "Data Security Posture Management for AI (classic)",
+            "url": "https://learn.microsoft.com/en-us/purview/dspm-for-ai"
+          }
+        ],
+        "note": ""
+      }
+    },
+    {
+      "id": "p-insider-risk-management-for-ai-and-agents",
+      "name": "Insider Risk Management for AI and agents",
+      "layer": "Protect data",
+      "family": "Microsoft Purview",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "Insider Risk Management monitors AI agent activity and risky AI usage to surface behaviors that could lead to data exposure or compliance violations. The default Risky Agents policy detects risky prompts, agents generating sensitive responses, agents accessing sensitive data and accessing risky websites.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/purview/insider-risk-management-monitoring-agents",
+          "title": "Monitoring agents with Insider Risk Management",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "Insider Risk Management policy templates",
+            "url": "https://learn.microsoft.com/en-us/purview/insider-risk-management-policy-templates"
+          }
+        ],
+        "note": ""
+      }
+    },
+    {
+      "id": "p-security-copilot-agents-in-purview",
+      "name": "Security Copilot agents in Purview",
+      "layer": "Protect data",
+      "family": "Microsoft Purview",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "Security Copilot agents in Microsoft Purview are AI-powered processes for role-based tasks. Triage agents prioritize DLP and Insider Risk Management alerts and explain their reasoning, while posture agents help discover sensitive data and exposed credentials.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/purview/copilot-in-purview-agents-overview",
+          "title": "Security Copilot Agents in Microsoft Purview overview",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "Security Copilot agents in Microsoft Purview",
+            "url": "https://learn.microsoft.com/en-us/purview/copilot-in-purview-agents"
+          }
+        ],
+        "note": ""
+      }
+    },
+    {
+      "id": "p-copilot-memory-and-personalization-controls",
+      "name": "Copilot memory and personalization controls",
+      "layer": "Protect data",
+      "family": "Microsoft 365 Copilot data controls",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "Settings that govern Copilot memory, which keeps saved memories, details inferred from chat history and custom instructions to personalize responses. Admins use the Enhanced personalization control to turn memory off for the tenant or for end users.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/copilot/manage/copilot-personalization-memory",
+          "title": "Manage Copilot personalization and memory",
+          "match": "dedicated"
+        },
+        "also": [],
+        "note": ""
+      }
+    },
+    {
+      "id": "p-microsoft-purview-protection-policies-for-fabric",
+      "name": "Microsoft Purview protection policies for Fabric",
+      "layer": "Protect data",
+      "family": "Microsoft Fabric and OneLake governance",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "Access control for labeled Fabric items. Each Microsoft Purview protection policy is tied to a sensitivity label, lets specified users and groups keep their permissions and blocks everyone else.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/fabric/governance/protection-policies-overview",
+          "title": "Protection policies in Microsoft Fabric - Microsoft Fabric",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "Create and manage protection policies for Fabric",
+            "url": "https://learn.microsoft.com/en-us/fabric/governance/protection-policies-create"
+          }
+        ],
+        "note": ""
+      }
+    },
+    {
+      "id": "p-sentinel-for-agentic-security",
+      "name": "Sentinel for agentic security",
+      "layer": "Defend",
+      "family": "Security operations",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "Sentinel serves as a SIEM and unified security platform for agentic defense. A security data lake and graph analytics let defenders and AI agents reason over connected data, and a hosted MCP server lets teams build security agents that query it in natural language.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/azure/sentinel/sentinel-overview",
+          "title": "What is Microsoft Sentinel?",
+          "match": "related"
+        },
+        "also": [
+          {
+            "label": "What is Microsoft Sentinel's support for MCP?",
+            "url": "https://learn.microsoft.com/en-us/azure/sentinel/datalake/sentinel-mcp-overview"
+          }
+        ],
+        "note": "Closest match: Learn describes Microsoft Sentinel as a SIEM and unified security platform for agentic defense."
+      }
+    },
+    {
+      "id": "p-global-secure-access-for-ai",
+      "name": "Global Secure Access for AI",
+      "layer": "Defend",
+      "family": "Identity, endpoint and browser",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "Network-level controls in Microsoft Entra Global Secure Access for generative AI use. They reveal unsanctioned AI apps, log prompts and MCP traffic, block prompt injection attempts and apply web filtering policies to Copilot Studio agent traffic.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/entra/global-secure-access/how-to-ai-prompt-injection-protection",
+          "title": "Protect enterprise generative AI apps with prompt injection protection - Global Secure Access",
+          "match": "related"
+        },
+        "also": [
+          {
+            "label": "Generative AI Insights in Global Secure Access",
+            "url": "https://learn.microsoft.com/en-us/entra/global-secure-access/concept-generative-ai-insights"
+          },
+          {
+            "label": "Shadow AI discovery in Global Secure Access",
+            "url": "https://learn.microsoft.com/en-us/entra/global-secure-access/concept-shadow-ai-discovery"
+          }
+        ],
+        "note": "Network controls for Copilot Studio agents require a Microsoft Agent 365 license; prompt injection protection needs Entra Internet Access licensing."
+      }
+    },
+    {
+      "id": "p-intune-controls-for-local-ai-agents",
+      "name": "Intune controls for local AI agents",
+      "layer": "Defend",
+      "family": "Identity, endpoint and browser",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "Intune security baseline that limits unauthorized local AI agents, such as OpenClaw, on managed Windows devices. It disrupts common execution paths with device settings and firewall rules that block outbound connections from Node.js executables.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/intune/device-security/security-baselines/ref-openclaw-settings",
+          "title": "Settings list for the Local AI Agent Baseline - OpenClaw security baseline in Intune - Microsoft Intune",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "Understand Local Agents in Microsoft 365 admin center",
+            "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/agent-local"
+          },
+          {
+            "label": "Learn about Intune security baselines for Windows devices",
+            "url": "https://learn.microsoft.com/en-us/intune/device-security/security-baselines/overview"
+          }
+        ],
+        "note": ""
+      }
+    },
+    {
+      "id": "p-azure-policy-built-in-definitions-for-foundry",
+      "name": "Azure Policy built-in definitions for Foundry",
+      "layer": "Defend",
+      "family": "Azure AI security",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "Organizations can audit or enforce governance rules on Foundry resources with Azure Policy built-in definitions, covering content filtering levels, approved tools, allowed agent kinds, hosted-agent egress, and container image sources.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/azure/ai-services/policy-reference",
+          "title": "Built-in policy definitions for Foundry Tools - Foundry Tools",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "Built-in policies for model deployment",
+            "url": "https://learn.microsoft.com/en-us/azure/foundry/how-to/model-deployment-policy"
+          }
+        ],
+        "note": ""
+      }
+    },
+    {
+      "id": "p-confidential-computing-for-ai",
+      "name": "Confidential computing for AI",
+      "layer": "Defend",
+      "family": "Azure AI security",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "Hardware-backed trusted execution environments on CPUs and GPUs protect data and model assets while AI workloads run, including prompts and responses during inferencing. Scenarios span confidential training, fine-tuning, multi-party training, federated learning, and inferencing.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/azure/confidential-computing/confidential-ai",
+          "title": "Confidential AI - Azure Confidential Computing",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "Azure Confidential GPU options",
+            "url": "https://learn.microsoft.com/en-us/azure/confidential-computing/gpu-options"
+          }
+        ],
+        "note": ""
+      }
+    },
+    {
+      "id": "p-foundry-guardrails-and-controls",
+      "name": "Foundry guardrails and controls",
+      "layer": "Defend",
+      "family": "Azure AI security",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "Foundry provides safety and security guardrails for core models and agents. A guardrail is a named collection of controls, each defining a risk to detect, where to scan for it, and the response action, backed by Azure AI Content Safety classification models.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/azure/foundry/guardrails/guardrails-overview",
+          "title": "Guardrails and controls overview in Microsoft Foundry - Microsoft Foundry",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "How to configure guardrails and controls in Microsoft Foundry",
+            "url": "https://learn.microsoft.com/en-us/azure/foundry/guardrails/how-to-create-guardrails"
+          },
+          {
+            "label": "Prompt Shields in Microsoft Foundry",
+            "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/content-filter-prompt-shields"
+          }
+        ],
+        "note": ""
+      }
+    }
+  ]
+}

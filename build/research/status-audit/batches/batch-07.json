@@ -1,0 +1,51 @@
+{
+  "batch": "batch-07",
+  "asOf": "December 2, 2026",
+  "items": [
+    {
+      "id": "p-microsoft-work-iq-api",
+      "name": "Microsoft Work IQ API",
+      "layer": "Microsoft IQ – intelligence",
+      "family": "Work IQ",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "Lets developers build agentic and AI-powered apps that reason over Microsoft 365 data while preserving existing permissions, compliance, and governance controls. Apps and agents connect through Agent-to-Agent (A2A), Model Context Protocol (MCP), or REST instead of building their own data pipelines.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/work-iq/api-overview",
+          "title": "Microsoft Work IQ API",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "Enable your tenant for Work IQ",
+            "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/work-iq/enable-work-iq"
+          },
+          {
+            "label": "Work IQ MCP overview",
+            "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/work-iq/mcp/overview"
+          }
+        ],
+        "note": ""
+      }
+    },
+    {
+      "id": "p-fabric-iq-ontology",
+      "name": "Fabric IQ ontology",
+      "layer": "Microsoft IQ – intelligence",
+      "family": "Fabric IQ",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "Item in Fabric IQ that models the business as shared, machine-understandable concepts such as customers, products, assets and orders, with their properties, relationships, rules and metrics. Definitions bind to enterprise data so people, apps and AI agents use the same vocabulary.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/fabric/iq/ontology/overview",
+          "title": "What Is Ontology (Preview)? - Microsoft Fabric",
+          "match": "dedicated"
+        },
+        "also": [],
+        "note": "The old ontology experience retires on January 31, 2027; the Learn page explains how to migrate to the new experience."
+      }
+    }
+  ]
+}

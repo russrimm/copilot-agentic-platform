@@ -1,0 +1,116 @@
+{
+  "batch": "batch-08",
+  "asOf": "December 2, 2026",
+  "items": [
+    {
+      "id": "p-foundry-agent-service-memory",
+      "name": "Foundry Agent Service – memory",
+      "layer": "Platform – models, data and compute",
+      "family": "Microsoft Foundry",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "A managed, long-term memory solution that lets agents keep continuity across sessions, devices and workflows. Memory stores extract key information from conversations, consolidate it and retrieve it later, so agents can retain user preferences and personalize responses.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/what-is-memory",
+          "title": "What is Memory? - Microsoft Foundry",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "Create and use memory in Foundry Agent Service",
+            "url": "https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/memory-usage"
+          }
+        ],
+        "note": ""
+      }
+    },
+    {
+      "id": "p-foundry-tool-catalog-and-toolboxes",
+      "name": "Foundry tool catalog and Toolboxes",
+      "layer": "Platform – models, data and compute",
+      "family": "Microsoft Foundry",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "A centralized way to manage and share agent tools in Foundry. Teams define a curated set of tools once and expose them through a single MCP-compatible endpoint that agents use across frameworks, with centralized authentication and governance.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/toolbox-overview",
+          "title": "What is Toolbox in Microsoft Foundry? - Microsoft Foundry",
+          "match": "dedicated"
+        },
+        "also": [],
+        "note": ""
+      }
+    },
+    {
+      "id": "p-foundry-local-on-azure-local",
+      "name": "Foundry Local on Azure Local",
+      "layer": "Platform – models, data and compute",
+      "family": "Microsoft Foundry",
+      "chartStatus": "nostatus",
+      "chartStatusLabel": "Status not stated",
+      "leads": {
+        "summary": "Brings AI inference to an Azure Local environment by running models on an Arc-enabled Kubernetes cluster with Kubernetes-native operations. Data processing stays on-premises, and the deployment can run in disconnected environments.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/azure/azure-sovereign-clouds/private/foundry-local/overview",
+          "title": "What is Foundry Local on Azure Local?",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "What is Foundry Local?",
+            "url": "https://learn.microsoft.com/en-us/azure/foundry-local/what-is-foundry-local"
+          }
+        ],
+        "note": ""
+      }
+    },
+    {
+      "id": "p-agent-grid",
+      "name": "Agent Grid",
+      "layer": "Platform – models, data and compute",
+      "family": "Microsoft Foundry",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "A network security capability that protects AI agents, and the models, tools and services they connect to, from within the Azure network platform. Each enrolled workload gets a verifiable identity, mTLS-protected traffic and identity-based policies enforced outside the agent's sandbox.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/azure/agent-grid/overview",
+          "title": "What is Azure Agent Grid? (limited preview)",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "Configure Azure Agent Grid (limited preview)",
+            "url": "https://learn.microsoft.com/en-us/azure/agent-grid/configure-agent-grid"
+          }
+        ],
+        "note": "Access is by request (limited preview). Agent Grid was internally named Agent Fabric, a name that CLI and API properties might still use."
+      }
+    },
+    {
+      "id": "p-agent-sandbox-extension-for-aks",
+      "name": "Agent Sandbox extension for AKS",
+      "layer": "Platform – models, data and compute",
+      "family": "Microsoft Foundry",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "A cluster extension that uses the open-source Kubernetes Agent Sandbox project to run isolated AI agent workloads on AKS. A declarative Sandbox resource describes each environment, such as a coding agent's code-execution space, and the chosen runtime isolates it.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/azure/aks/agent-sandbox-cluster-extension",
+          "title": "Agent Sandbox cluster extension (preview) - Azure Kubernetes Service",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "What is Azure Agent Grid? (limited preview)",
+            "url": "https://learn.microsoft.com/en-us/azure/agent-grid/overview"
+          }
+        ],
+        "note": ""
+      }
+    }
+  ]
+}

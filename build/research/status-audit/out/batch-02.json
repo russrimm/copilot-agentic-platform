@@ -1,0 +1,258 @@
+{
+  "batch": "batch-02",
+  "asOf": "December 2, 2026",
+  "items": {
+    "p-salesforce-in-copilot": {
+      "name": "Salesforce in Copilot",
+      "chartStatus": "preview",
+      "verdict": "confirmed",
+      "proposedStatus": "preview",
+      "confidence": "high",
+      "evidence": "Microsoft's November 17, 2026 Copilotforce announcement says Salesforce in Copilot is available in public preview (beta) beginning today. The Learn page for the Salesforce connector, updated November 19, 2026, says the connector is in public preview and that Microsoft will announce general availability later.",
+      "sources": [
+        {
+          "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/salesforce-admin-published-federated-connector",
+          "title": "Salesforce connector (preview) - Copilotforce - Microsoft 365 Copilot connectors",
+          "publisher": "Microsoft Learn",
+          "published": "2026-11-19",
+          "updated": "",
+          "supports": "item",
+          "quote": "The connector is in public preview. Microsoft will announce general availability later."
+        },
+        {
+          "url": "https://news.microsoft.com/source/2026/11/17/microsoft-and-salesforce-announce-copilotforce-bringing-trusted-customer-context-and-action-into-microsoft-ai-experiences/",
+          "title": "Microsoft and Salesforce Announce Copilotforce, Bringing Trusted Customer Context and Action into Microsoft AI Experiences",
+          "publisher": "Microsoft Source",
+          "published": "2026-11-17",
+          "updated": "",
+          "supports": "item",
+          "quote": "Salesforce in Copilot is available in public preview (beta) beginning today."
+        }
+      ],
+      "scopeNotes": "Learn documents it as the Salesforce connector, also known as Copilotforce, built on the Salesforce beta MCP server. The announcement calls it Salesforce in Copilot, a plugin with 38+ prebuilt sales skills. The Salesforce CRM synced connector is a separate connector. Other Copilotforce parts have their own labels: OneLake data federation is generally available and Sales Cloud in Teams is in pilot.",
+      "newestSourceDate": "2026-11-19"
+    },
+    "p-other-dynamics-365-sales-agents": {
+      "name": "Other Dynamics 365 Sales agents",
+      "chartStatus": "preview",
+      "verdict": "mixed",
+      "proposedStatus": "preview",
+      "confidence": "low",
+      "evidence": "The box spans agents at different stages. Learn labels Sales Close Agent as preview and says new instances stop on September 30, 2026 and existing ones are removed on October 30, 2026. The Opportunity, Research and Recommended Actions agents are listed as available with no GA statement, and the only dated status for them is the Sales Research Agent public preview that began October 1, 2025.",
+      "sources": [
+        {
+          "url": "https://learn.microsoft.com/en-us/dynamics365/sales/sales-close-agent",
+          "title": "Sales Close Agent overview (preview)",
+          "publisher": "Microsoft Learn",
+          "published": "2026-08-18",
+          "updated": "",
+          "supports": "feature",
+          "quote": "Starting September 30, 2026, you can't create new instances of Sales Close Agent. To continue using agent capabilities, create an instance of Sales Development agent instead. Existing instances of Sales Close Agent will be removed on October 30, 2026."
+        },
+        {
+          "url": "https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2025/10/21/from-systems-of-record-to-systems-of-action-dynamics-365-agentic-business-applications-for-the-frontier/",
+          "title": "From systems of record to systems of action: Dynamics 365, agentic business applications for the frontier - Microsoft Dynamics 365 Blog",
+          "publisher": "Microsoft Dynamics 365 Blog",
+          "published": "2025-10-21",
+          "updated": "",
+          "supports": "feature",
+          "quote": "Also in Dynamics 365 Sales, agents are moving to public preview and general availability, including Sales Research Agent (public preview began on October 1, 2025) and Sales Qualification Agent (with general availability beginning October 25, 2025)."
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/dynamics365/sales/ai-agent-overview",
+          "title": "AI agents in Dynamics 365 Sales",
+          "publisher": "Microsoft Learn",
+          "published": "2026-11-17",
+          "updated": "",
+          "supports": "context",
+          "quote": "The following AI agents are available in Dynamics 365 Sales:"
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/dynamics365/sales/sales-research-agent",
+          "title": "Sales Research Agent overview",
+          "publisher": "Microsoft Learn",
+          "published": "2026-11-23",
+          "updated": "",
+          "supports": "feature",
+          "quote": "You can create custom business functions using Business Function Builder (preview) to define intelligence for specific sales scenarios."
+        }
+      ],
+      "scopeNotes": "Members named in the leads: Sales Opportunity Agent (formerly Opportunity Research Agent), Sales Research Agent, Recommended Actions Agent and AI-powered Data Enrichment. Business Function Builder in Sales Research Agent is labeled preview on Learn. Sales Close Agent is being replaced by the Sales Development agent. No official source found that states one status for the whole box.",
+      "newestSourceDate": "2026-11-23"
+    },
+    "p-case-management-agent": {
+      "name": "Case Management Agent",
+      "chartStatus": "preview",
+      "verdict": "change",
+      "proposedStatus": "ga",
+      "confidence": "high",
+      "evidence": "The archived Learn 2026 wave 1 overview says Case Management Agent reached GA in October 2025. Microsoft's October 21, 2025 announcement listed it among service agents moving to general availability beginning October 24, 2025, and a November 14, 2025 post says it is now generally available. Newer capabilities such as autonomous follow-up and closure carry their own preview labels.",
+      "sources": [
+        {
+          "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2026wave1/service/dynamics365-customer-service/",
+          "title": "Overview of Dynamics 365 Customer Service 2026 release wave 1",
+          "publisher": "Microsoft Learn",
+          "published": "2026-04-20",
+          "updated": "",
+          "supports": "item",
+          "quote": "In this release, we are deepening the capabilities of the four AI agents that reached GA in October 2025\u2014Case Management Agent, Customer Intent Agent, Quality Evaluation Agent, and Customer Knowledge Management Agent."
+        },
+        {
+          "url": "https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2025/10/21/from-systems-of-record-to-systems-of-action-dynamics-365-agentic-business-applications-for-the-frontier/",
+          "title": "From systems of record to systems of action: Dynamics 365, agentic business applications for the frontier - Microsoft Dynamics 365 Blog",
+          "publisher": "Microsoft Dynamics 365 Blog",
+          "published": "2025-10-21",
+          "updated": "",
+          "supports": "item",
+          "quote": "In addition, service agents moving to general availability beginning October 24, 2025, include: Case Management Agent in Dynamics 365 Customer Service and Customer Knowledge Management Agent"
+        },
+        {
+          "url": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2025/11/14/effortlessly-create-and-update-cases-with-case-management-agent/",
+          "title": "Effortlessly create and update cases with Case Management Agent - Microsoft Dynamics 365 Blog",
+          "publisher": "Microsoft Dynamics 365 Blog",
+          "published": "2025-11-14",
+          "updated": "",
+          "supports": "item",
+          "quote": "We released the first version of CMA in public preview in April 2025, and now it\u2019s generally available."
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/dynamics365/customer-service/use/use-case-follow-up-closure",
+          "title": "Use autonomous follow-up and closure of cases",
+          "publisher": "Microsoft Learn",
+          "published": "2026-11-26",
+          "updated": "",
+          "supports": "feature",
+          "quote": "This is a production-ready preview feature."
+        }
+      ],
+      "scopeNotes": "Features inside the agent that keep a preview label on Learn: shadow mode, simulations, and autonomous follow-up and closure (production-ready preview). The create, update and resolve capabilities carry no preview label.",
+      "newestSourceDate": "2026-11-26"
+    },
+    "p-customer-intent-agent": {
+      "name": "Customer Intent Agent",
+      "chartStatus": "preview",
+      "verdict": "change",
+      "proposedStatus": "ga",
+      "confidence": "high",
+      "evidence": "The archived Learn 2026 wave 1 overview says Customer Intent Agent reached GA in October 2025. Microsoft's October 21, 2025 announcement listed it among service agents moving to general availability beginning October 24, 2025. Intent-driven routing, a newer capability that uses the agent, carries its own preview label.",
+      "sources": [
+        {
+          "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2026wave1/service/dynamics365-customer-service/",
+          "title": "Overview of Dynamics 365 Customer Service 2026 release wave 1",
+          "publisher": "Microsoft Learn",
+          "published": "2026-04-20",
+          "updated": "",
+          "supports": "item",
+          "quote": "In this release, we are deepening the capabilities of the four AI agents that reached GA in October 2025\u2014Case Management Agent, Customer Intent Agent, Quality Evaluation Agent, and Customer Knowledge Management Agent."
+        },
+        {
+          "url": "https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2025/10/21/from-systems-of-record-to-systems-of-action-dynamics-365-agentic-business-applications-for-the-frontier/",
+          "title": "From systems of record to systems of action: Dynamics 365, agentic business applications for the frontier - Microsoft Dynamics 365 Blog",
+          "publisher": "Microsoft Dynamics 365 Blog",
+          "published": "2025-10-21",
+          "updated": "",
+          "supports": "item",
+          "quote": "In addition, service agents moving to general availability beginning October 24, 2025, include: Case Management Agent in Dynamics 365 Customer Service and Customer Knowledge Management Agent , and Customer Intent Agent in Dynamics 365 Customer Service and Contact Center."
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/configure-intent-driven-routing",
+          "title": "Configure intent-driven routing (preview)",
+          "publisher": "Microsoft Learn",
+          "published": "2026-11-27",
+          "updated": "",
+          "supports": "feature",
+          "quote": "In preview, intent-driven routing is supported for the case channel only."
+        }
+      ],
+      "scopeNotes": "Intent-driven routing, which relies on this agent, is a separate production-ready preview feature on Learn and supports the case channel only. The Learn pages for the agent itself and for Customer Intent Agent for voice carry no preview label.",
+      "newestSourceDate": "2026-11-27"
+    },
+    "p-customer-knowledge-management-agent": {
+      "name": "Customer Knowledge Management Agent",
+      "chartStatus": "preview",
+      "verdict": "change",
+      "proposedStatus": "ga",
+      "confidence": "high",
+      "evidence": "The archived Learn 2026 wave 1 overview says Customer Knowledge Management Agent reached GA in October 2025. Microsoft's October 21, 2025 announcement listed it among service agents moving to general availability beginning October 24, 2025. Some newer capabilities, such as custom record types and automatic article updates, carry their own preview labels.",
+      "sources": [
+        {
+          "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2026wave1/service/dynamics365-customer-service/",
+          "title": "Overview of Dynamics 365 Customer Service 2026 release wave 1",
+          "publisher": "Microsoft Learn",
+          "published": "2026-04-20",
+          "updated": "",
+          "supports": "item",
+          "quote": "In this release, we are deepening the capabilities of the four AI agents that reached GA in October 2025\u2014Case Management Agent, Customer Intent Agent, Quality Evaluation Agent, and Customer Knowledge Management Agent."
+        },
+        {
+          "url": "https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2025/10/21/from-systems-of-record-to-systems-of-action-dynamics-365-agentic-business-applications-for-the-frontier/",
+          "title": "From systems of record to systems of action: Dynamics 365, agentic business applications for the frontier - Microsoft Dynamics 365 Blog",
+          "publisher": "Microsoft Dynamics 365 Blog",
+          "published": "2025-10-21",
+          "updated": "",
+          "supports": "item",
+          "quote": "In addition, service agents moving to general availability beginning October 24, 2025, include: Case Management Agent in Dynamics 365 Customer Service and Customer Knowledge Management Agent"
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/admin-km-agent",
+          "title": "Manage Customer Knowledge Management Agent (classic experience)",
+          "publisher": "Microsoft Learn",
+          "published": "2026-11-27",
+          "updated": "",
+          "supports": "feature",
+          "quote": "You can also add custom record types (preview) that Customer Knowledge Management Agent can use to create new knowledge articles."
+        }
+      ],
+      "scopeNotes": "Learn labels custom record types and automatic article updates as production-ready preview features. Learn documents a new setup experience next to the classic experience for the same agent, and neither page marks the agent itself as preview.",
+      "newestSourceDate": "2026-11-27"
+    },
+    "p-quality-evaluation-agent": {
+      "name": "Quality Evaluation Agent",
+      "chartStatus": "nostatus",
+      "verdict": "change",
+      "proposedStatus": "ga",
+      "confidence": "high",
+      "evidence": "Microsoft's October 30, 2025 post says Quality Evaluation Agent case capabilities became generally available on October 24, 2025. A February 5, 2026 post says conversation capabilities became generally available on February 6, 2026, joining case evaluation as a GA feature. Evaluation of emails is still labeled preview.",
+      "sources": [
+        {
+          "url": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/02/05/quality-evaluation-agent-conversation-ga/",
+          "title": "Quality Evaluation Agent: Conversation GA Release",
+          "publisher": "Microsoft Dynamics 365 Blog",
+          "published": "2026-02-05",
+          "updated": "",
+          "supports": "item",
+          "quote": "Beginning February 6, QEA conversation capabilities become generally available, joining case evaluation as a GA feature"
+        },
+        {
+          "url": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2025/10/30/elevate-support-excellence-with-quality-evaluation-agent/",
+          "title": "Elevate support excellence with Quality Evaluation Agent - Microsoft Dynamics 365 Blog",
+          "publisher": "Microsoft Dynamics 365 Blog",
+          "published": "2025-10-30",
+          "updated": "",
+          "supports": "item",
+          "quote": "Beginning October 24, QEA case capabilities are generally available, and conversation capabilities are in public preview."
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/dynamics365/contact-center/administer/manage-quality-evaluation-agent",
+          "title": "Manage quality evaluation",
+          "publisher": "Microsoft Learn",
+          "published": "2026-10-23",
+          "updated": "",
+          "supports": "feature",
+          "quote": "Evaluation for emails is a preview feature."
+        },
+        {
+          "url": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/08/05/governance-customer-service/",
+          "title": "Governance Now Available for Dynamics 365 Customer Service",
+          "publisher": "Microsoft Dynamics 365 Blog",
+          "published": "2026-08-05",
+          "updated": "",
+          "supports": "context",
+          "quote": "Governance and Quality Evaluation are skills within the Quality Management Agent in Dynamics 365 Customer Service."
+        }
+      ],
+      "scopeNotes": "Learn calls the capability quality evaluation and marks evaluation of emails as a preview feature. Newer posts describe Quality Evaluation and Governance as skills of a Quality Management agent, so the surrounding suite has other names. Case evaluation became GA before conversation evaluation.",
+      "newestSourceDate": "2026-10-23"
+    }
+  }
+}

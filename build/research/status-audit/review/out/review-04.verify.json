@@ -1,0 +1,232 @@
+{
+  "file": "review-04.json",
+  "checkedAt": "2026-12-02T19:14:15.631Z",
+  "items": {
+    "p-foundry-tool-catalog-and-toolboxes": [
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/concepts/general-availability",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/azure/foundry/concepts/general-availability",
+        "title": "Microsoft Foundry portal general availability overview - Microsoft Foundry | Microsoft Learn",
+        "pageDates": [
+          "2026-11-30"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://www.microsoft.com/releasecommunications/api/v2/azure/563481",
+        "status": 200,
+        "finalUrl": "https://www.microsoft.com/releasecommunications/api/v2/azure/563481",
+        "title": "",
+        "pageDates": [],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-july-august-2026/",
+        "status": 200,
+        "finalUrl": "https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-july-august-2026/",
+        "title": "Microsoft Foundry updates: July and August 2026",
+        "pageDates": [
+          "2026-09-09",
+          "2026-09-10"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      }
+    ],
+    "p-foundry-local-on-azure-local": [
+      {
+        "url": "https://techcommunity.microsoft.com/blog/azurearcblog/whats-new-with-sovereign-private-cloud-at-microsoft-ignite-2026/4573886",
+        "status": 200,
+        "finalUrl": "https://techcommunity.microsoft.com/blog/azurearcblog/whats-new-with-sovereign-private-cloud-at-microsoft-ignite-2026/4573886",
+        "title": "What's new with Sovereign Private Cloud at Microsoft Ignite 2026 | Microsoft Community Hub",
+        "pageDates": [
+          "2026-11-17"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "text: ual machines, and github enterprise local, on azure local, along with public previews for agentic ai, connected to disconnected operations, and local data services. these ann"
+        ]
+      },
+      {
+        "url": "https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/",
+        "status": 200,
+        "finalUrl": "https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/",
+        "title": "Deploy AI on your terms with capabilities announced at Ignite",
+        "pageDates": [
+          "2026-12-02"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "text: ve information during inference. confidential gpus are coming soon to public preview, extending protection to gpu-accelerated ai workloads, while intel tdx-based confidential"
+        ]
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/azure-sovereign-clouds/private/foundry-local/concept-requirements",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/azure/azure-sovereign-clouds/private/foundry-local/concept-requirements",
+        "title": "Requirements for Foundry Local on Azure Local | Microsoft Learn",
+        "pageDates": [
+          "2026-10-25",
+          "2026-11-10"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      }
+    ],
+    "p-fabric-real-time-intelligence-operations-agents": [
+      {
+        "url": "https://azure.microsoft.com/en-us/blog/microsoft-build-2026-building-agentic-apps-with-microsoft-fabric-and-microsoft-databases/",
+        "status": 200,
+        "finalUrl": "https://azure.microsoft.com/en-us/blog/microsoft-build-2026-building-agentic-apps-with-microsoft-fabric-and-microsoft-databases/",
+        "title": "Microsoft Build 2026: Building agentic apps with Microsoft Fabric and Microsoft Databases | Microsoft Azure Blog",
+        "pageDates": [
+          "2026-06-02",
+          "2026-06-11"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "text: , a new postgresql database designed for ai‑powered applications, now in public preview. unify teams and data with microsoft fabric introducing rayfin: from prompt to production"
+        ]
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/fabric/security/workspace-outbound-access-protection-operations-agent",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/fabric/security/workspace-outbound-access-protection-operations-agent",
+        "title": "Outbound Access Protection for Operations Agent (Preview) - Microsoft Fabric | Microsoft Learn",
+        "pageDates": [
+          "2026-06-17",
+          "2026-07-24"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "title: Outbound Access Protection for Operations Agent (Preview) - Microsoft Fabric | Microsoft Learn",
+          "text: generally available. support for operations agent with workspace oap is in preview. the capabilities and limitations described here apply while support for operations agent"
+        ]
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/fabric/fundamentals/whats-new",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/fabric/fundamentals/whats-new",
+        "title": "What's New? - Microsoft Fabric | Microsoft Learn",
+        "pageDates": [
+          "2026-11-16",
+          "2026-11-19"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      }
+    ],
+    "p-azure-sre-agent": [
+      {
+        "url": "https://techcommunity.microsoft.com/blog/appsonazureblog/announcing-general-availability-for-the-azure-sre-agent/4500682",
+        "status": 200,
+        "finalUrl": "https://techcommunity.microsoft.com/blog/appsonazureblog/announcing-general-availability-for-the-azure-sre-agent/4500682",
+        "title": "Announcing general availability for the Azure SRE Agent | Microsoft Community Hub",
+        "pageDates": [
+          "2026-04-10"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://techcommunity.microsoft.com/blog/appsonazureblog/whats-new-in-azure-sre-agent-in-the-ga-release/4500779",
+        "status": 200,
+        "finalUrl": "https://techcommunity.microsoft.com/blog/appsonazureblog/whats-new-in-azure-sre-agent-in-the-ga-release/4500779",
+        "title": "What's new in Azure SRE Agent in the GA release | Microsoft Community Hub",
+        "pageDates": [
+          "2026-03-10"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://www.microsoft.com/releasecommunications/api/v2/azure/558321",
+        "status": 200,
+        "finalUrl": "https://www.microsoft.com/releasecommunications/api/v2/azure/558321",
+        "title": "",
+        "pageDates": [],
+        "quoteVerified": true,
+        "previewMarkers": []
+      }
+    ],
+    "p-azure-container-apps-dynamic-sessions-and-sandboxes": [
+      {
+        "url": "https://techcommunity.microsoft.com/blog/appsonazureblog/azure-container-apps-sandboxes-now-generally-available/4559125",
+        "status": 200,
+        "finalUrl": "https://techcommunity.microsoft.com/blog/appsonazureblog/azure-container-apps-sandboxes-now-generally-available/4559125",
+        "title": "Azure Container Apps Sandboxes, Now Generally Available | Microsoft Community Hub",
+        "pageDates": [
+          "2026-10-15"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://techcommunity.microsoft.com/blog/appsonazureblog/whats-new-in-azure-container-apps-at-ignite26/4573042",
+        "status": 200,
+        "finalUrl": "https://techcommunity.microsoft.com/blog/appsonazureblog/whats-new-in-azure-container-apps-at-ignite26/4573042",
+        "title": "What's new in Azure Container Apps at Ignite'26 | Microsoft Community Hub",
+        "pageDates": [
+          "2026-11-17"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://techcommunity.microsoft.com/blog/appsonazureblog/azure-container-apps-dynamic-sessions-general-availability-and-more/4303561",
+        "status": 200,
+        "finalUrl": "https://techcommunity.microsoft.com/blog/appsonazureblog/azure-container-apps-dynamic-sessions-general-availability-and-more/4303561",
+        "title": "Azure Container Apps dynamic sessions general availability, and more | Microsoft Community Hub",
+        "pageDates": [
+          "2024-11-18"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "text: essions are now generally available. new: javascript code interpreter is in public preview. azure container apps dynamic sessions powers microsoft copilot. with azure container app"
+        ]
+      }
+    ],
+    "p-azure-cosmos-db": [
+      {
+        "url": "https://azure.microsoft.com/en-us/blog/azure-cosmos-db-microsofts-globally-distributed-multi-model-database-service/",
+        "status": 200,
+        "finalUrl": "https://azure.microsoft.com/en-us/blog/azure-cosmos-db-microsofts-globally-distributed-multi-model-database-service/",
+        "title": "Azure Cosmos DB: The industry’s first globally-distributed, multi-model database service | Microsoft Azure Blog",
+        "pageDates": [
+          "2017-05-10",
+          "2025-06-19"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://devblogs.microsoft.com/cosmosdb/whats-new-azure-cosmos-db-ignite-2026/",
+        "status": 200,
+        "finalUrl": "https://devblogs.microsoft.com/cosmosdb/whats-new-azure-cosmos-db-ignite-2026/",
+        "title": "What's new in Azure Cosmos DB at Microsoft Ignite 2026 - Azure Cosmos DB Blog",
+        "pageDates": [
+          "2026-11-17"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "text: and updates to the azure cosmos db extension for visual studio code (public preview): design data models using ai-assisted recommendations based on document structures, quer"
+        ]
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/cosmos-db/overview",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/azure/cosmos-db/overview",
+        "title": "Unified AI Database - Azure Cosmos DB | Microsoft Learn",
+        "pageDates": [
+          "2026-06-08",
+          "2026-11-20"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      }
+    ]
+  }
+}

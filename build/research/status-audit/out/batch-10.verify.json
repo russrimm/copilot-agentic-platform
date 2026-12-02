@@ -1,0 +1,199 @@
+{
+  "file": "batch-10.json",
+  "checkedAt": "2026-12-02T18:39:03.212Z",
+  "items": {
+    "p-azure-sre-agent": [
+      {
+        "url": "https://techcommunity.microsoft.com/blog/appsonazureblog/announcing-general-availability-for-the-azure-sre-agent/4500682",
+        "status": 200,
+        "finalUrl": "https://techcommunity.microsoft.com/blog/appsonazureblog/announcing-general-availability-for-the-azure-sre-agent/4500682",
+        "title": "Announcing general availability for the Azure SRE Agent | Microsoft Community Hub",
+        "pageDates": [
+          "2026-04-10"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://techcommunity.microsoft.com/blog/appsonazureblog/whats-new-in-azure-sre-agent-in-the-ga-release/4500779",
+        "status": 200,
+        "finalUrl": "https://techcommunity.microsoft.com/blog/appsonazureblog/whats-new-in-azure-sre-agent-in-the-ga-release/4500779",
+        "title": "What's new in Azure SRE Agent in the GA release | Microsoft Community Hub",
+        "pageDates": [
+          "2026-03-10"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      }
+    ],
+    "p-azure-container-apps-dynamic-sessions-and-sandboxes": [
+      {
+        "url": "https://techcommunity.microsoft.com/blog/appsonazureblog/azure-container-apps-sandboxes-now-generally-available/4559125",
+        "status": 200,
+        "finalUrl": "https://techcommunity.microsoft.com/blog/appsonazureblog/azure-container-apps-sandboxes-now-generally-available/4559125",
+        "title": "Azure Container Apps Sandboxes, Now Generally Available | Microsoft Community Hub",
+        "pageDates": [
+          "2026-10-15"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://techcommunity.microsoft.com/blog/appsonazureblog/whats-new-in-azure-container-apps-at-ignite26/4573042",
+        "status": 200,
+        "finalUrl": "https://techcommunity.microsoft.com/blog/appsonazureblog/whats-new-in-azure-container-apps-at-ignite26/4573042",
+        "title": "What's new in Azure Container Apps at Ignite'26 | Microsoft Community Hub",
+        "pageDates": [
+          "2026-11-17"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://techcommunity.microsoft.com/blog/appsonazureblog/azure-container-apps-dynamic-sessions-general-availability-and-more/4303561",
+        "status": 200,
+        "finalUrl": "https://techcommunity.microsoft.com/blog/appsonazureblog/azure-container-apps-dynamic-sessions-general-availability-and-more/4303561",
+        "title": "Azure Container Apps dynamic sessions general availability, and more | Microsoft Community Hub",
+        "pageDates": [
+          "2024-11-18"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "text: essions are now generally available. new: javascript code interpreter is in public preview. azure container apps dynamic sessions powers microsoft copilot. with azure container app"
+        ]
+      }
+    ],
+    "p-azure-cosmos-db": [
+      {
+        "url": "https://azure.microsoft.com/en-us/blog/azure-cosmos-db-microsofts-globally-distributed-multi-model-database-service/",
+        "status": 200,
+        "finalUrl": "https://azure.microsoft.com/en-us/blog/azure-cosmos-db-microsofts-globally-distributed-multi-model-database-service/",
+        "title": "Azure Cosmos DB: The industry’s first globally-distributed, multi-model database service | Microsoft Azure Blog",
+        "pageDates": [
+          "2017-05-10",
+          "2025-06-19"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://devblogs.microsoft.com/cosmosdb/whats-new-azure-cosmos-db-ignite-2026/",
+        "status": 200,
+        "finalUrl": "https://devblogs.microsoft.com/cosmosdb/whats-new-azure-cosmos-db-ignite-2026/",
+        "title": "What's new in Azure Cosmos DB at Microsoft Ignite 2026 - Azure Cosmos DB Blog",
+        "pageDates": [
+          "2026-11-17"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "text: and updates to the azure cosmos db extension for visual studio code (public preview): design data models using ai-assisted recommendations based on document structures, quer"
+        ]
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/cosmos-db/gen-ai/agent-memory-toolkit",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/azure/cosmos-db/gen-ai/agent-memory-toolkit",
+        "title": "Agent Memory Toolkit (Preview) - Azure Cosmos DB for NoSQL | Microsoft Learn",
+        "pageDates": [
+          "2026-05-20",
+          "2026-06-02"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "title: Agent Memory Toolkit (Preview) - Azure Cosmos DB for NoSQL | Microsoft Learn"
+        ]
+      }
+    ],
+    "p-windows-agentic-features": [
+      {
+        "url": "https://www.microsoft.com/en-us/security/blog/2026/11/05/whats-new-in-microsoft-security-november-2026/",
+        "status": 200,
+        "finalUrl": "https://www.microsoft.com/en-us/security/blog/2026/11/05/whats-new-in-microsoft-security-november-2026/",
+        "title": "​​​​What’s new in Microsoft Security: November 2026 | Microsoft Security Blog",
+        "pageDates": [
+          "2026-11-05"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/windows/ai/mcp/overview",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/windows/ai/mcp/overview",
+        "title": "Model Context Protocol (MCP) on Windows overview | Microsoft Learn",
+        "pageDates": [
+          "2025-12-06",
+          "2026-06-04"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://support.microsoft.com/en-us/windows/ai/ai-features/experimental-agentic-features",
+        "status": 200,
+        "finalUrl": "https://support.microsoft.com/en-us/windows/ai/ai-features/experimental-agentic-features",
+        "title": "Experimental Agentic Features | Microsoft Support",
+        "pageDates": [
+          "2026-09-28"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "text: oducing a new experimental feature - agent workspace - available in a private preview for windows insiders in a release coming soon. this early preview reflects our phased app"
+        ]
+      }
+    ],
+    "p-mcp-server-governance": [
+      {
+        "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/manage-plugins-skills-mcp-servers",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/manage-plugins-skills-mcp-servers",
+        "title": "Manage plugins, skills, and MCP servers in Microsoft 365 admin center | Microsoft Learn",
+        "pageDates": [
+          "2026-11-24",
+          "2026-11-25"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/manage-byo-mcp-server",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/manage-byo-mcp-server",
+        "title": "Bring your own (BYO) MCP server in Microsoft 365 admin center | Microsoft Learn",
+        "pageDates": [
+          "2026-11-05",
+          "2026-11-16"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "text: for centralized governance and observability. important this feature is in preview. preview features aren't meant for production use and might have restricted functionality"
+        ]
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/manage-tools-gateway",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/manage-tools-gateway",
+        "title": "Manage Tools Gateway in Microsoft 365 admin center | Microsoft Learn",
+        "pageDates": [
+          "2026-11-05",
+          "2026-11-16"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "text: ct litellm . discover and govern mcp servers . important this feature is in preview. preview features aren't meant for production use and might have restricted functionality"
+        ]
+      },
+      {
+        "url": "https://techcommunity.microsoft.com/blog/agent-365-blog/what%E2%80%99s-new-in-agent-365-may-2026/4516340",
+        "status": 200,
+        "finalUrl": "https://techcommunity.microsoft.com/blog/agent-365-blog/what%E2%80%99s-new-in-agent-365-may-2026/4516340",
+        "title": "What’s New in Agent 365: May 2026 | Microsoft Community Hub",
+        "pageDates": [
+          "2026-06-08"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      }
+    ]
+  }
+}

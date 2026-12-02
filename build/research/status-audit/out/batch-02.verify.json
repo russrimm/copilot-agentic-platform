@@ -1,0 +1,276 @@
+{
+  "file": "batch-02.json",
+  "checkedAt": "2026-12-02T18:38:47.355Z",
+  "items": {
+    "p-salesforce-in-copilot": [
+      {
+        "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/salesforce-admin-published-federated-connector",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/salesforce-admin-published-federated-connector",
+        "title": "Salesforce connector (preview) - Copilotforce - Microsoft 365 Copilot connectors | Microsoft Learn",
+        "pageDates": [
+          "2026-11-19",
+          "2026-11-20"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "title: Salesforce connector (preview) - Copilotforce - Microsoft 365 Copilot connectors | Microsoft Learn",
+          "text: nd salesforce administrators. note the salesforce federated connector is in public preview and uses the salesforce beta mcp server . overview the salesforce connector, also known a"
+        ]
+      },
+      {
+        "url": "https://news.microsoft.com/source/2026/11/17/microsoft-and-salesforce-announce-copilotforce-bringing-trusted-customer-context-and-action-into-microsoft-ai-experiences/",
+        "status": 200,
+        "finalUrl": "https://news.microsoft.com/source/2026/11/17/microsoft-and-salesforce-announce-copilotforce-bringing-trusted-customer-context-and-action-into-microsoft-ai-experiences/",
+        "title": "Microsoft and Salesforce Announce Copilotforce, Bringing Trusted Customer Context and Action into Microsoft AI Experiences - Source",
+        "pageDates": [
+          "2026-11-17",
+          "2026-11-25"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "text: microsoft fabric, including salesforce in copilot, a plugin available in public preview with 38+ prebuilt sales skills. together, these capabilities help businesses move faster,"
+        ]
+      }
+    ],
+    "p-other-dynamics-365-sales-agents": [
+      {
+        "url": "https://learn.microsoft.com/en-us/dynamics365/sales/sales-close-agent",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/dynamics365/sales/sales-close-agent",
+        "title": "Sales Close Agent overview (preview) | Microsoft Learn",
+        "pageDates": [
+          "2026-08-18",
+          "2026-09-11"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "title: Sales Close Agent overview (preview) | Microsoft Learn"
+        ]
+      },
+      {
+        "url": "https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2025/10/21/from-systems-of-record-to-systems-of-action-dynamics-365-agentic-business-applications-for-the-frontier/",
+        "status": 200,
+        "finalUrl": "https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2025/10/21/from-systems-of-record-to-systems-of-action-dynamics-365-agentic-business-applications-for-the-frontier/",
+        "title": "From systems of record to systems of action: Dynamics 365, agentic business applications for the frontier - Microsoft Dynamics 365 Blog",
+        "pageDates": [
+          "2025-10-21",
+          "2026-01-12"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "text: oriented outcomes. in dynamics 365 sales , the new sales close agent (in public preview beginning october 25, 2025) help sellers prioritize high-value opportunities, identify an"
+        ]
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/dynamics365/sales/ai-agent-overview",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/dynamics365/sales/ai-agent-overview",
+        "title": "AI agents in Dynamics 365 Sales | Microsoft Learn",
+        "pageDates": [
+          "2026-11-17",
+          "2026-11-20"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/dynamics365/sales/sales-research-agent",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/dynamics365/sales/sales-research-agent",
+        "title": "Sales Research Agent overview | Microsoft Learn",
+        "pageDates": [
+          "2026-11-23",
+          "2026-11-24"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      }
+    ],
+    "p-case-management-agent": [
+      {
+        "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2026wave1/service/dynamics365-customer-service/",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2026wave1/service/dynamics365-customer-service/",
+        "title": "Overview of Dynamics 365 Customer Service 2026 release wave 1 | Microsoft Learn",
+        "pageDates": [
+          "2026-04-20",
+          "2026-08-27"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2025/10/21/from-systems-of-record-to-systems-of-action-dynamics-365-agentic-business-applications-for-the-frontier/",
+        "status": 200,
+        "finalUrl": "https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2025/10/21/from-systems-of-record-to-systems-of-action-dynamics-365-agentic-business-applications-for-the-frontier/",
+        "title": "From systems of record to systems of action: Dynamics 365, agentic business applications for the frontier - Microsoft Dynamics 365 Blog",
+        "pageDates": [
+          "2025-10-21",
+          "2026-01-12"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "text: oriented outcomes. in dynamics 365 sales , the new sales close agent (in public preview beginning october 25, 2025) help sellers prioritize high-value opportunities, identify an"
+        ]
+      },
+      {
+        "url": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2025/11/14/effortlessly-create-and-update-cases-with-case-management-agent/",
+        "status": 200,
+        "finalUrl": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2025/11/14/effortlessly-create-and-update-cases-with-case-management-agent/",
+        "title": "Effortlessly create and update cases with Case Management Agent - Microsoft Dynamics 365 Blog",
+        "pageDates": [
+          "2025-11-14",
+          "2025-11-20"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "text: r. key features and capabilities we released the first version of cma in public preview in april 2025, and now it's generally available. we've taken customer feedback into accou"
+        ]
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/dynamics365/customer-service/use/use-case-follow-up-closure",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/dynamics365/customer-service/use/use-case-follow-up-closure",
+        "title": "Use autonomous follow-up and closure of cases | Microsoft Learn",
+        "pageDates": [
+          "2026-11-26",
+          "2026-11-27"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "text: ries . use autonomous follow-up and closure of cases [this article is prerelease documentation and is subject to change.] case management agent generates and sends periodic follow-up e"
+        ]
+      }
+    ],
+    "p-customer-intent-agent": [
+      {
+        "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2026wave1/service/dynamics365-customer-service/",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2026wave1/service/dynamics365-customer-service/",
+        "title": "Overview of Dynamics 365 Customer Service 2026 release wave 1 | Microsoft Learn",
+        "pageDates": [
+          "2026-04-20",
+          "2026-08-27"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2025/10/21/from-systems-of-record-to-systems-of-action-dynamics-365-agentic-business-applications-for-the-frontier/",
+        "status": 200,
+        "finalUrl": "https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2025/10/21/from-systems-of-record-to-systems-of-action-dynamics-365-agentic-business-applications-for-the-frontier/",
+        "title": "From systems of record to systems of action: Dynamics 365, agentic business applications for the frontier - Microsoft Dynamics 365 Blog",
+        "pageDates": [
+          "2025-10-21",
+          "2026-01-12"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "text: oriented outcomes. in dynamics 365 sales , the new sales close agent (in public preview beginning october 25, 2025) help sellers prioritize high-value opportunities, identify an"
+        ]
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/configure-intent-driven-routing",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/configure-intent-driven-routing",
+        "title": "Configure intent-driven routing (preview) | Microsoft Learn",
+        "pageDates": [
+          "2026-11-27"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "title: Configure intent-driven routing (preview) | Microsoft Learn",
+          "text: ectories . configure intent-driven routing (preview) [this article is prerelease documentation and is subject to change.] intent-driven routing makes intent a native part of unified ro"
+        ]
+      }
+    ],
+    "p-customer-knowledge-management-agent": [
+      {
+        "url": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2026wave1/service/dynamics365-customer-service/",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/previous-versions/dynamics365/release-plan/2026wave1/service/dynamics365-customer-service/",
+        "title": "Overview of Dynamics 365 Customer Service 2026 release wave 1 | Microsoft Learn",
+        "pageDates": [
+          "2026-04-20",
+          "2026-08-27"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2025/10/21/from-systems-of-record-to-systems-of-action-dynamics-365-agentic-business-applications-for-the-frontier/",
+        "status": 200,
+        "finalUrl": "https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2025/10/21/from-systems-of-record-to-systems-of-action-dynamics-365-agentic-business-applications-for-the-frontier/",
+        "title": "From systems of record to systems of action: Dynamics 365, agentic business applications for the frontier - Microsoft Dynamics 365 Blog",
+        "pageDates": [
+          "2025-10-21",
+          "2026-01-12"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "text: oriented outcomes. in dynamics 365 sales , the new sales close agent (in public preview beginning october 25, 2025) help sellers prioritize high-value opportunities, identify an"
+        ]
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/admin-km-agent",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/admin-km-agent",
+        "title": "Manage Customer Knowledge Management Agent (classic experience) | Microsoft Learn",
+        "pageDates": [
+          "2026-11-27"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      }
+    ],
+    "p-quality-evaluation-agent": [
+      {
+        "url": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/02/05/quality-evaluation-agent-conversation-ga/",
+        "status": 200,
+        "finalUrl": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/02/05/quality-evaluation-agent-conversation-ga/",
+        "title": "Quality Evaluation Agent: Conversation GA Release",
+        "pageDates": [
+          "2026-02-05"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2025/10/30/elevate-support-excellence-with-quality-evaluation-agent/",
+        "status": 200,
+        "finalUrl": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2025/10/30/elevate-support-excellence-with-quality-evaluation-agent/",
+        "title": "Elevate support excellence with Quality Evaluation Agent - Microsoft Dynamics 365 Blog",
+        "pageDates": [
+          "2025-10-30"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "text: pabilities are generally available, and conversation capabilities are in public preview. what is the quality evaluation agent? qea is an ai-powered agent that automatically eval"
+        ]
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/dynamics365/contact-center/administer/manage-quality-evaluation-agent",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/dynamics365/contact-center/administer/manage-quality-evaluation-agent",
+        "title": "Manage quality evaluation | Microsoft Learn",
+        "pageDates": [
+          "2026-10-23"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/08/05/governance-customer-service/",
+        "status": 200,
+        "finalUrl": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/08/05/governance-customer-service/",
+        "title": "Governance Now Available for Dynamics 365 Customer Service",
+        "pageDates": [
+          "2026-08-05"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      }
+    ]
+  }
+}

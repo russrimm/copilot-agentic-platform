@@ -1,0 +1,193 @@
+{
+  "file": "batch-08.json",
+  "checkedAt": "2026-12-02T18:38:50.173Z",
+  "items": {
+    "p-foundry-agent-service-memory": [
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/what-is-memory",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/what-is-memory",
+        "title": "What is Memory? - Microsoft Foundry | Microsoft Learn",
+        "pageDates": [
+          "2026-06-02",
+          "2026-11-30"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/concepts/general-availability",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/azure/foundry/concepts/general-availability",
+        "title": "Microsoft Foundry portal general availability overview - Microsoft Foundry | Microsoft Learn",
+        "pageDates": [
+          "2026-11-30"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/concepts/capability-reference",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/azure/foundry/concepts/capability-reference",
+        "title": "Microsoft Foundry capability reference - Microsoft Foundry | Microsoft Learn",
+        "pageDates": [
+          "2026-11-10",
+          "2026-11-17"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://www.microsoft.com/releasecommunications/api/v2/azure/563616",
+        "status": 200,
+        "finalUrl": "https://www.microsoft.com/releasecommunications/api/v2/azure/563616",
+        "title": "",
+        "pageDates": [],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "text: abilitydate\":\"2026-06\",\"privatepreviewavailabilitydate\":null,\"title\":\"public preview: foundry memory preview refresh\",\"description\":\" microsoft foundry refreshes the foundry"
+        ]
+      }
+    ],
+    "p-foundry-tool-catalog-and-toolboxes": [
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/concepts/general-availability",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/azure/foundry/concepts/general-availability",
+        "title": "Microsoft Foundry portal general availability overview - Microsoft Foundry | Microsoft Learn",
+        "pageDates": [
+          "2026-11-30"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://www.microsoft.com/releasecommunications/api/v2/azure/563481",
+        "status": 200,
+        "finalUrl": "https://www.microsoft.com/releasecommunications/api/v2/azure/563481",
+        "title": "",
+        "pageDates": [],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-july-august-2026/",
+        "status": 200,
+        "finalUrl": "https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-july-august-2026/",
+        "title": "Microsoft Foundry updates: July and August 2026",
+        "pageDates": [
+          "2026-09-09",
+          "2026-09-10"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      }
+    ],
+    "p-foundry-local-on-azure-local": [
+      {
+        "url": "https://techcommunity.microsoft.com/blog/azurearcblog/whats-new-with-sovereign-private-cloud-at-microsoft-ignite-2026/4573886",
+        "status": 200,
+        "finalUrl": "https://techcommunity.microsoft.com/blog/azurearcblog/whats-new-with-sovereign-private-cloud-at-microsoft-ignite-2026/4573886",
+        "title": "What's new with Sovereign Private Cloud at Microsoft Ignite 2026 | Microsoft Community Hub",
+        "pageDates": [
+          "2026-11-17"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "text: ual machines, and github enterprise local, on azure local, along with public previews for agentic ai, connected to disconnected operations, and local data services. these ann"
+        ]
+      },
+      {
+        "url": "https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/",
+        "status": 200,
+        "finalUrl": "https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/",
+        "title": "Deploy AI on your terms with capabilities announced at Ignite",
+        "pageDates": [
+          "2026-12-02"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "text: ve information during inference. confidential gpus are coming soon to public preview, extending protection to gpu-accelerated ai workloads, while intel tdx-based confidential"
+        ]
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/azure-sovereign-clouds/private/foundry-local/concept-model-foundry-portal-deployment",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/azure/azure-sovereign-clouds/private/foundry-local/concept-model-foundry-portal-deployment",
+        "title": "Microsoft Foundry model deployment for Foundry Local on Azure Local | Microsoft Learn",
+        "pageDates": [
+          "2026-11-05",
+          "2026-11-10"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      }
+    ],
+    "p-agent-grid": [
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/agent-grid/overview",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/azure/agent-grid/overview",
+        "title": "What is Azure Agent Grid? (limited preview) | Microsoft Learn",
+        "pageDates": [
+          "2026-11-17",
+          "2026-11-18"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "title: What is Azure Agent Grid? (limited preview) | Microsoft Learn"
+        ]
+      },
+      {
+        "url": "https://techcommunity.microsoft.com/blog/AzureNetworkingBlog/introducing-agent-grid/4573407",
+        "status": 200,
+        "finalUrl": "https://techcommunity.microsoft.com/blog/AzureNetworkingBlog/introducing-agent-grid/4573407",
+        "title": "Introducing Agent Grid | Microsoft Community Hub",
+        "pageDates": [
+          "2026-11-15"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://www.microsoft.com/releasecommunications/api/v2/azure/580684",
+        "status": 200,
+        "finalUrl": "https://www.microsoft.com/releasecommunications/api/v2/azure/580684",
+        "title": "",
+        "pageDates": [],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "text: abilitydate\":\"2026-11\",\"privatepreviewavailabilitydate\":null,\"title\":\"public preview: agent grid helping secure ai agent communications\",\"description\":\" agent grid is now in"
+        ]
+      }
+    ],
+    "p-agent-sandbox-extension-for-aks": [
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/aks/agent-sandbox-cluster-extension",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/azure/aks/agent-sandbox-cluster-extension",
+        "title": "Agent Sandbox cluster extension (preview) - Azure Kubernetes Service | Microsoft Learn",
+        "pageDates": [
+          "2026-11-18",
+          "2026-11-23"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "title: Agent Sandbox cluster extension (preview) - Azure Kubernetes Service | Microsoft Learn"
+        ]
+      },
+      {
+        "url": "https://www.microsoft.com/releasecommunications/api/v2/azure/580916",
+        "status": 200,
+        "finalUrl": "https://www.microsoft.com/releasecommunications/api/v2/azure/580916",
+        "title": "",
+        "pageDates": [],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "text: abilitydate\":\"2026-11\",\"privatepreviewavailabilitydate\":null,\"title\":\"public preview: agent sandbox cluster extension\",\"description\":\"running ai agents that execute untrusted"
+        ]
+      }
+    ]
+  }
+}

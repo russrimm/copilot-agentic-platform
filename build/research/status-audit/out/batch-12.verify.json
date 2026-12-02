@@ -1,0 +1,247 @@
+{
+  "file": "batch-12.json",
+  "checkedAt": "2026-12-02T18:38:59.279Z",
+  "items": {
+    "p-copilot-memory-and-personalization-controls": [
+      {
+        "url": "https://learn.microsoft.com/en-us/copilot/manage/copilot-personalization-memory",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/copilot/manage/copilot-personalization-memory",
+        "title": "Manage Copilot personalization and memory | Microsoft Learn",
+        "pageDates": [
+          "2026-09-02",
+          "2026-11-03"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://www.microsoft.com/releasecommunications/api/v2/m365/rss/503955",
+        "status": 200,
+        "finalUrl": "https://www.microsoft.com/releasecommunications/api/v2/m365/rss/503955",
+        "title": "Microsoft 365 Roadmap - Microsoft Copilot (Microsoft 365): Updates to Memory and Personalization in Microsoft 365 Copilot",
+        "pageDates": [],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://www.microsoft.com/releasecommunications/api/v2/m365/rss/499153",
+        "status": 200,
+        "finalUrl": "https://www.microsoft.com/releasecommunications/api/v2/m365/rss/499153",
+        "title": "Microsoft 365 Roadmap - Microsoft Copilot (Microsoft 365): Enhanced personalization with memory in Copilot",
+        "pageDates": [],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/the-end-of-starting-over-how-work-iq-helps-copilot-understand-you-and-your-work/4571169",
+        "status": 200,
+        "finalUrl": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/the-end-of-starting-over-how-work-iq-helps-copilot-understand-you-and-your-work/4571169",
+        "title": "The End of Starting Over: How Work IQ helps Copilot understand you and your work | Microsoft Community Hub",
+        "pageDates": [
+          "2026-11-18"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      }
+    ],
+    "p-microsoft-purview-protection-policies-for-fabric": [
+      {
+        "url": "https://www.microsoft.com/en-us/security/blog/2025/09/16/microsoft-purview-innovations-for-your-fabric-data-unify-data-security-and-governance-for-the-ai-era/",
+        "status": 200,
+        "finalUrl": "https://www.microsoft.com/en-us/security/blog/2025/09/16/microsoft-purview-innovations-for-your-fabric-data-unify-data-security-and-governance-for-the-ai-era/",
+        "title": "​​Unifying Data Security & Governance for the AI Era: Microsoft Purview Innovations for Your Fabric Data",
+        "pageDates": [
+          "2025-09-16",
+          "2026-06-25"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/fabric/governance/protection-policies-overview",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/fabric/governance/protection-policies-overview",
+        "title": "Protection policies in Microsoft Fabric - Microsoft Fabric | Microsoft Learn",
+        "pageDates": [
+          "2025-12-03",
+          "2026-11-24"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/fabric/governance/protection-policies-create",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/fabric/governance/protection-policies-create",
+        "title": "Create and manage protection policies for Fabric - Microsoft Fabric | Microsoft Learn",
+        "pageDates": [
+          "2025-12-03",
+          "2026-11-24"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/purview/data-gov-protection-policy",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/purview/data-gov-protection-policy",
+        "title": "Get Started with Protection Policies (preview) | Microsoft Learn",
+        "pageDates": [
+          "2026-10-13",
+          "2026-11-12"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "title: Get Started with Protection Policies (preview) | Microsoft Learn"
+        ]
+      }
+    ],
+    "p-sentinel-for-agentic-security": [
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/sentinel/whats-new",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/azure/sentinel/whats-new",
+        "title": "What's new in Microsoft Sentinel | Microsoft Learn",
+        "pageDates": [
+          "2026-11-16",
+          "2026-11-17"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://techcommunity.microsoft.com/blog/microsoft-security-blog/microsoft-sentinel-mcp-server---generally-available-with-exciting-new-capabiliti/4470125",
+        "status": 200,
+        "finalUrl": "https://techcommunity.microsoft.com/blog/microsoft-security-blog/microsoft-sentinel-mcp-server---generally-available-with-exciting-new-capabiliti/4470125",
+        "title": "Microsoft Sentinel MCP server - Generally Available With Exciting New Capabilities | Microsoft Community Hub",
+        "pageDates": [
+          "2025-11-18"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "text: rmance and effectiveness, enabling them to do more for you. since the public preview launch on september 30, hundreds of customers have explored mcp tools that provide semant"
+        ]
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/sentinel/datalake/sentinel-graph-overview",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/azure/sentinel/datalake/sentinel-graph-overview",
+        "title": "What is Microsoft Sentinel graph? - Microsoft Security | Microsoft Learn",
+        "pageDates": [
+          "2026-08-07"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/sentinel/sentinel-overview",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/azure/sentinel/sentinel-overview",
+        "title": "What is Microsoft Sentinel? | Microsoft Learn",
+        "pageDates": [
+          "2025-09-14",
+          "2026-07-20"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      }
+    ],
+    "p-global-secure-access-for-ai": [
+      {
+        "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new-archive",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new-archive",
+        "title": "Archive for Microsoft Entra releases and announcements - Microsoft Entra | Microsoft Learn",
+        "pageDates": [
+          "2026-03-05",
+          "2026-11-17"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/entra/global-secure-access/concept-generative-ai-insights",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/entra/global-secure-access/concept-generative-ai-insights",
+        "title": "Generative AI Insights in Global Secure Access (preview) - Global Secure Access | Microsoft Learn",
+        "pageDates": [
+          "2026-06-04",
+          "2026-10-06"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "title: Generative AI Insights in Global Secure Access (preview) - Global Secure Access | Microsoft Learn"
+        ]
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/entra/global-secure-access/concept-ai-agent-discovery",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/entra/global-secure-access/concept-ai-agent-discovery",
+        "title": "AI agent discovery in Global Secure Access (preview) - Global Secure Access | Microsoft Learn",
+        "pageDates": [
+          "2026-11-22",
+          "2026-11-23"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "title: AI agent discovery in Global Secure Access (preview) - Global Secure Access | Microsoft Learn",
+          "text: important ai agent discovery, including unclassified agent discovery, is in preview. this information relates to a prerelease product that might be substantially modified be"
+        ]
+      }
+    ],
+    "p-intune-controls-for-local-ai-agents": [
+      {
+        "url": "https://techcommunity.microsoft.com/blog/IntuneCustomerSuccess/a-guide-to-governing-local-ai-agents-with-intune/4573284",
+        "status": 200,
+        "finalUrl": "https://techcommunity.microsoft.com/blog/IntuneCustomerSuccess/a-guide-to-governing-local-ai-agents-with-intune/4573284",
+        "title": "A guide to governing local AI agents with Intune | Microsoft Community Hub",
+        "pageDates": [
+          "2026-11-17"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "text: ss to company resources intune software compliance policy , available in public preview, can help restrict device access to protected company resources when a specified unwanted"
+        ]
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/intune/whats-new/",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/intune/whats-new/",
+        "title": "What's new in Microsoft Intune - Microsoft Intune | Microsoft Learn",
+        "pageDates": [
+          "2026-11-30",
+          "2026-12-01"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/intune/device-security/security-baselines/overview",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/intune/device-security/security-baselines/overview",
+        "title": "Learn about Intune security baselines for Windows devices - Microsoft Intune | Microsoft Learn",
+        "pageDates": [
+          "2026-11-12",
+          "2026-11-17"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": [
+          "text: only baselines, including center for internet security (cis) auditing in public preview. audit-only profiles assess device configurations without changing settings. for prerequi"
+        ]
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/intune/device-security/security-baselines/ref-openclaw-settings",
+        "status": 200,
+        "finalUrl": "https://learn.microsoft.com/en-us/intune/device-security/security-baselines/ref-openclaw-settings",
+        "title": "Settings list for the Local AI Agent Baseline - OpenClaw security baseline in Intune - Microsoft Intune | Microsoft Learn",
+        "pageDates": [
+          "2026-05-29",
+          "2026-07-01"
+        ],
+        "quoteVerified": true,
+        "previewMarkers": []
+      }
+    ]
+  }
+}

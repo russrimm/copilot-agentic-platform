@@ -1,0 +1,92 @@
+{
+  "batch": "batch-04",
+  "asOf": "December 2, 2026",
+  "items": [
+    {
+      "id": "p-procurement-agent-supplier-communications",
+      "name": "Procurement Agent – supplier communications",
+      "layer": "Agents and plugins",
+      "family": "Dynamics 365 and business agents",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "The supplier communications capability of the Procurement Agent in Dynamics 365 Supply Chain Management automates routine vendor communication. It reads supplier emails to identify purchase order confirmations and change requests, and generates follow-up emails so purchasers focus on exceptions.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/procurement-agent-supplier-com-overview",
+          "title": "Supplier communications features of the Procurement Agent (production-ready preview) - Supply Chain Management | Dynamics 365",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "Procurement Agent overview",
+            "url": "https://learn.microsoft.com/en-us/dynamics365/supply-chain/procurement/procurement-agent-overview"
+          }
+        ],
+        "note": "Supplier communications is one of two Procurement Agent capabilities; the other is impact analysis."
+      }
+    },
+    {
+      "id": "p-sales-order-agent",
+      "name": "Sales Order Agent",
+      "layer": "Agents and plugins",
+      "family": "Dynamics 365 and business agents",
+      "chartStatus": "nostatus",
+      "chartStatusLabel": "Status not stated",
+      "leads": {
+        "summary": "A Business Central agent that automates capturing sales orders from customer emails. It locates the customer, checks inventory, clarifies missing details through multiturn email conversations, and replies with a PDF sales quote or order based on configuration.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/sales-order-agent",
+          "title": "Sales Order Agent overview - Business Central",
+          "match": "dedicated"
+        },
+        "also": [],
+        "note": ""
+      }
+    },
+    {
+      "id": "p-payables-agent",
+      "name": "Payables Agent",
+      "layer": "Agents and plugins",
+      "family": "Dynamics 365 and business agents",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "In Business Central, the Payables Agent processes vendor invoices and credit notes end to end. It monitors mailboxes for incoming documents, uses AI to analyze PDF content, and shows purchase document drafts to agent supervisors for review.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/payables-agent",
+          "title": "Payables Agent Overview in Business Central - Business Central",
+          "match": "dedicated"
+        },
+        "also": [],
+        "note": "Validated and supported in English only; other languages might not work as intended."
+      }
+    },
+    {
+      "id": "p-customer-insights-journeys-agents-and-copilot",
+      "name": "Customer Insights – Journeys agents and Copilot",
+      "layer": "Agents and plugins",
+      "family": "Dynamics 365 and business agents",
+      "chartStatus": "preview",
+      "chartStatusLabel": "Preview",
+      "leads": {
+        "summary": "AI features in Dynamics 365 Customer Insights – Journeys that let marketers work in natural language. They build journeys, define audience segments, draft and rewrite emails and recommend images, and include agents for journey creation and send-time optimization.",
+        "learn": {
+          "url": "https://learn.microsoft.com/en-us/dynamics365/customer-insights/journeys/copilot-overview",
+          "title": "Copilot features in Customer Insights - Journeys - Dynamics 365 Customer Insights",
+          "match": "dedicated"
+        },
+        "also": [
+          {
+            "label": "Introduction to AI Hub in Customer Insights – Journeys",
+            "url": "https://learn.microsoft.com/en-us/dynamics365/customer-insights/journeys/ai-hub"
+          },
+          {
+            "label": "Journey Creation Agent in Customer Insights – Journeys",
+            "url": "https://learn.microsoft.com/en-us/dynamics365/customer-insights/journeys/journey-creation-agent"
+          }
+        ],
+        "note": ""
+      }
+    }
+  ]
+}
