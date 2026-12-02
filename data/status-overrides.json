@@ -1,5 +1,5 @@
 {
-  "rule": "Status corrections made after the source chart's date (1 December 2026). data/catalog.json stays a faithful extraction of the deck; build.js applies these on top of it. The build fails when an entry's \"from\" no longer matches the catalog (for example after re-extracting from a newer deck), so a stale entry is noticed and can be deleted.",
+  "rule": "Status corrections made after the source chart's date (December 1, 2026). data/catalog.json stays a faithful extraction of the deck; build.js applies these on top of it. The build fails when an entry's \"from\" no longer matches the catalog (for example after re-extracting from a newer deck), so a stale entry is noticed and can be deleted.",
   "overrides": [
     {
       "id": "p-microsoft-copilot-harness",

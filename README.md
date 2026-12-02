@@ -5,7 +5,7 @@
 > (`*.pptx` is git-ignored). For anything public, use `npm run build:site` (the blog) or `npm run build:pages` (GitHub Pages).
 
 A single-file, interactive version of the "Microsoft Copilot and Agentic Platform" chart (295 solutions, status as of
-1 December 2026). Select any product, family or layer to read what it is and open its Microsoft Learn documentation.
+December 1, 2026). Select any product, family or layer to read what it is and open its Microsoft Learn documentation.
 
 **Open:** `copilot-agentic-platform-interactive.html` (self-contained; works from disk or any web host, no server needed).
 
@@ -83,6 +83,6 @@ The deck is not in this repo. Rebuilding the page does not need it; only regener
 ## Notes
 
 - Status comes from the chart and varies by tenant. Summaries describe what Learn says and never restate status.
-- Status corrections made after the chart's date (1 December 2026) live in `data/status-overrides.json`, not in `data/catalog.json`, which stays a faithful extraction of the deck. `build.js` applies them to every build and fails if an entry's `from` no longer matches the catalog, for example after re-extracting from a newer deck; delete the entry then. To correct another product, add an entry with its `id`, current `from` status, new `to` status and the evidence.
+- Status corrections made after the chart's date (December 1, 2026) live in `data/status-overrides.json`, not in `data/catalog.json`, which stays a faithful extraction of the deck. `build.js` applies them to every build and fails if an entry's `from` no longer matches the catalog, for example after re-extracting from a newer deck; delete the entry then. To correct another product, add an entry with its `id`, current `from` status, new `to` status and the evidence.
 - The HTML does not carry the deck's sensitivity label, and the standalone build contains every item in the deck. Apply your normal handling before sharing it.
 - Items without a dedicated Learn page link the closest related article or documentation hub, and the page says so.
