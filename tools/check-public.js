@@ -1,9 +1,11 @@
 'use strict';
 // Guard for the public build. Usage: node tools/check-public.js [html-file]   (default: pages/index.html)
-// Fails when the page mentions an item listed in site.omit.json (by name or id) or does not carry the reduced product count.
+// Fails when the page mentions an item listed in site.omit.json (by name or id), does not carry the reduced product count,
+// or lacks the Content-Security-Policy that GitHub Pages cannot send as a header.
 
 const fs = require('fs');
 const path = require('path');
+const crypto = require('crypto');
 
 const root = path.join(__dirname, '..');
 const file = path.resolve(process.argv[2] || path.join(root, 'pages', 'index.html'));
@@ -37,9 +39,28 @@ else {
 const staticTotal = (html.match(/<b id="total-count">(\d+)<\/b>/) || [])[1];
 if (Number(staticTotal) !== expected) problems.push(`shows a static total of ${staticTotal}, expected ${expected}`);
 
+// GitHub Pages cannot send response headers, so the page carries its policy in a meta tag: default-src 'none' and a hash for
+// every inline script and style block (a block that is not hashed would not run, and nothing else may).
+const policy = (html.match(/<meta http-equiv="Content-Security-Policy" content="([^"]*)">/) || [])[1];
+if (!policy) problems.push('has no Content-Security-Policy meta tag');
+else {
+  const directive = (name) => (policy.split(';').map((d) => d.trim()).find((d) => d.startsWith(`${name} `)) || '').split(/\s+/).slice(1);
+  if (directive('default-src').join() !== "'none'") problems.push("the policy does not start from default-src 'none'");
+  if (/unsafe-/.test(policy)) problems.push('the policy allows something by keyword (unsafe-...)');
+  // A browser normalizes CRLF and CR to LF while it parses, before it hashes an inline block, so the hash is taken the same way.
+  const sha = (text) => `'sha256-${crypto.createHash('sha256').update(text.replace(/\r\n?/g, '\n'), 'utf8').digest('base64')}'`;
+  [['script', /<script>([\s\S]*?)<\/script>/g], ['style', /<style>([\s\S]*?)<\/style>/g]].forEach(([kind, re]) => {
+    const blocks = [...html.matchAll(re)];
+    if (!blocks.length) problems.push(`has no inline ${kind} block, which the page needs`);
+    blocks.forEach(([, body], i) => {
+      if (!directive(`${kind}-src`).includes(sha(body))) problems.push(`inline ${kind} block ${i + 1} is not covered by a hash in the policy`);
+    });
+  });
+}
+
 const rel = path.relative(root, file);
 if (problems.length) {
   console.error(`FAIL ${rel}\n  - ${problems.join('\n  - ')}`);
   process.exit(1);
 }
-console.log(`ok ${rel}: ${expected} products, none of the ${omitted.length} omitted items present`);
+console.log(`ok ${rel}: ${expected} products, none of the ${omitted.length} omitted items present, content security policy covers every inline block`);
