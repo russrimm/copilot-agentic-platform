@@ -22,17 +22,20 @@ December 1, 2026). Select any product, family or layer to read what it is and op
 **Search and filter**
 
 - Search (press `/` to focus it) matches names, families, layers, summaries and highlights. Several words must all match, and the matching text is highlighted on the cards.
-- `Enter` in the search box opens the first match; `Esc` clears the search.
+- `Enter` in the search box opens the best match: an exact name first (so "copilot studio" opens Microsoft Copilot Studio), then a name that contains the query, then any other match, each in chart order. `Esc` clears the search.
 - Seven status filters (Generally available, Available, Rolling out, Frontier program, Preview, Status not stated, Retiring), each with its count. Select one or more to filter; the legend in "How to read" does the same.
 - "Only matches" hides everything that does not match instead of dimming it. The result count and "Clear filters" reset everything, and screen readers hear the number of matches.
+- Filters live in the address bar (`?q=mcp&status=preview,frontier&only=1`), so a filtered view can be shared or bookmarked, and the `#link` of a selected product travels with it.
+- While a filter is on, Previous and Next in the details panel walk only the matches, and the panel says where the product is ("Match 3 of 41").
 
-![Searching for "MCP": 32 of 295 solutions match, the others are dimmed, and the first match is open in the details panel](docs/screenshots/search.png)
+![Searching for "MCP": 32 of 295 solutions match, the others are dimmed, and the best match, the product named MCP, is open in the details panel](docs/screenshots/search.png)
 
 ![Filtering to Preview with "Only matches" on: 41 of 295 solutions remain](docs/screenshots/status-filter.png)
 
 **Read the details**
 
 - Select any product, family or layer to open the details panel. A product shows its status and what that status means, a summary, highlights, a "Good to know" note (or a "Retiring" warning that names the replacement), a Microsoft Learn link with extra Learn and GitHub Docs links, a "Where it sits" locator, and the other products in its family.
+- A status that was corrected after the source chart says so ("Status corrected on December 2, 2026 against official sources; the source chart showed Preview"), so the dots that differ from the deck can be told apart.
 - Previous and Next step through products in chart order, and Copy link copies a shareable URL.
 - A family panel adds its status mix and member list; a layer panel adds its status mix and product families.
 - Items without a dedicated Learn page link the closest related article or documentation hub, and the panel says so.
@@ -48,6 +51,7 @@ December 1, 2026). Select any product, family or layer to read what it is and op
 - Light and dark themes: the toggle remembers your choice, otherwise the page follows your system setting. Add `?scoutTheme=dark` (or `light`) to force a theme.
 - Docked details panel on wide screens; on narrow screens the details open as a bottom sheet and the filters collapse behind a Filters button.
 - Keyboard and screen reader support: skip link, visible focus, labeled controls, live announcements, and reduced-motion support.
+- While the page is still being built it shows only the masthead with a "Loading the chart…" note, so nothing jumps when the chart arrives. With scripts turned off it says so and links to Microsoft Learn instead of showing controls that do nothing.
 
 ![The dark theme with the details panel docked beside the chart](docs/screenshots/dark-theme.png)
 
@@ -56,14 +60,16 @@ December 1, 2026). Select any product, family or layer to read what it is and op
 ## Rebuild
 
 ```
-npm ci
-npm run build        # inlines src/, data/ and assets/ into the HTML file
-npm run check        # build + lint (ESLint, html-validate) + browser QA
-npm run verify:links # HTTP-checks every Microsoft Learn / GitHub Docs link in data/enrichment.json
+npm ci                # .npmrc skips install scripts; no dependency needs one
+npm run build         # inlines src/, data/ and assets/ into the HTML file
+npm run check         # build + lint (ESLint, html-validate) + tool tests + browser QA
+npm run test:tools    # node --test: build and Content-Security-Policy guard, research-tool network guard, serve-csp, validators
+npm run verify:links  # HTTP-checks every Microsoft Learn / GitHub Docs link in data/enrichment.json
 ```
 
-Built and tested on Node.js 26. The browser QA drives Chromium through `playwright-core`: it uses a Playwright Chromium from
-`%LOCALAPPDATA%\ms-playwright` if one is installed, otherwise Edge, or the executable named in `CHROME_PATH`.
+Built and tested on Node.js 26; `package.json` allows Node 22.22 and newer, or 24.8 and newer, which is what `html-validate` 11 needs. The browser QA drives Chromium through
+`playwright-core`: it uses a Playwright Chromium from `%LOCALAPPDATA%\ms-playwright` if one is installed, otherwise Edge, or the executable named in `CHROME_PATH`.
+Its expected counts (for example how many products are Retiring) are read from the data in the page, so a status audit does not break it.
 
 ### Screenshots
 
@@ -80,6 +86,32 @@ node tools/shoot.js --out docs/screenshots/mobile-sheet.png --w 390 --h 844 --dp
 ```
 
 The screenshots show the full 295-item standalone build, so they include pre-release items. This is a private repo, so that is fine here; do not reuse them in a public place.
+
+## Security
+
+- **Content-Security-Policy.** The standalone page and the GitHub Pages build carry their own policy in a `<meta http-equiv="Content-Security-Policy">` tag, because neither can send response headers: `default-src 'none'`, scripts and styles allowed only by the SHA-256 hash of each inline block (computed by `build.js` once the page is assembled), `img-src data:`, no network access, `base-uri 'none'` and `form-action 'none'`. Nothing else can run or style the page, even if data ever carried markup. `tools/check-public.js` fails the Pages build when the tag is missing or a block is not covered, and the browser QA runs under the policy, so any violation fails its console check. The blog build gets no tag because its host sends its own policy; `frame-ancestors` can only be set there, not from a meta tag.
+- **Research tools.** The URLs they fetch come from research output, so `tools/lib/net.js` treats them as untrusted: https only, no credentials, no IP addresses, `localhost` or intranet names, no host that resolves to a private, loopback or link-local address, every redirect hop is checked before it is requested, and a response is capped at 8 MB.
+- **Local servers.** `tools/serve-csp.js` no longer serves files from a sibling folder whose name starts with the served folder's name.
+- **Supply chain.** Actions in the workflows are pinned to commit SHAs, installs skip lifecycle scripts (`npm ci --ignore-scripts` in CI, `.npmrc` locally), Dependabot proposes npm and Actions updates every week, and `html-validate` 11 removed the vulnerable `glob` and `minimatch` chain from the dev dependencies. `npm audit` still lists `cross-spawn` (a dependency of ESLint) because no patched release exists yet; it is a dev-only tool.
+
+## Performance
+
+The chart is a long stack of independent layers, so on load only the layers near the top of the window are rendered right away. The others are skipped (`content-visibility: auto`) and stand in at an estimated height, and 1.5 seconds after the chart is built the page starts rendering them one at a time, whenever the browser is idle. Chromium leaves skipped content out of the accessibility tree, so the staging is only a startup optimization: the idle pass completes the tree within seconds, and the first Tab press, a jump link, a link to a product, Enter in the search box, Previous or Next, and the arrow keys between rows all render every remaining layer at once (which also makes those scrolls land exactly). Only the first 24 cards animate in, and a card's hover shadow stays inside its layer's padding, because a layer clips what its cards paint. Until the script has built the chart, only the masthead and a "Loading the chart…" note are shown, which removes the layout shift a late script used to cause. Measured on one Windows machine with the CPU slowed 4× (median of 9 page loads, before and after; the first row is the median of 15 interleaved loads):
+
+| | 1600 px window | 390 px window |
+|---|---|---|
+| First frame that shows the chart | 2.4 s to 1.8 s | 3.2 s to 1.6 s |
+| Total blocking time | 3.1 s to 1.8 s | 3.7 s to 2.3 s |
+| Longest main-thread task | 1.7 s to 0.7 s | 1.7 s to 0.7 s |
+| Layout shift when the script arrives late | 0.8 to 0 | 0.1 to 0 |
+
+Without the CPU slowdown, the chart appears about a quarter sooner in a 1600 px window (0.50 s to 0.37 s). The remaining layers are rendered, not dropped: they are rendered in slices while the page is idle instead of in one block before the first frame. `tools/profile.js` profiles a page load, and `tools/qa.js` checks the staging (group A), the accessibility tree (group I), the layout shift (group L) and the scroll landing (group M).
+
+## Continuous integration
+
+- `.github/workflows/pages.yml` tests the tools, builds and lints the standalone page, builds the public page and runs `tools/check-public.js` on it, then deploys it to GitHub Pages.
+- `.github/workflows/ci.yml` runs on every pull request: the tool tests, a check that the committed standalone page equals a fresh build, lint, and `npm run check:pages`. A second job runs the browser QA on the runner's Chrome; it may fail without blocking a merge until it has been seen passing on Linux (fonts differ from the Windows machine the suite was written on), then remove its `continue-on-error`.
+- `.github/workflows/link-check.yml` runs `npm run verify:links` every Monday and fails when a Learn or GitHub Docs link stops resolving.
 
 ## Publish to russrimmerman.com
 
@@ -116,10 +148,10 @@ https://russrimm.github.io/copilot-agentic-platform/.
 npm run check:pages   # builds pages/index.html, runs the guard below, and html-validates the result
 ```
 
-`node build.js --pages` writes the same 288-item page as the blog build, but self-contained: an inline icon, absolute links and no
-blog-only head metadata. Its canonical URL is the blog page, so search engines treat the GitHub Pages copy as a mirror.
-`tools/check-public.js` fails the build if any item in `site.omit.json` (by name or id) appears in the page or the product total is wrong,
-and the workflow runs it before it uploads anything. Only `pages/index.html` is published; the source, data and research stay private.
+`node build.js --pages` writes the same 288-item page as the blog build, but self-contained: an inline icon, absolute links, no
+blog-only head metadata, and its own Content-Security-Policy tag (see Security). Its canonical URL is the blog page, so search engines treat the GitHub Pages copy as a mirror.
+`tools/check-public.js` fails the build if any item in `site.omit.json` (by name or id) appears in the page, the product total is wrong,
+or the policy tag is missing or does not cover every inline block, and the workflow runs it before it uploads anything. Only `pages/index.html` is published; the source, data and research stay private.
 
 To publish an omitted item after it is announced, delete its entry from `site.omit.json` and push to `main`; the guard follows that file.
 To take the page down: `gh api -X DELETE repos/russrimm/copilot-agentic-platform/pages`.

@@ -2,19 +2,25 @@
 // Regression suite for the built page. Usage: node tools/qa.js [--shots]
 // Drives the real UI in headless Chromium (reduced motion) and exits non-zero on any failure.
 //   A structure   B every product   C every family/layer   D search and filters   E keyboard
-//   F deep links  G theme           H responsive           I accessibility (axe-core)
+//   F deep links  G theme           H responsive           I accessibility (accessibility tree, axe-core)
+//   K security    L loading         M scrolling            J console (last: covers the whole run)
 
 const fs = require('fs');
 const path = require('path');
+const http = require('http');
+const crypto = require('crypto');
+const { pathToFileURL } = require('url');
 const { chromium } = require('playwright-core');
 
 const root = path.join(__dirname, '..');
+const BUILT = path.join(root, 'copilot-agentic-platform-interactive.html');
 // QA_URL lets the same suite run against a served copy (for example the live site or a CSP test server).
-const PAGE = process.env.QA_URL || `file:///${path.join(root, 'copilot-agentic-platform-interactive.html').replace(/\\/g, '/')}`;
+const PAGE = process.env.QA_URL || pathToFileURL(BUILT).href;
 // Expected sizes: the full chart by default. The public site build leaves a few items out (see site.omit.json).
 const EXPECT = { products: Number(process.env.QA_PRODUCTS || 295), families: Number(process.env.QA_FAMILIES || 38), layers: 9 };
 const shots = process.argv.includes('--shots');
 const shotDir = path.join(root, 'build', 'qa', 'final');
+const axeSource = fs.readFileSync(require.resolve('axe-core/axe.min.js'), 'utf8');
 
 function findChrome() {
   if (process.env.CHROME_PATH) return process.env.CHROME_PATH;
@@ -41,6 +47,15 @@ async function newPage(browser, { w = 1600, h = 1000, theme = 'light', fresh = t
   await context.addInitScript(() => {
     window.__csp = [];
     document.addEventListener('securitypolicyviolation', (e) => window.__csp.push(`${e.violatedDirective} :: ${e.blockedURI} :: ${(e.sample || '').slice(0, 60)}`));
+    // How the layers stood the moment the page finished parsing. The page renders them in stages from 1.5 s on, so reading this
+    // later would depend on how busy the machine running the suite is.
+    document.addEventListener('DOMContentLoaded', () => {
+      const main = document.getElementById('main-content');
+      window.__first = {
+        skipping: [...document.querySelectorAll('.layer, .rail')].map((l) => getComputedStyle(l).contentVisibility),
+        settled: Boolean(main) && main.classList.contains('is-settled'),
+      };
+    });
   });
   const page = await context.newPage();
   const problems = [];
@@ -67,9 +82,11 @@ async function main() {
     const names = {};
     cat.layers.forEach((l) => l.families.forEach((f) => f.products.forEach((p) => { names[p.id] = p.name; })));
     const wrongText = [...document.querySelectorAll('.card')].filter((c) => c.querySelector('.t').textContent !== names[c.dataset.id]).map((c) => c.dataset.id);
-    const noName = [...document.querySelectorAll('button')].filter((b) => !(b.innerText.trim() || b.getAttribute('aria-label') || b.getAttribute('title'))).map((b) => b.outerHTML.slice(0, 80));
+    // textContent, not innerText: a layer far from the viewport is skipped (content-visibility) and innerText of skipped content is empty.
+    const noName = [...document.querySelectorAll('button')].filter((b) => !(b.textContent.trim() || b.getAttribute('aria-label') || b.getAttribute('title'))).map((b) => b.outerHTML.slice(0, 80));
     const imgNoAlt = [...document.querySelectorAll('img')].filter((i) => !i.hasAttribute('alt')).length;
     const extBad = [...document.querySelectorAll('a[target="_blank"]')].filter((a) => !/noopener/.test(a.rel)).length;
+    const main = document.getElementById('main-content');
     return {
       cards: document.querySelectorAll('.card').length,
       families: document.querySelectorAll('.family').length,
@@ -80,6 +97,10 @@ async function main() {
       dupIds, wrongText, noName, imgNoAlt, extBad,
       total: document.getElementById('total-count').textContent,
       theme: document.documentElement.getAttribute('data-theme'),
+      loading: document.documentElement.classList.contains('is-loading'),
+      busy: main.getAttribute('aria-busy'),
+      hiddenControls: ['.toolbar', '.inspector', '.site-footer'].filter((sel) => getComputedStyle(document.querySelector(sel)).visibility !== 'visible'),
+      first: window.__first,
     };
   });
   check('A structure', `${EXPECT.products} product cards`, structure.cards === EXPECT.products, `found ${structure.cards}`);
@@ -90,7 +111,20 @@ async function main() {
   check('A structure', 'no duplicate element ids', structure.dupIds.length === 0, structure.dupIds.join(', '));
   check('A structure', 'every button has an accessible name', structure.noName.length === 0, structure.noName.join(' | '));
   check('A structure', 'images have alt attributes', structure.imgNoAlt === 0, String(structure.imgNoAlt));
+  check('A structure', 'the page leaves its loading state: controls shown, aria-busy removed', !structure.loading && structure.busy === null && structure.hiddenControls.length === 0, JSON.stringify({ loading: structure.loading, busy: structure.busy, hidden: structure.hiddenControls }));
+  check('A structure', 'right after the page is parsed, layers are skipped (content-visibility: auto) and none is rendered ahead of time yet', Boolean(structure.first) && structure.first.skipping.length === EXPECT.layers && structure.first.skipping.every((v) => v === 'auto') && !structure.first.settled, JSON.stringify(structure.first));
   check('A structure', 'startup has no console errors or warnings', problems.length === 0, problems.join('\n        '));
+
+  // What the page itself says about the products, so the expectations below follow the data instead of repeating numbers.
+  const data = await page.evaluate(() => {
+    const cat = JSON.parse(document.getElementById('catalog-data').textContent);
+    return {
+      order: cat.layers.flatMap((l) => l.families.flatMap((f) => f.products.map((p) => ({ id: p.id, name: p.name, status: p.status })))),
+      labels: Object.fromEntries(cat.statuses.map((s) => [s.id, s.label])),
+    };
+  });
+  const namesWith = (status) => data.order.filter((p) => p.status === status).map((p) => p.name);
+  const countOf = (status) => namesWith(status).length;
 
   /* ---------------------------------------------------------- B all products */
   const prod = await page.evaluate(() => {
@@ -98,6 +132,7 @@ async function main() {
     const enr = JSON.parse(document.getElementById('enrichment-data').textContent).items;
     const bad = [];
     let n = 0;
+    let corrected = 0;
     cat.layers.forEach((layer) => layer.families.forEach((fam) => fam.products.forEach((p) => {
       const card = document.querySelector(`.card[data-id="${p.id}"]`);
       card.click();
@@ -118,10 +153,17 @@ async function main() {
       if (card.getAttribute('aria-current') !== 'true') bad.push(`${p.id}: card not marked current`);
       if (document.querySelectorAll('.card[aria-current="true"]').length !== 1) bad.push(`${p.id}: more than one current card`);
       if (p.status === 'retiring' && !document.querySelector('#panel .callout--warn')) bad.push(`${p.id}: retiring item without warning callout`);
+      // A product whose dot was corrected after the source chart says so, and names the status the chart showed; the others do not.
+      const fix = document.querySelector('#panel .status-fix');
+      if (p.correction) {
+        const was = cat.statuses.find((s) => s.id === p.correction.from).label;
+        if (!fix || !fix.textContent.includes(`showed ${was}.`) || (p.correction.date && !fix.textContent.includes(p.correction.date))) bad.push(`${p.id}: correction note "${fix && fix.textContent}"`);
+        corrected += 1;
+      } else if (fix) bad.push(`${p.id}: correction note on a product that was not corrected`);
     })));
-    return { n, bad };
+    return { n, bad, corrected };
   });
-  check('B products', `all ${EXPECT.products} products open the right panel (title, status, summary, Learn link, secondary links)`, prod.n === EXPECT.products && prod.bad.length === 0, `${prod.n} clicked; ${prod.bad.length} problems:\n        ${prod.bad.slice(0, 12).join('\n        ')}`);
+  check('B products', `all ${EXPECT.products} products open the right panel (title, status, summary, Learn link, secondary links, correction note where the dot was corrected: ${prod.corrected})`, prod.n === EXPECT.products && prod.bad.length === 0, `${prod.n} clicked; ${prod.bad.length} problems:\n        ${prod.bad.slice(0, 12).join('\n        ')}`);
 
   /* ------------------------------------------------------ C families/layers */
   const groups = await page.evaluate(() => {
@@ -189,11 +231,11 @@ async function main() {
   await page.click('.chip[data-status="retiring"]');
   await settle(page);
   const s3 = await page.evaluate(() => ({ shown: document.querySelectorAll('.card:not(.is-dim)').length, pressed: document.querySelector('.chip[data-status="retiring"]').getAttribute('aria-pressed'), names: [...document.querySelectorAll('.card:not(.is-dim) .t')].map((n) => n.textContent) }));
-  check('D search', 'Retiring chip keeps exactly the 4 retiring products', s3.shown === 4 && s3.pressed === 'true', JSON.stringify(s3));
+  check('D search', `Retiring chip keeps exactly the ${countOf('retiring')} retiring products`, s3.shown === countOf('retiring') && s3.pressed === 'true', JSON.stringify(s3));
   await page.click('.switch');
   await settle(page);
   const s4 = await page.evaluate(() => ({ visibleCards: [...document.querySelectorAll('.card')].filter((c) => c.offsetParent !== null).length, hiddenLayers: [...document.querySelectorAll('.layer, .rail')].filter((l) => l.hidden).length, hiddenZones: [...document.querySelectorAll('.zone')].filter((z) => z.hidden).length }));
-  check('D search', '"Only matches" hides everything else (4 cards visible, empty layers/zones hidden)', s4.visibleCards === 4 && s4.hiddenLayers > 0, JSON.stringify(s4));
+  check('D search', `"Only matches" hides everything else (${countOf('retiring')} cards visible, empty layers/zones hidden)`, s4.visibleCards === countOf('retiring') && s4.hiddenLayers > 0, JSON.stringify(s4));
   await page.click('[data-action="reset"]');
   await page.click('.switch');
   await settle(page);
@@ -203,8 +245,62 @@ async function main() {
   await page.click('.chip[data-status="frontier"]');
   await settle(page);
   const s6 = await page.evaluate(() => document.querySelectorAll('.card:not(.is-dim)').length);
-  check('D search', 'multiple status chips combine (Rolling out 4 + Frontier 12 = 16)', s6 === 16, String(s6));
+  const s6want = countOf('rolling') + countOf('frontier');
+  check('D search', `multiple status chips combine (Rolling out ${countOf('rolling')} + Frontier ${countOf('frontier')} = ${s6want})`, s6 === s6want, String(s6));
   await page.click('[data-action="reset"]');
+
+  // Enter opens the best match. Before, it opened the first card that matched anywhere, including in a summary.
+  await page.fill('#search', 'copilot studio');
+  await page.press('#search', 'Enter');
+  await settle(page);
+  const bestTitle = await page.evaluate(() => document.querySelector('#panel .panel-title').textContent);
+  check('D search', 'Enter opens the best match: "copilot studio" opens Microsoft Copilot Studio, not the first product that merely mentions it', bestTitle === 'Microsoft Copilot Studio', bestTitle);
+  await page.click('[data-action="reset"]');
+
+  // Previous and Next walk the matches while a filter is on.
+  const retiringNames = namesWith('retiring');
+  await page.click('.chip[data-status="retiring"]');
+  await page.click(`.card[data-id="${data.order.find((p) => p.status === 'retiring').id}"]`);
+  const walked = [];
+  for (let i = 0; i < retiringNames.length + 2; i += 1) {
+    walked.push(await page.evaluate(() => document.querySelector('#panel .panel-title').textContent));
+    if (await page.evaluate(() => document.querySelector('[data-nav="next"]').disabled)) break;
+    await page.click('[data-nav="next"]');
+  }
+  const lastStep = await page.evaluate(() => ({ note: document.querySelector('.match-note').textContent, prev: document.querySelector('[data-nav="prev"]').disabled, focusInPanel: document.getElementById('inspector').contains(document.activeElement) }));
+  check('D search', `Previous and Next walk only the ${retiringNames.length} matches while a filter is on, in chart order`, JSON.stringify(walked) === JSON.stringify(retiringNames), JSON.stringify({ walked, retiringNames }));
+  check('D search', 'the panel says where the product is among the matches, and focus stays in the panel at the end of the list', new RegExp(`^Match ${retiringNames.length} of ${retiringNames.length}\\.`).test(lastStep.note) && !lastStep.prev && lastStep.focusInPanel, JSON.stringify(lastStep));
+  await page.click('[data-action="reset"]');
+  const noNote = await page.evaluate(() => document.querySelector('.match-note').hidden);
+  check('D search', 'with no filter the match note is hidden and the buttons walk every product', noNote === true);
+  await page.keyboard.press('Escape');
+
+  // Filters travel in the address bar (?q=...&status=...&only=1) so a filtered view can be shared.
+  const withQuery = (query) => `${PAGE}${PAGE.includes('?') ? '&' : '?'}${query}`;
+  await page.fill('#search', 'mcp');
+  await page.click('.chip[data-status="preview"]');
+  await page.click('.switch');
+  const wantQuery = `${PAGE.includes('?') ? `${new URL(PAGE).search}&` : '?'}q=mcp&status=preview&only=1`;
+  // The address bar follows after a short pause (the page debounces it), so wait for it instead of sleeping a fixed time.
+  await page.waitForFunction((q) => window.location.search === q, wantQuery, { timeout: 4000 }).catch(() => {});
+  const sharedSearch = await page.evaluate(() => ({ search: window.location.search, count: document.getElementById('result-count').textContent }));
+  check('D search', 'search text, status chips and "Only matches" are written to the address bar', sharedSearch.search === wantQuery, JSON.stringify(sharedSearch));
+  const shared = await newPage(browser, { fresh: false });
+  await shared.page.goto(withQuery('q=mcp&status=preview&only=1'), { waitUntil: 'load' });
+  await settle(shared.page, 500);
+  const restored = await shared.page.evaluate(() => ({ value: document.getElementById('search').value, pressed: [...document.querySelectorAll('.chip[aria-pressed="true"]')].map((c) => c.dataset.status), only: document.getElementById('only-matches').checked, count: document.getElementById('result-count').textContent, hiddenCards: [...document.querySelectorAll('.card')].filter((c) => c.closest('[hidden]')).length }));
+  check('D search', 'opening that address restores the same filtered view', restored.value === 'mcp' && restored.pressed.join() === 'preview' && restored.only && restored.count === sharedSearch.count && restored.hiddenCards > 0, JSON.stringify({ restored, sharedCount: sharedSearch.count }));
+  await shared.page.goto(withQuery(`q=${'x'.repeat(400)}&status=bogus,constructor,__proto__,preview&only=0`), { waitUntil: 'load' });
+  await settle(shared.page, 300);
+  const clamped = await shared.page.evaluate(() => ({ len: document.getElementById('search').value.length, pressed: [...document.querySelectorAll('.chip[aria-pressed="true"]')].map((c) => c.dataset.status), only: document.getElementById('only-matches').checked }));
+  check('D search', 'a hand-edited address is tolerated: long text is cut, unknown statuses are ignored', clamped.len === 120 && clamped.pressed.join() === 'preview' && !clamped.only, JSON.stringify(clamped));
+  await shared.context.close();
+  await page.click('[data-action="reset"]');
+  await page.click('.switch');
+  const wantCleared = PAGE.includes('?') ? new URL(PAGE).search : '';
+  await page.waitForFunction((q) => window.location.search === q, wantCleared, { timeout: 4000 }).catch(() => {});
+  const cleared = await page.evaluate(() => window.location.search);
+  check('D search', 'Clear filters empties the address bar again', cleared === wantCleared, cleared);
 
   /* ------------------------------------------------------------- E keyboard */
   await page.evaluate(() => { document.activeElement.blur(); window.scrollTo(0, 0); });
@@ -302,7 +398,7 @@ async function main() {
       await r.page.click('.chip[data-status="retiring"]');
       await settle(r.page, 300);
       const opened = await r.page.evaluate(() => ({ expanded: document.querySelector('#filters-toggle').getAttribute('aria-expanded'), chipsShown: document.querySelector('#chips').offsetParent !== null, badge: document.querySelector('#filters-badge').textContent, badgeShown: !document.querySelector('#filters-badge').hidden, count: document.querySelector('#result-count').textContent, dim: document.querySelectorAll('.card.is-dim').length }));
-      check('H responsive', `${s.n}: Filters button expands the chips, a chip filters the chart and the badge shows 1`, opened.expanded === 'true' && opened.chipsShown && opened.badge === '1' && opened.badgeShown && new RegExp(`4 of ${EXPECT.products}`).test(opened.count) && opened.dim === EXPECT.products - 4, JSON.stringify(opened));
+      check('H responsive', `${s.n}: Filters button expands the chips, a chip filters the chart and the badge shows 1`, opened.expanded === 'true' && opened.chipsShown && opened.badge === '1' && opened.badgeShown && new RegExp(`${countOf('retiring')} of ${EXPECT.products}`).test(opened.count) && opened.dim === EXPECT.products - countOf('retiring'), JSON.stringify(opened));
       await r.page.click('[data-action="reset"]');
       await r.page.click('#filters-toggle');
       await settle(r.page, 200);
@@ -330,10 +426,41 @@ async function main() {
   }
 
   /* --------------------------------------------------------------------- I a11y */
+  // A layer that is skipped (content-visibility) is missing from the accessibility tree, so the page renders them all soon after
+  // load, and at once for Tab. This reads the tree the way assistive technology does and counts the products in it.
+  const inTree = async (target) => {
+    const session = await target.context.newCDPSession(target.page);
+    await session.send('Accessibility.enable');
+    const { nodes } = await session.send('Accessibility.getFullAXTree');
+    const names = new Set(nodes.filter((n) => n.role && n.role.value === 'button' && !n.ignored).map((n) => ((n.name && n.name.value) || '').replace(/\s+,/g, ',')));
+    return data.order.filter((p) => !names.has(`${p.name}, ${data.labels[p.status]}`)).map((p) => p.name);
+  };
+  const stage = await newPage(browser);
+  await settle(stage.page, 400);
+  const early = await inTree(stage);
+  await stage.page.waitForFunction(() => document.getElementById('main-content').classList.contains('is-settled'), null, { timeout: 20000 }).catch(() => {});
+  await settle(stage.page, 600);
+  const later = await inTree(stage);
+  check('I a11y', `every one of the ${EXPECT.products} products is in the accessibility tree within seconds of load (${EXPECT.products - early.length} at first, ${EXPECT.products - later.length} after the idle rendering)`, later.length === 0, `missing: ${later.slice(0, 6).join(', ')}`);
+  await stage.context.close();
+
+  const tabbed = await newPage(browser);
+  const stateAtParse = await tabbed.page.evaluate(() => window.__first);
+  await tabbed.page.keyboard.press('Tab');
+  await settle(tabbed.page, 300);
+  const settledAfterTab = await tabbed.page.evaluate(() => document.getElementById('main-content').classList.contains('is-settled'));
+  check('I a11y', 'the first Tab renders every layer at once, so a keyboard user never waits for the accessibility tree', Boolean(stateAtParse) && !stateAtParse.settled && settledAfterTab && (await inTree(tabbed)).length === 0, JSON.stringify({ stateAtParse, settledAfterTab }));
+  await tabbed.context.close();
+
   for (const theme of ['light', 'dark']) {
     const a = await newPage(browser, { theme });
-    await a.page.evaluate((t) => document.documentElement.setAttribute('data-theme', t), theme);
-    await a.page.addScriptTag({ path: require.resolve('axe-core/axe.min.js') });
+    // Render every layer, as the page does for any scroll of its own: axe skips what is not rendered, and all of it should be checked.
+    await a.page.evaluate((t) => {
+      document.documentElement.setAttribute('data-theme', t);
+      document.getElementById('main-content').classList.add('is-settled');
+    }, theme);
+    // Evaluated, not injected as a script tag: the page's Content-Security-Policy refuses inline scripts it did not hash.
+    await a.page.evaluate(axeSource);
     await a.page.click('.card[data-id="p-microsoft-copilot-cowork"]');
     await settle(a.page, 400);
     const ax = await a.page.evaluate(async () => {
@@ -347,6 +474,114 @@ async function main() {
     }
     await a.context.close();
   }
+
+  /* ------------------------------------------------------------ K security */
+  // The page carries its own Content-Security-Policy (the host cannot send one for the file or for GitHub Pages): no network,
+  // and only the inline script and style blocks that were hashed at build time. The blog's host sends its own, so QA_URL runs skip this.
+  const csp = await page.evaluate(() => {
+    const meta = document.querySelector('meta[http-equiv="Content-Security-Policy"]');
+    return { policy: meta ? meta.getAttribute('content') : null, scripts: [...document.querySelectorAll('script:not([type])')].map((s) => s.textContent), styles: [...document.querySelectorAll('style')].map((s) => s.textContent) };
+  });
+  if (!csp.policy && process.env.QA_URL) {
+    check('K security', 'content security policy comes from the host (QA_URL run), so the page carries no meta tag', true);
+  } else {
+    const sha = (text) => `'sha256-${crypto.createHash('sha256').update(text, 'utf8').digest('base64')}'`;
+    const directive = (name) => ((csp.policy || '').split(';').map((d) => d.trim()).find((d) => d.startsWith(`${name} `)) || '').split(/\s+/).slice(1);
+    check('K security', "the page ships a Content-Security-Policy that starts from default-src 'none' and allows no network", Boolean(csp.policy) && directive('default-src').join() === "'none'" && directive('connect-src').length === 0 && directive('img-src').join() === 'data:' && directive('base-uri').join() === "'none'", csp.policy);
+    check('K security', 'every inline script and style block is allowed by its hash, and nothing is allowed by keyword', csp.scripts.length > 0 && csp.scripts.every((s) => directive('script-src').includes(sha(s))) && csp.styles.every((s) => directive('style-src').includes(sha(s))) && !/unsafe-/.test(csp.policy || ''), csp.policy);
+  }
+  const requested = [];
+  const net = await newPage(browser, { fresh: false });
+  net.page.on('request', (r) => requested.push(r.url()));
+  await net.page.goto(PAGE, { waitUntil: 'load' });
+  await net.page.click('.card[data-id="p-microsoft-copilot-studio"]');
+  await settle(net.page, 400);
+  // The standalone and public pages are self-contained: the document is the only request. A hosted copy (QA_URL) may load its own
+  // site's assets, but nothing from another host.
+  const strangers = requested.filter((u) => {
+    if (u.startsWith('data:')) return false;
+    return process.env.QA_URL ? new URL(u).host !== new URL(PAGE).host : u.split('#')[0].split('?')[0] !== PAGE.split('#')[0].split('?')[0];
+  });
+  check('K security', process.env.QA_URL ? 'loading and using the page requests nothing from another host' : 'loading and using the page makes no request other than the page itself', strangers.length === 0, strangers.slice(0, 5).join(' | '));
+  await net.context.close();
+
+  /* ------------------------------------------------------------- L loading */
+  // Without scripting the page says so instead of showing controls that do nothing.
+  const bare = await browser.newContext({ viewport: { width: 1280, height: 800 }, javaScriptEnabled: false });
+  const barePage = await bare.newPage();
+  await barePage.goto(PAGE, { waitUntil: 'load' });
+  const noScript = await barePage.evaluate(() => {
+    const shown = (sel) => { const n = document.querySelector(sel); return Boolean(n) && getComputedStyle(n).display !== 'none' && getComputedStyle(n).visibility !== 'hidden'; };
+    return { notice: shown('.notice'), loadingText: shown('.loading'), toolbar: shown('.toolbar'), footer: shown('.site-footer'), inspector: shown('.inspector'), link: (document.querySelector('.notice a') || {}).href };
+  });
+  check('L loading', 'with scripts off, the page shows a notice (and a Learn link) instead of "Loading" and dead controls', noScript.notice && !noScript.loadingText && !noScript.toolbar && !noScript.footer && !noScript.inspector && /^https:\/\/learn\.microsoft\.com\//.test(noScript.link || ''), JSON.stringify(noScript));
+  await bare.close();
+
+  // When the script arrives late, the browser has already painted the first part of the page. The controls stay hidden until the
+  // chart exists, so nothing visible jumps when it appears (the cumulative layout shift used to be about 0.8 here).
+  if (process.env.QA_URL) {
+    check('L loading', 'late script: no layout shift when the chart appears (skipped: only the built file is served in two parts)', true);
+  } else {
+    const html = fs.readFileSync(BUILT, 'utf8');
+    const cut = html.indexOf('<script type="application/json" id="catalog-data">');
+    const slow = http.createServer((req, res) => {
+      res.writeHead(200, { 'content-type': 'text/html; charset=utf-8' });
+      res.write(html.slice(0, cut));
+      setTimeout(() => res.end(html.slice(cut)), 1600);
+    });
+    await new Promise((resolve) => slow.listen(0, '127.0.0.1', resolve));
+    const late = await newPage(browser, { fresh: false });
+    await late.context.addInitScript(() => {
+      window.__shift = 0;
+      new PerformanceObserver((list) => list.getEntries().forEach((e) => { if (!e.hadRecentInput) window.__shift += e.value; })).observe({ type: 'layout-shift', buffered: true });
+    });
+    await late.page.goto(`http://127.0.0.1:${slow.address().port}/`, { waitUntil: 'commit' });
+    await settle(late.page, 900);
+    const early = await late.page.evaluate(() => {
+      const state = (sel) => getComputedStyle(document.querySelector(sel));
+      return { cards: document.querySelectorAll('.card').length, painted: performance.getEntriesByName('first-paint').length, loading: state('.loading').display !== 'none', toolbar: state('.toolbar').visibility, shell: state('.shell').visibility, footer: state('.site-footer').visibility, busy: document.getElementById('main-content').getAttribute('aria-busy') };
+    });
+    check('L loading', 'before the script arrives the page is painted with a loading note and hidden controls', early.cards === 0 && early.painted === 1 && early.loading && early.toolbar === 'hidden' && early.shell === 'hidden' && early.footer === 'hidden' && early.busy === 'true', JSON.stringify(early));
+    await late.page.waitForLoadState('load');
+    await settle(late.page, 700);
+    const after = await late.page.evaluate(() => ({ cards: document.querySelectorAll('.card').length, shift: window.__shift }));
+    check('L loading', 'when the chart appears nothing visible shifts (cumulative layout shift is 0)', after.cards > 0 && after.shift < 0.001, JSON.stringify(after));
+    await late.context.close();
+    await new Promise((resolve) => slow.close(resolve));
+  }
+
+  /* ------------------------------------------------------------ M scrolling */
+  // Far layers are skipped until the page has to scroll by itself; then every layer is rendered once so that jumps land exactly.
+  const jumper = await newPage(browser);
+  const parsed = await jumper.page.evaluate(() => window.__first);
+  await settle(jumper.page, 300);
+  const landing = () => jumper.page.evaluate(() => {
+    const r = document.getElementById('t3').getBoundingClientRect();
+    return { top: Math.round(r.top), settled: document.getElementById('main-content').classList.contains('is-settled'), skipping: getComputedStyle(document.getElementById('t3')).contentVisibility };
+  });
+  await jumper.page.click('[data-jump="t3"]');
+  await settle(jumper.page, 400);
+  const first = await landing();
+  await jumper.page.click('[data-jump="l1"]');
+  await settle(jumper.page, 400);
+  await jumper.page.click('[data-jump="t3"]');
+  await settle(jumper.page, 400);
+  const second = await landing();
+  const lastAtParse = parsed ? parsed.skipping[parsed.skipping.length - 1] : '';
+  check('M scrolling', 'the first jump to the last layer renders every layer and lands exactly where a later jump does', lastAtParse === 'auto' && !parsed.settled && first.settled && first.skipping === 'visible' && Math.abs(first.top - second.top) <= 2, JSON.stringify({ parsed, first, second }));
+  await jumper.context.close();
+
+  const deepId = data.order[data.order.length - 1].id;
+  const far = await newPage(browser, { fresh: false });
+  await far.page.goto(`${PAGE.split('#')[0]}#${deepId}`, { waitUntil: 'load' });
+  await settle(far.page, 600);
+  const seen = await far.page.evaluate((id) => {
+    const r = document.querySelector(`.card[data-id="${id}"]`).getBoundingClientRect();
+    const toolbar = document.getElementById('toolbar').getBoundingClientRect();
+    return { top: Math.round(r.top), bottom: Math.round(r.bottom), toolbarBottom: Math.round(toolbar.bottom), vh: window.innerHeight, title: document.querySelector('#panel .panel-title').textContent };
+  }, deepId);
+  check('M scrolling', 'a link to the last product on the chart scrolls it into view below the toolbar', seen.top >= seen.toolbarBottom && seen.bottom <= seen.vh && seen.title === data.order[data.order.length - 1].name, JSON.stringify(seen));
+  await far.context.close();
 
   await context.close();
   await browser.close();

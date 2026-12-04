@@ -20,6 +20,8 @@ const HOSTS = [
   'azure.microsoft.com', 'github.blog', 'blog.github.com', 'docs.github.com', 'support.microsoft.com', 'news.microsoft.com',
   'developer.microsoft.com',
 ];
+// Hosts a request may be redirected through: the allowed sources plus the two hosts used for GitHub Docs files.
+const FETCH_HOSTS = [...HOSTS, 'raw.githubusercontent.com', 'github.com'];
 const BRITISH = /\b(organis\w+|colour\w*|centre\w*|licence\w*|optimis\w+|catalogue\w*|analys(e|ed|es|ing)\b|labell\w+|behaviour\w*|favour\w*|programme\w*|enrol\b|utilis\w+|customis\w+|summaris\w+|recognis\w+|authoris\w+|minimis\w+)\b/i;
 
 const args = process.argv.slice(2);
@@ -167,7 +169,7 @@ async function main() {
         if (!page) {
           page = { status: 0, finalUrl: s.url, title: '', dates: [], text: '', full: '', error: '' };
           try {
-            const res = await get(s.url, { retries: 1 });
+            const res = await get(s.url, { retries: 1, hosts: FETCH_HOSTS });
             page.status = res.status;
             page.finalUrl = res.url;
             page.title = pageTitle(res.text);

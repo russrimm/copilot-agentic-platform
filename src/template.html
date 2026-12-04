@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en" data-theme="light" class="is-loading">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -30,6 +30,7 @@
 <style>
 /*__CSS__*/
 </style>
+<noscript><style>html.is-loading .masthead-actions,html.is-loading .toolbar,html.is-loading .inspector,html.is-loading .site-footer,html.is-loading .loading{display:none}html.is-loading .shell{visibility:visible}</style></noscript>
 </head>
 <body>
 <a class="skip" href="#main-content">Skip to the chart</a>
@@ -40,6 +41,7 @@
       <li>Full-stack overview</li>
       <li><b id="total-count">295</b> current solutions</li>
       <li>Status as of <b id="as-of">1 December 2026</b></li>
+      <li class="loading">Loading the chart…</li>
     </ul>
     <h1>Microsoft Copilot and <em>Agentic Platform</em></h1>
   </div>
@@ -60,7 +62,7 @@
     <div class="tool-row">
       <div class="search" id="search-wrap">
         <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="9" r="5.5"/><path d="m13.2 13.2 3.8 3.8"/></svg>
-        <input id="search" type="search" autocomplete="off" spellcheck="false" placeholder="Search products, for example MCP" aria-label="Search products" aria-keyshortcuts="/">
+        <input id="search" type="search" autocomplete="off" spellcheck="false" maxlength="120" placeholder="Search products, for example MCP" aria-label="Search products" aria-keyshortcuts="/">
         <kbd aria-hidden="true">/</kbd>
         <button type="button" class="clear" id="search-clear" aria-label="Clear search">
           <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="m5 5 10 10M15 5 5 15"/></svg>
@@ -86,7 +88,9 @@
 </div>
 
 <div class="shell">
-  <main class="chart" id="main-content" tabindex="-1" aria-label="Microsoft Copilot and Agentic Platform chart"></main>
+  <main class="chart" id="main-content" tabindex="-1" aria-label="Microsoft Copilot and Agentic Platform chart" aria-busy="true">
+    <noscript><p class="notice">This chart is built by a script, and scripts are turned off in this browser. Turn them on to explore every product, or read about the products on <a href="https://learn.microsoft.com/en-us/copilot/">Microsoft Learn</a>.</p></noscript>
+  </main>
   <aside class="inspector" id="inspector" aria-label="Details">
     <div class="sheet-grip" aria-hidden="true"></div>
     <button type="button" class="sheet-close" data-action="close-sheet" aria-label="Close details">

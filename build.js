@@ -4,10 +4,12 @@
 //                                adds the blog's head metadata and leaves out the items listed in site.omit.json
 //        node build.js --pages   public page for GitHub Pages (pages/index.html): self-contained like the standalone
 //                                page, and leaves out the items listed in site.omit.json
-// Inlines CSS, JS, catalog, enrichment and icons into one self-contained HTML file.
+// Inlines CSS, JS, catalog, enrichment and icons into one self-contained HTML file. The standalone and --pages builds also carry a
+// Content-Security-Policy meta tag that allows each inline script and style by its hash; the --site build leaves the policy to the blog's host.
 
 const fs = require('fs');
 const path = require('path');
+const crypto = require('crypto');
 
 const root = __dirname;
 const read = (...p) => fs.readFileSync(path.join(root, ...p), 'utf8');
@@ -27,12 +29,13 @@ const overridesPath = path.join(root, 'data', 'status-overrides.json');
 const statusOverrides = fs.existsSync(overridesPath) ? JSON.parse(fs.readFileSync(overridesPath, 'utf8')).overrides : [];
 const knownStatuses = new Set(catalog.statuses.map((s) => s.id));
 const productsById = new Map(catalog.layers.flatMap((l) => l.families.flatMap((f) => f.products)).map((p) => [p.id, p]));
-statusOverrides.forEach(({ id, from, to }) => {
+statusOverrides.forEach(({ id, from, to, date }) => {
   const product = productsById.get(id);
   if (!product) throw new Error(`status-overrides.json: ${id} is not in the catalog`);
   if (!knownStatuses.has(to)) throw new Error(`status-overrides.json: unknown status "${to}" for ${id}`);
   if (product.status !== from) throw new Error(`status-overrides.json: ${id} is "${product.status}" in the catalog but the override expects "${from}"; delete the override if the catalog is now right`);
   product.status = to;
+  product.correction = date ? { from, date } : { from }; // lets the panel say which dots differ from the source chart
 });
 if (statusOverrides.length) {
   const lastChecked = statusOverrides.map((o) => o.date).filter(Boolean).sort((a, b) => Date.parse(b) - Date.parse(a))[0];
@@ -101,7 +104,8 @@ if (missing.length) console.warn(`WARNING: ${missing.length} of ${allIds.length}
 // Brand icons: PNG files plus an inline SVG for the Windows logo (drawn from shapes in the deck).
 const icons = {};
 const iconDir = path.join(root, 'assets', 'icons');
-fs.readdirSync(iconDir).filter((f) => f.endsWith('.png')).forEach((f) => {
+// Sorted: readdir order differs between file systems, and the page must be byte-identical wherever it is built.
+fs.readdirSync(iconDir).filter((f) => f.endsWith('.png')).sort().forEach((f) => {
   icons[path.basename(f, '.png')] = `data:image/png;base64,${fs.readFileSync(path.join(iconDir, f)).toString('base64')}`;
 });
 const windowsSvg = "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path fill='#0078D4' d='M3 5.1l7.6-1.1v7.3H3zM11.7 3.9 21 2.6v8.7h-9.3zM3 12.4h7.6v7.3L3 18.6zM11.7 12.4H21v9.1l-9.3-1.3z'/></svg>";
@@ -243,6 +247,29 @@ html = html
   .replace('__ENRICHMENT_JSON__', () => asJson({ generated, items }))
   .replace('__ICONS_JSON__', () => asJson(icons))
   .replace(/\r\n/g, '\n'); // deterministic output regardless of the editor or OS that wrote the sources
+
+// Content-Security-Policy for the builds whose host cannot send headers (GitHub Pages) and for the file opened from disk. Every
+// inline script and style is allowed by its hash, so nothing else can run or style the page, and the page has no network access
+// at all (fonts are the system's, icons are data: URIs). The blog build gets no tag: its host sends its own policy.
+function withContentSecurityPolicy(page) {
+  const hashes = (re) => {
+    const found = [...page.matchAll(re)].map(([, body]) => `'sha256-${crypto.createHash('sha256').update(body.replace(/\r\n?/g, '\n'), 'utf8').digest('base64')}'`); // browsers hash the text after newline normalization
+    if (!found.length) throw new Error(`no inline element matches ${re}`);
+    return found.join(' ');
+  };
+  const policy = [
+    "default-src 'none'",
+    `script-src ${hashes(/<script>([\s\S]*?)<\/script>/g)}`,
+    `style-src ${hashes(/<style>([\s\S]*?)<\/style>/g)}`,
+    'img-src data:',
+    "base-uri 'none'",
+    "form-action 'none'",
+  ].join('; ');
+  const charset = '<meta charset="utf-8">';
+  if (!page.includes(charset)) throw new Error('template is missing its charset tag');
+  return page.replace(charset, () => `${charset}\n<meta http-equiv="Content-Security-Policy" content="${policy}">`);
+}
+if (!SITE_MODE) html = withContentSecurityPolicy(html);
 
 let out = path.join(root, 'copilot-agentic-platform-interactive.html');
 if (TARGET === 'site') out = path.join(root, 'site', ...parts.cfg.path.split('/').filter(Boolean), 'index.html');

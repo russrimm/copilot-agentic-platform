@@ -117,14 +117,25 @@
   const panelHost = $('#panel-host');
   const live = $('#live');
 
-  function buildCard(p, i) {
+  /** Only the first cards in reading order (the first screenful) get the entrance animation; animating all 295 costs far more than it adds. */
+  const ENTER_CARDS = 24;
+
+  function buildCard(p) {
     const status = statusMeta[p.status];
     const textEl = el('span', { class: 't' }, p.name);
     p.textNode = textEl;
     p.markKey = '';
+    const enter = p.order < ENTER_CARDS;
     const btn = el(
       'button',
-      { type: 'button', class: p.hero ? 'card card--hero' : 'card', 'data-id': p.id, 'data-s': p.status, 'aria-controls': 'inspector', css: { '--i': Math.min(i, 24) } },
+      {
+        type: 'button',
+        class: ['card', p.hero && 'card--hero', enter && 'card--enter'].filter(Boolean).join(' '),
+        'data-id': p.id,
+        'data-s': p.status,
+        'aria-controls': 'inspector',
+        css: enter ? { '--i': p.order } : null,
+      },
       p.hero ? iconImg(p.icon, 'h-icon', 36) : null,
       el('span', { class: 'dot', 'data-s': p.status, 'aria-hidden': 'true' }),
       textEl,
@@ -149,8 +160,8 @@
       'section',
       { class: fam.root ? 'family family--root' : 'family', 'data-id': fam.id, css: { '--cols': cols }, 'aria-labelledby': `${fam.id}-title` },
       el('h4', { class: 'family-title', id: `${fam.id}-title` }, head),
-      heroes.length ? el('ul', { class: 'cards cards--heroes' }, heroes.map((p, i) => buildCard(p, i))) : null,
-      rest.length ? el('ul', { class: 'cards' }, rest.map((p, i) => buildCard(p, heroes.length + i))) : null,
+      heroes.length ? el('ul', { class: 'cards cards--heroes' }, heroes.map((p) => buildCard(p))) : null,
+      rest.length ? el('ul', { class: 'cards' }, rest.map((p) => buildCard(p))) : null,
     );
     fam.node = section;
     return section;
@@ -169,7 +180,7 @@
     );
     const title = el('h3', { class: isRail ? 'rail-title' : 'layer-title', id: `${layer.id}-title` }, label);
     const families = el('div', { class: 'families' }, layer.families.map((f) => buildFamily(f)));
-    const section = el('section', { class: isRail ? 'rail' : 'layer', id: layer.id, 'data-id': layer.id, css: { '--zi': zi, '--li': li }, 'aria-labelledby': `${layer.id}-title` }, title);
+    const section = el('section', { class: isRail ? 'rail' : 'layer', id: layer.id, 'data-id': layer.id, css: { '--zi': zi, '--li': li, '--n': layer.count }, 'aria-labelledby': `${layer.id}-title` }, title);
     if (isRail) {
       section.append(families);
     } else {
@@ -214,6 +225,45 @@
   const countEl = $('#result-count');
 
   const state = { query: '', statuses: new Set(), only: false };
+  let matchCount = readingOrder.length; // products the current filters leave highlighted
+
+  /* Filters live in the address bar (?q=mcp&status=preview,frontier&only=1) so a filtered view can be shared; the #hash still names the selected item. */
+  const MAX_QUERY = 120;
+
+  function readFiltersFromUrl() {
+    let params;
+    try {
+      params = new URLSearchParams(window.location.search);
+    } catch {
+      return;
+    }
+    state.query = (params.get('q') || '').slice(0, MAX_QUERY);
+    (params.get('status') || '').split(',').forEach((id) => {
+      if (statusOrder.includes(id)) state.statuses.add(id);
+    });
+    state.only = params.get('only') === '1';
+    searchInput.value = state.query;
+    onlyToggle.checked = state.only;
+  }
+
+  let urlTimer = 0;
+  function syncFiltersToUrl() {
+    window.clearTimeout(urlTimer);
+    // Debounced: browsers rate-limit history updates, and a half-typed word is not worth a history entry.
+    urlTimer = window.setTimeout(() => {
+      try {
+        const params = new URLSearchParams(window.location.search);
+        ['q', 'status', 'only'].forEach((key) => params.delete(key));
+        if (state.query.trim()) params.set('q', state.query.trim());
+        if (state.statuses.size) params.set('status', statusOrder.filter((id) => state.statuses.has(id)).join(','));
+        if (state.only && (state.query.trim() || state.statuses.size)) params.set('only', '1'); // the switch only matters while something is filtered
+        const search = params.toString().replace(/%2C/gi, ',');
+        window.history.replaceState(null, '', `${window.location.pathname}${search ? `?${search}` : ''}${window.location.hash}`);
+      } catch {
+        /* some file:// previews disallow replaceState; the address bar is a convenience only */
+      }
+    }, 400);
+  }
 
   function buildToolbar() {
     statusOrder.forEach((id) => {
@@ -262,7 +312,7 @@
     return [p.name, p.family.name, p.layer.name, e ? e.summary : '', ...(e && e.highlights ? e.highlights : [])].join(' ').toLowerCase();
   }
 
-  function applyFilters({ announceChange = true } = {}) {
+  function applyFilters({ announceChange = true, syncUrl = true } = {}) {
     const tokens = state.query.trim().toLowerCase().split(/\s+/).filter(Boolean);
     const filtering = tokens.length > 0 || state.statuses.size > 0;
     const hide = filtering && state.only;
@@ -274,6 +324,7 @@
       const p = productById.get(id);
       if (p.search === undefined) p.search = searchText(p);
       const ok = !filtering || ((state.statuses.size === 0 || state.statuses.has(p.status)) && tokens.every((t) => p.search.includes(t)));
+      p.hit = ok;
       if (ok) {
         matches += 1;
         famHit.add(p.family.id);
@@ -283,6 +334,7 @@
       p.node.parentElement.hidden = hide && !ok;
       setCardText(p, ok && tokens.length ? tokens : []);
     });
+    matchCount = matches;
     familyById.forEach((fam) => {
       const hit = famHit.has(fam.id);
       fam.node.hidden = hide && !hit;
@@ -306,6 +358,8 @@
       if (announceChange) announce('Filters cleared.', 350);
     }
     syncStatusUI();
+    syncStepper();
+    if (syncUrl) syncFiltersToUrl();
   }
 
   function resetFilters() {
@@ -425,12 +479,14 @@
       el('div', { class: 'panel-head' }, heroIcon || famIcon || fallbackIcon, el('div', null, el('h2', { class: 'panel-title' }, p.name))),
       el('span', { class: 'status-pill', 'data-s': p.status }, el('span', { class: 'dot', 'data-s': p.status, 'aria-hidden': 'true' }), status.label),
       status.definition !== status.label ? el('p', { class: 'status-def' }, status.definition) : el('div', { class: 'pill-gap' }),
+      p.correction ? el('p', { class: 'status-def status-fix' }, `Status corrected${p.correction.date ? ` on ${p.correction.date}` : ''} against official sources; the source chart showed ${(statusMeta[p.correction.from] || { label: 'a different status' }).label}.`) : null,
       e.summary ? el('p', { class: 'summary' }, e.summary) : el('p', { class: 'summary' }, 'A short description for this item is not available yet.'),
       highlightList(e.highlights),
       retiring ? el('div', { class: 'callout callout--warn' }, el('b', null, 'Retiring'), e.note || 'The chart marks this item as retiring and names a replacement in the catalog.') : e.note ? el('div', { class: 'callout' }, el('b', null, 'Good to know'), e.note) : null,
       learnBlock(p),
       locator(p.layer),
       siblings.length ? [el('h3', { class: 'sec-title' }, `More in ${p.family.name}`), el('ul', { class: 'siblings' }, siblings.map((s) => el('li', null, el('button', { type: 'button', class: 'sib', 'data-select': s.id }, el('span', { class: 'dot', 'data-s': s.status, 'aria-hidden': 'true' }), s.name))))] : null,
+      el('p', { class: 'match-note', hidden: true }),
       el(
         'div',
         { class: 'panel-nav' },
@@ -501,20 +557,42 @@
     else panel = layerPanel(item);
     panelHost.replaceChildren(panel);
     if (resetScroll) inspector.scrollTop = 0;
-    if (item && item.type === 'product') {
-      const idx = item.order;
-      const prevBtn = $('[data-nav="prev"]', panel);
-      const nextBtn = $('[data-nav="next"]', panel);
-      prevBtn.disabled = idx === 0;
-      nextBtn.disabled = idx === total - 1;
-    }
+    if (item && item.type === 'product') syncStepper(panel);
     if (pendingNav) {
       const target = $(`[data-nav="${pendingNav}"]`, panel);
-      if (target && !target.disabled) target.focus({ preventScroll: true });
+      // At the end of the list the button that was just used is disabled; keep focus in the panel instead of losing it.
+      (target && !target.disabled ? target : panel).focus({ preventScroll: true });
       pendingNav = null;
     } else if (hadFocus || (sheetMQ.matches && item)) {
       panel.focus({ preventScroll: true });
     }
+  }
+
+  /** The nearest product in chart order, in the direction of `delta`, that the filters leave highlighted (any product when nothing is filtered). */
+  function neighbor(p, delta) {
+    for (let i = p.order + delta; i >= 0 && i < total; i += delta) {
+      const candidate = productById.get(readingOrder[i]);
+      if (candidate.hit) return candidate;
+    }
+    return null;
+  }
+
+  /** Previous and Next walk the matches while a filter is active, so a search or a status can be read one product at a time. */
+  function syncStepper(panel = panelHost) {
+    const p = productById.get(selectedId);
+    const note = $('.match-note', panel);
+    if (!p || !note) return;
+    $('[data-nav="prev"]', panel).disabled = !neighbor(p, -1);
+    $('[data-nav="next"]', panel).disabled = !neighbor(p, 1);
+    const filtering = state.query.trim() !== '' || state.statuses.size > 0;
+    note.hidden = !filtering;
+    if (!filtering) return;
+    if (!p.hit) {
+      note.textContent = matchCount ? `Not a match. Previous and Next move between the ${matchCount} matches.` : 'Nothing matches the current filters.';
+      return;
+    }
+    const position = readingOrder.slice(0, p.order + 1).filter((id) => productById.get(id).hit).length;
+    note.textContent = `Match ${position} of ${matchCount}. Previous and Next skip the rest.`;
   }
 
   function markCurrent(item) {
@@ -542,8 +620,41 @@
     }
   }
 
+  let settled = false;
+  /**
+   * Layers far from the viewport are skipped (content-visibility: auto): they stand in at an estimated height and, as long as
+   * they are skipped, they are also missing from the accessibility tree. So the skipping only helps the first moments after
+   * load. Anything that scrolls to a spot by itself needs real geometry, and a keyboard user may be using assistive
+   * technology, so the first time either happens every layer is rendered, once. Failing that, the layers are rendered one at
+   * a time while the browser is idle (see stageRemainingLayers).
+   */
+  function settleLayout() {
+    if (settled) return;
+    settled = true;
+    chartRoot.classList.add('is-settled');
+  }
+
+  const STAGE_DELAY = 1500; // after the first paint and the entrance animations, which are over by then
+
+  function stageRemainingLayers() {
+    const queue = catalog.layers.map((layer) => layer.node);
+    const idle = typeof window.requestIdleCallback === 'function' ? (fn) => window.requestIdleCallback(fn, { timeout: 250 }) : (fn) => window.setTimeout(fn, 60);
+    const next = () => {
+      if (settled) return;
+      const node = queue.shift();
+      if (!node) {
+        settleLayout();
+        return;
+      }
+      node.classList.add('is-ready');
+      idle(next);
+    };
+    window.setTimeout(() => idle(next), STAGE_DELAY);
+  }
+
   function revealNode(node) {
     if (!node) return;
+    settleLayout();
     node.scrollIntoView({ block: sheetMQ.matches ? 'nearest' : 'center', inline: 'nearest', behavior: reducedMotion.matches ? 'auto' : 'smooth' });
   }
 
@@ -583,11 +694,10 @@
 
   function step(delta) {
     const cur = productById.get(selectedId);
-    if (!cur) return;
-    const next = readingOrder[cur.order + delta];
+    const next = cur && neighbor(cur, delta);
     if (!next) return;
     pendingNav = delta > 0 ? 'next' : 'prev';
-    select(next, { reveal: true });
+    select(next.id, { reveal: true });
   }
 
   async function copyLink(btn) {
@@ -667,6 +777,34 @@
     if (target.closest('[data-theme-toggle]')) toggleTheme();
   });
 
+  /**
+   * The product Enter opens. A name is better than a mention in a summary: an exact name first (a leading "Microsoft" is
+   * optional), then a name containing the whole query, then a name holding every word, then anything else that matched.
+   * Within each step the chart's own order decides, so the most prominent product comes first.
+   */
+  function bestMatch() {
+    const query = state.query.trim().toLowerCase();
+    const matches = readingOrder.map((id) => productById.get(id)).filter((p) => p.hit);
+    if (!query) return matches[0] || null; // only a status filter, or nothing: the first in chart order
+    const words = query.split(/\s+/);
+    const score = (p) => {
+      const name = p.name.toLowerCase();
+      if (name === query || name.replace(/^microsoft /, '') === query) return 0;
+      if (name.includes(query)) return 1;
+      return words.every((w) => name.includes(w)) ? 2 : 3;
+    };
+    let best = null;
+    let bestScore = Infinity;
+    matches.forEach((p) => {
+      const s = score(p);
+      if (s < bestScore) {
+        best = p;
+        bestScore = s;
+      }
+    });
+    return best;
+  }
+
   let searchTimer = 0;
   searchInput.addEventListener('input', () => {
     state.query = searchInput.value;
@@ -679,8 +817,8 @@
       e.preventDefault();
       window.clearTimeout(searchTimer);
       applyFilters();
-      const first = readingOrder.map((id) => productById.get(id)).find((p) => !p.node.parentElement.hidden && !p.node.classList.contains('is-dim'));
-      if (first) select(first.id, { reveal: true });
+      const best = bestMatch();
+      if (best) select(best.id, { reveal: true });
     } else if (e.key === 'Escape') {
       e.stopPropagation();
       if (state.query) {
@@ -725,6 +863,7 @@
   }
 
   function verticalNeighbor(from, cards, dir) {
+    settleLayout(); // compares the position of every card, so every layer needs its real geometry
     const a = from.getBoundingClientRect();
     const ax = a.left + a.width / 2;
     const ay = a.top + a.height / 2;
@@ -832,9 +971,10 @@
     $('#foot-note').textContent = catalog.meta.sourceNote;
     $('#foot-checked').textContent = enrichmentDoc.generated ? `Descriptions summarize Microsoft Learn pages checked on ${enrichmentDoc.generated}.` : 'Descriptions summarize Microsoft Learn pages.';
     $('[data-theme-toggle]').setAttribute('aria-pressed', String(document.documentElement.getAttribute('data-theme') === 'dark'));
+    readFiltersFromUrl();
     syncToolbarHeight();
     buildChart();
-    applyFilters({ announceChange: false });
+    applyFilters({ announceChange: false, syncUrl: false });
     renderPanel(null, { resetScroll: false });
     setupSpy();
     if (typeof ResizeObserver !== 'undefined') {
@@ -852,7 +992,16 @@
     });
     window.addEventListener('hashchange', applyHash);
     applyHash();
+    stageRemainingLayers();
+    // A keyboard user may be using assistive technology, which needs every layer in the accessibility tree.
+    document.addEventListener('keydown', (e) => { if (e.key === 'Tab') settleLayout(); }, true);
   }
 
-  init();
+  try {
+    init();
+  } finally {
+    // Whatever happened, stop hiding the controls and tell assistive technology the chart is no longer being built.
+    document.documentElement.classList.remove('is-loading');
+    chartRoot.removeAttribute('aria-busy');
+  }
 })();
