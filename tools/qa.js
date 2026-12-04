@@ -9,12 +9,13 @@ const fs = require('fs');
 const path = require('path');
 const http = require('http');
 const crypto = require('crypto');
+const { pathToFileURL } = require('url');
 const { chromium } = require('playwright-core');
 
 const root = path.join(__dirname, '..');
 const BUILT = path.join(root, 'copilot-agentic-platform-interactive.html');
 // QA_URL lets the same suite run against a served copy (for example the live site or a CSP test server).
-const PAGE = process.env.QA_URL || `file:///${BUILT.replace(/\\/g, '/')}`;
+const PAGE = process.env.QA_URL || pathToFileURL(BUILT).href;
 // Expected sizes: the full chart by default. The public site build leaves a few items out (see site.omit.json).
 const EXPECT = { products: Number(process.env.QA_PRODUCTS || 295), families: Number(process.env.QA_FAMILIES || 38), layers: 9 };
 const shots = process.argv.includes('--shots');
