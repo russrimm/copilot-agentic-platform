@@ -41,7 +41,8 @@ http
     let rel;
     try { rel = decodeURIComponent(url.pathname); } catch { rel = '/'; }
     const target = path.normalize(path.join(dist, rel));
-    if (!target.startsWith(dist)) { res.writeHead(400); res.end('bad path'); return; }
+    // Compare against dist plus a separator: a bare startsWith(dist) also admits a sibling such as "<dist>-private".
+    if (target !== dist && !target.startsWith(dist + path.sep)) { res.writeHead(400); res.end('bad path'); return; }
 
     let file = null;
     let status = 200;
@@ -56,6 +57,8 @@ http
     if (!file) { file = path.join(dist, '404.html'); status = 404; }
     const headers = { ...globalHeaders, ...routeHeaders(rel), 'Content-Type': TYPES[path.extname(file)] || 'application/octet-stream' };
     res.writeHead(status, headers);
-    fs.createReadStream(file).pipe(res);
+    const stream = fs.createReadStream(file);
+    stream.on('error', () => res.destroy());
+    stream.pipe(res);
   })
   .listen(port, '127.0.0.1', () => console.log(`serving ${dist} on http://127.0.0.1:${port} with SWA headers`));

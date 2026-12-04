@@ -30,7 +30,7 @@ function kindOf(id, known) {
   return 'layer';
 }
 
-function checkItem(id, it, kind, out) {
+function checkItem(id, it, kind, out, { expectConfidence = true } = {}) {
   const err = (m) => out.errors.push(`${id}: ${m}`);
   const warn = (m) => out.warnings.push(`${id}: ${m}`);
   if (!it || typeof it !== 'object') return err('missing item');
@@ -81,12 +81,12 @@ function checkItem(id, it, kind, out) {
   });
   if ((it.also || []).length > 3) err('also allows at most 3 links');
   if (it.confidence !== undefined && !CONFIDENCE.has(it.confidence)) err('confidence must be high, medium or low');
-  if (it.confidence === undefined) warn('confidence missing');
+  if (it.confidence === undefined && expectConfidence) warn('confidence missing');
 }
 
 async function checkUrl(url) {
   try {
-    const res = await get(url, { retries: 2 });
+    const res = await get(url, { retries: 2, hosts: [...ALLOWED_HOSTS] });
     const title = pageTitle(res.text);
     if (res.status !== 200) return { ok: false, reason: `HTTP ${res.status}` };
     if (NOT_FOUND_TITLE.test(title) && !/404/.test(url)) return { ok: false, reason: `not-found page ("${title.slice(0, 60)}")` };
@@ -112,9 +112,10 @@ async function pool(list, size, fn) {
 
 async function main() {
   const args = process.argv.slice(2);
-  const file = args.find((a) => !a.startsWith('--') && a !== args[args.indexOf('--items') + 1]);
   const itemsIdx = args.indexOf('--items');
   const itemsFile = itemsIdx >= 0 ? args[itemsIdx + 1] : null;
+  // The value after --items is not the file to validate. Without --items there is nothing to skip.
+  const file = args.find((a, i) => !a.startsWith('--') && !(itemsIdx >= 0 && i === itemsIdx + 1));
   const fix = args.includes('--fix');
   const offline = args.includes('--offline');
   if (!file) {
@@ -137,7 +138,9 @@ async function main() {
     Object.keys(map).filter((id) => !kinds[id]).forEach((id) => out.errors.push(`${id}: not part of this batch`));
   }
 
-  Object.keys(map).forEach((id) => checkItem(id, map[id], kindOf(id, kinds), out));
+  // Research batches carry a confidence rating; the merged data/enrichment.json does not, so only batches are checked for it.
+  const expectConfidence = typeof doc.batch === 'string';
+  Object.keys(map).forEach((id) => checkItem(id, map[id], kindOf(id, kinds), out, { expectConfidence }));
 
   if (!offline) {
     const refs = [];
