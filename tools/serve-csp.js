@@ -56,6 +56,11 @@ http
 
     if (!file) { file = path.join(dist, '404.html'); status = 404; }
     const headers = { ...globalHeaders, ...routeHeaders(rel), 'Content-Type': TYPES[path.extname(file)] || 'application/octet-stream' };
+    if (status === 404 && !exists(file)) {
+      res.writeHead(404, { ...headers, 'Content-Type': 'text/plain; charset=utf-8' });
+      res.end('Not Found');
+      return;
+    }
     res.writeHead(status, headers);
     const stream = fs.createReadStream(file);
     stream.on('error', () => res.destroy());

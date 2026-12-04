@@ -155,6 +155,17 @@ test('serve-csp serves its folder with the configured headers and nothing outsid
   assert.equal(page.status, 200);
   assert.equal(page.headers['content-security-policy'], "default-src 'self'", 'upgrade-insecure-requests is dropped for plain-http localhost');
 
+  const missing = await request(port, '/missing');
+  assert.equal(missing.status, 404);
+  assert.equal(missing.body, 'Not Found');
+  assert.equal(missing.headers['content-security-policy'], "default-src 'self'");
+
+  fs.writeFileSync(path.join(dist, '404.html'), '<p>custom not found</p>');
+  const custom404 = await request(port, '/missing');
+  assert.equal(custom404.status, 404);
+  assert.equal(custom404.body, '<p>custom not found</p>');
+  fs.unlinkSync(path.join(dist, '404.html'));
+
   for (const evil of ['/..%2fdist-private/secret.txt', '/%2e%2e%2fdist-private%2fsecret.txt', '/..%5cdist-private%5csecret.txt']) {
     const r = await request(port, evil);
     assert.notEqual(r.status, 200, evil);
